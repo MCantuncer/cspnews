@@ -11,6 +11,7 @@ How one bulletin goes from news feeds to the live site. Rules do the collecting;
    - fill the parts the pages are built around: `facts` on every story, and `keyNumber`, `series` and `place` wherever the story has them. See "Filling every part" below. A part is left out only when the sources really don't support it, never to save time;
    - write the **Today line** (`today`): up to five plain facts for the reader's day, each read from a page, never from memory. See "The Today line" below;
    - add **Tonight** award-show rows (`tonight`) only when a Turk is on a public shortlist and the ceremony is in the next day; matches are filled by rules in step 3. See "Tonight" below;
+   - pick the **words worth explaining** (`terms`) in each version: the few words a reader has heard but couldn't explain exactly, with a short plain note. See "Words worth explaining" below;
    - write the **quiz** (`quiz`): exactly three questions about stories of this bulletin, for the caught-up screen. See "The quiz" below;
    - keep each candidate's label, sources, timeline and `image` (the photo the rules picked, with its credit). Don't drop an `image` on a guess: the writing run can't see photos, and the rules already leave out logos, icons, small thumbnails and photos with an outlet logo stamped on them (step 3). Drop it only when the article itself says the picture is a logo, a document or an illustration.
    - write **And finally** (Spotlight) and **Transfers** from `desks.light` and `desks.transfers`, and **Turks abroad** (`abroad`) from `desks.abroad`. See "And finally and Transfers" and "Turks abroad" below. These are part of every bulletin, not extras: read every candidate on each desk before deciding. Leave a part out only when no candidate passes its bar, and say so in the pull request.
@@ -51,6 +52,15 @@ The story page, the Contents list and the one-minute page are designed around fo
 - **`place`: when the story happened somewhere a reader may not be able to point to**, and always when the story has no photo and no key number. `name` is the town or site, `region` the country or province, `lat` and `lon` the town's coordinates to two decimals. The place must be named in the articles; its coordinates are reference data, so use the town's own, never a guessed spot inside it.
 
 Both languages carry the same parts with the same numbers, dates and coordinates; the build checks this.
+
+## Words worth explaining
+
+Readers hear words like _fezleke_, _istinaf_ or _quantitative easing_ all the time without knowing exactly what they mean. Each version can list up to four of them in `terms` (format in `packages/core/src/terms.ts`, design in `docs/design/decisions/term-notes.md`). The story page marks each one where the reader first meets it, and a hover or a tap opens the note.
+
+- **Pick per language, while writing.** A word that is hard in Turkish may be plain in English and the other way round (_Danıştay_ needs a note in Turkish; in English it is _the Council of State_, which needs one too, but for a different reason). Look at the news line, the three summary lines and the body.
+- **Which words.** Legal and political procedure (_fezleke_, _yetkisizlik kararı_, _istinaf_, _immunity_, _jurisdiction_), institutions a reader can name but not place (_Danıştay_, _karma komisyon_, _Council of State_), economic and technical jargon (_swap_, _enflasyon muhasebesi_, _inference_, _open weights_), and law numbers (_5651 sayılı Kanun_). Not everyday words, not names of people or places, not terms the story already explains in the same sentence. Most stories have one to three; a story with none leaves `terms` out.
+- **`term`** is the word as written in the text, without its suffix (`fezleke` marks _fezlekesi_ and _fezleke’yi_ too). The build fails when a term is not in the text, so copy it from there.
+- **`note`** is one or two short sentences, at most 180 characters, as a friend would explain it: what it is, then what it means for this story if that fits in a few words. No dictionary tone, no repeating the term, no opinion. In Turkish keep special terms in their original form (see "Writing in two languages").
 
 ## The Today line
 

@@ -6,6 +6,7 @@ import { StoryImageSchema } from './image.js';
 import { QUIZ_LENGTH, QuizQuestionSchema } from './quiz.js';
 import { LANGUAGES, type Language } from './language.js';
 import { SECTIONS } from './sections.js';
+import { TERMS_MAX, TermSchema, findTerm } from './terms.js';
 import { TODAY_MAX, TodayItemSchema } from './today.js';
 import { TONIGHT_MAX, TonightItemSchema } from './tonight.js';
 
@@ -173,6 +174,18 @@ const wordsIn = (body: readonly BodySection[]) =>
       .join(' '),
   );
 
+/** Every text a reader reads in a version, in page order, for finding its terms. */
+const textOf = (version: StoryVersion) =>
+  [
+    version.news ?? '',
+    version.summary.what,
+    version.summary.why,
+    version.summary.next,
+    ...version.body.flatMap((section) =>
+      section.blocks.map((block) => ('text' in block ? block.text : block.quote)),
+    ),
+  ].join('\n');
+
 /** The story in one language: everything a reader reads. */
 export const StoryVersionSchema = z
   .object({
@@ -206,6 +219,11 @@ export const StoryVersionSchema = z
      * so a reader who read it knows what to look for. Written together with `continues`.
      */
     news: text(160).optional(),
+    /**
+     * Words in this version a reader has probably heard but couldn't explain exactly, each with a
+     * short plain note (terms.ts). Chosen per language; each must appear in the text.
+     */
+    terms: z.array(TermSchema).max(TERMS_MAX).optional(),
   })
   .strict();
 
@@ -306,6 +324,24 @@ export const WrittenStorySchema = z
             'A story that continues an earlier one needs `news` in both languages, and only then',
           path: ['versions', language, 'news'],
         });
+      }
+    }
+    for (const language of LANGUAGES) {
+      const version = story.versions[language];
+      const text = textOf(version);
+      const seen = new Set<string>();
+      for (const [index, { term }] of (version.terms ?? []).entries()) {
+        const key = term.toLocaleLowerCase(language);
+        if (seen.has(key) || findTerm(text, term, language) === null) {
+          context.addIssue({
+            code: 'custom',
+            message: seen.has(key)
+              ? `"${term}" is listed twice`
+              : `"${term}" is not in the ${language} text; use the word as it is written there`,
+            path: ['versions', language, 'terms', index],
+          });
+        }
+        seen.add(key);
       }
     }
     for (const message of versionMismatches(story.versions.en, story.versions.tr)) {

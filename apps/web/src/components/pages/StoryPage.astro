@@ -3,7 +3,7 @@
  * The story page (docs/design/decisions/story-page.md). Desktop: the fact sheet, with the key
  * numbers in their own column. Phone: the same layers, one story per screen.
  */
-import { storyIn, type WrittenStory } from '@cspnews/core';
+import { markTerms, storyIn, type WrittenStory } from '@cspnews/core';
 
 import Contents from '../contents/Contents.astro';
 import EvidenceDrawer from '../evidence/EvidenceDrawer.astro';
@@ -16,6 +16,7 @@ import Follow from '../story/Follow.astro';
 import StoryNav from '../story/StoryNav.astro';
 import StorySoFar from '../story/StorySoFar.astro';
 import Summary from '../story/Summary.astro';
+import TermNotes from '../story/TermNotes.astro';
 import TimelineView from '../story/Timeline.astro';
 import VisualView from '../visual/Visual.astro';
 import WhatsNew from '../story/WhatsNew.astro';
@@ -82,6 +83,25 @@ const sinceLabel =
       : formatWeekday(previousVersion.published.bulletin.publishAt, lang),
     lang,
   );
+
+// Words worth explaining are marked once each, where the reader first meets them, in page
+// order: the news line, the three summary lines, then the full story (term-notes.md).
+const terms = story.terms ?? [];
+const seenTerms = new Set<string>();
+const mark = (text: string) =>
+  terms.length > 0 ? markTerms(text, terms, story.language, seenTerms) : undefined;
+const newsMarked = sinceLabel && story.news ? mark(story.news) : undefined;
+const summaryMarked =
+  terms.length > 0
+    ? [story.summary.what, story.summary.why, story.summary.next].map((line) => mark(line) ?? [])
+    : undefined;
+const bodyMarked =
+  terms.length > 0
+    ? story.body.map((section) =>
+        section.blocks.map((block) => mark('text' in block ? block.text : block.quote) ?? []),
+      )
+    : undefined;
+
 const earlierReports = earlier
   .map(({ published: before, story: reported }) => ({
     story: storyIn(reported, lang),
@@ -134,6 +154,7 @@ const earlierReports = earlier
         />
         <WhatsNew
           {...(sinceLabel && story.news && { label: sinceLabel, news: story.news })}
+          {...(newsMarked && { newsMarked })}
           {...(newer && newerStory && {
             newer: {
               href: storyPath(newer.published, newer.story, lang),
@@ -145,7 +166,12 @@ const earlierReports = earlier
         />
       </div>
       <div class="summary">
-        <Summary summary={story.summary} words={words} lang={story.language} />
+        <Summary
+          summary={story.summary}
+          words={words}
+          lang={story.language}
+          {...(summaryMarked && { marked: summaryMarked })}
+        />
       </div>
       {
         timeline && (
@@ -201,6 +227,7 @@ const earlierReports = earlier
           lang={story.language}
           sourceName={sourceName}
           translatedLabel={words.translatedQuote}
+          {...(bodyMarked && { marked: bodyMarked })}
         />
       </div>
     </article>
@@ -220,6 +247,7 @@ const earlierReports = earlier
     />
   </main>
   </div>
+  {terms.length > 0 && <TermNotes />}
 </Base>
 
 <script>
