@@ -309,3 +309,26 @@ describe('parseBulletin', () => {
     );
   });
 });
+
+describe('words worth explaining', () => {
+  const note = 'Bir tutarın değişmeden kalması.';
+
+  it('accepts terms that appear in the text, in either language', () => {
+    expect(issues(withTr({ terms: [{ term: 'mevduat', note }] }))).toEqual([]);
+  });
+
+  it('rejects a term the text never uses', () => {
+    expect(issues(withTr({ terms: [{ term: 'fezleke', note }] }))).toEqual([
+      '"fezleke" is not in the tr text; use the word as it is written there',
+    ]);
+  });
+
+  it('rejects the same term twice and more than four', () => {
+    const twice = [
+      { term: 'mevduat', note },
+      { term: 'Mevduat', note },
+    ];
+    expect(issues(withTr({ terms: twice }))).toEqual(['"Mevduat" is listed twice']);
+    expect(issues(withTr({ terms: Array.from({ length: 5 }, () => twice[0]) }))).not.toEqual([]);
+  });
+});

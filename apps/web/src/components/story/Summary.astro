@@ -1,16 +1,19 @@
 ---
 /** The three short lines for scanning: what happened, why it matters, what's next. */
-import type { StoryVersion } from '@cspnews/core';
+import type { StoryVersion, TermSegment } from '@cspnews/core';
 
 import type { Words } from '../../lib/i18n';
+import Marked from './Marked.astro';
 
 interface Props {
   summary: StoryVersion['summary'];
   words: Words;
   lang: string;
+  /** The three lines with their words worth explaining marked, in the same order. */
+  marked?: readonly (readonly TermSegment[])[];
 }
 
-const { summary, words, lang } = Astro.props;
+const { summary, words, lang, marked } = Astro.props;
 const rows = [
   [words.what, summary.what],
   [words.why, summary.why],
@@ -20,10 +23,10 @@ const rows = [
 
 <dl class="summary">
   {
-    rows.map(([term, text]) => (
+    rows.map(([term, text], index) => (
       <div class="row">
         <dt>{term}</dt>
-        <dd lang={lang}>{text}</dd>
+        <dd lang={lang}>{marked?.[index] ? <Marked segments={marked[index]} /> : text}</dd>
       </div>
     ))
   }

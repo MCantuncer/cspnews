@@ -1,0 +1,104 @@
+---
+/**
+ * Opens and closes the notes on marked words (Marked.astro, docs/design/decisions/term-notes.md).
+ * Put once on a page. A mouse opens a note by resting on the word; a tap, a click or Enter
+ * opens it and keeps it open. One note is open at a time; Escape, a tap elsewhere or the
+ * same word again closes it.
+ */
+---
+
+<script>
+  const EDGE = 16;
+  const hoverable = matchMedia('(hover: hover) and (pointer: fine)');
+  let open: HTMLElement | null = null;
+  let timer: number | undefined;
+
+  const parts = (term: HTMLElement) => ({
+    word: term.querySelector<HTMLButtonElement>('.word'),
+    note: term.querySelector<HTMLElement>('.note'),
+  });
+
+  /** Keeps the note on screen: nudged in from the sides, above the word near the bottom. */
+  function place(note: HTMLElement) {
+    note.style.setProperty('--shift', '0px');
+    note.classList.remove('above');
+    const box = note.getBoundingClientRect();
+    const overRight = box.right - (document.documentElement.clientWidth - EDGE);
+    const overLeft = EDGE - box.left;
+    if (overRight > 0) note.style.setProperty('--shift', `${String(-overRight)}px`);
+    else if (overLeft > 0) note.style.setProperty('--shift', `${String(overLeft)}px`);
+    const anchor = note.parentElement?.getBoundingClientRect();
+    if (anchor && box.bottom > innerHeight - EDGE && anchor.top > box.height + 2 * EDGE) {
+      note.classList.add('above');
+    }
+  }
+
+  function close() {
+    if (!open) return;
+    const { word, note } = parts(open);
+    word?.setAttribute('aria-expanded', 'false');
+    if (note) note.hidden = true;
+    open = null;
+  }
+
+  function show(term: HTMLElement) {
+    if (open === term) return;
+    close();
+    const { word, note } = parts(term);
+    if (!word || !note) return;
+    word.setAttribute('aria-expanded', 'true');
+    note.hidden = false;
+    place(note);
+    open = term;
+  }
+
+  document.addEventListener('click', (event) => {
+    const target = event.target as Element;
+    const term = target.closest<HTMLElement>('[data-term]');
+    if (term && target.closest('.word')) {
+      clearTimeout(timer);
+      // A mouse already opened it on hover: the click keeps it, a second click closes it.
+      if (open === term && !term.dataset.hovered) close();
+      else show(term);
+      delete term.dataset.hovered;
+      return;
+    }
+    if (!term) close();
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Escape' || !open) return;
+    const { word } = parts(open);
+    close();
+    word?.focus();
+  });
+
+  document.addEventListener('mouseover', (event) => {
+    if (!hoverable.matches) return;
+    const term = (event.target as Element).closest<HTMLElement>('[data-term]');
+    if (!term) return;
+    clearTimeout(timer);
+    if (open === term) return;
+    timer = window.setTimeout(() => {
+      show(term);
+      term.dataset.hovered = 'true';
+    }, 120);
+  });
+
+  document.addEventListener('mouseout', (event) => {
+    if (!hoverable.matches) return;
+    const term = (event.target as Element).closest<HTMLElement>('[data-term]');
+    const into = (event as MouseEvent).relatedTarget as Element | null;
+    if (!term || (into && term.contains(into))) return;
+    clearTimeout(timer);
+    // A short grace lets the pointer cross the gap from the word to its note.
+    if (open === term && term.dataset.hovered) {
+      timer = window.setTimeout(() => {
+        delete term.dataset.hovered;
+        close();
+      }, 220);
+    }
+  });
+
+  addEventListener('resize', close);
+</script>

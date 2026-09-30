@@ -3,9 +3,10 @@
  * The full story: 3 or 4 sections under short subheads, with attributed quotes. It sits behind
  * "Full story"; on wide screens it starts open, so the page reads as a whole article.
  */
-import type { BodySection } from '@cspnews/core';
+import type { BodySection, TermSegment } from '@cspnews/core';
 
 import Icon from '../ui/Icon.astro';
+import Marked from './Marked.astro';
 
 interface Props {
   body: readonly BodySection[];
@@ -14,9 +15,11 @@ interface Props {
   sourceName: (id: string) => string;
   /** Said after the outlet of a quote given in translation. */
   translatedLabel: string;
+  /** Each block's text (or quote) with its words worth explaining marked, by section and block. */
+  marked?: readonly (readonly (readonly TermSegment[])[])[];
 }
 
-const { body, heading, lang, sourceName, translatedLabel } = Astro.props;
+const { body, heading, lang, sourceName, translatedLabel, marked } = Astro.props;
 ---
 
 <details class="full" data-full-story>
@@ -26,22 +29,23 @@ const { body, heading, lang, sourceName, translatedLabel } = Astro.props;
   </summary>
   <div class="text" lang={lang}>
     {
-      body.map((section) => (
+      body.map((section, at) => (
         <section>
           <h2>{section.subhead}</h2>
-          {section.blocks.map((block) =>
-            'text' in block ? (
-              <p>{block.text}</p>
+          {section.blocks.map((block, index) => {
+            const segments = marked?.[at]?.[index];
+            return 'text' in block ? (
+              <p>{segments ? <Marked segments={segments} /> : block.text}</p>
             ) : (
               <blockquote>
-                <p>“{block.quote}”</p>
+                <p>“{segments ? <Marked segments={segments} /> : block.quote}”</p>
                 <cite>
                   {block.speaker}, {sourceName(block.sourceId)}
                   {block.translated && <span class="translated">({translatedLabel})</span>}
                 </cite>
               </blockquote>
-            ),
-          )}
+            );
+          })}
         </section>
       ))
     }
