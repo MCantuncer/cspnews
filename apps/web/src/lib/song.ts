@@ -34,12 +34,15 @@ const WORDS = {
     levels: { easy: 'Easy', hard: 'Spicy' } as Record<Level, string>,
     levelsLabel: 'Level',
     entryName: 'What’s Playing?',
-    entryHint: 'Four songs, from a 0.1 s clip.',
-    entryDone: (level: string, points: number, most: number) =>
-      `${level} ${String(points)} of ${String(most)}.`,
-    entryPlaying: (level: string, played: number, total: number) =>
-      `${level}: ${String(played)} of ${String(total)} songs.`,
-    entryWaiting: (level: string) => `${level} is waiting.`,
+    entryHint: 'Name the song from 0.1 s. Easy or Spicy.',
+    entryLeft: (level: string, left: number) =>
+      `${left === 1 ? '1 song' : `${String(left)} songs`} left in ${level}.`,
+    entryDoneNext: (level: string, points: number, next: string) =>
+      `${level}: ${String(points)} points. ${next} next.`,
+    entryDoneLeft: (level: string, points: number) => `${level}: ${String(points)} points.`,
+    entryBoth: (easy: number, hard: number) => `${String(easy)} + ${String(hard)} points today.`,
+    entryMarks: (level: string, named: number, total: number) =>
+      `${level}: ${String(named)} of ${String(total)} named`,
     levelDone: 'played today',
     stop: 'Stop',
     loading: 'Loading the song…',
@@ -135,12 +138,14 @@ const WORDS = {
     levels: { easy: 'Kolay', hard: 'Acılı' } as Record<Level, string>,
     levelsLabel: 'Seviye',
     entryName: 'Ne Çalıyor?',
-    entryHint: 'Dört şarkı, 0,1 saniyeden başlayarak.',
-    entryDone: (level: string, points: number, most: number) =>
-      `${level} ${String(points)}/${String(most)}.`,
-    entryPlaying: (level: string, played: number, total: number) =>
-      `${level}: ${String(played)}/${String(total)} şarkı.`,
-    entryWaiting: (level: string) => `${level} seni bekliyor.`,
+    entryHint: 'Şarkıyı 0,1 saniyeden tanı. Kolay ya da Acılı.',
+    entryLeft: (level: string, left: number) => `${level}’da ${String(left)} şarkı kaldı.`,
+    entryDoneNext: (level: string, points: number, next: string) =>
+      `${level}: ${String(points)} puan. Sırada ${next}.`,
+    entryDoneLeft: (level: string, points: number) => `${level}: ${String(points)} puan.`,
+    entryBoth: (easy: number, hard: number) => `Bugün ${String(easy)} + ${String(hard)} puan.`,
+    entryMarks: (level: string, named: number, total: number) =>
+      `${level}: ${String(total)} şarkıdan ${String(named)} tanesi bilindi`,
     levelDone: 'bugün oynandı',
     stop: 'Durdur',
     loading: 'Şarkı yükleniyor…',
