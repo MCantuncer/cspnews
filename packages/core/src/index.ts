@@ -35,6 +35,9 @@ export type { Camp, Source, SourceInput, SourceKind, Tier } from './sources.js';
 
 export type { Article } from './article.js';
 
+export { TERMS_MAX, TermSchema, findTerm, markTerms } from './terms.js';
+export type { Term, TermSegment } from './terms.js';
+
 export {
   BODY_WORDS,
   BodySectionSchema,

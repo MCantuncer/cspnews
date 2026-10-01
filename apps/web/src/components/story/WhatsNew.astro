@@ -3,15 +3,21 @@
  * What is new in a story that continues an earlier one (docs/design/decisions/story-so-far.md):
  * one labelled sentence under the headline, and, on an older story, a link to the newer report.
  */
+import type { TermSegment } from '@cspnews/core';
+
+import Marked from './Marked.astro';
+
 interface Props {
   /** "New since the evening bulletin". */
   label?: string;
   news?: string;
+  /** The news line with its words worth explaining marked. */
+  newsMarked?: readonly TermSegment[];
   newer?: { href: string; title: string; label: string };
   lang: string;
 }
 
-const { label, news, newer, lang } = Astro.props;
+const { label, news, newsMarked, newer, lang } = Astro.props;
 ---
 
 {
@@ -19,7 +25,7 @@ const { label, news, newer, lang } = Astro.props;
     <p class="news">
       <span class="label">{label}</span>
       <span class="text" lang={lang}>
-        {news}
+        {newsMarked ? <Marked segments={newsMarked} /> : news}
       </span>
     </p>
   )
