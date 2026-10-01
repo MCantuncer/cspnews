@@ -21,6 +21,7 @@ import {
   type PublishedBulletin,
 } from '../../lib/bulletins';
 import { editionHourFor } from '../../lib/edition';
+import { songPath, songWordsFor } from '../../lib/song';
 import { AND_FINALLY_ID, andFinallyIn, extrasWords } from '../../lib/extras';
 import type { InterfaceLanguage } from '../../lib/evidence';
 import { bulletinName, sectionName, wordsFor } from '../../lib/i18n';
@@ -41,6 +42,7 @@ const close = andFinallyIn(published, lang);
 const teaser = close?.light[0]?.title ?? close?.rumours[0]?.title;
 const extras = extrasWords(lang);
 const wordHref = lang === 'tr' ? '/word/tr' : '/word';
+const song = songWordsFor(lang);
 ---
 
 <Base title={`${words.caughtUp} | CSPNews`} hour={editionHourFor(published.slot)} lang={lang}>
@@ -97,6 +99,13 @@ const wordHref = lang === 'tr' ? '/word/tr' : '/word';
         <span>
           {words.wordGame}
           <small>{words.wordGameHint}</small>
+        </span>
+      </a>
+      <a class="way" href={songPath(lang)}>
+        <Icon name="clip" size={20} />
+        <span>
+          {song.entryName}
+          <small>{song.entryHint}</small>
         </span>
       </a>
     </nav>

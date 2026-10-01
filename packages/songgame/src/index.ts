@@ -19,8 +19,17 @@ export type { Genre, Round } from './rounds.js';
 export { isSameSong, matchRanges, plain, searchSongs, songLabel } from './names.js';
 export type { SongName } from './names.js';
 
-export { FIRST_DAY, MIN_DAYS_LEFT, setNumber, songDaysLeft, songOn } from './days.js';
-export type { DaySet, PoolSong } from './days.js';
+export {
+  FIRST_DAY,
+  LEVELS,
+  LEVEL_FIRST_DAY,
+  MIN_DAYS_LEFT,
+  levelFolder,
+  setNumber,
+  songDaysLeft,
+  songOn,
+} from './days.js';
+export type { DaySet, Level, PoolSong } from './days.js';
 
 export { hideText, revealText } from './hide.js';
 

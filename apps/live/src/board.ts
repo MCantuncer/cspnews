@@ -5,6 +5,7 @@
  */
 import {
   GENRES,
+  LEVELS,
   TOP_ROWS,
   TOP_ROWS_WHEN_BELOW,
   checkRounds,
@@ -14,27 +15,30 @@ import {
   type BoardEntry,
   type BoardRow,
   type BoardView,
+  type Level,
   type SongName,
 } from '@cspnews/songgame';
 import hits from '@cspnews/songgame/data/songs/hits.json' with { type: 'json' };
 import popTr from '@cspnews/songgame/data/songs/pop-tr.json' with { type: 'json' };
 import rap from '@cspnews/songgame/data/songs/rap.json' with { type: 'json' };
 import rock from '@cspnews/songgame/data/songs/rock.json' with { type: 'json' };
+import hardHits from '@cspnews/songgame/data/songs/hard/hits.json' with { type: 'json' };
+import hardPopTr from '@cspnews/songgame/data/songs/hard/pop-tr.json' with { type: 'json' };
+import hardRap from '@cspnews/songgame/data/songs/hard/rap.json' with { type: 'json' };
+import hardRock from '@cspnews/songgame/data/songs/hard/rock.json' with { type: 'json' };
 import { z } from 'zod';
 
-const POOLS: Record<(typeof GENRES)[number], readonly SongName[]> = {
-  'pop-tr': popTr,
-  rap,
-  rock,
-  hits,
+const POOLS: Record<Level, Record<(typeof GENRES)[number], readonly SongName[]>> = {
+  easy: { 'pop-tr': popTr, rap, rock, hits },
+  hard: { 'pop-tr': hardPopTr, rap: hardRap, rock: hardRock, hits: hardHits },
 };
 
 /** A network may put at most this many names on one day's board. */
 export const ENTRIES_PER_NETWORK = 5;
 
 /** The day's four answers, in round order. */
-export function answersOn(day: string): SongName[] {
-  return GENRES.map((genre) => songOn(POOLS[genre], day)).filter(
+export function answersOn(day: string, level: Level = 'easy'): SongName[] {
+  return GENRES.map((genre) => songOn(POOLS[level][genre], day, level)).filter(
     (song): song is SongName => song !== undefined,
   );
 }
@@ -43,6 +47,7 @@ const DAY = /^\d{4}-\d{2}-\d{2}$/;
 
 export const entrySchema = z.object({
   day: z.string().regex(DAY),
+  level: z.enum(LEVELS).optional(),
   id: z.string().regex(/^[\w-]{8,64}$/),
   name: z.string().max(80),
   rounds: z
@@ -142,7 +147,7 @@ export type JoinResult =
 export function join(sql: SqlStore, entry: BoardEntry, network: string, now: number): JoinResult {
   const known = sql.exec('SELECT id FROM entries WHERE id = ?', entry.id).toArray()[0];
   if (known) return { ok: true, view: boardView(sql, entry.day, entry.id) };
-  const answers = answersOn(entry.day);
+  const answers = answersOn(entry.day, entry.level);
   const problem = nameProblem(entry.name, answers);
   if (problem) return { ok: false, status: 422, problem };
   const score = checkRounds(entry.rounds, answers);
@@ -165,8 +170,13 @@ export function join(sql: SqlStore, entry: BoardEntry, network: string, now: num
 }
 
 /** A network's address as the board keeps it: hashed with the day, so days can't be linked. */
-export async function networkKey(address: string, day: string): Promise<string> {
-  const bytes = new TextEncoder().encode(`cspnews-song-board|${day}|${address}`);
+export async function networkKey(
+  address: string,
+  day: string,
+  level: Level = 'easy',
+): Promise<string> {
+  const board = level === 'easy' ? day : `${level}|${day}`;
+  const bytes = new TextEncoder().encode(`cspnews-song-board|${board}|${address}`);
   const digest = new Uint8Array(await crypto.subtle.digest('SHA-256', bytes));
   return Array.from(digest.slice(0, 12), (byte) => byte.toString(16).padStart(2, '0')).join('');
 }

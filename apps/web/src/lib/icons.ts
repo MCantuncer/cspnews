@@ -60,6 +60,8 @@ export const ICONS = {
   signout: '<path d="M14 7.5l4.5 4.5-4.5 4.5M18.5 12H9.5M10 4.75H5.25v14.5H10"/>',
   /** An empty logo slot, for an outlet whose logo is not saved. */
   word: '<path d="M2.5 9h5v6h-5zM9.5 9h5v6h-5zM16.5 9h5v6h-5z"/>',
+  /** The song game: a short clip of sound, then play. */
+  clip: '<path d="M3.5 10v4M7 7v10M10.5 9.5v5"/><path d="M14.5 7.5 20.5 12l-6 4.5z"/>',
   slot: '<circle cx="12" cy="12" r="9.25" />',
   /** Talk we could not confirm: the evidence station, drawn in dashes. */
   rumour:

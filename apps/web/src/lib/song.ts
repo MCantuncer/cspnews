@@ -2,7 +2,7 @@
  * The daily song game's words and small helpers (docs/song-game.md). The rules live in
  * @cspnews/songgame; this file holds what the page shows, in both interface languages.
  */
-import { CLIP_SECONDS, MAX_POINTS, type Genre } from '@cspnews/songgame';
+import { CLIP_SECONDS, MAX_POINTS, type Genre, type Level } from '@cspnews/songgame';
 import type { GameDay } from '@cspnews/wordgame';
 
 import type { InterfaceLanguage } from './evidence';
@@ -10,7 +10,7 @@ import { localePath } from './locale';
 
 const WORDS = {
   en: {
-    name: 'Daily Song',
+    name: 'What’s Playing?',
     games: 'Games',
     word: 'Word',
     song: 'Song',
@@ -25,7 +25,25 @@ const WORDS = {
     streakLine: (n: number, best: number) =>
       `${String(n)} ${n === 1 ? 'day' : 'days'} in a row. Best run ${String(best)}.`,
     streakNow: 'Days in a row',
-    dayScore: (n: number) => `Song set ${String(n)}`,
+    dayScore: (level: string, n: number) => `${level}, set ${String(n)}`,
+    daySongs: (weekday: string) => weekday,
+    otherLevel: {
+      easy: 'Today’s Easy songs are still waiting',
+      hard: 'Up for more? Today’s Spicy songs',
+    } as Record<Level, string>,
+    levels: { easy: 'Easy', hard: 'Spicy' } as Record<Level, string>,
+    levelsLabel: 'Level',
+    entryName: 'What’s Playing?',
+    entryHint: 'Name the song from 0.1 s. Easy or Spicy.',
+    entryLeft: (level: string, left: number) =>
+      `${left === 1 ? '1 song' : `${String(left)} songs`} left in ${level}.`,
+    entryDoneNext: (level: string, points: number, next: string) =>
+      `${level}: ${String(points)} points. ${next} next.`,
+    entryDoneLeft: (level: string, points: number) => `${level}: ${String(points)} points.`,
+    entryBoth: (easy: number, hard: number) => `${String(easy)} + ${String(hard)} points today.`,
+    entryMarks: (level: string, named: number, total: number) =>
+      `${level}: ${String(named)} of ${String(total)} named`,
+    levelDone: 'played today',
     stop: 'Stop',
     loading: 'Loading the song…',
     placeholder: 'Artist or song',
@@ -45,6 +63,7 @@ const WORDS = {
     appleMusic: 'Apple Music',
     youtube: 'YouTube',
     fullSong: 'The full song',
+    triesLabel: 'Your tries',
     total: `of ${String(MAX_POINTS)}`,
     scoreLine: [
       'Not today. The songs win this one.',
@@ -55,8 +74,8 @@ const WORDS = {
     ],
     share: 'Send to a friend',
     copied: 'Link copied',
-    shareText: (n: number, points: number) =>
-      `CSPNews Daily Song ${String(n)}: ${String(points)} of ${String(MAX_POINTS)}. Can you beat it?`,
+    shareText: (level: string, n: number, points: number) =>
+      `CSPNews What’s Playing? ${level} ${String(n)}: ${String(points)} of ${String(MAX_POINTS)}. Can you beat it?`,
     friend: 'Your friend',
     you: 'You',
     friendScored: (points: number) =>
@@ -84,6 +103,8 @@ const WORDS = {
     helpPoints: 'Points',
     helpLadder:
       'A wrong guess or a skip opens the next clip. On 16 s, keep guessing until you get it or give up.',
+    helpLevels:
+      'Two sets a day. Easy has the songs everyone knows; Spicy has well-known songs that are not the first hit.',
     helpFriend: 'Send your score to a friend: the link opens the same songs for them.',
     helpNote: 'New songs every day at midnight, Istanbul time. Clips are Apple Music previews.',
     start: 'Play',
@@ -93,7 +114,7 @@ const WORDS = {
     loadFailed: 'The song did not load. Try again.',
   },
   tr: {
-    name: 'Günün Şarkısı',
+    name: 'Ne Çalıyor?',
     games: 'Oyunlar',
     word: 'Kelime',
     song: 'Şarkı',
@@ -108,7 +129,24 @@ const WORDS = {
     streakLine: (n: number, best: number) =>
       `Üst üste ${String(n)} gün. En uzun seri ${String(best)}.`,
     streakNow: 'Üst üste gün',
-    dayScore: (n: number) => `${String(n)}. set`,
+    dayScore: (level: string, n: number) => `${level}, ${String(n)}. set`,
+    daySongs: (weekday: string) => weekday,
+    otherLevel: {
+      easy: 'Bugünün Kolay şarkıları seni bekliyor',
+      hard: 'Daha fazlası? Bugünün Acılı şarkıları',
+    } as Record<Level, string>,
+    levels: { easy: 'Kolay', hard: 'Acılı' } as Record<Level, string>,
+    levelsLabel: 'Seviye',
+    entryName: 'Ne Çalıyor?',
+    entryHint: 'Şarkıyı 0,1 saniyeden tanı. Kolay ya da Acılı.',
+    entryLeft: (level: string, left: number) => `${level}’da ${String(left)} şarkı kaldı.`,
+    entryDoneNext: (level: string, points: number, next: string) =>
+      `${level}: ${String(points)} puan. Sırada ${next}.`,
+    entryDoneLeft: (level: string, points: number) => `${level}: ${String(points)} puan.`,
+    entryBoth: (easy: number, hard: number) => `Bugün ${String(easy)} + ${String(hard)} puan.`,
+    entryMarks: (level: string, named: number, total: number) =>
+      `${level}: ${String(total)} şarkıdan ${String(named)} tanesi bilindi`,
+    levelDone: 'bugün oynandı',
     stop: 'Durdur',
     loading: 'Şarkı yükleniyor…',
     placeholder: 'Sanatçı ya da şarkı',
@@ -128,6 +166,7 @@ const WORDS = {
     appleMusic: 'Apple Music',
     youtube: 'YouTube',
     fullSong: 'Şarkının tamamı',
+    triesLabel: 'Tahminlerin',
     total: `/ ${String(MAX_POINTS)}`,
     scoreLine: [
       'Bugün şarkılar kazandı.',
@@ -138,8 +177,8 @@ const WORDS = {
     ],
     share: 'Arkadaşına gönder',
     copied: 'Bağlantı kopyalandı',
-    shareText: (n: number, points: number) =>
-      `CSPNews Günün Şarkısı ${String(n)}: ${String(MAX_POINTS)} üzerinden ${String(points)}. Geçebilir misin?`,
+    shareText: (level: string, n: number, points: number) =>
+      `CSPNews Ne Çalıyor? ${level} ${String(n)}: ${String(MAX_POINTS)} üzerinden ${String(points)}. Geçebilir misin?`,
     friend: 'Arkadaşın',
     you: 'Sen',
     friendScored: (points: number) =>
@@ -167,6 +206,8 @@ const WORDS = {
     helpPoints: 'Puan',
     helpLadder:
       'Yanlış tahmin ya da geçmek sıradaki parçayı açar. 16 saniyede bilene ya da pes edene kadar tahmin edebilirsin.',
+    helpLevels:
+      'Her gün iki set. Kolay’da herkesin bildiği şarkılar var; Acılı’da bilinen ama ilk akla gelmeyen şarkılar.',
     helpFriend: 'Puanını arkadaşına gönder: bağlantı ona aynı şarkıları açar.',
     helpNote:
       'Her gün gece yarısı, İstanbul saatiyle yeni şarkılar. Parçalar Apple Music önizlemeleridir.',
@@ -204,11 +245,19 @@ const LONGEST_CLIP = CLIP_SECONDS[CLIP_SECONDS.length - 1] ?? 16;
 export const barPosition = (seconds: number): number =>
   Math.sqrt(Math.min(Math.max(seconds, 0), LONGEST_CLIP) / LONGEST_CLIP);
 
-export const songPath = (lang: InterfaceLanguage): string => localePath('/song', lang);
+/** The page of a level: Easy keeps /song, the harder level lives at /song/<slug>. */
+export const LEVEL_SLUG: Readonly<Record<Level, string>> = { easy: '', hard: 'spicy' };
 
-/** Where the browser keeps the day in progress and the finished days. */
-export const SONG_GAME_KEY = 'cspnews:song:game';
-export const SONG_RESULTS_KEY = 'cspnews:song:results';
+export const songPath = (lang: InterfaceLanguage, level: Level = 'easy'): string =>
+  localePath(LEVEL_SLUG[level] ? `/song/${LEVEL_SLUG[level]}` : '/song', lang);
+
+/** Where the browser keeps the day in progress and the finished days. Easy keeps its first keys. */
+export const songKeys = (level: Level): { game: string; results: string } =>
+  level === 'easy'
+    ? { game: 'cspnews:song:game', results: 'cspnews:song:results' }
+    : { game: `cspnews:song:${level}:game`, results: `cspnews:song:${level}:results` };
+export const SONG_GAME_KEY = songKeys('easy').game;
+export const SONG_RESULTS_KEY = songKeys('easy').results;
 
 /** One day's set as the page receives it: per genre, the clip source and the scrambled answer. */
 export interface WindowSong {

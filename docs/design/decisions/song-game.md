@@ -1,4 +1,4 @@
-# Daily Song (Günün Şarkısı)
+# What's Playing? (Ne Çalıyor?), formerly Daily Song (Günün Şarkısı)
 
 A second daily game beside the word game, asked for by Can on 2026-11-27: hear a tiny piece of a song, guess it, and hear more only when you need to. The aim is to name each song with as little listening as possible.
 
@@ -16,12 +16,12 @@ A second daily game beside the word game, asked for by Can on 2026-11-27: hear a
 
 Redesigned the same day after Can found the first version "amateur", "like a Notepad app from 2010 which also can record audio". The page is now built around the sound itself:
 
-- **Progress**: four thin segments in the genre colours fill as the rounds end. Under them, the round's genre as one large title ("Turkish pop", "Global hit") and "1 of 4" at the right. No numbered list of four labels, which wrapped on phones.
+- **Progress**: four thin segments in the genre colours fill as the rounds end. Under them, the round's genre as one large title ("Turkish pop", "Global hit") and the level switch at the right (see `song-levels.md`). No numbered list of four labels, which wrapped on phones.
 - **Waveform**: 56 bars drawn from the song's real loudness over its first 16 s, on a square-root time scale so 0.1 s is a visible sliver. Bars the reader may hear are in ink, the rest faded; the clip being played lights up as it plays. Clip marks (0.1, 1, 2, 4, 8, 16 s) sit under the bars, the open one in bold.
 - **Controls**: a 64 px round play button (a stop square while playing) beside the clip length in the headline face. At the far end of the row, **Skip**: its name over what it opens ("+0.9 s") beside an outlined ring with the skip mark, so Play is the filled circle and Skip the outlined one. On the last clip it reads **Give up** with a flag. The clip marks under the waveform already show the tries left, so there are no separate marks for them.
 - **Tries**: plain rows with a mark (skip arrow, red cross, green tick), the guess, and the clip length at the right.
 - **Guess box**: one tall field with a search icon and the submit arrow inside it; at most four suggestions open upward so the waveform stays in view.
-- **After a round**: a 112 px cover beside the verdict ("Named in 1 s" in green, or "Not this time"), the title, artist and year; the points large; **The full song** with three underlined links (YouTube first, free and no account, then Spotify and Apple Music; YouTube and Spotify open a search, Apple links the exact track); and **Next song**. The play button now plays the whole 30-second preview.
+- **After a round**: one picture that fits a phone screen (see `song-levels.md`, 2026-11-28): the waveform, clip button and try list step aside; a 148 px cover with a play button on its corner (the whole 30-second preview) beside the verdict ("Named in 1 s" in green, or "Not this time"), the title, artist and year; under a hairline the points large with one small mark per try at the right; three underlined links to the full song (YouTube first, free and no account, then Spotify and Apple Music; YouTube and Spotify open a search, Apple links the exact track); and **Next song**.
 - **Score**: the day's score very large ("340 of 400"), one calm line by score, then one row per song with its cover, a meter of how much was heard in the genre colour, the clip length and the points; the streak as a sentence; **Send to a friend**; and the countdown to the next songs.
 
 ## Playing against a friend
@@ -42,7 +42,7 @@ Hand-picked songs most listeners know within seconds, one file per genre in `pac
 
 | English             | Türkçe                   |
 | ------------------- | ------------------------ |
-| Daily Song          | Günün Şarkısı            |
+| What's Playing?     | Ne Çalıyor?              |
 | Games / Word / Song | Oyunlar / Kelime / Şarkı |
 | Turkish pop         | Türkçe pop               |
 | Global hit          | Global hit               |
