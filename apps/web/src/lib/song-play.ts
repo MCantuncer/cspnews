@@ -24,6 +24,7 @@ import {
   stepOf,
   totalPoints,
   type FinishedDay,
+  type Level,
   type Round,
   type SharedResult,
   type SongName,
@@ -33,8 +34,7 @@ import { gameDayAt, type GameDay } from '@cspnews/wordgame';
 import type { InterfaceLanguage } from './evidence';
 import { MUSIC_ICONS } from './music-icons';
 import {
-  SONG_GAME_KEY,
-  SONG_RESULTS_KEY,
+  songKeys,
   barPosition,
   scoreLineFor,
   secondsLabel,
@@ -131,7 +131,7 @@ function element<K extends keyof HTMLElementTagNameMap>(
   return node;
 }
 
-function icon(name: 'play' | 'stop' | 'share', size = 22): SVGSVGElement {
+function icon(name: 'play' | 'stop' | 'share' | 'arrow', size = 22): SVGSVGElement {
   const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
   svg.setAttribute('width', String(size));
   svg.setAttribute('height', String(size));
@@ -145,13 +145,17 @@ function icon(name: 'play' | 'stop' | 'share', size = 22): SVGSVGElement {
   svg.innerHTML =
     name === 'share'
       ? '<path d="M12 15V3.5M7.5 8 12 3.5 16.5 8"/><path d="M5 12v7.5h14V12"/>'
-      : MUSIC_ICONS[name];
+      : name === 'arrow'
+        ? '<path d="M5 12h14M13 6l6 6-6 6"/>'
+        : MUSIC_ICONS[name];
   return svg;
 }
 
 export function startSongGame(root: HTMLElement): void {
   const lang = (root.dataset.lang === 'tr' ? 'tr' : 'en') satisfies InterfaceLanguage;
   const words = songWordsFor(lang);
+  const level: Level = root.dataset.level === 'hard' ? 'hard' : 'easy';
+  const keys = songKeys(level);
   const sets = JSON.parse(root.dataset.window ?? '[]') as WindowSet[];
   const today = gameDayAt(new Date());
   const set = sets.find((entry) => entry.day === today);
@@ -159,6 +163,19 @@ export function startSongGame(root: HTMLElement): void {
     new URLSearchParams(location.search).get('vs'),
   );
   const seconds = (value: number) => secondsLabel(value, lang);
+
+  // A green dot on each level already finished today, like Word's EN / TR.
+  const markPlayed = () => {
+    for (const dot of root.querySelectorAll<HTMLElement>('[data-level-dot]')) {
+      const other: Level = dot.dataset.levelDot === 'hard' ? 'hard' : 'easy';
+      const done = readJson<{ day?: unknown }[]>(songKeys(other).results, []);
+      dot.classList.toggle(
+        'done',
+        Array.isArray(done) && done.some((entry) => entry.day === today),
+      );
+    }
+  };
+  markPlayed();
 
   const $ = (selector: string) => root.querySelector<HTMLElement>(selector);
   const stage = $('[data-stage]');
@@ -195,10 +212,10 @@ export function startSongGame(root: HTMLElement): void {
     return JSON.parse(text ?? '{}') as RevealedSong;
   });
 
-  const savedRaw = readJson<unknown>(SONG_GAME_KEY, undefined);
+  const savedRaw = readJson<unknown>(keys.game, undefined);
   const rounds: Round[] =
     isSavedDay(savedRaw) && savedRaw.day === daySet.day ? [...savedRaw.rounds] : [];
-  const results = readJson<FinishedDay[]>(SONG_RESULTS_KEY, []).filter(
+  const results = readJson<FinishedDay[]>(keys.results, []).filter(
     (entry) => typeof entry.day === 'string' && Array.isArray(entry.rounds),
   );
   while (rounds.length < GENRES.length) rounds.push({ guesses: [] });
@@ -233,12 +250,13 @@ export function startSongGame(root: HTMLElement): void {
     .catch(() => undefined);
 
   function save(): void {
-    writeJson(SONG_GAME_KEY, { day: daySet.day, rounds });
+    writeJson(keys.game, { day: daySet.day, rounds });
     if (finished()) {
       const others = results.filter((entry) => entry.day !== daySet.day);
       const all = [...others, { day: daySet.day, rounds }].slice(-400);
       results.splice(0, results.length, ...all);
-      writeJson(SONG_RESULTS_KEY, all);
+      writeJson(keys.results, all);
+      markPlayed();
     }
   }
 
@@ -301,10 +319,12 @@ export function startSongGame(root: HTMLElement): void {
   let playing = false;
   function setPlaying(on: boolean): void {
     playing = on;
-    if (!playButton) return;
-    playButton.replaceChildren(icon(on ? 'stop' : 'play', 24));
-    playButton.setAttribute('aria-label', on ? words.stop : playText());
-    playButton.classList.toggle('playing', on);
+    // The stage's button, and after a round the one on the cover.
+    for (const button of root.querySelectorAll<HTMLButtonElement>('[data-play]')) {
+      button.replaceChildren(icon(on ? 'stop' : 'play', 24));
+      button.setAttribute('aria-label', on ? words.stop : playText());
+      button.classList.toggle('playing', on);
+    }
     if (playLabel) playLabel.textContent = clipText();
   }
 
@@ -559,7 +579,14 @@ export function startSongGame(root: HTMLElement): void {
     if (!answer) return;
     const heard = secondsHeard(round);
 
+    // One picture of the round: the cover to play the whole preview from, then the song.
     const song = element('div', 'sg-song');
+    const art = element('div', 'sg-art');
+    const listen = element('button', 'sg-play sg-art-play');
+    listen.type = 'button';
+    listen.dataset.play = '';
+    listen.addEventListener('click', () => void togglePlay());
+    art.append(coverImage(answer.artwork, 'sg-cover', 148), listen);
     const text = element('div', 'sg-song-text');
     text.append(
       element(
@@ -570,19 +597,32 @@ export function startSongGame(root: HTMLElement): void {
       element('h3', 'sg-title', answer.title),
     );
     const artist = element('p', 'sg-artist', answer.artist);
-    if (answer.year) artist.append(element('span', 'sg-year', `, ${String(answer.year)}`));
     text.append(artist);
-    song.append(coverImage(answer.artwork, 'sg-cover', 112), text);
+    if (answer.year) text.append(element('p', 'sg-year', String(answer.year)));
+    song.append(art, text);
 
-    const points = element('p', 'sg-points');
-    points.append(
+    // The points, and beside them how the round went: one mark per try.
+    const points = element('div', 'sg-points');
+    const score = element('p', 'sg-points-n');
+    score.append(
       element('b', undefined, String(pointsFor(round))),
       element('span', undefined, words.pointsWord),
     );
+    const trail = element('ol', 'sg-trail');
+    trail.setAttribute('aria-label', words.triesLabel);
+    round.guesses.forEach((entry, index) => {
+      const right = round.solvedOn === index;
+      const kind = entry === null ? 'skip' : right ? 'right' : 'wrong';
+      const item = element('li', `sg-try ${kind}`);
+      item.title = `${entry ?? words.skipped}, ${seconds(CLIP_SECONDS[stepOf(index)] ?? 0)}`;
+      item.append(mark(kind));
+      trail.append(item);
+    });
+    points.append(score, trail);
 
     // The full song: YouTube first (free, no account), then Spotify and Apple Music.
     const full = element('p', 'sg-full');
-    full.append(element('span', undefined, words.fullSong));
+    full.setAttribute('aria-label', words.fullSong);
     const query = encodeURIComponent(`${answer.artist} ${answer.title}`);
     for (const [label, href] of [
       [words.youtube, `https://www.youtube.com/results?search_query=${query}`],
@@ -682,15 +722,25 @@ export function startSongGame(root: HTMLElement): void {
     const stats = songStats(results, daySet.day, MAX_TRIES);
     body.append(element('p', 'sg-streak', words.streakLine(stats.streak, stats.bestStreak)));
 
+    // The other level, when it is still open today.
+    const other: Level = level === 'easy' ? 'hard' : 'easy';
+    const otherDone = readJson<{ day?: unknown }[]>(songKeys(other).results, []);
+    let otherLink: HTMLAnchorElement | undefined;
+    if (!(Array.isArray(otherDone) && otherDone.some((entry) => entry.day === daySet.day))) {
+      otherLink = element('a', 'sg-other', words.otherLevel[other]);
+      otherLink.href = songPath(lang, other);
+      otherLink.append(icon('arrow', 18));
+    }
+
     const actions = element('div', 'sg-result-actions');
     const share = element('button', 'wg-btn');
     share.type = 'button';
     const shareLabel = element('span', undefined, words.share);
     share.append(icon('share', 20), shareLabel);
     share.addEventListener('click', () => {
-      const url = new URL(songPath(lang), location.origin);
+      const url = new URL(songPath(lang, level), location.origin);
       url.searchParams.set('vs', shareCode(daySet.day, rounds));
-      const text = words.shareText(daySet.number, points);
+      const text = words.shareText(words.levels[level], daySet.number, points);
       const copied = () => {
         shareLabel.textContent = words.copied;
         setTimeout(() => (shareLabel.textContent = words.share), 2000);
@@ -708,11 +758,13 @@ export function startSongGame(root: HTMLElement): void {
     next.append(element('span', undefined, words.nextSet), clock);
     actions.append(share, next);
     body.append(actions);
+    if (otherLink) body.append(otherLink);
 
     result.replaceChildren(body);
     result.hidden = false;
     mountSongBoard(board, {
       lang,
+      level,
       day: daySet.day,
       rounds,
       answers,
@@ -720,8 +772,15 @@ export function startSongGame(root: HTMLElement): void {
     stage.hidden = true;
     if (fresh) window.scrollTo({ top: 0, behavior: 'smooth' });
     renderRounds();
-    if (genreTitle) genreTitle.textContent = words.dayScore(daySet.number);
-    if (count) count.textContent = puzzleDate(daySet.day, lang);
+    // The day's songs by their weekday; the hidden line keeps the level, set and date for readers.
+    const weekday = new Intl.DateTimeFormat(lang === 'tr' ? 'tr-TR' : 'en-GB', {
+      weekday: 'long',
+      timeZone: 'UTC',
+    }).format(new Date(`${daySet.day}T12:00:00Z`));
+    if (genreTitle) genreTitle.textContent = words.daySongs(weekday);
+    if (count) {
+      count.textContent = `${words.dayScore(words.levels[level], daySet.number)}, ${puzzleDate(daySet.day, lang)}`;
+    }
     delete root.dataset.genre;
   }
 
@@ -796,12 +855,12 @@ export function startSongGame(root: HTMLElement): void {
     renderRounds();
     renderBar();
     renderTries();
-    setPlaying(false);
     if (form) form.hidden = over;
     if (reveal) {
       reveal.hidden = !over || !viewingReveal;
       if (over) renderReveal();
     }
+    setPlaying(false);
     if (skipButton) {
       const giveUp = isOnLastClip(round);
       const extra = seconds(
@@ -815,6 +874,7 @@ export function startSongGame(root: HTMLElement): void {
       if (skipLabel) skipLabel.textContent = giveUp ? '' : `+${extra}`;
     }
     stage?.classList.toggle('over', over);
+    stage?.classList.toggle('revealing', over && viewingReveal);
   }
 
   clipOf(current);

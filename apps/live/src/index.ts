@@ -11,6 +11,7 @@
  */
 import { ABROAD_PEOPLE } from '@cspnews/config';
 import { addDays, gameDayAt } from '@cspnews/wordgame';
+import { LEVELS, type Level } from '@cspnews/songgame';
 
 import { entrySchema, networkKey } from './board.js';
 
@@ -127,22 +128,30 @@ export function corsHeaders(origin: string | null, env: Env): Record<string, str
 
 const DAY = /^\d{4}-\d{2}-\d{2}$/;
 
+const isLevel = (value: string): value is Level => (LEVELS as readonly string[]).includes(value);
+
 /**
  * `GET /song/board?day=2026-11-28&me=<id>` reads a day's board; `POST /song/board` puts a name on
  * today's (or, just after midnight, yesterday's) board.
  */
 async function songBoard(request: Request, env: Env, cors: Record<string, string>) {
   const headers = { ...cors, 'cache-control': 'no-store' };
-  const board = (day: string) => env.SONG_BOARD.get(env.SONG_BOARD.idFromName(`song:${day}`));
+  // Easy keeps the first board names; each other level has its own board a day.
+  const board = (day: string, level: Level = 'easy') =>
+    env.SONG_BOARD.get(
+      env.SONG_BOARD.idFromName(level === 'easy' ? `song:${day}` : `song:${level}:${day}`),
+    );
   const today = gameDayAt(new Date());
   if (request.method === 'GET') {
     const url = new URL(request.url);
     const day = url.searchParams.get('day') ?? today;
     if (!DAY.test(day)) return Response.json({ problem: 'day' }, { status: 400, headers });
+    const level = url.searchParams.get('level') ?? 'easy';
+    if (!isLevel(level)) return Response.json({ problem: 'level' }, { status: 400, headers });
     const me = url.searchParams.get('me');
     const inner = new URL(`https://board/?day=${day}`);
     if (me && /^[\w-]{8,64}$/.test(me)) inner.searchParams.set('me', me);
-    const answer = await board(day).fetch(new Request(inner));
+    const answer = await board(day, level).fetch(new Request(inner));
     return new Response(answer.body, {
       status: answer.status,
       headers: { ...headers, 'content-type': 'application/json' },
@@ -157,8 +166,12 @@ async function songBoard(request: Request, env: Env, cors: Record<string, string
   if (entry.day !== today && entry.day !== addDays(today, -1)) {
     return Response.json({ problem: 'closed' }, { status: 409, headers });
   }
-  const network = await networkKey(request.headers.get('cf-connecting-ip') ?? 'unknown', entry.day);
-  const answer = await board(entry.day).fetch(
+  const network = await networkKey(
+    request.headers.get('cf-connecting-ip') ?? 'unknown',
+    entry.day,
+    entry.level,
+  );
+  const answer = await board(entry.day, entry.level).fetch(
     new Request(`https://board/?day=${entry.day}`, {
       method: 'POST',
       body: JSON.stringify({ entry, network }),

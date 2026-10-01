@@ -8,7 +8,7 @@
  * (lib/song-data.ts); the browser picks today's by the Istanbul date and keeps the day, streak
  * and stats in localStorage. A friend's score arrives in the link (`?vs=`).
  */
-import { CLIP_SECONDS, GENRES, MAX_TRIES, POINTS } from '@cspnews/songgame';
+import { CLIP_SECONDS, GENRES, LEVELS, MAX_TRIES, POINTS, type Level } from '@cspnews/songgame';
 import { gameDayAt } from '@cspnews/wordgame';
 
 import GameSwitch from '../GameSwitch.astro';
@@ -19,7 +19,7 @@ import Base from '../../layouts/Base.astro';
 import type { InterfaceLanguage } from '../../lib/evidence';
 import { loadBulletins } from '../../lib/bulletins';
 import { editionHourFor } from '../../lib/edition';
-import { barPosition, secondsLabel, songWordsFor } from '../../lib/song';
+import { barPosition, secondsLabel, songPath, songWordsFor } from '../../lib/song';
 import { songWindow } from '../../lib/song-data';
 import '../../styles/word.css';
 import '../../styles/song.css';
@@ -27,18 +27,20 @@ import '../../styles/song-board.css';
 
 interface Props {
   lang: InterfaceLanguage;
+  /** Easy is the everyday set; the harder one has its own songs, board and stats. */
+  level?: Level;
 }
 
-const { lang } = Astro.props;
+const { lang, level = 'easy' } = Astro.props;
 const words = songWordsFor(lang);
-const sets = songWindow(gameDayAt(new Date()));
+const sets = songWindow(gameDayAt(new Date()), level);
 const latest = loadBulletins()[0];
 /** Bars in the waveform; bar i covers the clip from (i / BARS)² to ((i + 1) / BARS)² of 16 s. */
 const BARS = 56;
 ---
 
 <Base
-  title={`${words.name} | CSPNews`}
+  title={`${words.name}${level === 'easy' ? '' : `, ${words.levels[level]}`} | CSPNews`}
   description={words.helpTitle}
   hour={latest ? editionHourFor(latest.slot) : 'dawn'}
   lang={lang}
@@ -47,6 +49,7 @@ const BARS = 56;
     class="wg sg"
     data-song-game
     data-lang={lang}
+    data-level={level}
     data-window={JSON.stringify(sets)}
     data-catalog="/song/catalog.json"
   >
@@ -72,7 +75,20 @@ const BARS = 56;
       </ol>
       <div class="sg-round-head">
         <h2 class="sg-genre" data-genre>{words.genres['pop-tr']}</h2>
-        <p class="sg-count" data-count></p>
+        <p class="visually-hidden" data-count></p>
+      <nav class="sg-levels" aria-label={words.levelsLabel}>
+        {
+          LEVELS.map((other) => (
+            <a
+              href={songPath(lang, other)}
+              aria-current={other === level ? 'page' : undefined}
+            >
+              {words.levels[other]}
+              <span class="sg-level-dot" data-level-dot={other} />
+            </a>
+          ))
+        }
+      </nav>
       </div>
     </div>
 
@@ -178,6 +194,7 @@ const BARS = 56;
           </tbody>
         </table>
         <p class="sg-help-text">{words.helpLadder}</p>
+        <p class="sg-help-text">{words.helpLevels}</p>
         <p class="sg-help-text">{words.helpFriend}</p>
         <p class="wg-note">{words.helpNote}</p>
         <form method="dialog">
