@@ -10,7 +10,7 @@ import { localePath } from './locale';
 
 const WORDS = {
   en: {
-    name: 'Daily Song',
+    name: 'Song game',
     games: 'Games',
     word: 'Word',
     song: 'Song',
@@ -33,6 +33,13 @@ const WORDS = {
     } as Record<Level, string>,
     levels: { easy: 'Easy', hard: 'Spicy' } as Record<Level, string>,
     levelsLabel: 'Level',
+    entryName: 'Song game',
+    entryHint: 'Four songs, from a 0.1 s clip.',
+    entryDone: (level: string, points: number, most: number) =>
+      `${level} ${String(points)} of ${String(most)}.`,
+    entryPlaying: (level: string, played: number, total: number) =>
+      `${level}: ${String(played)} of ${String(total)} songs.`,
+    entryWaiting: (level: string) => `${level} is waiting.`,
     levelDone: 'played today',
     stop: 'Stop',
     loading: 'Loading the song…',
@@ -65,7 +72,7 @@ const WORDS = {
     share: 'Send to a friend',
     copied: 'Link copied',
     shareText: (level: string, n: number, points: number) =>
-      `CSPNews Daily Song, ${level} ${String(n)}: ${String(points)} of ${String(MAX_POINTS)}. Can you beat it?`,
+      `CSPNews Song game, ${level} ${String(n)}: ${String(points)} of ${String(MAX_POINTS)}. Can you beat it?`,
     friend: 'Your friend',
     you: 'You',
     friendScored: (points: number) =>
@@ -104,7 +111,7 @@ const WORDS = {
     loadFailed: 'The song did not load. Try again.',
   },
   tr: {
-    name: 'Günün Şarkısı',
+    name: 'Şarkı oyunu',
     games: 'Oyunlar',
     word: 'Kelime',
     song: 'Şarkı',
@@ -127,6 +134,13 @@ const WORDS = {
     } as Record<Level, string>,
     levels: { easy: 'Kolay', hard: 'Acılı' } as Record<Level, string>,
     levelsLabel: 'Seviye',
+    entryName: 'Şarkı oyunu',
+    entryHint: 'Dört şarkı, 0,1 saniyeden başlayarak.',
+    entryDone: (level: string, points: number, most: number) =>
+      `${level} ${String(points)}/${String(most)}.`,
+    entryPlaying: (level: string, played: number, total: number) =>
+      `${level}: ${String(played)}/${String(total)} şarkı.`,
+    entryWaiting: (level: string) => `${level} seni bekliyor.`,
     levelDone: 'bugün oynandı',
     stop: 'Durdur',
     loading: 'Şarkı yükleniyor…',
@@ -159,7 +173,7 @@ const WORDS = {
     share: 'Arkadaşına gönder',
     copied: 'Bağlantı kopyalandı',
     shareText: (level: string, n: number, points: number) =>
-      `CSPNews Günün Şarkısı, ${level} ${String(n)}: ${String(MAX_POINTS)} üzerinden ${String(points)}. Geçebilir misin?`,
+      `CSPNews Şarkı oyunu, ${level} ${String(n)}: ${String(MAX_POINTS)} üzerinden ${String(points)}. Geçebilir misin?`,
     friend: 'Arkadaşın',
     you: 'Sen',
     friendScored: (points: number) =>

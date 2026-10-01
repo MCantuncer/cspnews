@@ -15,6 +15,7 @@ import { sourceName } from '../../lib/sources';
 import { earlierIds } from '../../lib/story-chain';
 import { formatLongDate, formatTime } from '../../lib/format';
 import { bulletinName, bulletinSize, wordsFor } from '../../lib/i18n';
+import { songPath, songWordsFor } from '../../lib/song';
 import { GAME_PATHS, todayLine } from '../../lib/word';
 import Icon from '../ui/Icon.astro';
 import MusicIcon from '../music/MusicIcon.astro';
@@ -32,6 +33,7 @@ const { published, lang } = Astro.props;
 const { publishAt, stories } = published.bulletin;
 const words = wordsFor(lang);
 const music = musicWords(lang);
+const song = songWordsFor(lang);
 const latestMusic = loadMusic()[0];
 const musicCount = latestMusic
   ? genresOf(latestMusic).reduce((sum, genre) => sum + picksIn(latestMusic, genre).length, 0)
@@ -73,17 +75,6 @@ const now: StoryNow[] = storiesIn(published, lang).map((story) => {
         <Icon name="more" size={18} class="ex-go" />
       </a>
     </li>
-    <li>
-      <a class="word" href={GAME_PATHS[lang]} data-word-today={lang}>
-        <Icon name="word" size={20} />
-        <span class="ex-text">
-          <b>{words.wordToday}</b>
-          <span data-word-line>{todayLine({ kind: 'new' }, lang)}</span>
-        </span>
-        <span class="word-marks" data-word-marks aria-hidden="true" hidden></span>
-        <Icon name="more" size={18} class="ex-go" />
-      </a>
-    </li>
     {
       latestMusic && (
         <li>
@@ -98,6 +89,27 @@ const now: StoryNow[] = storiesIn(published, lang).map((story) => {
         </li>
       )
     }
+    <li>
+      <a class="word" href={GAME_PATHS[lang]} data-word-today={lang}>
+        <Icon name="word" size={20} />
+        <span class="ex-text">
+          <b>{words.wordToday}</b>
+          <span data-word-line>{todayLine({ kind: 'new' }, lang)}</span>
+        </span>
+        <span class="word-marks" data-word-marks aria-hidden="true" hidden></span>
+        <Icon name="more" size={18} class="ex-go" />
+      </a>
+    </li>
+    <li>
+      <a class="song-entry" href={songPath(lang)} data-song-today={lang}>
+        <Icon name="clip" size={20} />
+        <span class="ex-text">
+          <b>{song.entryName}</b>
+          <span data-song-line>{song.entryHint}</span>
+        </span>
+        <Icon name="more" size={18} class="ex-go" />
+      </a>
+    </li>
   </ul>
   <section class="since" data-since={JSON.stringify(now)} data-lang={lang} hidden>
     <h2>{followWords(lang).since}</h2>
@@ -119,10 +131,12 @@ const now: StoryNow[] = storiesIn(published, lang).map((story) => {
   import { showResume } from '../../lib/read';
 
   import { showMoved } from '../../lib/follow-view';
+  import { showSongToday } from '../../lib/song-entry';
   import { showWordToday } from '../../lib/word-entry';
 
   showResume(document);
   showWordToday(document);
+  showSongToday(document);
   showMoved(document);
 </script>
 
@@ -144,7 +158,8 @@ const now: StoryNow[] = storiesIn(published, lang).map((story) => {
     font: 400 16px / 1.5 var(--f-body);
   }
 
-  /* The other ways into the day: the one-minute version, the word game and the music. One quiet
+  /* The other ways into the day: the one-minute version, the music, then the two games, each with
+     its own name and mark so the song game never reads as the music. One quiet
      list of equal rows, each a name over a short line, so none of them competes with the bulletin. */
   .extras {
     max-width: 560px;
@@ -319,6 +334,11 @@ const now: StoryNow[] = storiesIn(published, lang).map((story) => {
   .word[data-state='solved'] .word-marks :global(.word-pips i.used),
   .word[data-state='lost'] .word-marks :global(.word-pips i.used) {
     background: var(--tone);
+  }
+
+  /* Both song levels finished today: the mark turns green, as a solved word does. */
+  .song-entry[data-state='done'] > :global(svg:first-child) {
+    color: var(--conf);
   }
 
   /* Once the reader has started, one quiet line back to where they stopped. */
