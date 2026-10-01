@@ -29,7 +29,7 @@ The title is the day ("Saturday", "Cumartesi") instead of "Song set 2", which re
 
 Can, 2026-11-28: the word game and the song game should be told apart, and the song game must not blur into the daily music (15 songs in three genres). "Günün Şarkısı" sat right beside "Günün müziği" in Contents, and Contents had no song game row at all.
 
-- The game is now the **Song game** (Şarkı oyunu), next to the **Word game** (Kelime oyunu): names that say what they are, and match the Word / Song switch.
+- Each row has its own short name (Can chose them from two sets on 2026-11-28): the music is **Mixtape** (Kaset), the word game **Five Letters** (Beş Harf), the song game **What's Playing?** (Ne Çalıyor?). The line under each name says what it is, so the name can have character. Page titles and share texts use the same names; the Word / Song switch at the top of the games keeps its short words, since the full names wrap on a 360 px phone.
 - Contents lists the music first, then the two games, each with its own mark: the word game's three tiles, and for the song game a short clip of sound bars with a play arrow (the music keeps its record).
 - The song game's row says where today stands: "Four songs, from a 0.1 s clip." before playing, then "Easy 320 of 400. Spicy is waiting.", and its mark turns green once both levels are done.
 - The page after a bulletin ("You're caught up") offers the song game beside the word game.
