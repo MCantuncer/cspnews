@@ -227,7 +227,7 @@ export const barPosition = (seconds: number): number =>
   Math.sqrt(Math.min(Math.max(seconds, 0), LONGEST_CLIP) / LONGEST_CLIP);
 
 /** The page of a level: Easy keeps /song, the harder level lives at /song/<slug>. */
-export const LEVEL_SLUG: Readonly<Record<Level, string>> = { easy: '', hard: 'hard' };
+export const LEVEL_SLUG: Readonly<Record<Level, string>> = { easy: '', hard: 'spicy' };
 
 export const songPath = (lang: InterfaceLanguage, level: Level = 'easy'): string =>
   localePath(LEVEL_SLUG[level] ? `/song/${LEVEL_SLUG[level]}` : '/song', lang);
