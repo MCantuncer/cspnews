@@ -282,3 +282,21 @@ export interface RevealedSong {
   readonly artwork: string;
   readonly link: string;
 }
+
+/**
+ * Each level's mark, read like a menu's heat scale: Easy is one mild green chilli, Spicy three
+ * hot red ones. Colour comes from `.lvl-easy` / `.lvl-hard` (styles/song-levels.css).
+ */
+const CHILLI =
+  '<path d="M15.2 7.6c2.4 1.2 3 4.3 1.8 7.2-1.6 3.9-6.1 6.8-13 7 3.9-1.7 6-4.4 7.1-8 .9-3 1.6-5.6 4.1-6.2z" fill="currentColor"/><path d="M12.6 8c1.2-1.1 3-1.4 4.6-.6M15 7.3c-.1-1.8.6-3.3 2.2-4.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>';
+
+export function levelMark(level: Level, size = 18): string {
+  const count = level === 'easy' ? 1 : 3;
+  const step = 9;
+  const width = 24 + step * (count - 1);
+  const chillies = Array.from(
+    { length: count },
+    (_, index) => `<g transform="translate(${String(index * step)} 0)">${CHILLI}</g>`,
+  ).join('');
+  return `<svg class="lvl-mark lvl-${level}" width="${String((size * width) / 24)}" height="${String(size)}" viewBox="0 0 ${String(width)} 24" aria-hidden="true">${chillies}</svg>`;
+}
