@@ -1,21 +1,19 @@
-/* The level marks (lib/song.ts levelMark): Easy's one green chilli, Spicy's three red ones. */
+/* The level marks (lib/song.ts levelMark): a volume knob, its dial lit up to the level. */
 .lvl-mark {
   display: block;
   flex: none;
-  overflow: visible;
 }
 
-.lvl-easy {
-  color: var(--conf);
+.lvl-mark .track {
+  stroke-width: 2;
+  opacity: 0.22;
 }
 
-.lvl-hard {
-  color: var(--disp);
+.lvl-mark .lit {
+  stroke-width: 2.4;
 }
 
-/* Three chillies overlap: each one after the first gets a thin cut in the page colour. */
-.lvl-hard g + g path:first-child {
+.lvl-mark .notch {
   stroke: var(--bg);
-  stroke-width: 1.4;
-  paint-order: stroke;
+  stroke-width: 1.8;
 }

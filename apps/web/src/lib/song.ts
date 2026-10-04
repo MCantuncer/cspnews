@@ -284,19 +284,17 @@ export interface RevealedSong {
 }
 
 /**
- * Each level's mark, read like a menu's heat scale: Easy is one mild green chilli, Spicy three
- * hot red ones. Colour comes from `.lvl-easy` / `.lvl-hard` (styles/song-levels.css).
+ * Each level's mark: a volume knob. Its dial is a 270° arc; Easy turns it a quarter of the way,
+ * Spicy all the way up, and the knob's notch points where the dial stops. Ink only; the unlit
+ * part of the dial is faint (styles/song-levels.css).
  */
-const CHILLI =
-  '<path d="M15.2 7.6c2.4 1.2 3 4.3 1.8 7.2-1.6 3.9-6.1 6.8-13 7 3.9-1.7 6-4.4 7.1-8 .9-3 1.6-5.6 4.1-6.2z" fill="currentColor"/><path d="M12.6 8c1.2-1.1 3-1.4 4.6-.6M15 7.3c-.1-1.8.6-3.3 2.2-4.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>';
+const DIAL_TRACK = 'M4.93 19.07A10 10 0 1 1 19.07 19.07';
+const DIAL: Readonly<Record<Level, { arc: string; notch: string }>> = {
+  easy: { arc: 'M4.93 19.07A10 10 0 0 1 4.93 4.93', notch: 'M12 12 9.45 9.45' },
+  hard: { arc: 'M4.93 19.07A10 10 0 1 1 19.07 19.07', notch: 'M12 12 14.55 14.55' },
+};
 
-export function levelMark(level: Level, size = 18): string {
-  const count = level === 'easy' ? 1 : 3;
-  const step = 9;
-  const width = 24 + step * (count - 1);
-  const chillies = Array.from(
-    { length: count },
-    (_, index) => `<g transform="translate(${String(index * step)} 0)">${CHILLI}</g>`,
-  ).join('');
-  return `<svg class="lvl-mark lvl-${level}" width="${String((size * width) / 24)}" height="${String(size)}" viewBox="0 0 ${String(width)} 24" aria-hidden="true">${chillies}</svg>`;
+export function levelMark(level: Level, size = 20): string {
+  const dial = DIAL[level];
+  return `<svg class="lvl-mark lvl-${level}" width="${String(size)}" height="${String(size)}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" aria-hidden="true"><path class="track" d="${DIAL_TRACK}"/><path class="lit" d="${dial.arc}"/><circle cx="12" cy="12" r="5.6" fill="currentColor" stroke="none"/><path class="notch" d="${dial.notch}"/></svg>`;
 }
