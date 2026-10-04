@@ -1,0 +1,19 @@
+/* The level marks (lib/song.ts levelMark): a volume knob, its dial lit up to the level. */
+.lvl-mark {
+  display: block;
+  flex: none;
+}
+
+.lvl-mark .track {
+  stroke-width: 2;
+  opacity: 0.22;
+}
+
+.lvl-mark .lit {
+  stroke-width: 2.4;
+}
+
+.lvl-mark .notch {
+  stroke: var(--bg);
+  stroke-width: 1.8;
+}
