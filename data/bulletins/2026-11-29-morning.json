@@ -1729,5 +1729,265 @@
         }
       }
     }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401874977",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["hakan-calhanoglu"],
+      "name": {
+        "en": "Hakan Çalhanoğlu",
+        "tr": "Hakan Çalhanoğlu"
+      },
+      "competition": {
+        "en": "Serie A",
+        "tr": "Serie A"
+      },
+      "home": {
+        "name": "Internazionale",
+        "short": "Inter Milan",
+        "ours": true,
+        "team": "internazionale"
+      },
+      "away": {
+        "name": "Genoa",
+        "ours": false,
+        "team": "genoa"
+      },
+      "startsAt": "2026-11-28T19:45:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/ita.1/401874977"
+      },
+      "scorers": [
+        {
+          "side": "home",
+          "name": "Lautaro Martínez",
+          "minutes": ["29'"]
+        },
+        {
+          "side": "home",
+          "name": "Marcus Thuram",
+          "minutes": ["40'", "54'"]
+        }
+      ],
+      "result": {
+        "home": 4,
+        "away": 0
+      },
+      "lines": [
+        {
+          "person": "hakan-calhanoglu",
+          "didNotPlay": "notInSquad"
+        }
+      ]
+    },
+    {
+      "id": "espn-401882789",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["arda-guler"],
+      "name": {
+        "en": "Arda Güler",
+        "tr": "Arda Güler"
+      },
+      "competition": {
+        "en": "LaLiga",
+        "tr": "LaLiga"
+      },
+      "home": {
+        "name": "Real Madrid",
+        "ours": true,
+        "team": "real-madrid"
+      },
+      "away": {
+        "name": "Alavés",
+        "ours": false,
+        "team": "alaves"
+      },
+      "startsAt": "2026-11-28T20:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/esp.1/401882789"
+      },
+      "scorers": [
+        {
+          "side": "away",
+          "name": "Toni Martínez",
+          "minutes": ["22'"]
+        },
+        {
+          "side": "away",
+          "name": "Ángel Pérez",
+          "minutes": ["61'"]
+        },
+        {
+          "side": "home",
+          "name": "Kylian Mbappé",
+          "minutes": ["69'"]
+        }
+      ],
+      "result": {
+        "home": 1,
+        "away": 2
+      },
+      "lines": [
+        {
+          "person": "arda-guler",
+          "goals": 0,
+          "assists": 0,
+          "minutes": 60
+        }
+      ]
+    },
+    {
+      "id": "espn-401910050",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun", "adem-bona"],
+      "name": {
+        "en": "Alperen Şengün, Adem Bona",
+        "tr": "Alperen Şengün, Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "away": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "startsAt": "2026-11-29T01:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910050"
+      },
+      "result": {
+        "home": 131,
+        "away": 93
+      },
+      "lines": [
+        {
+          "person": "alperen-sengun",
+          "points": 21,
+          "minutes": 31,
+          "rebounds": 7,
+          "assists": 4
+        },
+        {
+          "person": "adem-bona",
+          "points": 8,
+          "minutes": 27,
+          "rebounds": 7,
+          "assists": 2
+        }
+      ]
+    },
+    {
+      "id": "espn-401879231",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["ferdi-kadioglu"],
+      "name": {
+        "en": "Ferdi Kadıoğlu",
+        "tr": "Ferdi Kadıoğlu"
+      },
+      "competition": {
+        "en": "Premier League",
+        "tr": "Premier Lig"
+      },
+      "home": {
+        "name": "Brighton & Hove Albion",
+        "short": "Brighton",
+        "ours": true,
+        "team": "brighton-hove-albion"
+      },
+      "away": {
+        "name": "Newcastle United",
+        "short": "Newcastle",
+        "ours": false,
+        "team": "newcastle-united"
+      },
+      "startsAt": "2026-11-29T14:05:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/eng.1/401879231"
+      }
+    },
+    {
+      "id": "espn-401884725",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["ozan-kabak"],
+      "name": {
+        "en": "Ozan Kabak",
+        "tr": "Ozan Kabak"
+      },
+      "competition": {
+        "en": "Bundesliga",
+        "tr": "Bundesliga"
+      },
+      "home": {
+        "name": "TSG Hoffenheim",
+        "short": "Hoffenheim",
+        "ours": true,
+        "team": "tsg-hoffenheim"
+      },
+      "away": {
+        "name": "FC Augsburg",
+        "short": "Augsburg",
+        "ours": false,
+        "team": "fc-augsburg"
+      },
+      "startsAt": "2026-11-29T16:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/ger.1/401884725"
+      }
+    },
+    {
+      "id": "espn-401874994",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["kenan-yildiz"],
+      "name": {
+        "en": "Kenan Yıldız",
+        "tr": "Kenan Yıldız"
+      },
+      "competition": {
+        "en": "Serie A",
+        "tr": "Serie A"
+      },
+      "home": {
+        "name": "Como",
+        "ours": false,
+        "team": "como"
+      },
+      "away": {
+        "name": "Juventus",
+        "ours": true,
+        "team": "juventus"
+      },
+      "startsAt": "2026-11-29T19:45:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/ita.1/401874994"
+      }
+    }
   ]
 }
