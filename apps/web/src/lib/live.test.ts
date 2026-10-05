@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import { justStarted, nextAskIn, readScores } from './live';
+import { justStarted, linesFor, nextAskIn, readScores } from './live';
 
 describe('live scores', () => {
   it('keeps only scores that read cleanly', () => {
@@ -32,5 +32,26 @@ describe('live scores', () => {
     expect(justStarted(row, new Date('2026-11-19T18:20:00Z'))).toBe(false);
     expect(justStarted(row, new Date('2026-11-19T17:59:00Z'))).toBe(false);
     expect(justStarted('not json', new Date('2026-11-19T18:05:00Z'))).toBe(false);
+  });
+
+  it('keeps only the lines of the people a row follows, each once', () => {
+    const lines = [
+      { person: 'arda-guler', goals: 1 },
+      { person: 'kenan-yildiz', didNotPlay: 'notInSquad' as const },
+      { person: 'hakan-calhanoglu', didNotPlay: 'notInSquad' as const },
+      { person: 'arda-guler', goals: 1 },
+    ];
+    expect(linesFor(lines, ['arda-guler'])).toEqual([{ person: 'arda-guler', goals: 1 }]);
+    expect(linesFor(lines, ['kenan-yildiz'])).toEqual([
+      { person: 'kenan-yildiz', didNotPlay: 'notInSquad' },
+    ]);
+  });
+
+  it('drops absences it cannot place when a row names nobody', () => {
+    const lines = [
+      { person: 'arda-guler', goals: 1 },
+      { person: 'kenan-yildiz', didNotPlay: 'notInSquad' as const },
+    ];
+    expect(linesFor(lines, undefined)).toEqual([{ person: 'arda-guler', goals: 1 }]);
   });
 });

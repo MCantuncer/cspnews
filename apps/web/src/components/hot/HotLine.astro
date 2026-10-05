@@ -76,7 +76,7 @@ const hotPath = localePath('/hot', lang);
       const key = `${story.id}@${story.updatedAt}`;
       if (key === shownKey) return;
       const local = hotStoryIn(story, lang);
-      title.textContent = local.shortTitle;
+      title.textContent = local.title;
       title.lang = local.textLanguage;
       time.textContent = formatTime(story.firstSeenAt, lang);
       link.href = `${line.getAttribute('data-href') ?? '/hot'}?id=${encodeURIComponent(story.id)}`;
@@ -183,6 +183,22 @@ const hotPath = localePath('/hot', lang);
     from {
       opacity: 0;
       transform: translateY(4px);
+    }
+  }
+
+  /* Phones: the headline takes two lines instead of being cut after a few words. */
+  @media (width < 600px) {
+    .link {
+      padding: 8px 0;
+      line-height: 1.3;
+      white-space: normal;
+    }
+
+    .title {
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+      line-clamp: 2;
     }
   }
 

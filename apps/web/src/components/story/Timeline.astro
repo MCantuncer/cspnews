@@ -29,7 +29,7 @@ const pointLogos = (point: TimelinePoint) => logosFor(point.sourceIds ?? [], 5);
       <h2 class="tl__heading">{timeline.heading}</h2>
       <Icon name="more" size={18} class="tl__chevron" />
     </span>
-    <ol class="tl__across" style={`--n: ${String(across.length)}`}>
+    <ol class="tl__across" style={`--n: ${String(across.length)}; --gaps: ${String(across.filter((s) => s.kind === 'gap').length)}`}>
       {
         across.map((station) =>
           station.kind === 'gap' ? (
