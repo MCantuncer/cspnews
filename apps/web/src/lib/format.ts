@@ -44,6 +44,20 @@ export function formatWeekday(iso: string, language: InterfaceLanguage): string 
   }).format(new Date(iso));
 }
 
+const SHORT_WEEKDAYS: Record<InterfaceLanguage, readonly string[]> = {
+  en: ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'],
+  tr: ['Paz', 'Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt'],
+};
+
+/** "Sat" / "Cmt": a short name that stays unique for each day in both languages. */
+export function formatShortWeekday(iso: string, language: InterfaceLanguage): string {
+  const day = new Intl.DateTimeFormat('en-GB', { weekday: 'short', timeZone: TIME_ZONE }).format(
+    new Date(iso),
+  );
+  const index = SHORT_WEEKDAYS.en.indexOf(day);
+  return SHORT_WEEKDAYS[language][index] ?? day;
+}
+
 /** "Saturday 22:30" / "Cumartesi 22:30". */
 export function formatWeekdayTime(iso: string, language: InterfaceLanguage): string {
   return `${formatWeekday(iso, language)} ${formatTime(iso, language)}`;

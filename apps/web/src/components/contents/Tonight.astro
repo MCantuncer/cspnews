@@ -76,6 +76,7 @@ const logo = (side: TonightSide | undefined) => (side?.team ? teamLogoUrl(side.t
           data-live-source={local.live?.source}
           data-live-ref={local.live?.ref}
           data-sport={local.sport}
+          data-people={local.people?.join(' ')}
           data-ours={
             local.home?.ours && !local.away?.ours
               ? 'home'
