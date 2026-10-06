@@ -1,0 +1,104 @@
+---
+/**
+ * The closing line of a page (docs/design/decisions/footer.md): the few places that have no
+ * other door, in one quiet row. Stories and the games leave it out.
+ */
+import type { InterfaceLanguage } from '../lib/evidence';
+import { feedPath } from '../lib/feed';
+import { localePath } from '../lib/locale';
+
+interface Props {
+  lang: InterfaceLanguage;
+}
+
+const { lang } = Astro.props;
+const WORDS = {
+  en: { about: 'About', archive: 'Earlier bulletins', saved: 'Saved', privacy: 'Privacy', feed: 'RSS' },
+  tr: { about: 'Hakkında', archive: 'Önceki bültenler', saved: 'Saklananlar', privacy: 'Gizlilik', feed: 'RSS' },
+} as const;
+const words = WORDS[lang];
+const links = [
+  { name: words.about, href: localePath('/about', lang) },
+  { name: words.archive, href: localePath('/archive', lang) },
+  { name: words.saved, href: localePath('/saved', lang) },
+  { name: words.privacy, href: lang === 'tr' ? '/privacy/tr' : '/privacy' },
+  { name: words.feed, href: feedPath(lang) },
+];
+---
+
+<footer class="foot">
+  <div class="inner">
+    <a class="mark" href={localePath('/', lang)}><b>CSP</b>News</a>
+    <nav aria-label="CSPNews">
+      {links.map((link) => <a href={link.href}>{link.name}</a>)}
+    </nav>
+  </div>
+</footer>
+
+<style>
+  .foot {
+    margin-top: 24px;
+    padding: 0 var(--gutter) calc(20px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px 32px;
+    padding-top: 12px;
+    border-top: 1px solid var(--line);
+  }
+
+  .mark {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--ink);
+    font: 500 17px / 1 var(--f-head);
+    letter-spacing: -0.02em;
+    text-decoration: none;
+  }
+
+  .mark b {
+    font-weight: 800;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 24px;
+  }
+
+  nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--meta);
+    font: 500 15px / 1 var(--f-body);
+    text-decoration: none;
+  }
+
+  @media (width < 600px) {
+    .mark {
+      display: none;
+    }
+
+    nav a {
+      font-size: 14px;
+    }
+
+    nav {
+      display: grid;
+      grid-template-columns: repeat(3, auto);
+      justify-content: start;
+    }
+  }
+
+  nav a:hover {
+    color: var(--ink);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+</style>

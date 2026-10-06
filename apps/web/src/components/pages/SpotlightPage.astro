@@ -52,7 +52,7 @@ const logoOf = (sourceId: string) => logosFor([sourceId], 1)[0];
     contentsLabel={words.contents}
   />
   <HotLine lang={lang} />
-  <main class="spot" lang={story.language}>
+  <main id="main" tabindex="-1" class="spot" lang={story.language}>
     <a class="back" href={back}>
       <Icon name="back" size={18} />
       {extras.andFinally}

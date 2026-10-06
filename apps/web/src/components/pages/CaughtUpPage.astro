@@ -54,7 +54,7 @@ const song = songWordsFor(lang);
     contentsLabel={words.contents}
   />
   <HotLine lang={lang} />
-  <main class="done">
+  <main id="main" tabindex="-1" class="done">
     <p class="mark" aria-hidden="true"><Icon name="tick" size={22} /></p>
     <h1>{words.caughtUp}.</h1>
     <p class="next">{name}. <NextEdition published={published} lang={lang} /></p>

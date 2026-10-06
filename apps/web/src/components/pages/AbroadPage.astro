@@ -41,7 +41,7 @@ const played = item.playedAt
 const sources = [...new Map(item.sources.map((source) => [source.sourceId, source])).values()];
 ---
 
-<Base
+<Base footer={false}
   title={`${item.headline} | CSPNews`}
   description={item.title}
   image={shareImagePath(item.id)}
@@ -56,7 +56,7 @@ const sources = [...new Map(item.sources.map((source) => [source.sourceId, sourc
     contentsLabel={words.contents}
   />
   <HotLine lang={lang} />
-  <main class="person" data-section="abroad" lang={item.language}>
+  <main id="main" tabindex="-1" class="person" data-section="abroad" lang={item.language}>
     <a class="back" href={bulletinPath(published, lang)}>
       <Icon name="back" size={18} />
       {words.backToBulletin}
