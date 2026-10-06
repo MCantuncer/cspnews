@@ -47,3 +47,7 @@ Logos and player photos come from the leagues' own data and are saved next to th
 - **Scorers read name first,** the minutes after it in the quiet colour ("Pio Esposito 16' 32' 52'"); a long run of minutes moves to the next line instead of squeezing the name.
 - **Every scoreboard opens to who scored,** a person's match as much as a club's. A row built after the final whistle without its scorers or the person's line asks the live scores once for them.
 - **Minutes played, once the match is over:** last on the person's line ("1 goal 1 assist 90 min"), from the source's squad sheet (starters until they came off, substitutes from when they came on, stoppage time left out). A player who did not play is said in words: "Unused substitute" / "Yedek kulübesinde kaldı", or "Not in the squad" / "Kadroda yok"; a basketball player left out "Did not play" / "Oynamadı".
+
+## Two followed people in one match
+
+A card that follows more than one person gives each their own name with their numbers under it, and the joined title is dropped so nobody is named twice. A card with one person keeps the name as its title and the numbers alone.
