@@ -33,7 +33,7 @@ const dayName = (date: string) => {
 
 <Base title={`${words.archiveTitle} | CSPNews`} lang={lang} description={words.archiveIntro}>
   <Header lang={lang} />
-  <main class="archive">
+  <main id="main" tabindex="-1" class="archive">
     <h1>{words.archiveTitle}</h1>
     <p class="intro">{words.archiveIntro}</p>
     {months.length === 0 && <p class="intro">{words.archiveEmpty}</p>}

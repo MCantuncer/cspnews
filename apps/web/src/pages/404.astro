@@ -1,0 +1,73 @@
+---
+/** A wrong or expired address: say so once, in the reader's language, and offer two ways on. */
+import Header from '../components/Header.astro';
+import Base from '../layouts/Base.astro';
+---
+
+<Base title="Page not found | CSPNews" lang="en">
+  <Header lang="en" />
+  <main id="main" tabindex="-1" class="lost">
+    <div data-nf="en">
+      <h1>This page is not here.</h1>
+      <p>The address may be mistyped, or the page has been taken down.</p>
+      <nav>
+        <a href="/">The latest bulletin</a>
+        <a href="/archive">Earlier bulletins</a>
+      </nav>
+    </div>
+    <div data-nf="tr" lang="tr" hidden>
+      <h1>Bu sayfa burada değil.</h1>
+      <p>Adres yanlış yazılmış ya da sayfa kaldırılmış olabilir.</p>
+      <nav>
+        <a href="/tr">Son bülten</a>
+        <a href="/tr/archive">Önceki bültenler</a>
+      </nav>
+    </div>
+  </main>
+</Base>
+
+<script is:inline>
+  // The page is served for any missing address, so the language comes from the path or the
+  // reader's saved choice.
+  (() => {
+    let lang = location.pathname.startsWith('/tr') || location.pathname.endsWith('/tr') ? 'tr' : 'en';
+    try {
+      lang = localStorage.getItem('cspnews:lang') || lang;
+    } catch {}
+    for (const block of document.querySelectorAll('[data-nf]')) block.hidden = block.dataset.nf !== lang;
+  })();
+</script>
+
+<style>
+  .lost {
+    max-width: var(--measure);
+    margin: 0 auto;
+    padding: 72px var(--gutter) 96px;
+  }
+
+  h1 {
+    font: 800 36px / 1.08 var(--f-head);
+    letter-spacing: -0.03em;
+  }
+
+  p {
+    margin-top: 12px;
+    color: var(--meta);
+    font: 400 17px / 1.5 var(--f-body);
+  }
+
+  nav {
+    display: grid;
+    justify-items: start;
+    margin-top: 24px;
+  }
+
+  nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: var(--ink);
+    font: 600 17px / 1.3 var(--f-body);
+    text-underline-offset: 3px;
+  }
+</style>

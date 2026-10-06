@@ -38,7 +38,7 @@ const rows = Array.from({ length: MAX_TRIES }, (_, index) => index);
 const tiles = Array.from({ length: WORD_LENGTH }, (_, index) => index);
 ---
 
-<Base
+<Base footer={false}
   title={`${words.name} | CSPNews`}
   description={words.helpTitle}
   hour={latest ? editionHourFor(latest.slot) : 'dawn'}
@@ -74,7 +74,7 @@ const tiles = Array.from({ length: WORD_LENGTH }, (_, index) => index);
       </div>
     </div>
 
-    <main class="wg-stage" data-stage>
+    <main id="main" tabindex="-1" class="wg-stage" data-stage>
       <div class="wg-line" data-line>
         <div class="wg-puzzle" data-puzzle>
           <span class="wg-no" data-number></span>
