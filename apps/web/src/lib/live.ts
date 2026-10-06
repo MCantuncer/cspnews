@@ -118,6 +118,7 @@ function drawMarks(
   lines: readonly PersonLine[],
   lang: InterfaceLanguage,
   sport: string | undefined,
+  names: Readonly<Record<string, string>> = {},
 ) {
   const words = tonightWords(lang);
   // The row's styles are scoped to the component: new elements take its scope attribute too.
@@ -129,15 +130,22 @@ function drawMarks(
     if (text !== undefined) element.textContent = text;
     return element;
   };
-  for (const old of name.querySelectorAll('.marks')) old.remove();
+  name.replaceChildren();
+  // Several people on one row: each line opens with whose it is.
+  const several = lines.length > 1;
+  name.classList.toggle('several', several);
   for (const line of lines) {
     const absence = personAbsence(line, lang, sport);
+    const marks = personMarks(line);
+    if (!absence && marks.length === 0) continue;
+    const person = make('person');
+    name.append(person);
+    const who = names[line.person];
+    if (several && who) person.append(make('who', who));
     if (absence) {
-      name.append(make('marks absent', absence));
+      person.append(make('marks absent', absence));
       continue;
     }
-    const marks = personMarks(line);
-    if (marks.length === 0) continue;
     const group = make('marks');
     group.setAttribute('role', 'img');
     group.setAttribute('aria-label', marks.map((m) => words[m.kind](m.count)).join(', '));
@@ -149,7 +157,7 @@ function drawMarks(
       );
       group.append(item);
     }
-    name.append(group);
+    person.append(group);
   }
 }
 
@@ -261,6 +269,21 @@ export function linesFor(
   });
 }
 
+/** The row's people by id, as the page wrote them; nothing when the row follows one person. */
+function readNames(element: HTMLElement): Record<string, string> {
+  try {
+    const names: unknown = JSON.parse(element.dataset.peopleNames ?? '{}');
+    if (typeof names !== 'object' || names === null) return {};
+    return Object.fromEntries(
+      Object.entries(names).filter(
+        (entry): entry is [string, string] => typeof entry[1] === 'string',
+      ),
+    );
+  } catch {
+    return {};
+  }
+}
+
 /** Puts one score on every element that shows that match. */
 export function applyScore(root: ParentNode, score: LiveScore, now = new Date()) {
   const line = scoreLine(score);
@@ -327,7 +350,13 @@ export function applyScore(root: ParentNode, score: LiveScore, now = new Date())
     const name = element.querySelector('[data-marks]');
     if (name && score.lines) {
       const people = element.dataset.people?.split(' ').filter(Boolean);
-      drawMarks(name, linesFor(score.lines, people), lang, element.dataset.sport);
+      drawMarks(
+        name,
+        linesFor(score.lines, people),
+        lang,
+        element.dataset.sport,
+        readNames(element),
+      );
     }
   }
 }
