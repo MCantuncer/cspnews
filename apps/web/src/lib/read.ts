@@ -56,11 +56,13 @@ export function foldReadStories(root: ParentNode) {
       if (rows.length === 0 || !fold || !button || !count) continue;
       count.textContent = `${String(rows.length)} ${tr ? 'okundu' : 'read'}`;
       fold.hidden = false;
-      for (const row of rows) row.hidden = true;
+      // A class, not the hidden attribute: where sections sit side by side the read stories
+      // stay in place, quieter, and the page's styles decide which (Contents.astro).
+      for (const row of rows) row.classList.add('read', 'folded');
       button.addEventListener('click', () => {
         const open = button.getAttribute('aria-expanded') !== 'true';
         button.setAttribute('aria-expanded', String(open));
-        for (const row of rows) row.hidden = !open;
+        for (const row of rows) row.classList.toggle('folded', !open);
       });
     }
   }

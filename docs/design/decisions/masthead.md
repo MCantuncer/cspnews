@@ -12,5 +12,6 @@ How a bulletin opens.
 ## News first
 
 - Nothing sits between the masthead and the lead story except what the reader is in the middle of (continue reading, what changed since their last visit).
-- The chart of when each story broke, and the shortcuts to the Mixtape and the two games, come after the end of the bulletin. A reader who has finished is the one looking for what next.
+- The chart of when each story broke comes after the end of the bulletin.
+- The Mixtape and the two games come after the news on phones and tablets. From 1100 px the masthead leaves the right of its row free, so they sit there as three quiet rows and the day line steps under the hour at a short measure. They cost the news no height there.
 - Stories without a photo are set in type alone. An outlet's logo is not a picture of the story.
