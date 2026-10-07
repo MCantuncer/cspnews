@@ -61,7 +61,10 @@ const tonightCount = compact ? 0 : (published.bulletin.tonight ?? []).length;
   <ol class="spine" style={`--sections: ${String(groups.length)}`}>
     {
       groups.map((group, index) => (
-        <li class:list={['section', { roomy: roomy(index) }]} data-section={group.section}>
+        <li
+          class:list={['section', { roomy: roomy(index), solo: !compact && group.stories.length === 1 }]}
+          data-section={group.section}
+        >
           <h2 class="station">
             <Icon name={SECTION_ICON[group.section]} size={22} class="section-icon" />
             {sectionName(group.section, lang)}
@@ -105,6 +108,9 @@ const tonightCount = compact ? 0 : (published.bulletin.tonight ?? []).length;
                       <span class="title">{story.shortTitle}</span>
                       {(lead || roomy(index)) && <span class="gist">{story.summary.what}</span>}
                       {lead && !wide && roomy(index) && <span class="gist more">{story.summary.why}</span>}
+                      {lead && !wide && roomy(index) && group.stories.length === 1 && (
+                        <span class="gist more">{story.summary.next}</span>
+                      )}
                       {!compact && (
                         <span class="meta">
                           <EvidenceMark label={story.label} lang={lang} variant="glyph" />
@@ -890,6 +896,31 @@ const tonightCount = compact ? 0 : (published.bulletin.tonight ?? []).length;
 
     .contents:not(.compact) .roomy .lead .gist.more {
       display: -webkit-box;
+    }
+
+    /* A section with one story and no photo sets it large: the words are the picture. */
+    .contents:not(.compact) .solo .lead:not(.wide) .title,
+    .contents:not(.compact) .section.solo:first-child .lead:not(.wide) .title {
+      font-size: 44px;
+      line-height: 1.04;
+      letter-spacing: -0.035em;
+      text-wrap: balance;
+    }
+
+    .contents:not(.compact) .solo .lead:not(.wide) .text {
+      gap: 14px;
+    }
+
+    .contents:not(.compact) .solo .lead:not(.wide) .gist {
+      display: block;
+      color: var(--ink2);
+      font-size: 20px;
+      line-height: 1.5;
+    }
+
+    .contents:not(.compact) .solo .lead:not(.wide) .gist.more {
+      color: var(--meta);
+      font-size: 17px;
     }
 
     .contents:not(.compact) .roomy .lead:not(.wide) .gist {
