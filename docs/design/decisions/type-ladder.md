@@ -19,3 +19,4 @@ Where the three sections sit side by side (from 1100 px), every column runs the 
 - **Read stories stay in place.** They turn quieter (title in the meta colour, picture dimmed) instead of folding into "1 read", which used to empty a column. Narrower layouts still fold, where a shorter list is the point.
 - **A lead photo grows** into spare height in its column, up to 520 px.
 - **A light section says more per story** (`lib/balance.ts`): its rows show their one-line gist, and a lead without a photo shows "why it matters" under "what happened".
+- **A section with one story and no photo sets it large**: a 44 px headline, "what happened" at 20 px, then "why it matters" and "what's next". The words are the picture.
