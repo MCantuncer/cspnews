@@ -26,6 +26,7 @@ import { outletLogos, photoUrl } from '../../lib/media';
 import AbroadCard from '../abroad/AbroadCard.astro';
 import Tonight from './Tonight.astro';
 import { storyVisual } from '../../lib/story-visual';
+import { isRoomy, sectionWeight } from '../../lib/balance';
 import AndFinally from '../extras/AndFinally.astro';
 import StageLine from '../extras/StageLine.astro';
 import EvidenceMark from '../ui/EvidenceMark.astro';
@@ -44,6 +45,10 @@ const { published, lang, currentId, compact = false } = Astro.props;
 const words = wordsFor(lang);
 const SECTION_ICON: Record<Section, IconName> = { turkey: 'turkiye', tech: 'tech', world: 'world' };
 const groups = storiesBySection(published, lang);
+// How much room each section takes on the three-station layout, in rough rows, so a light
+// section can say more per story beside a heavy one (docs/design/decisions/type-ladder.md).
+const weights = groups.map((group) => sectionWeight(group.stories.map(({ story }) => storyVisual(story).kind)));
+const roomy = (index: number) => !compact && isRoomy(weights[index] ?? 0, weights);
 const moves = compact ? [] : transfersIn(published, lang);
 const abroad = compact ? [] : abroadItemsIn(published, lang);
 const abroadText = abroadWords(lang);
@@ -55,8 +60,8 @@ const tonightCount = compact ? 0 : (published.bulletin.tonight ?? []).length;
 <nav class:list={['contents', { compact }]} aria-label={words.contents} data-contents data-lang={lang}>
   <ol class="spine" style={`--sections: ${String(groups.length)}`}>
     {
-      groups.map((group) => (
-        <li class="section" data-section={group.section}>
+      groups.map((group, index) => (
+        <li class:list={['section', { roomy: roomy(index) }]} data-section={group.section}>
           <h2 class="station">
             <Icon name={SECTION_ICON[group.section]} size={22} class="section-icon" />
             {sectionName(group.section, lang)}
@@ -98,7 +103,8 @@ const tonightCount = compact ? 0 : (published.bulletin.tonight ?? []).length;
                     )}
                     <span class="text">
                       <span class="title">{story.shortTitle}</span>
-                      {lead && <span class="gist">{story.summary.what}</span>}
+                      {(lead || roomy(index)) && <span class="gist">{story.summary.what}</span>}
+                      {lead && !wide && roomy(index) && <span class="gist more">{story.summary.why}</span>}
                       {!compact && (
                         <span class="meta">
                           <EvidenceMark label={story.label} lang={lang} variant="glyph" />
@@ -224,6 +230,10 @@ const tonightCount = compact ? 0 : (published.bulletin.tonight ?? []).length;
     width: 2px;
     background: var(--line2);
     content: '';
+  }
+
+  .row.folded {
+    display: none;
   }
 
   .section,
@@ -602,13 +612,19 @@ const tonightCount = compact ? 0 : (published.bulletin.tonight ?? []).length;
     }
 
     /* Once the lead is read and folded away, the rest take the whole width. */
-    .contents:not(.compact) .stories:has(> .lead[hidden]) > li {
+    .contents:not(.compact) .stories:has(> .lead.folded) > li {
       grid-column: 1 / -1;
     }
 
-    .contents:not(.compact) .stories:has(> .lead[hidden]) > li::before {
+    .contents:not(.compact) .stories:has(> .lead.folded) > li::before {
       display: block;
     }
+  }
+
+  /* A light section's extra lines show only where sections sit side by side. */
+  .contents:not(.compact) .gist.more,
+  .contents:not(.compact) .row:not(.lead) .gist {
+    display: none;
   }
 
   /* The widest screens lay the day line flat, like the story timeline: the sections become
@@ -802,6 +818,83 @@ const tonightCount = compact ? 0 : (published.bulletin.tonight ?? []).length;
 
     .contents:not(.compact) .section:first-child .lead .title {
       font-size: 34px;
+    }
+  }
+
+  /* Three stations side by side (docs/design/decisions/type-ladder.md, "Even columns"): every
+     column runs the full height of the tallest. Read stories stay in place, quieter, instead
+     of folding away; a lead photo grows into spare room; a light section says more a story. */
+  @media (width >= 1100px) {
+    .contents:not(.compact) .section:not(.moves, .abroad, .tonight) {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .contents:not(.compact) .section:not(.moves, .abroad, .tonight) .stories {
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+      align-items: stretch;
+    }
+
+    .contents:not(.compact) .section:not(.moves, .abroad, .tonight) .fold {
+      display: none;
+    }
+
+    .contents:not(.compact) .section:not(.moves, .abroad, .tonight) .row.folded {
+      display: block;
+    }
+
+    .contents:not(.compact) .section:not(.moves, .abroad, .tonight) .row.read .title {
+      color: var(--meta);
+    }
+
+    .contents:not(.compact) .section:not(.moves, .abroad, .tonight) .row.read :is(.pic, .thumb) {
+      opacity: 0.55;
+    }
+
+    .contents:not(.compact) .stories:has(> .lead.folded) > li::before {
+      display: none;
+    }
+
+    .contents:not(.compact) .wide {
+      display: flex;
+      flex: 1;
+      flex-direction: column;
+    }
+
+    .contents:not(.compact) .wide a {
+      flex: 1;
+      grid-template-rows: minmax(0, 1fr) auto;
+    }
+
+    .contents:not(.compact) .wide .pic,
+    .contents:not(.compact) .wide .pic :global(.visual) {
+      height: 100%;
+      min-height: 0;
+    }
+
+    .contents:not(.compact) .wide .pic :global(img) {
+      width: 100%;
+      height: 100%;
+      min-height: 200px;
+      max-height: 520px;
+      aspect-ratio: auto;
+      object-fit: cover;
+    }
+
+    .contents:not(.compact) .roomy .row:not(.lead) .gist {
+      display: -webkit-box;
+      font-size: 15px;
+    }
+
+    .contents:not(.compact) .roomy .lead .gist.more {
+      display: -webkit-box;
+    }
+
+    .contents:not(.compact) .roomy .lead:not(.wide) .gist {
+      -webkit-line-clamp: 6;
+      line-clamp: 6;
     }
   }
 </style>
