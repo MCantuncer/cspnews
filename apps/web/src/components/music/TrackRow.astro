@@ -59,21 +59,15 @@ const links = [
     {
       pick.play.soundcloud ? (
         <span>{words.soundcloud(formatLength(pick.duration ?? 0))}</span>
-      ) : (
-        <span>{words.preview}</span>
-      )
+      ) : null
     }
     {
       links.length > 0 && (
         <span class="out">
-          {words.fullSong}:{' '}
-          {links.map((link, index) => (
-            <>
-              {index > 0 && ', '}
-              <a href={link.href} target="_blank" rel="noopener noreferrer">
-                {link.name}
-              </a>
-            </>
+          {links.map((link) => (
+            <a href={link.href} target="_blank" rel="noopener noreferrer" aria-label={`${words.fullSong}: ${link.name}`}>
+              {link.name}
+            </a>
           ))}
         </span>
       )
@@ -203,10 +197,17 @@ const links = [
     flex-wrap: wrap;
     grid-area: src;
     align-self: center;
-    gap: 4px 16px;
-    margin-top: 8px;
+    gap: 0 16px;
+    align-items: center;
+    margin-top: 2px;
     color: var(--meta);
     font: 400 14px / 1.45 var(--f-body);
+  }
+
+  /* Where the full song is: two plain links on the keep button's line, each a full tap target. */
+  .out {
+    display: flex;
+    gap: 20px;
   }
 
   .src b {
@@ -215,7 +216,11 @@ const links = [
   }
 
   .src a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
     color: var(--meta);
+    font-weight: 500;
     text-decoration: underline;
     text-decoration-color: var(--line2);
     text-underline-offset: 3px;
