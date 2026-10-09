@@ -1514,5 +1514,116 @@
         }
       }
     }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401879231",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["ferdi-kadioglu"],
+      "name": {
+        "en": "Ferdi Kadıoğlu",
+        "tr": "Ferdi Kadıoğlu"
+      },
+      "competition": {
+        "en": "Premier League",
+        "tr": "Premier Lig"
+      },
+      "home": {
+        "name": "Brighton & Hove Albion",
+        "short": "Brighton",
+        "ours": true,
+        "team": "brighton-hove-albion"
+      },
+      "away": {
+        "name": "Newcastle United",
+        "short": "Newcastle",
+        "ours": false,
+        "team": "newcastle-united"
+      },
+      "startsAt": "2026-11-29T14:05:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/eng.1/401879231"
+      },
+      "scorers": [
+        {
+          "side": "away",
+          "name": "Harvey Barnes",
+          "minutes": ["8'"],
+          "penalty": true
+        }
+      ],
+      "lines": [
+        {
+          "person": "ferdi-kadioglu",
+          "goals": 0,
+          "assists": 0
+        }
+      ]
+    },
+    {
+      "id": "espn-401884725",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["ozan-kabak"],
+      "name": {
+        "en": "Ozan Kabak",
+        "tr": "Ozan Kabak"
+      },
+      "competition": {
+        "en": "Bundesliga",
+        "tr": "Bundesliga"
+      },
+      "home": {
+        "name": "TSG Hoffenheim",
+        "short": "Hoffenheim",
+        "ours": true,
+        "team": "tsg-hoffenheim"
+      },
+      "away": {
+        "name": "FC Augsburg",
+        "short": "Augsburg",
+        "ours": false,
+        "team": "fc-augsburg"
+      },
+      "startsAt": "2026-11-29T16:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/ger.1/401884725"
+      }
+    },
+    {
+      "id": "espn-401874994",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["kenan-yildiz"],
+      "name": {
+        "en": "Kenan Yıldız",
+        "tr": "Kenan Yıldız"
+      },
+      "competition": {
+        "en": "Serie A",
+        "tr": "Serie A"
+      },
+      "home": {
+        "name": "Como",
+        "ours": false,
+        "team": "como"
+      },
+      "away": {
+        "name": "Juventus",
+        "ours": true,
+        "team": "juventus"
+      },
+      "startsAt": "2026-11-29T19:45:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/ita.1/401874994"
+      }
+    }
   ]
 }
