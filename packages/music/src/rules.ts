@@ -1,4 +1,4 @@
-import { canonKey, type CanonEntry } from './canon.js';
+import { canonKey, pickable, type CanonEntry } from './canon.js';
 import {
   INDIE_DANCE_FROM,
   PICKS_PER_GENRE,
@@ -12,6 +12,7 @@ import {
   type Pick,
 } from './edition.js';
 import { matchesSource, statedNumbers } from './numbers.js';
+import { sceneMatch, type Scene } from './scene.js';
 import { leadArtist, songKey } from './song.js';
 
 /**
@@ -37,6 +38,14 @@ export const BACK_MAX_RANK = 50;
 const RAP_CHART = /hip[- ]?hop|\brap\b/i;
 /** A chart or list counts for Indie Dance when its name says so: "Deezer Indie Dance". */
 const INDIE_DANCE_CHART = /indie[- ]?dance/i;
+/**
+ * From this date an Indie Dance pick follows the 2026 meaning of the genre (Can, 29 November 2026:
+ * the picks were "dance" or "disco"): a new or climbing pick needs a scene artist or label from
+ * data/indie-scene.json, and a measured tempo must be in INDIE_DANCE_BPM.
+ */
+export const SCENE_FROM = '2026-11-30';
+/** Indie Dance's tempo range; dark disco starts around 110, electro runs to about 130. */
+export const INDIE_DANCE_BPM = { min: 108, max: 130 } as const;
 export const REPEAT_DAYS = 30;
 export const ALLTIME_REPEAT_DAYS = 180;
 /**
@@ -63,6 +72,8 @@ export interface CheckContext {
   /** Earlier editions, any order; only the ones before this edition's date count. */
   history: readonly MusicEdition[];
   canon: readonly CanonEntry[];
+  /** The Indie Dance scene; without it the scene rule is not checked. */
+  scene?: Scene;
 }
 
 const label = (genre: Genre, pick: Pick) => `${genre} "${pick.title}" (${pick.artists[0] ?? ''})`;
@@ -117,8 +128,11 @@ export function checkMusicEdition(edition: MusicEdition, context: CheckContext):
     if (age < 0) problems.push(`${name}: released ${pick.released}, after the edition's date.`);
 
     const strict = edition.date >= STRICT_FROM;
-    problems.push(...kindProblems(name, pick, age, canon, genre, strict));
+    problems.push(...kindProblems(name, pick, age, canon, genre, strict, edition.date));
     if (strict) problems.push(...genreProblems(name, pick, genre));
+    if (genre === 'indiedance' && edition.date >= SCENE_FROM) {
+      problems.push(...sceneProblems(name, pick, context.scene));
+    }
     problems.push(...freshnessProblems(name, pick, edition.publishAt));
     if (genre === 'techno') problems.push(...tempoProblems(name, pick));
     problems.push(...numberProblems(name, pick, age));
@@ -159,6 +173,7 @@ function kindProblems(
   canon: Map<string, CanonEntry>,
   genre: Genre,
   strict: boolean,
+  date: string,
 ): string[] {
   switch (pick.kind) {
     case 'new': {
@@ -211,6 +226,9 @@ function kindProblems(
       const entry = canon.get(songKey(pick.artists[0] ?? '', pick.title));
       if (!entry) return [`${name}: "all-time favourite" must come from data/canon.json.`];
       if (entry.genre !== genre) return [`${name}: on the all-time list under ${entry.genre}.`];
+      if (!pickable(entry, date)) {
+        return [`${name}: retired from the all-time list on ${entry.retired ?? ''}.`];
+      }
       return [];
     }
   }
@@ -231,6 +249,25 @@ function genreProblems(name: string, pick: Pick, genre: Genre): string[] {
   return [
     `${name}: a rap pick needs a place on a rap chart (a chart named hip-hop or rap), not only on a chart of every genre.`,
   ];
+}
+
+/**
+ * From SCENE_FROM: an Indie Dance pick that is not all-time needs a scene artist or label, and any
+ * tempo it states must be Indie Dance's.
+ */
+function sceneProblems(name: string, pick: Pick, scene: Scene | undefined): string[] {
+  const problems: string[] = [];
+  if (pick.bpm && (pick.bpm.value < INDIE_DANCE_BPM.min || pick.bpm.value > INDIE_DANCE_BPM.max)) {
+    problems.push(
+      `${name}: ${String(pick.bpm.value)} BPM is outside Indie Dance's ${String(INDIE_DANCE_BPM.min)} to ${String(INDIE_DANCE_BPM.max)}.`,
+    );
+  }
+  if (pick.kind !== 'alltime' && scene && !sceneMatch(scene, pick)) {
+    problems.push(
+      `${name}: no artist or label from the Indie Dance scene list (data/indie-scene.json); add one with a source if the record is Indie Dance.`,
+    );
+  }
+  return problems;
 }
 
 function freshnessProblems(name: string, pick: Pick, publishAt: string): string[] {

@@ -45,7 +45,7 @@ export interface ChartEntry {
   durationMs?: number | undefined;
   /** A 30-second preview, when the source gives one (Apple). */
   preview?: string | undefined;
-  /** Beatport's label name, for techno. */
+  /** The label's name: Beatport's, or the Bandcamp page that sells the record. */
   label?: string | undefined;
 }
 

@@ -46,6 +46,15 @@ export function trackTitle(title: string, artist: string): string {
   return clean.trim();
 }
 
+/** "Dina Summer - Who Am I (Club Version)" on a Various Artists record → its own artist and title. */
+export function splitCredit(title: string, artist: string): { title: string; artist: string } {
+  if (!/^various( artists)?$/i.test(artist.trim())) return { title, artist };
+  const match = /^(.+?)\s+[-–]\s+(.+)$/.exec(title);
+  return match?.[1] && match[2]
+    ? { artist: match[1].trim(), title: match[2].trim() }
+    : { title, artist };
+}
+
 export function parseBandcampDiscover(json: string, chart: Chart, today?: string): ChartEntry[] {
   const { results } = z.object({ results: z.array(Result) }).parse(JSON.parse(json));
   const entries: ChartEntry[] = [];
@@ -55,11 +64,18 @@ export function parseBandcampDiscover(json: string, chart: Chart, today?: string
     if (!track || result.isAlbumPreorder) continue;
     const released = result.releaseDate?.slice(0, 10);
     if (today && released && released > today) continue;
-    const artist = track.artistName ?? result.bandName;
+    const credit = splitCredit(
+      trackTitle(track.title, track.artistName ?? result.bandName),
+      track.artistName ?? result.bandName,
+    );
+    const artist = credit.artist;
+    // A label's own Bandcamp page sells the record under the label's name.
+    const label = result.bandName.trim() !== artist.trim() ? result.bandName.trim() : undefined;
     entries.push({
       chart,
       rank: entries.length + 1,
-      title: trackTitle(track.title, artist),
+      title: credit.title,
+      ...(label ? { label } : {}),
       artists: artist
         .split(/,\s*/)
         .map((name) => name.trim())
