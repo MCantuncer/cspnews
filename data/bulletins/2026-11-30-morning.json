@@ -1833,5 +1833,87 @@
         }
       }
     }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401874994",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["kenan-yildiz"],
+      "name": {
+        "en": "Kenan Yıldız",
+        "tr": "Kenan Yıldız"
+      },
+      "competition": {
+        "en": "Serie A",
+        "tr": "Serie A"
+      },
+      "home": {
+        "name": "Como",
+        "ours": false,
+        "team": "como"
+      },
+      "away": {
+        "name": "Juventus",
+        "ours": true,
+        "team": "juventus"
+      },
+      "startsAt": "2026-11-29T19:45:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/ita.1/401874994"
+      },
+      "scorers": [
+        {
+          "side": "home",
+          "name": "Tasos Douvikas",
+          "minutes": ["63'", "80'"],
+          "photo": "espn-262071"
+        }
+      ],
+      "result": {
+        "home": 3,
+        "away": 0
+      },
+      "lines": [
+        {
+          "person": "kenan-yildiz",
+          "didNotPlay": "notInSquad"
+        }
+      ]
+    },
+    {
+      "id": "espn-401910064",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "away": {
+        "name": "Los Angeles Lakers",
+        "short": "Lakers",
+        "ours": false,
+        "team": "los-angeles-lakers"
+      },
+      "startsAt": "2026-12-01T00:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910064"
+      }
+    }
   ]
 }
