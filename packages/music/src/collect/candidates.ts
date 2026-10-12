@@ -1,6 +1,8 @@
 import type { Evidence, Genre } from '../edition.js';
 import { songKey } from '../song.js';
 import type { Taste } from '../taste.js';
+import { INDIE_DANCE_BPM } from '../rules.js';
+import { sceneMatch, type Scene } from '../scene.js';
 import { TECHNO_MAX_BPM } from '../edition.js';
 import type { History, Snapshot } from './history.js';
 import type { ChartEntry } from './types.js';
@@ -92,6 +94,10 @@ function genreOf(entries: readonly ChartEntry[]): Genre | undefined {
 const daysBetween = (from: string, to: string) =>
   Math.round((Date.parse(`${to}T00:00:00Z`) - Date.parse(`${from}T00:00:00Z`)) / 86_400_000);
 
+/** An Indie Dance tempo: 108 to 130 BPM. */
+export const indieDanceTempo = (bpm: number) =>
+  bpm >= INDIE_DANCE_BPM.min && bpm <= INDIE_DANCE_BPM.max;
+
 /** A techno tempo this page takes: 120 to 134 BPM. */
 export const technoTempo = (bpm: number) => bpm >= TECHNO_MIN_BPM && bpm <= TECHNO_MAX_BPM;
 
@@ -106,6 +112,7 @@ export function buildCandidates(
   entries: readonly ChartEntry[],
   history: History,
   taste: Taste,
+  scene?: Scene,
 ): CandidateDay {
   const bySong = new Map<string, ChartEntry[]>();
   const isrcKey = new Map<string, string>();
@@ -123,7 +130,7 @@ export function buildCandidates(
   for (const [key, songEntries] of bySong) {
     const genre = genreOf(songEntries);
     if (!genre) continue;
-    const candidate = toCandidate(key, genre, songEntries, date, readAt, history, taste);
+    const candidate = toCandidate(key, genre, songEntries, date, readAt, history, taste, scene);
     if (candidate) genres[genre].push(candidate);
   }
   for (const genre of Object.keys(genres) as Genre[]) {
@@ -140,6 +147,7 @@ function toCandidate(
   readAt: string,
   history: History,
   taste: Taste,
+  scene?: Scene,
 ): Candidate | undefined {
   // The richest entry names the song: Beatport for techno, Apple or Spotify for rap.
   const lead =
@@ -152,6 +160,7 @@ function toCandidate(
   const bpm = tempo?.bpm;
   // Unknown tempo stays in for now: the Collect asks Deezer and drops what is still unknown.
   if (genre === 'techno' && bpm !== undefined && !technoTempo(bpm)) return undefined;
+  if (genre === 'indiedance' && bpm !== undefined && !indieDanceTempo(bpm)) return undefined;
 
   const released = entries
     .map((entry) => entry.released)
@@ -277,6 +286,23 @@ function toCandidate(
       notes.push('Raw / Deep / Hypnotic or Techno Tunnel');
     } else {
       notes.push('only on a general techno chart: check it is heavy and driving, not big-room');
+    }
+  }
+
+  if (genre === 'indiedance' && scene) {
+    const label = entries.find((entry) => entry.label)?.label;
+    const match = entries
+      .map((entry) => sceneMatch(scene, { artists: entry.artists, label }))
+      .find(Boolean);
+    if (match) {
+      score += 0.4;
+      notes.push(`Indie Dance scene: ${match}`);
+    } else {
+      // The check refuses a new Indie Dance pick with no scene artist or label.
+      score -= 1;
+      notes.push(
+        'not on the Indie Dance scene list: disco, melodic house or Indie Tech until shown otherwise',
+      );
     }
   }
 

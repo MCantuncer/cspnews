@@ -33,7 +33,9 @@ export type {
 export { baseTitle, leadArtist, songKey } from './song.js';
 export { matchesSource, statedNumbers } from './numbers.js';
 export type { StatedNumber } from './numbers.js';
-export { CanonEntrySchema, STANDINGS, canonKey, parseCanon } from './canon.js';
+export { CanonEntrySchema, STANDINGS, canonKey, parseCanon, pickable } from './canon.js';
+export { SceneSchema, creditNames, foldName, parseScene, sceneMatch } from './scene.js';
+export type { Scene } from './scene.js';
 export type { CanonEntry } from './canon.js';
 export { TASTE_WEIGHT_MAX, TasteSchema, parseTaste } from './taste.js';
 export type { Taste } from './taste.js';
@@ -43,6 +45,8 @@ export {
   BACK_MIN_DAYS,
   BACK_MAX_RANK,
   STRICT_FROM,
+  SCENE_FROM,
+  INDIE_DANCE_BPM,
   BACK_MIN_DAYS_OFF_CHART,
   BACK_MIN_SURGE,
   BPM_TOLERANCE,

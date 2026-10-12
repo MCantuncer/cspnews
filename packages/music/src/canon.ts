@@ -9,8 +9,13 @@ import { songKey } from './song.js';
  * favourite (`can`, picked first), or the editors (`editor`, before a list has been checked).
  *
  * A techno entry needs a verified `bpm` before it can be picked; entries waiting for one stay on
- * the list, and the music Collect fills the tempo from Beatport.
+ * the list, and the music Collect fills the tempo from Beatport. A `retired` entry stays on the
+ * list for the editions that picked it but is not picked from that day on.
  */
+
+/** Whether the entry may still be picked on `date`. */
+export const pickable = (entry: Pick<CanonEntry, 'retired'>, date: string) =>
+  entry.retired === undefined || date < entry.retired;
 
 const text = (max: number) => z.string().trim().min(1).max(max);
 
@@ -28,8 +33,19 @@ export const CanonEntrySchema = z
       z.object({ kind: z.literal('can') }).strict(),
       z.object({ kind: z.literal('editor'), note: text(200) }).strict(),
     ]),
-    /** Verified tempo, techno only. */
+    /** Verified tempo: required for techno, and for Indie Dance entries from Beatport. */
     bpm: z.number().min(40).max(220).optional(),
+    /** The record label of the release, when known. */
+    label: text(80).optional(),
+    /**
+     * The first day the entry may no longer be picked. Entries are retired, not deleted, so the
+     * editions that picked them still check (Can, 29 November 2026: the old Indie Dance list was
+     * disco, nu-disco and indie bands).
+     */
+    retired: z
+      .string()
+      .regex(/^\d{4}-\d{2}-\d{2}$/)
+      .optional(),
   })
   .strict();
 export type CanonEntry = z.infer<typeof CanonEntrySchema>;

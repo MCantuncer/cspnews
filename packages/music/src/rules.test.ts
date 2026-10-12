@@ -3,8 +3,8 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 
 import { parseMusicEdition, type MusicEdition, type Pick } from './edition.js';
-import { readCanon } from './files.js';
-import { STRICT_FROM, checkMusicEdition } from './rules.js';
+import { readCanon, readScene } from './files.js';
+import { SCENE_FROM, STRICT_FROM, checkMusicEdition } from './rules.js';
 
 const sample = (): MusicEdition =>
   parseMusicEdition(
@@ -231,5 +231,70 @@ describe('music edition check', () => {
     const repeats = check(today, [longAgo]).filter((p) => p.includes('never picked twice'));
     expect(repeats).toHaveLength(alltime.length);
     expect(alltime.length).toBeGreaterThan(0);
+  });
+
+  describe('Indie Dance as the scene means it, from 30 November', () => {
+    const scene = readScene();
+    const indie = (change: (picks: Pick[]) => void) =>
+      edit((e) => {
+        e.date = SCENE_FROM;
+        e.genres.indiedance = e.genres.techno ?? [];
+        for (const pick of e.genres.indiedance) {
+          delete pick.bpm;
+          pick.evidence = pick.evidence.map((item) => ({
+            ...item,
+            chart: 'Bandcamp Indie Dance, best-selling',
+          }));
+        }
+        delete e.genres.techno;
+        change(e.genres.indiedance);
+      });
+    const sceneProblems = (edition: MusicEdition) =>
+      checkMusicEdition(edition, { history: [], canon, scene })
+        .filter((p) => /scene list|outside Indie Dance|retired/.test(p))
+        .join('\n');
+
+    it('refuses a new pick with no scene artist or label', () => {
+      const edition = indie((picks) => {
+        const pick = first(picks.filter((p) => p.kind !== 'alltime'));
+        pick.artists = ['Psychemagik'];
+      });
+      expect(sceneProblems(edition)).toMatch(/"[^"]+" \(Psychemagik\): no artist or label/);
+    });
+
+    it('takes a scene artist or a scene label', () => {
+      const edition = indie((picks) => {
+        const [a, ...rest] = picks.filter((p) => p.kind !== 'alltime');
+        if (a) a.artists = ['Echo & Red Axes'];
+        for (const pick of rest) {
+          pick.artists = ['Someone New'];
+          pick.label = 'Disco Halal';
+        }
+      });
+      expect(sceneProblems(edition)).not.toMatch(/no artist or label/);
+    });
+
+    it('refuses a tempo outside 108 to 130 BPM', () => {
+      const edition = indie((picks) => {
+        const pick = first(picks);
+        pick.bpm = {
+          value: 136,
+          source: 'preview',
+          url: 'https://audio-ssl.itunes.apple.com/x.m4a',
+        };
+      });
+      expect(sceneProblems(edition)).toMatch(/136 BPM is outside Indie Dance's 108 to 130/);
+    });
+
+    it('no longer picks a retired all-time entry', () => {
+      const retired = canon.find((entry) => entry.genre === 'indiedance' && entry.retired);
+      if (!retired) throw new Error('no retired entry');
+      const edition = indie((picks) => {
+        const pick = first(picks.filter((p) => p.kind === 'alltime'));
+        pick.title = retired.title;
+        pick.artists = [...retired.artists];
+      });
+      expect(sceneProblems(edition)).toMatch(/retired from the all-time list on 2026-11-30/);
+    });
   });
 });
