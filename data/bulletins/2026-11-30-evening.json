@@ -230,7 +230,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b0d3f52e4260a756c07909f.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b0d3f52e4260a756c07909f.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/ekrem-imamoglunun-ikinci-diplomasina-sorusturma-43396013"
@@ -378,13 +378,6 @@
               "source": "Cumhuriyet"
             }
           ],
-          "keyNumber": {
-            "label": "Süper Lig TV rights a season",
-            "unit": "$m",
-            "before": 182,
-            "after": 342,
-            "source": "Onedio, Cumhuriyet"
-          },
           "series": [
             {
               "date": "2016-11-21",
@@ -401,7 +394,14 @@
               "value": "$342m",
               "label": "beIN wins five seasons from 2027-28"
             }
-          ]
+          ],
+          "keyNumber": {
+            "label": "Süper Lig TV rights a season",
+            "unit": "$m",
+            "before": 182,
+            "after": 342,
+            "source": "Onedio, Cumhuriyet"
+          }
         },
         "tr": {
           "shortTitle": "Süper Lig yine beIN’de",
@@ -473,13 +473,6 @@
               "source": "Cumhuriyet"
             }
           ],
-          "keyNumber": {
-            "label": "Süper Lig sezonluk yayın bedeli",
-            "unit": "milyon $",
-            "before": 182,
-            "after": 342,
-            "source": "Onedio, Cumhuriyet"
-          },
           "series": [
             {
               "date": "2016-11-21",
@@ -496,7 +489,14 @@
               "value": "342 milyon $",
               "label": "beIN 2027-28’den itibaren beş sezonu aldı"
             }
-          ]
+          ],
+          "keyNumber": {
+            "label": "Süper Lig sezonluk yayın bedeli",
+            "unit": "milyon $",
+            "before": 182,
+            "after": 342,
+            "source": "Onedio, Cumhuriyet"
+          }
         }
       },
       "timeline": [
@@ -622,7 +622,6 @@
       "continues": "f3751d2dbe67ebcb",
       "versions": {
         "en": {
-          "news": "CHP leader Kemal Kılıçdaroğlu said he would not find it right to lift the immunity of a party leader such as Özgür Özel.",
           "shortTitle": "Kılıçdaroğlu against lifting Özel’s immunity",
           "title": "Kılıçdaroğlu says lifting a party leader’s immunity would be wrong",
           "summary": {
@@ -683,6 +682,7 @@
               "source": "Diken"
             }
           ],
+          "news": "CHP leader Kemal Kılıçdaroğlu said he would not find it right to lift the immunity of a party leader such as Özgür Özel.",
           "terms": [
             {
               "term": "immunity",
@@ -695,7 +695,6 @@
           ]
         },
         "tr": {
-          "news": "CHP Genel Başkanı Kemal Kılıçdaroğlu, Özgür Özel gibi bir parti genel başkanının dokunulmazlığının kaldırılmasını doğru bulmadığını söyledi.",
           "shortTitle": "Kılıçdaroğlu: Özel’in dokunulmazlığı kaldırılmasın",
           "title": "Kılıçdaroğlu: Bir genel başkanın dokunulmazlığının kaldırılmasını doğru bulmam",
           "summary": {
@@ -755,6 +754,7 @@
               "source": "Diken"
             }
           ],
+          "news": "CHP Genel Başkanı Kemal Kılıçdaroğlu, Özgür Özel gibi bir parti genel başkanının dokunulmazlığının kaldırılmasını doğru bulmadığını söyledi.",
           "terms": [
             {
               "term": "dokunulmazlığı",
@@ -1976,6 +1976,40 @@
           "question": "AWS’ye göre Amazon’un Quick Docs uygulaması ne zaman önizlemeye açılıyor?",
           "options": ["Mart 2027", "Haziran 2027", "Aralık"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401910064",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "away": {
+        "name": "Los Angeles Lakers",
+        "short": "Lakers",
+        "ours": false,
+        "team": "los-angeles-lakers"
+      },
+      "startsAt": "2026-12-01T00:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910064"
       }
     }
   ]
