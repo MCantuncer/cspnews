@@ -51,6 +51,20 @@ describe('goal scorers', () => {
     ]);
   });
 
+  it('reads stoppage time the way ESPN writes it, "45\'+1\'"', () => {
+    // Como 3-0 Juventus, 29 November 2026: Nico Paz's goal in first-half stoppage time was lost.
+    const paz = { id: '337970', displayName: 'Nico Paz' };
+    const douvikas = { id: '262071', displayName: 'Tasos Douvikas' };
+    const scorers = goalScorers(
+      [goal("45'+1'", '2572', paz), goal("63'", '2572', douvikas), goal("80'", '2572', douvikas)],
+      { home: '2572', away: '111' },
+    );
+    expect(scorers.map((s) => [s.name, s.minutes])).toEqual([
+      ['Nico Paz', ["45+1'"]],
+      ['Tasos Douvikas', ["63'", "80'"]],
+    ]);
+  });
+
   it('keeps an own goal apart from the same player’s goals', () => {
     const scorers = goalScorers(
       [goal("10'", '1', salah), goal("20'", '1', salah, { ownGoal: true })],
