@@ -9,7 +9,8 @@ name: Music Collect
 #   music/candidates/<yyyy-mm-dd>.json  the ranked candidates per genre, with previews and
 #                                       the numbers a reason may quote
 #
-# Runs at 16:30 Istanbul time every day, and by hand from the Actions tab.
+# Started at 16:30 Istanbul time every day by the clock Worker (apps/clock); the timer below is a
+# backup. Also by hand from the Actions tab.
 
 on:
   schedule:
