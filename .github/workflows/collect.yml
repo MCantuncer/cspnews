@@ -6,7 +6,8 @@ name: Collect
 #   candidates/<yyyy-mm-dd>-<slot>.json           the grouped, labelled stories
 #   candidates/<yyyy-mm-dd>-<slot>.articles.json  the readable text of their articles
 #
-# Runs 45 minutes before each bulletin, and by hand from the Actions tab.
+# Started 45 minutes before each bulletin by the clock Worker (apps/clock), because GitHub's own
+# timer below runs late or not at all and is only a backup. Also by hand from the Actions tab.
 
 on:
   schedule:
