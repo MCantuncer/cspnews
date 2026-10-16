@@ -22,6 +22,7 @@ import { SOURCES } from '@cspnews/config';
 import { parseHotFeed, type HotFeed } from '@cspnews/core';
 import { MONITOR_WINDOW_HOURS, buildHotFeedWithPhotos, translateHotFeed } from '@cspnews/hotnews';
 
+import { knownGraphicCheck, readKnownGraphics } from './fingerprint.js';
 import { hotSources } from './hot-sources.js';
 import { pickImage } from './image.js';
 import { httpFetchBytes, savePhotos } from './media.js';
@@ -49,6 +50,8 @@ const saved = await savePhotos(
   [...photos].map(([id, image]) => ({ id, image })),
   mediaDirectory,
   httpFetchBytes(15_000),
+  // Run with pnpm --filter, from packages/pipeline: the list sits in the checkout's data folder.
+  knownGraphicCheck(readKnownGraphics(resolve('../../data/not-photos.json'))),
 );
 const files = new Map(saved.flatMap((photo) => (photo.file ? [[photo.storyId, photo]] : [])));
 
