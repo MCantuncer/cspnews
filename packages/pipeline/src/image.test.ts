@@ -117,6 +117,30 @@ describe('looksLikePhoto', () => {
       false,
     );
   });
+
+  it('rejects pictures named as drawn: graphics, illustrations, stock images', () => {
+    expect(looksLikePhoto('https://images.ntv.com.tr/images/1LD_Social_Graphics_16x9.jpg')).toBe(
+      false,
+    );
+    expect(looksLikePhoto('https://cdn.example/2026/11/temsili-deprem.jpg')).toBe(false);
+    expect(looksLikePhoto('https://cdn.example/ai-illustration-2026.jpg')).toBe(false);
+  });
+
+  it('rejects France 24 broadcast frames and title cards, but keeps its agency photos', () => {
+    const f24 = 'https://s.france24.com/media/display/1271aa7c/w:1024/p:16x9/';
+    expect(looksLikePhoto(`${f24}EN-20261116-100244-100739-CS-01.jpg`)).toBe(false);
+    expect(looksLikePhoto(`${f24}mini-apec.png`)).toBe(false);
+    expect(
+      looksLikePhoto(`${f24}2026-11-28T051224Z-1681141522-RC2RWOA8RD0E-RTRMADP-3-TAIWAN.jpg`),
+    ).toBe(true);
+    expect(looksLikePhoto(`${f24}AP26200564414743.jpg`)).toBe(true);
+  });
+
+  it('rejects Webrazzi header graphics', () => {
+    expect(looksLikePhoto('https://cdn.webrazzi.com/uploads/2026/11/astra-sol-623.png')).toBe(
+      false,
+    );
+  });
 });
 
 describe('largestPhotoUrl', () => {

@@ -55,7 +55,12 @@ export interface SavedPhoto {
   /** Set when the article's full-size photo replaced the feed thumbnail. */
   readonly url?: string;
   readonly error?: string;
+  /** Set when the picture is a known graphic, not a news photo: the story should drop it. */
+  readonly notPhoto?: boolean;
 }
+
+/** Says whether a picture is a known graphic (fingerprint.ts): its note, or undefined. */
+export type GraphicCheck = (bytes: Uint8Array) => Promise<string | undefined>;
 
 interface Photo {
   readonly url: string;
@@ -99,6 +104,7 @@ export async function saveStoryPhotos(
   bulletin: Bulletin,
   mediaDirectory: string,
   fetchBytes: FetchBytes,
+  isGraphic?: GraphicCheck,
 ): Promise<SavedPhoto[]> {
   return savePhotos(
     [
@@ -109,6 +115,7 @@ export async function saveStoryPhotos(
     ],
     mediaDirectory,
     fetchBytes,
+    isGraphic,
   );
 }
 
@@ -121,12 +128,14 @@ export interface PhotoItem {
 /**
  * Saves each item's photo into `mediaDirectory` as `<id>.<ext>`, with the same checks as a
  * bulletin's photos: the article's own photo replaces a thumbnail, and a thumbnail under
- * SMALLEST_PHOTO_WIDTH is not saved.
+ * SMALLEST_PHOTO_WIDTH is not saved. With `isGraphic`, a picture on the list of known graphics
+ * is not saved either, and any copy saved earlier is removed.
  */
 export async function savePhotos(
   items: readonly PhotoItem[],
   mediaDirectory: string,
   fetchBytes: FetchBytes,
+  isGraphic?: GraphicCheck,
 ): Promise<SavedPhoto[]> {
   mkdirSync(mediaDirectory, { recursive: true });
   const results: SavedPhoto[] = [];
@@ -140,6 +149,12 @@ export async function savePhotos(
           ? await fullSizePhoto(story.image.articleUrl, width, fetchBytes)
           : undefined;
       const photo = better ?? feedPhoto;
+      const graphic = isGraphic && (await isGraphic(photo.bytes));
+      if (graphic) {
+        removeOlderCopies(mediaDirectory, story.id);
+        results.push({ storyId: story.id, error: `a known graphic: ${graphic}`, notPhoto: true });
+        continue;
+      }
       const finalWidth = better ? photoWidth(better.bytes) : width;
       const kept = widerSavedCopy(mediaDirectory, story.id, finalWidth);
       if (kept) {

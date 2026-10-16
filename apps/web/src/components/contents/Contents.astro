@@ -25,7 +25,7 @@ import { extrasWords, transferPath, transfersIn } from '../../lib/extras';
 import { outletLogos, photoUrl } from '../../lib/media';
 import AbroadCard from '../abroad/AbroadCard.astro';
 import Tonight from './Tonight.astro';
-import { storyVisual } from '../../lib/story-visual';
+import { listVisuals } from '../../lib/story-visual';
 import { isRoomy, sectionWeight } from '../../lib/balance';
 import AndFinally from '../extras/AndFinally.astro';
 import StageLine from '../extras/StageLine.astro';
@@ -47,7 +47,11 @@ const SECTION_ICON: Record<Section, IconName> = { turkey: 'turkiye', tech: 'tech
 const groups = storiesBySection(published, lang);
 // How much room each section takes on the three-station layout, in rough rows, so a light
 // section can say more per story beside a heavy one (docs/design/decisions/type-ladder.md).
-const weights = groups.map((group) => sectionWeight(group.stories.map(({ story }) => storyVisual(story).kind)));
+// Each story's visual; a house illustration shows once per bulletin, never repeated in the list.
+const listed = groups.flatMap((group) => group.stories.map(({ story }) => story));
+const visuals = listVisuals(listed);
+const visualOf = new Map(listed.map((story, i) => [story.id, visuals[i]]));
+const weights = groups.map((group) => sectionWeight(group.stories.map(({ story }) => visualOf.get(story.id)?.kind ?? 'none')));
 const roomy = (index: number) => !compact && isRoomy(weights[index] ?? 0, weights);
 const moves = compact ? [] : transfersIn(published, lang);
 const abroad = compact ? [] : abroadItemsIn(published, lang);
@@ -80,7 +84,7 @@ const tonightCount = compact ? 0 : (published.bulletin.tonight ?? []).length;
             {group.stories.map(({ story }, i) => {
               const current = story.id === currentId;
               const lead = i === 0 && !compact;
-              const visual = compact ? undefined : storyVisual(story);
+              const visual = compact ? undefined : visualOf.get(story.id);
               const logos = compact ? [] : outletLogos(story.sources);
               // Only a photo earns the full width; charts, maps and logos stay small.
               const wide = lead && visual?.kind === 'photo';

@@ -16,10 +16,35 @@ const NOT_A_PHOTO =
  */
 const LOGO_STAMPED_HOSTS = new Set(['i.guim.co.uk']);
 
+/**
+ * File names that say the picture is drawn, not taken: graphics, illustrations, infographics,
+ * stock and "representative" (temsili) images.
+ */
+const DRAWN = /graphic|illustrat|infografik|temsili|stock-?photo/i;
+
+/**
+ * Outlets whose share images are often not news photos, told apart by the file name. Every
+ * rule here was checked against the photos earlier bulletins kept and dropped by hand.
+ *
+ * - France 24 names a frame grabbed from its own broadcast `EN-<date>-<time>-<time>-CS`, and
+ *   that frame carries the channel's logo; its PNGs are title cards and explainer graphics.
+ *   Agency photos keep the agency's file name.
+ * - Webrazzi draws a header graphic for most tech stories and saves it as a PNG.
+ */
+const NOT_A_NEWS_PHOTO: Readonly<Record<string, RegExp>> = {
+  's.france24.com': /\/[A-Z]{2}-\d{8}-\d{6}-\d{6}-CS|\.png$/i,
+  'cdn.webrazzi.com': /\.png$/i,
+};
+
 export function looksLikePhoto(url: string): boolean {
   try {
     const { hostname, pathname } = new URL(url);
-    return !LOGO_STAMPED_HOSTS.has(hostname) && !NOT_A_PHOTO.test(pathname);
+    return (
+      !LOGO_STAMPED_HOSTS.has(hostname) &&
+      !NOT_A_PHOTO.test(pathname) &&
+      !DRAWN.test(pathname) &&
+      !NOT_A_NEWS_PHOTO[hostname]?.test(pathname)
+    );
   } catch {
     return false;
   }
