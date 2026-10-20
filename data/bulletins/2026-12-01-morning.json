@@ -13,7 +13,6 @@
       "continues": "69fae1bd25ca0a7a",
       "versions": {
         "en": {
-          "news": "The prison service says İmamoğlu never enrolled in any course in jail and was brought no coursework, hours after Özel said he carried it in himself.",
           "shortTitle": "Prison service disputes İmamoğlu’s coursework",
           "title": "Prison service says İmamoğlu took no course and received no homework",
           "summary": {
@@ -90,6 +89,7 @@
               "source": "Özgür Özel, via DW Türkçe"
             }
           ],
+          "news": "The prison service says İmamoğlu never enrolled in any course in jail and was brought no coursework, hours after Özel said he carried it in himself.",
           "terms": [
             {
               "term": "CTE",
@@ -98,7 +98,6 @@
           ]
         },
         "tr": {
-          "news": "Ceza ve Tevkifevleri Genel Müdürlüğü, İmamoğlu’nun cezaevinde hiçbir eğitim programına kaydolmadığını ve kendisine ödev getirilmediğini açıkladı.",
           "shortTitle": "CTE: İmamoğlu’na ödev getirilmedi",
           "title": "CTE: İmamoğlu cezaevinde eğitime kaydolmadı, ödev de getirilmedi",
           "summary": {
@@ -173,6 +172,7 @@
               "source": "Özgür Özel, DW Türkçe üzerinden"
             }
           ],
+          "news": "Ceza ve Tevkifevleri Genel Müdürlüğü, İmamoğlu’nun cezaevinde hiçbir eğitim programına kaydolmadığını ve kendisine ödev getirilmediğini açıkladı.",
           "terms": [
             {
               "term": "VUB",
@@ -235,7 +235,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b0dce79716333c09cfecb50.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b0dce79716333c09cfecb50.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/ceza-ve-tevkifevleri-genel-mudurlugu-imamoglunun-egitim-kaydi-yok-43396672"
@@ -784,7 +784,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b0de39a716333c09cfecbb6.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b0de39a716333c09cfecbb6.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/milli-savunma-bakani-guler-abdde-43396717"
@@ -1777,6 +1777,117 @@
           "question": "Merz ve Meloni, Ukrayna’yı savaşı genişletmemesi için hangi kentte uyardı?",
           "options": ["Berlin", "Roma", "Brüksel"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401910064",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "away": {
+        "name": "Los Angeles Lakers",
+        "short": "Lakers",
+        "ours": false,
+        "team": "los-angeles-lakers"
+      },
+      "startsAt": "2026-12-01T00:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910064"
+      },
+      "result": {
+        "home": 110,
+        "away": 105
+      },
+      "lines": [
+        {
+          "person": "alperen-sengun",
+          "points": 27,
+          "minutes": 36,
+          "rebounds": 3,
+          "assists": 8
+        }
+      ]
+    },
+    {
+      "id": "espn-401910069",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "away": {
+        "name": "Memphis Grizzlies",
+        "short": "Grizzlies",
+        "ours": false,
+        "team": "memphis-grizzlies"
+      },
+      "startsAt": "2026-12-02T00:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910069"
+      }
+    },
+    {
+      "id": "espn-401910072",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "away": {
+        "name": "Toronto Raptors",
+        "short": "Raptors",
+        "ours": false,
+        "team": "toronto-raptors"
+      },
+      "startsAt": "2026-12-02T01:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910072"
       }
     }
   ]
