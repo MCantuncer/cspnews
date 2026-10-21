@@ -1,0 +1,1662 @@
+{
+  "version": 2,
+  "slot": "midday",
+  "publishAt": "2026-12-01T12:30:00+03:00",
+  "writtenAt": "2026-12-01T11:57:19+03:00",
+  "stories": [
+    {
+      "id": "c6255217e2f7416d",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": true,
+      "versions": {
+        "en": {
+          "shortTitle": "Economy grew 3% in Q3",
+          "title": "Turkish economy grew 3% in the third quarter, beating forecasts",
+          "summary": {
+            "what": "TÜİK said the economy grew 3% from a year earlier in July to September, above the 2.7% economists had expected.",
+            "why": "Farming jumped 19% while investment, construction and finance shrank, so growth leaned on consumption rather than new capacity.",
+            "next": "Finance Minister Mehmet Şimşek expects this year’s growth to come in slightly below the government’s forecast and to pick up in 2027."
+          },
+          "body": [
+            {
+              "subhead": "Above the forecasts",
+              "blocks": [
+                {
+                  "text": "Türkiye’s economy grew 3% in the third quarter of 2026 compared with a year earlier, the statistics office TÜİK said on Tuesday. Economists polled by Anadolu Agency and Bloomberg HT had expected 2.7%, and Sabah reported that their forecasts ranged from 1.8% to 3.8%. Adjusted for season and calendar effects, output rose 0.6% from the previous quarter, below the 0.8% expected in Bloomberg HT’s survey."
+                },
+                {
+                  "text": "According to Anadolu Agency, the economy has now grown for 25 quarters in a row. TÜİK also revised its figures for earlier quarters, and Bloomberg HT now puts second-quarter growth at 2.2%. At current prices, output in the quarter was ₺23.29 trillion, 32.8% more than a year earlier, or about $491.8 billion."
+                }
+              ]
+            },
+            {
+              "subhead": "Farms up, investment down",
+              "blocks": [
+                {
+                  "text": "The breakdown shows where the growth came from. Value added in agriculture, forestry and fishing rose 19%, information and communication 7.7%, real estate 2.7% and industry 1.8%. Trade, transport, accommodation and food services grew 1.4%. Finance and insurance shrank 2.3% and construction 2%."
+                },
+                {
+                  "text": "On the spending side, household consumption rose 2.9% and government consumption 0.2%, while gross fixed capital formation fell 1%. Cumhuriyet summed up the release as “consumption up, investment down”. Exports of goods and services fell 0.6% and imports 4.9%. Labour’s share of gross value added edged up to 34.5% from 34.3% a year earlier, as payments to employees rose 35.3% at current prices."
+                }
+              ]
+            },
+            {
+              "subhead": "What the minister says",
+              "blocks": [
+                {
+                  "text": "Treasury and Finance Minister Mehmet Şimşek said in a written statement, reported by Anadolu Agency, that the economy grew 2.6% in the first nine months of the year and that annualised national income rose to about $1.8 trillion. He said farming, helped by a low base and good weather, added 1.7 points to growth, and that value added rose in every sector except construction and finance."
+                },
+                {
+                  "quote": "We expect growth this year to come in slightly below our Medium-Term Programme forecast, and to rise gradually in 2027 as external demand recovers and financial conditions improve.",
+                  "speaker": "Mehmet Şimşek, Treasury and Finance Minister",
+                  "sourceId": "sabah",
+                  "translated": true
+                },
+                {
+                  "text": "Bloomberg HT noted that weak domestic demand, slower foreign demand and risks in the Middle East had been expected to weigh on growth in the last quarter of the year as well."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Annual growth, Q3",
+              "value": "3%",
+              "source": "TÜİK"
+            },
+            {
+              "label": "Economists’ forecast",
+              "value": "2.7%",
+              "source": "AA Finans survey"
+            },
+            {
+              "label": "Growth on the previous quarter",
+              "value": "0.6%",
+              "source": "TÜİK"
+            },
+            {
+              "label": "Agriculture value added",
+              "value": "+19%",
+              "source": "TÜİK"
+            },
+            {
+              "label": "Investment",
+              "value": "−1%",
+              "source": "TÜİK"
+            }
+          ],
+          "keyNumber": {
+            "label": "Annual growth, Q2 to Q3",
+            "unit": "%",
+            "before": 2.2,
+            "after": 3,
+            "source": "TÜİK, via Bloomberg HT"
+          },
+          "terms": [
+            {
+              "term": "gross fixed capital formation",
+              "note": "Spending on buildings, machinery and equipment: the usual measure of investment in the national accounts."
+            },
+            {
+              "term": "Medium-Term Programme",
+              "note": "The government’s three-year plan with its forecasts for growth, inflation and the budget."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Ekonomi üçüncü çeyrekte %3 büyüdü",
+          "title": "Türkiye ekonomisi üçüncü çeyrekte beklentinin üzerinde %3 büyüdü",
+          "summary": {
+            "what": "TÜİK’e göre ekonomi temmuz-eylül döneminde yıllık %3 büyüdü; ekonomistlerin beklentisi %2,7’ydi.",
+            "why": "Tarım %19 artarken yatırım, inşaat ve finans küçüldü; büyüme yeni kapasiteden çok tüketime dayandı.",
+            "next": "Bakan Mehmet Şimşek, bu yılki büyümenin hükümet tahmininin biraz altında kalmasını, 2027’de ise kademeli artmasını bekliyor."
+          },
+          "body": [
+            {
+              "subhead": "Beklentinin üzerinde",
+              "blocks": [
+                {
+                  "text": "Türkiye İstatistik Kurumu’nun (TÜİK) salı günü açıkladığı verilere göre ekonomi 2026’nın üçüncü çeyreğinde geçen yılın aynı dönemine göre %3 büyüdü. Anadolu Ajansı ve Bloomberg HT’nin anketlerine katılan ekonomistler %2,7 bekliyordu; Sabah’a göre tahminler %1,8 ile %3,8 arasında değişiyordu. Mevsim ve takvim etkilerinden arındırılmış verilere göre çeyreklik büyüme %0,6 oldu; Bloomberg HT anketinde beklenti %0,8’di."
+                },
+                {
+                  "text": "Anadolu Ajansı’na göre ekonomi böylece art arda 25 çeyrektir büyüyor. TÜİK geçmiş çeyreklerin verilerini de revize etti; Bloomberg HT ikinci çeyrek büyümesini %2,2 olarak veriyor. Cari fiyatlarla çeyreklik hasıla geçen yıla göre %32,8 artışla 23 trilyon 286 milyar lira, dolar bazında yaklaşık 491,8 milyar dolar oldu."
+                }
+              ]
+            },
+            {
+              "subhead": "Tarım yukarı, yatırım aşağı",
+              "blocks": [
+                {
+                  "text": "Sektörlere bakınca büyümenin kaynağı görülüyor. Tarım, ormancılık ve balıkçılıkta katma değer %19, bilgi ve iletişimde %7,7, gayrimenkulde %2,7, sanayide %1,8 arttı. Ticaret, ulaştırma, konaklama ve yiyecek hizmetleri %1,4 büyüdü. Finans ve sigorta %2,3, inşaat ise %2 küçüldü."
+                },
+                {
+                  "text": "Harcamalar tarafında hanehalkı tüketimi %2,9, devletin tüketimi %0,2 artarken gayrisafi sabit sermaye oluşumu %1 azaldı. Cumhuriyet verileri “tüketim arttı, yatırımlar düştü” diye özetledi. Mal ve hizmet ihracatı %0,6, ithalat %4,9 geriledi. İşgücü ödemelerinin katma değer içindeki payı bir yıl önceki %34,3’ten %34,5’e çıktı; bu ödemeler cari fiyatlarla %35,3 arttı."
+                }
+              ]
+            },
+            {
+              "subhead": "Bakan ne diyor",
+              "blocks": [
+                {
+                  "text": "Hazine ve Maliye Bakanı Mehmet Şimşek, Anadolu Ajansı’nın aktardığı yazılı açıklamasında ekonominin ilk dokuz ayda yıllık %2,6 büyüdüğünü, yıllıklandırılmış milli gelirin yaklaşık 1,8 trilyon dolara çıktığını söyledi. Şimşek’e göre düşük baz ve elverişli hava koşullarının desteklediği tarım büyümeye 1,7 puan katkı yaptı; inşaat ile finans dışındaki tüm sektörlerde katma değer arttı."
+                },
+                {
+                  "quote": "Büyümenin bu yıl Orta Vadeli Program tahminimizin sınırlı altında gerçekleşmesini, 2027 yılında ise dış talepteki toparlanma ve finansal koşulların iyileşmesiyle birlikte kademeli olarak artmasını bekliyoruz.",
+                  "speaker": "Mehmet Şimşek, Hazine ve Maliye Bakanı",
+                  "sourceId": "sabah"
+                },
+                {
+                  "text": "Bloomberg HT, zayıf iç talep, dış talepteki yavaşlama ve Orta Doğu’daki risklerin yılın son çeyreğinde de büyümeyi baskılamasının beklendiğini hatırlattı."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Yıllık büyüme, 3. çeyrek",
+              "value": "%3",
+              "source": "TÜİK"
+            },
+            {
+              "label": "Ekonomist beklentisi",
+              "value": "%2,7",
+              "source": "AA Finans anketi"
+            },
+            {
+              "label": "Çeyreklik büyüme",
+              "value": "%0,6",
+              "source": "TÜİK"
+            },
+            {
+              "label": "Tarımda katma değer",
+              "value": "+%19",
+              "source": "TÜİK"
+            },
+            {
+              "label": "Yatırım",
+              "value": "−%1",
+              "source": "TÜİK"
+            }
+          ],
+          "keyNumber": {
+            "label": "Yıllık büyüme, 2. çeyrekten 3. çeyreğe",
+            "unit": "%",
+            "before": 2.2,
+            "after": 3,
+            "source": "TÜİK, Bloomberg HT aracılığıyla"
+          },
+          "terms": [
+            {
+              "term": "gayrisafi sabit sermaye oluşumu",
+              "note": "Bina, makine ve teçhizata yapılan harcama; milli gelir hesaplarında yatırımın ölçüsü."
+            },
+            {
+              "term": "Orta Vadeli Program",
+              "note": "Hükümetin büyüme, enflasyon ve bütçe tahminlerini içeren üç yıllık planı."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-01T06:34:32.000Z",
+          "sourceId": "bloomberg-ht"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-01T07:01:39.000Z",
+          "sourceId": "aa-ekonomi"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-01T07:01:39.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-01T07:02:35.000Z",
+          "sourceId": "sabah"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-01T07:14:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-01T07:19:44.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-01T07:39:57.000Z",
+          "sourceId": "diken"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-01T08:24:15.000Z",
+          "sourceId": "medyascope"
+        }
+      ],
+      "image": {
+        "url": "https://geoim.bloomberght.com/l/2026/12/01/ver1796106897/3796148/jpg/1280x720",
+        "sourceId": "bloomberg-ht",
+        "sourceName": "Bloomberg HT",
+        "articleUrl": "https://www.bloomberght.com/turkiye-nin-ucuncu-ceyrek-buyume-performansi-belli-oldu-3796148"
+      },
+      "sources": [
+        {
+          "sourceId": "bloomberg-ht",
+          "url": "https://www.bloomberght.com/turkiye-nin-ucuncu-ceyrek-buyume-performansi-belli-oldu-3796148",
+          "confirms": true
+        },
+        {
+          "sourceId": "aa-ekonomi",
+          "url": "https://www.aa.com.tr/tr/ekonomi/turkiye-ekonomisi-yilin-ucuncu-ceyreginde-yillik-bazda-yuzde-3-buyudu/4143485",
+          "confirms": true
+        },
+        {
+          "sourceId": "sabah",
+          "url": "https://www.sabah.com.tr/ekonomi/son-dakika-turkiyenin-buyume-rakamlari-belli-oldu-7712990",
+          "confirms": true
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/ekonomi/turkiye-nin-ekonomik-buyume-rakamlari-belli-oldu-tuketim-artti-yatirimlar-dustu-2560934",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/ekonomi/son-dakika-turkiye-ekonomisi-yuzde-3-buyudu-3931402",
+          "confirms": true
+        },
+        {
+          "sourceId": "diken",
+          "url": "https://www.diken.com.tr/tuike-gore-ekonomi-beklentilerin-uzerinde-buyudu/",
+          "confirms": true
+        },
+        {
+          "sourceId": "medyascope",
+          "url": "https://medyascope.tv/2026/12/01/turkiye-ekonomisi-ucuncu-ceyrekte-yuzde-3-buyudu/",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-01T12:30:00+03:00",
+      "updatedAt": "2026-12-01T12:30:00+03:00"
+    },
+    {
+      "id": "6d8f1d6186c732d5",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": false,
+      "continues": "aeede169bece85fe",
+      "versions": {
+        "en": {
+          "shortTitle": "Six jailed, Üner under house arrest",
+          "title": "Six jailed in Halk TV inquiry, Ece Üner under house arrest",
+          "summary": {
+            "what": "An Istanbul judge jailed six suspects pending trial and placed Halk TV anchor Ece Üner under house arrest with a travel ban.",
+            "why": "Prosecutors say a front company won İzmir tenders through bribes and that the money was laundered through Halk TV and other firms.",
+            "next": "The couple’s lawyer, Semih Barutçu, said they would challenge the judicial control orders in the courts."
+          },
+          "body": [
+            {
+              "subhead": "Six of nine jailed",
+              "blocks": [
+                {
+                  "text": "A criminal judgeship of peace in Istanbul ordered six of the nine people detained on 27 November in the Halk TV inquiry to be jailed pending trial, Hürriyet, NTV and BBC Türkçe reported on Tuesday. They are BUSTECH executives Haydar Rüzgar and Ahmet Keçiyokuşu, BUSTECH purchasing manager Halit Akın, Ulaş Eroğlu, head of the İzmir Metropolitan Municipality’s machinery supply and repair department, Aşkın Tahan, who works in the same department, and Hamza Okuyucu, owner of HMF Taşımacılık."
+                },
+                {
+                  "text": "Anchor Özge Ece Üner Bayramoğlu and businessman Ali Kemal Korgan were placed under house arrest, and Üner was also barred from leaving the country, NTV reported. Her husband, Halk TV anchor Deniz Bayramoğlu, was given a travel ban; Sözcü reported that he must also sign in with the authorities once a month. The couple’s hearing ended around midnight."
+                }
+              ]
+            },
+            {
+              "subhead": "What prosecutors allege",
+              "blocks": [
+                {
+                  "text": "The inquiry, run by the Istanbul Chief Prosecutor’s Office, targets Halk TV’s owner, businessman Cafer Mahiroğlu, on suspicion of bribery, bid rigging and laundering the proceeds of crime. According to the prosecutors’ statement reported by NTV, BUSTECH was set up in İzmir in 2021 as a front for Mahiroğlu and won tenders from the municipality’s machinery department in return for bribes. The money was then moved through Halk TV, other companies and personal transfers at home and abroad, prosecutors allege."
+                },
+                {
+                  "text": "Hürriyet reported that the spare-parts firms Esbakım, Korganlar, HMF and Repar are accused of issuing fake invoices to BUSTECH for goods and services that never existed, in return for a commission of 12% to 14% of each invoice. Cheques owed to those firms were found in Halk TV’s safe during the inquiry, the paper said. Prosecutors also allege that Üner and her husband were paid ₺1.65 million a month off the books and that false reports were broadcast on instruction."
+                }
+              ]
+            },
+            {
+              "subhead": "An appeal ahead",
+              "blocks": [
+                {
+                  "text": "In her statement to prosecutors, Üner said she received ₺300,000 a month officially and ₺850,000 in cash as a royalty fee, and that she never took instructions from Mahiroğlu. Halk TV was placed under a trustee on 14 October, Sözcü reported, and the deposit insurance fund TMSF now runs it; access to the channel’s social media accounts has been blocked, NTV said."
+                },
+                {
+                  "quote": "Legal remedies will be sought against the judicial control decisions; the legal process will be followed meticulously, with regard to our clients’ rights, the presumption of innocence and their professional reputation.",
+                  "speaker": "Semih Barutçu, the couple’s lawyer",
+                  "sourceId": "sozcu",
+                  "translated": true
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Jailed pending trial",
+              "value": "6",
+              "source": "Hürriyet"
+            },
+            {
+              "label": "Detained on 27 November",
+              "value": "9",
+              "source": "NTV"
+            },
+            {
+              "label": "Alleged commission on fake invoices",
+              "value": "12–14%",
+              "source": "Hürriyet"
+            },
+            {
+              "label": "Alleged monthly off-book pay to the couple",
+              "value": "₺1.65m",
+              "source": "Prosecutors, via Hürriyet"
+            }
+          ],
+          "news": "A judge jailed six of the nine suspects pending trial and put Ece Üner under house arrest; her husband got a travel ban.",
+          "terms": [
+            {
+              "term": "criminal judgeship of peace",
+              "note": "A single-judge court that rules on arrests, searches and supervision orders while an inquiry is under way."
+            },
+            {
+              "term": "judicial control",
+              "note": "Release on conditions such as house arrest, a travel ban or reporting to police, instead of jail while the case goes on."
+            },
+            {
+              "term": "trustee",
+              "note": "An administrator the court appoints to run a company in place of its owners while an inquiry goes on."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Altı tutuklama, Üner’e ev hapsi",
+          "title": "Halk TV soruşturmasında altı tutuklama, Ece Üner’e ev hapsi",
+          "summary": {
+            "what": "İstanbul’da sulh ceza hakimliği altı şüpheliyi tutukladı, Halk TV spikeri Ece Üner’e ev hapsi ve yurt dışı çıkış yasağı verdi.",
+            "why": "Savcılığa göre paravan bir şirket İzmir’de rüşvetle ihale aldı, para da Halk TV ve başka şirketler üzerinden aklandı.",
+            "next": "Çiftin avukatı Semih Barutçu, adli kontrol kararlarına karşı kanuni yollara başvuracaklarını açıkladı."
+          },
+          "body": [
+            {
+              "subhead": "Dokuz kişiden altısı tutuklandı",
+              "blocks": [
+                {
+                  "text": "Hürriyet, NTV ve BBC Türkçe’nin salı günkü haberlerine göre Halk TV soruşturmasında 27 Kasım’da gözaltına alınan dokuz kişiden altısı sulh ceza hakimliğince tutuklandı. Tutuklananlar BUSTECH yöneticileri Haydar Rüzgar ve Ahmet Keçiyokuşu, BUSTECH satın alma müdürü Halit Akın, İzmir Büyükşehir Belediyesi Makine İkmal Bakım ve Onarım Daire Başkanı Ulaş Eroğlu, aynı daire başkanlığında görevli Aşkın Tahan ve HMF Taşımacılık’ın sahibi Hamza Okuyucu."
+                },
+                {
+                  "text": "NTV’ye göre spiker Özge Ece Üner Bayramoğlu ile iş insanı Ali Kemal Korgan’a ev hapsi verildi, Üner’e ayrıca yurt dışı çıkış yasağı getirildi. Halk TV spikeri olan eşi Deniz Bayramoğlu hakkında yurt dışı çıkış yasağına hükmedildi; Sözcü, Bayramoğlu’na ayda bir imza yükümlülüğü de getirildiğini yazdı. Çiftin hakimlikteki işlemleri gece yarısı tamamlandı."
+                }
+              ]
+            },
+            {
+              "subhead": "Savcılığın iddiaları",
+              "blocks": [
+                {
+                  "text": "İstanbul Cumhuriyet Başsavcılığının yürüttüğü soruşturma, Halk TV’nin sahibi iş insanı Cafer Mahiroğlu’nu rüşvet, ihaleye fesat karıştırma ve suçtan kaynaklanan malvarlığı değerlerini aklama şüphesiyle hedef alıyor. NTV’nin aktardığı savcılık açıklamasına göre BUSTECH, 2021’de Mahiroğlu adına paravan olarak İzmir’de kurduruldu ve rüşvet karşılığında belediyenin makine dairesinden ihale aldı. Savcılık, paranın Halk TV, diğer şirketler ve yurt içi ile yurt dışı şahsi transferlerle dolaştırılarak aklandığını öne sürüyor."
+                },
+                {
+                  "text": "Hürriyet’e göre Esbakım, Korganlar, HMF ve Repar adlı yedek parça şirketlerinin, fatura bedelinin %12-14’ü oranında komisyon karşılığında BUSTECH adına gerçekte olmayan mal ve hizmet alımları için sahte fatura düzenlediği iddia ediliyor. Bu şirketlere verilmesi gereken çekler soruşturma sırasında Halk TV’nin kasasında ele geçirildi. Savcılık ayrıca Üner ve eşine ayda 1,65 milyon lira kayıt dışı ödeme yapıldığını ve talimatla gerçeğe aykırı haberler yayımlatıldığını öne sürüyor."
+                }
+              ]
+            },
+            {
+              "subhead": "Karara itiraz edilecek",
+              "blocks": [
+                {
+                  "text": "Üner savcılık ifadesinde ayda 300 bin lirayı resmi olarak, 850 bin lirayı ise telif ücreti adı altında elden aldığını, Mahiroğlu’ndan hiçbir talimat almadığını söylemişti. Sözcü’ye göre Halk TV’ye 14 Ekim’de kayyım atandı; kanalı artık TMSF yönetiyor. NTV, kanalın sosyal medya hesaplarına erişim engeli getirildiğini hatırlattı."
+                },
+                {
+                  "quote": "Adli kontrol kararlarına karşı kanuni yollara başvurulacak; müvekkillerimizin hakları, masumiyet karinesi ve mesleki itibarları gözetilerek hukuki süreç titizlikle takip edilecektir.",
+                  "speaker": "Semih Barutçu, çiftin avukatı",
+                  "sourceId": "sozcu"
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Tutuklanan",
+              "value": "6",
+              "source": "Hürriyet"
+            },
+            {
+              "label": "27 Kasım’da gözaltına alınan",
+              "value": "9",
+              "source": "NTV"
+            },
+            {
+              "label": "Sahte faturada iddia edilen komisyon",
+              "value": "%12-14",
+              "source": "Hürriyet"
+            },
+            {
+              "label": "Çifte iddia edilen aylık kayıt dışı ödeme",
+              "value": "1,65 milyon ₺",
+              "source": "Savcılık, Hürriyet aracılığıyla"
+            }
+          ],
+          "news": "Dokuz şüpheliden altısı tutuklandı; Ece Üner’e ev hapsi, eşi Deniz Bayramoğlu’na yurt dışı çıkış yasağı verildi.",
+          "terms": [
+            {
+              "term": "sulh ceza hakimliği",
+              "note": "Soruşturma sürerken tutuklama, arama ve adli kontrol gibi kararları veren tek hakimli mahkeme."
+            },
+            {
+              "term": "adli kontrol",
+              "note": "Tutuklamak yerine ev hapsi, yurt dışı yasağı ya da imza gibi şartlarla serbest bırakma."
+            },
+            {
+              "term": "kayyım",
+              "note": "Soruşturma sürerken şirketi sahiplerinin yerine yönetmesi için mahkemenin atadığı yönetici."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-11-30T20:41:00.000Z",
+          "sourceId": "hurriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-01T04:03:32.000Z",
+          "sourceId": "sozcu"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-01T04:03:32.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-01T06:02:02.000Z",
+          "sourceId": "ntv"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-01T06:19:00.000Z",
+          "sourceId": "dw-turkce"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-01T06:34:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-01T06:50:52.000Z",
+          "sourceId": "bbc-turkce"
+        }
+      ],
+      "image": {
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b0ddf50716333c09cfecb80.jpg",
+        "sourceId": "hurriyet",
+        "sourceName": "Hürriyet",
+        "articleUrl": "https://www.hurriyet.com.tr/gundem/halk-tv-sorusturmasi-ece-unerin-maasi-ortaya-cikti-banka-hesabina-300-bin-tl-siyah-posetle-850-bin-tl-43396711"
+      },
+      "sources": [
+        {
+          "sourceId": "hurriyet",
+          "url": "https://www.hurriyet.com.tr/gundem/cafer-mahiroglu-sorusturmasi-6-kisi-tutuklandi-43396815",
+          "confirms": true
+        },
+        {
+          "sourceId": "sozcu",
+          "url": "https://www.sozcu.com.tr/ece-unere-ev-hapsi-deniz-bayramogluna-imza-yukumlulugu-p385719",
+          "confirms": true
+        },
+        {
+          "sourceId": "ntv",
+          "url": "https://www.ntv.com.tr/turkiye/halk-tv-sorusturmasinda-6-tutuklama-ve-ece-unere-ev-hapsi-1753375",
+          "confirms": true
+        },
+        {
+          "sourceId": "dw-turkce",
+          "url": "https://www.dw.com/tr/ece-%C3%BCner-ve-deniz-bayramo%C4%9Flu-adli-kontrolle-serbest-b%C4%B1rak%C4%B1ld%C4%B1/a-80102843?maca=tur-rss-tur-all-1495-rdf",
+          "confirms": true
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/halk-tv-sorusturmasinda-6-tutuklama-ece-uner-ve-deniz-bayramoglu-na-ev-hapsi-ve-imza-2560909",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-turkce",
+          "url": "https://www.bbc.com/turkce/articles/cmge3r8983wno?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-01T12:30:00+03:00",
+      "updatedAt": "2026-12-01T12:30:00+03:00"
+    },
+    {
+      "id": "99b996f9bbeba2e3",
+      "section": "tech",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Canada hit by AI-assisted intrusion",
+          "title": "Canada finds AI-assisted intrusion and warns websites may go offline",
+          "summary": {
+            "what": "Canada says attackers using AI tools got into government networks over several weeks, and some public websites may go offline.",
+            "why": "It is the latest in a run of AI-assisted attacks on governments, after the UK’s welfare department and the European Commission.",
+            "next": "Ottawa has not named the attackers or the departments hit; it says people will be told if their data was affected."
+          },
+          "body": [
+            {
+              "subhead": "Unauthorised activity",
+              "blocks": [
+                {
+                  "text": "The Government of Canada said late on Monday that it had detected unauthorised activity in its networks over the past several weeks, and that some public websites and services could be taken offline for a while. The Office of the Chief Information Officer said any shutdown would be a precaution while security patches are installed, The Guardian and the South China Morning Post reported."
+                },
+                {
+                  "quote": "Over the course of the past several weeks, the Government of Canada has detected unauthorised activity within its networks that appears to be the result of malicious cyber threat actors using AI-enabled tools.",
+                  "speaker": "Office of the Chief Information Officer, Government of Canada",
+                  "sourceId": "euronews-en"
+                },
+                {
+                  "text": "The government did not name the attackers or the departments affected, or say whether any information had been stolen. Departments will notify people and organisations as quickly as possible if their information turns out to be affected, the office said."
+                }
+              ]
+            },
+            {
+              "subhead": "An export permit portal",
+              "blocks": [
+                {
+                  "text": "Foreign Minister Anita Anand said separately that her ministry discovered a breach on 25 November in New Export Controls Online, the portal companies use to apply for export and import permits, according to The Guardian and Al Jazeera. The system was taken offline and restored on Saturday. Anand said she had told officials to contact the users affected."
+                },
+                {
+                  "quote": "I am taking this cyber breach extremely seriously, recognising the concern it causes for those affected.",
+                  "speaker": "Anita Anand, Canada’s foreign minister",
+                  "sourceId": "al-jazeera"
+                }
+              ]
+            },
+            {
+              "subhead": "Part of a wider wave",
+              "blocks": [
+                {
+                  "text": "The announcement came hours after UK Prime Minister Andy Burnham told Parliament that AI tools had likely been used in the attack that crippled services at the Department for Work and Pensions last week. Euronews noted that an AI-assisted attack on the European Commission was first detected on 22 October; several applications were shut down, and most were back by 19 November. Canada’s statement did not link its case to either."
+                },
+                {
+                  "text": "The Guardian reported that the security community has taken to calling the recent string of breaches “Black October”, among them a $6bn theft from the crypto exchange Binance. The Canadian Centre for Cyber Security said attackers increasingly use automated, AI-enabled tools that link and repeat the stages of an attack across many targets."
+                },
+                {
+                  "quote": "While many of the underlying techniques and vulnerabilities are well known, AI helps threat actors find and use them more quickly, giving organizations less time to respond.",
+                  "speaker": "Canadian Centre for Cyber Security",
+                  "sourceId": "guardian-ai"
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Export portal breach found",
+              "value": "25 Nov",
+              "source": "Anita Anand, via The Guardian"
+            },
+            {
+              "label": "EU Commission attack detected",
+              "value": "22 Oct",
+              "source": "Euronews"
+            },
+            {
+              "label": "Stolen from Binance last month",
+              "value": "$6bn",
+              "source": "The Guardian"
+            }
+          ],
+          "place": {
+            "name": "Ottawa",
+            "lat": 45.42,
+            "lon": -75.7,
+            "region": "Canada"
+          },
+          "terms": [
+            {
+              "term": "security patches",
+              "note": "Software fixes that close a known hole an attacker could use to get in."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Kanada’ya yapay zekâ destekli siber saldırı",
+          "title": "Kanada ağlarında yapay zekâ destekli sızma tespit etti, siteler kapanabilir",
+          "summary": {
+            "what": "Kanada, yapay zekâ araçları kullanan saldırganların haftalardır devlet ağlarında olduğunu, bazı kamu sitelerinin kapanabileceğini açıkladı.",
+            "why": "İngiltere’nin sosyal yardım bakanlığı ve Avrupa Komisyonu’ndan sonra hükümetlere yönelik yapay zekâ destekli saldırıların sonuncusu.",
+            "next": "Ottawa saldırganları ve etkilenen kurumları açıklamadı; verisi etkilenenlerin bilgilendirileceğini söyledi."
+          },
+          "body": [
+            {
+              "subhead": "Yetkisiz erişim",
+              "blocks": [
+                {
+                  "text": "Kanada hükümeti pazartesi gecesi yaptığı açıklamada son birkaç haftadır ağlarında yetkisiz faaliyet tespit ettiğini, bazı kamu sitelerinin ve hizmetlerinin geçici olarak kapatılabileceğini duyurdu. The Guardian ve South China Morning Post’un aktardığına göre Bilgi İşlem Başkanlığı, olası kapatmaların güvenlik yamaları yüklenirken alınacak bir önlem olacağını belirtti."
+                },
+                {
+                  "quote": "Son birkaç hafta içinde Kanada hükümeti, ağlarında yapay zekâ destekli araçlar kullanan kötü niyetli siber tehdit aktörlerinden kaynaklandığı anlaşılan yetkisiz faaliyet tespit etti.",
+                  "speaker": "Kanada hükümeti Bilgi İşlem Başkanlığı",
+                  "sourceId": "euronews-en",
+                  "translated": true
+                },
+                {
+                  "text": "Hükümet saldırganları ve etkilenen kurumları açıklamadı, bilgi çalınıp çalınmadığını da söylemedi. Açıklamaya göre bilgileri etkilenen kişi ve kuruluşlar, ilgili kurum tarafından mümkün olan en kısa sürede bilgilendirilecek."
+                }
+              ]
+            },
+            {
+              "subhead": "İhracat izni portalı",
+              "blocks": [
+                {
+                  "text": "The Guardian ve Al Jazeera’ye göre Dışişleri Bakanı Anita Anand da bakanlığının 25 Kasım’da, şirketlerin ihracat ve ithalat izni başvurusu yaptığı New Export Controls Online portalında bir sızıntı tespit ettiğini açıkladı. Sistem kapatıldı ve cumartesi günü yeniden açıldı. Anand, etkilenen kullanıcılarla iletişime geçilmesi talimatını verdiğini söyledi."
+                },
+                {
+                  "quote": "Bu siber ihlali, etkilenenlerde yarattığı endişenin farkında olarak son derece ciddiye alıyorum.",
+                  "speaker": "Anita Anand, Kanada Dışişleri Bakanı",
+                  "sourceId": "al-jazeera",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Daha geniş bir dalganın parçası",
+              "blocks": [
+                {
+                  "text": "Açıklama, İngiltere Başbakanı Andy Burnham’ın parlamentoda, geçen hafta Çalışma ve Emeklilik Bakanlığı’nın hizmetlerini çökerten saldırıda büyük olasılıkla yapay zekâ araçları kullanıldığını söylemesinden saatler sonra geldi. Euronews, Avrupa Komisyonu’na yönelik yapay zekâ destekli saldırının ilk kez 22 Ekim’de fark edildiğini, bazı uygulamaların kapatıldığını ve çoğunun 19 Kasım’a kadar yeniden açıldığını hatırlattı. Kanada’nın açıklaması iki olayla bağlantı kurmadı."
+                },
+                {
+                  "text": "The Guardian’a göre siber güvenlik dünyası son dönemdeki ihlal dizisine “Black October” (Kara Ekim) adını verdi; bunların arasında kripto borsası Binance’ten 6 milyar dolarlık bir hırsızlık da var. Kanada Siber Güvenlik Merkezi, saldırganların bir saldırının aşamalarını birbirine bağlayıp çok sayıda hedefte tekrarlayan otomatik ve yapay zekâ destekli araçları giderek daha çok kullandığını belirtti."
+                },
+                {
+                  "quote": "Kullanılan tekniklerin ve açıkların çoğu bilinse de yapay zekâ, tehdit aktörlerinin bunları daha hızlı bulup kullanmasını sağlıyor ve kurumlara yanıt vermek için daha az zaman bırakıyor.",
+                  "speaker": "Kanada Siber Güvenlik Merkezi",
+                  "sourceId": "guardian-ai",
+                  "translated": true
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Portal sızıntısının fark edilmesi",
+              "value": "25 Kasım",
+              "source": "Anita Anand, The Guardian aracılığıyla"
+            },
+            {
+              "label": "AB Komisyonu saldırısının fark edilmesi",
+              "value": "22 Ekim",
+              "source": "Euronews"
+            },
+            {
+              "label": "Geçen ay Binance’ten çalınan",
+              "value": "6 milyar $",
+              "source": "The Guardian"
+            }
+          ],
+          "place": {
+            "name": "Ottawa",
+            "lat": 45.42,
+            "lon": -75.7,
+            "region": "Kanada"
+          },
+          "terms": [
+            {
+              "term": "güvenlik yamaları",
+              "note": "Bir saldırganın içeri girmek için kullanabileceği bilinen bir açığı kapatan yazılım düzeltmesi."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-01T03:19:08.000Z",
+          "sourceId": "guardian-ai"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-01T04:01:01.000Z",
+          "sourceId": "al-jazeera"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-01T04:01:01.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-01T04:02:49.000Z",
+          "sourceId": "euronews-en"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-01T04:05:16.000Z",
+          "sourceId": "scmp-world"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "guardian-ai",
+          "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/1/canada-says-some-websites-may-go-offline-amid-ai-enabled-cyberattacks?traffic_source=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "euronews-en",
+          "url": "https://www.euronews.com/2026/12/01/canadian-government-says-it-was-targeted-by-ai-enabled-cyberattack",
+          "confirms": true
+        },
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376374/canadian-government-detects-suspected-ai-assisted-cyberattack",
+          "confirms": true
+        },
+        {
+          "sourceId": "npr-world",
+          "url": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack",
+          "confirms": false
+        }
+      ],
+      "publishedAt": "2026-12-01T12:30:00+03:00",
+      "updatedAt": "2026-12-01T12:30:00+03:00"
+    },
+    {
+      "id": "7f69fe29e0461c2a",
+      "section": "tech",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "continues": "9491479373814c2c",
+      "versions": {
+        "en": {
+          "shortTitle": "Nvidia weighs board overhaul",
+          "title": "Nvidia weighs a board overhaul as Huang faces Congress",
+          "summary": {
+            "what": "Nvidia is considering expanding or replacing its board over its handling of Jensen Huang’s ouster and return, Semafor reported.",
+            "why": "Huang faces lawmakers on Tuesday over his affair with an alleged Chinese spy and claims that Nvidia chips were diverted to China.",
+            "next": "After Tuesday’s closed-door interview, Huang gives his first public testimony, to the Senate Banking Committee, on Thursday."
+          },
+          "body": [
+            {
+              "subhead": "A board under pressure",
+              "blocks": [
+                {
+                  "text": "Nvidia is considering “sweeping changes” to its board, either expanding it or replacing current members, Semafor reported on Monday, according to TechCrunch. Business journalist Rohan Goswami wrote on X, citing sources at the company, that the idea is a response to criticism of how the board handled Jensen Huang’s ouster, his return and his extramarital affair. No formal process has been launched, and it is unclear what kind of executives might join."
+                },
+                {
+                  "text": "The board has 10 members, TechCrunch reported, and some, including chair Harvey Jones, have been there since the company went public in 1993. It has no succession plan for Huang, who said on his return that the company did not need one. The board is still investigating Huang’s ties to a former executive of Megaspeed, one of Nvidia’s main chip customers, which makes the timing of any change unclear."
+                }
+              ]
+            },
+            {
+              "subhead": "Questions on Capitol Hill",
+              "blocks": [
+                {
+                  "text": "Huang was due on Capitol Hill on Tuesday for a closed-door interview with the House Foreign Affairs Committee and the select committee on China. Euronews reported that the House Intelligence Committee will no longer take part, leaving four lawmakers, the top Republican and Democrat on each of the two committees, to question him. Democrats accused Republicans of trying to spare Huang, a close ally of President Donald Trump."
+                },
+                {
+                  "text": "At the centre of the case is Alice Huang, no relation, who formerly led Singapore-based Megaspeed and whom US officials suspect of spying for China. Megaspeed is under Justice Department investigation over claims that it diverted Nvidia chips to China, and denies wrongdoing. The BBC said lawmakers plan to ask about what they call “mass smuggling” of Nvidia products and their possible use by China’s military."
+                },
+                {
+                  "quote": "We wanted to limit the theatrics and really have an understanding of the depth of this issue because it's so important.",
+                  "speaker": "John Moolenaar, chair of the House China committee, to CBS News",
+                  "sourceId": "bbc-world"
+                }
+              ]
+            },
+            {
+              "subhead": "Trump stands by him",
+              "blocks": [
+                {
+                  "text": "Brian Mast, the Republican chair of the Foreign Affairs Committee, told Fox that Huang had been “working to work his way around every export control that he could”, the BBC reported. On Sunday, Trump likened Huang to the baseball legend Babe Ruth and said the US wants “to protect our geniuses”."
+                },
+                {
+                  "quote": "I think that without Jensen, it wouldn't be the same company.",
+                  "speaker": "Donald Trump, US president",
+                  "sourceId": "bbc-world"
+                },
+                {
+                  "text": "Huang then returns on Thursday for a public hearing of the Senate Banking Committee, his first public testimony before Congress."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Nvidia board members",
+              "value": "10",
+              "source": "TechCrunch"
+            },
+            {
+              "label": "Days between resignation and return",
+              "value": "11",
+              "source": "Euronews"
+            },
+            {
+              "label": "Lawmakers in the closed session",
+              "value": "4",
+              "source": "Euronews"
+            },
+            {
+              "label": "Public Senate hearing",
+              "value": "3 Dec",
+              "source": "BBC"
+            }
+          ],
+          "news": "Nvidia is weighing an overhaul of its 10-member board, Semafor reported, and the House Intelligence Committee pulled out of Huang’s questioning.",
+          "terms": [
+            {
+              "term": "export control",
+              "note": "A government rule that limits which goods, such as advanced chips, may be sold to which countries."
+            },
+            {
+              "term": "succession plan",
+              "note": "A board’s plan for who takes over if the chief executive leaves suddenly."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Nvidia yönetim kurulunu değiştirmeyi düşünüyor",
+          "title": "Huang Kongre’ye çıkarken Nvidia yönetim kurulunu yenilemeyi düşünüyor",
+          "summary": {
+            "what": "Semafor’a göre Nvidia, Jensen Huang’ın görevden alınıp geri dönme sürecine gelen eleştiriler üzerine yönetim kurulunu genişletmeyi ya da değiştirmeyi düşünüyor.",
+            "why": "Huang salı günü Çin casusu olduğundan şüphelenilen bir kadınla ilişkisi ve Nvidia çiplerinin Çin’e kaçırıldığı iddiaları için sorgulanıyor.",
+            "next": "Salı günkü kapalı oturumun ardından Huang perşembe günü Senato Bankacılık Komitesi’nde ilk kez açık oturumda ifade verecek."
+          },
+          "body": [
+            {
+              "subhead": "Baskı altında bir kurul",
+              "blocks": [
+                {
+                  "text": "TechCrunch’ın aktardığına göre Semafor pazartesi günü Nvidia’nın yönetim kurulunda “kapsamlı değişiklikler” düşündüğünü, kurulu genişletmeyi ya da mevcut üyeleri değiştirmeyi değerlendirdiğini yazdı. Ekonomi gazetecisi Rohan Goswami, şirket içi kaynaklara dayanarak X’te bu fikrin, kurulun Jensen Huang’ın görevden alınması, geri dönüşü ve evlilik dışı ilişkisi sürecini yönetme biçimine gelen eleştirilere yanıt olduğunu paylaştı. Resmi bir süreç başlatılmadı, kurula ne tür yöneticilerin gireceği de belli değil."
+                },
+                {
+                  "text": "TechCrunch’a göre kurul 10 kişiden oluşuyor ve başkan Harvey Jones gibi bazı üyeler şirket 1993’te halka açıldığından beri görevde. Kurulun Huang için bir halefiyet planı yok; Huang da dönüşünde şirketin buna ihtiyacı olmadığını yinelemişti. Kurulun, Huang’ın Nvidia’nın başlıca müşterilerinden Megaspeed’in eski bir yöneticisiyle ilişkisine dair incelemesi sürdüğü için olası bir değişikliğin zamanlaması belirsiz."
+                }
+              ]
+            },
+            {
+              "subhead": "Kongre’de sorular",
+              "blocks": [
+                {
+                  "text": "Huang salı günü Temsilciler Meclisi Dış İlişkiler Komitesi ile Çin özel komitesine kapalı kapılar ardında ifade verecekti. Euronews’e göre Temsilciler Meclisi İstihbarat Komitesi oturuma katılmaktan vazgeçti; Huang’ı artık iki komitenin en kıdemli Cumhuriyetçi ve Demokrat üyelerinden oluşan dört milletvekili sorgulayacak. Demokratlar, Cumhuriyetçileri Başkan Donald Trump’ın yakın müttefiki Huang’ı korumaya çalışmakla suçladı."
+                },
+                {
+                  "text": "Davanın merkezinde, Huang ile akrabalığı olmayan, Singapur merkezli Megaspeed’in eski yöneticisi Alice Huang var; ABD’li yetkililer onun Çin adına casusluk yaptığından şüpheleniyor. Megaspeed, Nvidia çiplerini Çin’e aktardığı iddiasıyla ABD Adalet Bakanlığı’nın soruşturması altında ve suçlamaları reddediyor. BBC’ye göre milletvekilleri, Nvidia ürünlerinin “toplu kaçakçılığı” ve Çin ordusunca kullanılma ihtimalini soracak."
+                },
+                {
+                  "quote": "Gösteriyi sınırlamak ve bu meselenin derinliğini gerçekten anlamak istedik, çünkü konu çok önemli.",
+                  "speaker": "John Moolenaar, Temsilciler Meclisi Çin komitesi başkanı, CBS News’e",
+                  "sourceId": "bbc-world",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Trump arkasında",
+              "blocks": [
+                {
+                  "text": "BBC’nin aktardığına göre Dış İlişkiler Komitesi’nin Cumhuriyetçi başkanı Brian Mast, Fox’a Huang’ın “elinden gelen her ihracat kontrolünü dolanmaya çalıştığını” söyledi. Trump ise pazar günü Huang’ı efsanevi beyzbolcu Babe Ruth’a benzetti ve ABD’nin “dâhilerini korumak” istediğini söyledi."
+                },
+                {
+                  "quote": "Bence Jensen olmadan aynı şirket olmazdı.",
+                  "speaker": "Donald Trump, ABD Başkanı",
+                  "sourceId": "bbc-world",
+                  "translated": true
+                },
+                {
+                  "text": "Huang perşembe günü Senato Bankacılık Komitesi’nin açık oturumuna çıkacak; bu, Kongre önündeki ilk açık ifadesi olacak."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Nvidia yönetim kurulu üyesi",
+              "value": "10",
+              "source": "TechCrunch"
+            },
+            {
+              "label": "İstifa ile dönüş arasındaki gün",
+              "value": "11",
+              "source": "Euronews"
+            },
+            {
+              "label": "Kapalı oturumdaki milletvekili",
+              "value": "4",
+              "source": "Euronews"
+            },
+            {
+              "label": "Senato’daki açık oturum",
+              "value": "3 Aralık",
+              "source": "BBC"
+            }
+          ],
+          "news": "Semafor’a göre Nvidia 10 kişilik yönetim kurulunu yenilemeyi düşünüyor; Temsilciler Meclisi İstihbarat Komitesi sorgudan çekildi.",
+          "terms": [
+            {
+              "term": "ihracat kontrolü",
+              "note": "Gelişmiş çipler gibi hangi ürünlerin hangi ülkelere satılabileceğini sınırlayan devlet kuralı."
+            },
+            {
+              "term": "halefiyet planı",
+              "note": "CEO aniden ayrılırsa yerine kimin geçeceğini belirleyen kurul planı."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-11-30T20:59:55.000Z",
+          "sourceId": "techcrunch"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-01T04:44:09.000Z",
+          "sourceId": "euronews-en"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-01T04:44:09.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-01T07:59:30.000Z",
+          "sourceId": "bbc-world"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9abf/live/6727fe60-eceb-11f1-bea7-dbdff43ac2cf.jpg",
+        "sourceId": "bbc-world",
+        "sourceName": "BBC News World",
+        "articleUrl": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "sourceId": "techcrunch",
+          "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+          "confirms": true
+        },
+        {
+          "sourceId": "euronews-en",
+          "url": "https://www.euronews.com/2026/12/01/nvidias-jensen-huang-faces-us-congress-for-questioning-over-spy-scandal",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-01T12:30:00+03:00",
+      "updatedAt": "2026-12-01T12:30:00+03:00"
+    },
+    {
+      "id": "dbd91fe412009307",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Kim in Beijing for state visit",
+          "title": "Kim Jong Un arrives in Beijing for first state visit",
+          "summary": {
+            "what": "North Korea’s Kim Jong Un reached Beijing by armoured train for his first state visit to China and talks with Xi Jinping.",
+            "why": "It is the first state visit by a North Korean leader since 1982, and it comes weeks before Xi meets Donald Trump at the G20 in Miami.",
+            "next": "Xi will host a welcome ceremony, talks and a banquet; South Korea’s spy agency expects Kim to return home on Thursday."
+          },
+          "body": [
+            {
+              "subhead": "Pomp in Beijing",
+              "blocks": [
+                {
+                  "text": "Kim Jong Un arrived in Beijing early on Tuesday afternoon, China’s Xinhua news agency reported. AFP journalists saw what appeared to be his armoured train pull into Beijing Railway Station, France 24 reported. He left Pyongyang on Monday evening with his wife Ri Sol Ju, Foreign Minister Choe Son Hui and party secretary Jo Yong Won, according to North Korea’s KCNA."
+                },
+                {
+                  "text": "Chinese state media has called the trip a state visit, the highest form of diplomatic visit. According to Al Jazeera, it is the first state visit to China by a North Korean leader since Kim’s grandfather, the state founder Kim Il Sung, in 1982. Foreign Ministry spokesperson Guo Jiakun said Xi would host a welcome ceremony, talks and a banquet, and that relations had “entered a new historical era”."
+                }
+              ]
+            },
+            {
+              "subhead": "Why now",
+              "blocks": [
+                {
+                  "text": "It is Kim’s seventh visit to China, NPR and Al Jazeera reported, and his second meeting with Xi this year; his last trip was a one-day visit to the border city of Dandong in late October. In recent years Kim put Russia first, supplying weapons and troops for its war against Ukraine. Experts quoted by the AP, via NPR, say he now wants more economic cooperation with China to prepare for the end of that war."
+                },
+                {
+                  "text": "China accounted for 98.2% of North Korea’s recorded foreign trade in 2025, according to South Korea’s trade agency KOTRA, cited by Al Jazeera."
+                },
+                {
+                  "quote": "For Kim, this trip is a status victory.",
+                  "speaker": "Leif-Eric Easley, professor at Ewha Womans University, to AFP",
+                  "sourceId": "france-24"
+                }
+              ]
+            },
+            {
+              "subhead": "A road to Trump",
+              "blocks": [
+                {
+                  "text": "The visit follows Donald Trump’s unsuccessful attempt to arrange talks with Kim during a November summit in China, and comes weeks before Xi is expected to meet Trump at the G20 summit in Miami, France 24 reported. Kim met Trump three times in 2018 and 2019 but has ignored the US president’s recent overtures."
+                },
+                {
+                  "quote": "If the US wants to build momentum on North Korea, that road increasingly runs through China.",
+                  "speaker": "Soo Kim, former CIA analyst, to AFP",
+                  "sourceId": "france-24"
+                },
+                {
+                  "text": "Seoul is watching warily. The South China Morning Post reported that South Korean officials have welcomed the trip in public, but analysts say Seoul fears that a nuclear-armed North Korea with a stronger economy would shift the balance in the region."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Last North Korean state visit",
+              "value": "1982",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Kim’s visits to China",
+              "value": "7",
+              "source": "NPR, Al Jazeera"
+            },
+            {
+              "label": "China’s share of North Korea’s trade, 2025",
+              "value": "98.2%",
+              "source": "KOTRA, via Al Jazeera"
+            },
+            {
+              "label": "Pyongyang to Beijing by train",
+              "value": "1,300 km",
+              "source": "France 24"
+            }
+          ],
+          "place": {
+            "name": "Beijing",
+            "lat": 39.9,
+            "lon": 116.41,
+            "region": "China"
+          },
+          "terms": [
+            {
+              "term": "state visit",
+              "note": "The highest form of official visit, with full honours such as a welcome ceremony and a state banquet."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Kim devlet ziyareti için Pekin’de",
+          "title": "Kim Jong Un Çin’e ilk devlet ziyareti için Pekin’e geldi",
+          "summary": {
+            "what": "Kuzey Kore lideri Kim Jong Un, Çin’e ilk devlet ziyareti ve Şi Cinping’le görüşmek için zırhlı treniyle Pekin’e ulaştı.",
+            "why": "Bir Kuzey Kore liderinin 1982’den bu yana ilk devlet ziyareti; Şi’nin Miami’deki G20’de Trump’la görüşmesinden haftalar önce geliyor.",
+            "next": "Şi, Kim için karşılama töreni, görüşme ve resmi yemek verecek; Güney Kore istihbaratı Kim’in perşembe dönmesini bekliyor."
+          },
+          "body": [
+            {
+              "subhead": "Pekin’de görkemli karşılama",
+              "blocks": [
+                {
+                  "text": "Çin’in resmi haber ajansı Xinhua’ya göre Kim Jong Un salı öğleden sonra Pekin’e ulaştı. France 24’ün aktardığına göre AFP muhabirleri, Kim’in olduğu düşünülen zırhlı trenin Pekin Tren İstasyonu’na girdiğini gördü. Kuzey Kore ajansı KCNA’ya göre Kim pazartesi akşamı eşi Ri Sol Ju, Dışişleri Bakanı Choe Son Hui ve parti sekreteri Jo Yong Won ile Pyongyang’dan yola çıktı."
+                },
+                {
+                  "text": "Çin devlet medyası geziyi diplomatik ziyaretlerin en üst biçimi olan devlet ziyareti olarak tanımladı. Al Jazeera’ye göre bu, Kim’in dedesi, devletin kurucusu Kim Il Sung’un 1982’deki ziyaretinden bu yana bir Kuzey Kore liderinin Çin’e ilk devlet ziyareti. Çin Dışişleri Bakanlığı Sözcüsü Guo Jiakun, Şi’nin karşılama töreni, görüşme ve resmi yemek vereceğini, ilişkilerin “yeni bir tarihi döneme girdiğini” söyledi."
+                }
+              ]
+            },
+            {
+              "subhead": "Neden şimdi",
+              "blocks": [
+                {
+                  "text": "NPR ve Al Jazeera’ye göre bu, Kim’in Çin’e yedinci ziyareti ve bu yıl Şi ile ikinci görüşmesi; son olarak ekim sonunda sınır kenti Dandong’a bir günlük bir gezi yapmıştı. Kim son yıllarda Rusya’yı öne aldı, Ukrayna’daki savaşı için silah ve asker gönderdi. NPR’ın aktardığı AP haberinde görüşlerine yer verilen uzmanlara göre Kim, savaşın sona ermesine hazırlanmak için şimdi Çin’le ekonomik işbirliğini artırmak istiyor."
+                },
+                {
+                  "text": "Al Jazeera’nin aktardığı Güney Kore ticaret ajansı KOTRA verilerine göre 2025’te Kuzey Kore’nin kayıtlı dış ticaretinin %98,2’si Çin’leydi."
+                },
+                {
+                  "quote": "Kim için bu gezi bir statü zaferi.",
+                  "speaker": "Leif-Eric Easley, Ewha Womans Üniversitesi, AFP’ye",
+                  "sourceId": "france-24",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Trump’a giden yol",
+              "blocks": [
+                {
+                  "text": "France 24’e göre ziyaret, Donald Trump’ın kasımda Çin’deki zirve sırasında Kim’le görüşme girişiminin sonuçsuz kalmasının ardından ve Şi’nin Miami’deki G20 zirvesinde Trump’la görüşmesinden haftalar önce geliyor. Kim, 2018 ve 2019’da Trump’la üç kez görüşmüştü ama ABD Başkanı’nın son çağrılarını yanıtsız bıraktı."
+                },
+                {
+                  "quote": "ABD Kuzey Kore konusunda ivme yakalamak istiyorsa, o yol giderek daha çok Çin’den geçiyor.",
+                  "speaker": "Soo Kim, eski CIA analisti, AFP’ye",
+                  "sourceId": "france-24",
+                  "translated": true
+                },
+                {
+                  "text": "Seul ise temkinli. South China Morning Post’a göre Güney Koreli yetkililer geziyi kamuoyu önünde memnuniyetle karşıladı; ancak analistler, ekonomisi güçlenmiş nükleer silahlı bir Kuzey Kore’nin bölgedeki dengeyi değiştireceğinden endişe edildiğini söylüyor."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Önceki Kuzey Kore devlet ziyareti",
+              "value": "1982",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Kim’in Çin ziyaretleri",
+              "value": "7",
+              "source": "NPR, Al Jazeera"
+            },
+            {
+              "label": "Kuzey Kore ticaretinde Çin’in payı, 2025",
+              "value": "%98,2",
+              "source": "KOTRA, Al Jazeera aracılığıyla"
+            },
+            {
+              "label": "Trenle Pyongyang-Pekin",
+              "value": "1.300 km",
+              "source": "France 24"
+            }
+          ],
+          "place": {
+            "name": "Pekin",
+            "lat": 39.9,
+            "lon": 116.41,
+            "region": "Çin"
+          },
+          "terms": [
+            {
+              "term": "devlet ziyareti",
+              "note": "Karşılama töreni ve resmi yemek gibi tam törenle yapılan, resmi ziyaretlerin en üst biçimi."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-01T01:47:24.000Z",
+          "sourceId": "npr-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-01T02:00:14.000Z",
+          "sourceId": "scmp-world"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-01T02:00:14.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-01T04:49:15.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-01T05:15:15.000Z",
+          "sourceId": "al-jazeera"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-01T06:46:14.000Z",
+          "sourceId": "guardian-world"
+        }
+      ],
+      "image": {
+        "url": "https://s.france24.com/media/display/8f24c32e-ed42-11f1-ac4f-2196f73d5710/w:1024/p:16x9/849b21f6884be5ea93b431fc7c274b090326cc04.jpg",
+        "sourceId": "france-24",
+        "sourceName": "France 24",
+        "articleUrl": "https://www.france24.com/en/asia-pacific/20261201-north-korea-s-kim-jong-un-arrives-in-china-for-first-state-visit-with-xi-jinping"
+      },
+      "sources": [
+        {
+          "sourceId": "npr-world",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit",
+          "confirms": true
+        },
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3376362/north-koreas-kim-jong-un-takes-overnight-train-china-first-state-visit",
+          "confirms": true
+        },
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/asia-pacific/20261201-north-korea-s-kim-jong-un-arrives-in-china-for-first-state-visit-with-xi-jinping",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit?traffic_source=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-01T12:30:00+03:00",
+      "updatedAt": "2026-12-01T12:30:00+03:00"
+    },
+    {
+      "id": "e1aadddde55eea55",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "US warns firms over China",
+          "title": "US warns its companies of rising risks of doing business in China",
+          "summary": {
+            "what": "Three US agencies warned American firms that six new Chinese decrees expose them to asset seizures, penalties and exit bans.",
+            "why": "The rare advisory says China’s investment climate has deteriorated sharply, weeks before Trump hosts Xi Jinping at the G20 in Miami.",
+            "next": "Trump is due to host Xi at his Doral golf course in Miami in mid-December; the BBC has asked China’s embassy for comment."
+          },
+          "body": [
+            {
+              "subhead": "A rare warning",
+              "blocks": [
+                {
+                  "text": "The US State Department, the Department of Homeland Security and the Office of the US Trade Representative issued a joint advisory on Monday warning American companies about the risks of doing business in China, The Guardian, Al Jazeera and the BBC reported. The BBC called the warning rare."
+                },
+                {
+                  "quote": "All US companies with business-related interests in China should be concerned.",
+                  "speaker": "Joint US government advisory",
+                  "sourceId": "guardian-world"
+                },
+                {
+                  "text": "The notice says companies risk having proprietary information and products confiscated, being punished for complying with US export laws, and seeing executives and staff face travel disruption in and out of China. Al Jazeera reported that the advisory lists criminal prosecution, asset seizures and entry and exit bans among the risks to companies, shareholders, executives and their immediate families."
+                }
+              ]
+            },
+            {
+              "subhead": "Six decrees",
+              "blocks": [
+                {
+                  "text": "The advisory points to six decrees China’s State Council has issued since April. According to Al Jazeera, they include rules that could stop foreign firms moving supply chains out of China, make their assets in China liable to seizure when they comply with foreign sanctions and export controls, impose entry and exit bans over export control or technology transfer violations, and create ways to cancel intellectual property protection for chip designs."
+                },
+                {
+                  "text": "The BBC reported that the advisory also cites Beijing’s use of “its dominance in rare earth supply chains as a tool of economic leverage”. A senior State Department official told reporters, on condition of anonymity, that the warning followed a careful review of Chinese law and was not timed to anything related to Nvidia or to Trump’s meetings with Xi, The Guardian reported."
+                }
+              ]
+            },
+            {
+              "subhead": "Ahead of the Miami summit",
+              "blocks": [
+                {
+                  "text": "The notice comes as Washington argues over Nvidia, whose chief executive Jensen Huang faces Congress this week over claims that the company’s chips were diverted to China. Trump is due to host Xi in mid-December at his Doral golf course in Miami for the G20 summit. Al Jazeera noted that Trump has held four in-person summits with Xi since returning to office, easing some chip export curbs while imposing tariffs on Chinese goods."
+                },
+                {
+                  "text": "On the same day, China announced export controls on humanoid and other robots that could have military uses; some advanced legged robots will need export licences from 29 December, the BBC reported. Washington announced new tariffs on Beijing last week."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Chinese decrees cited",
+              "value": "6",
+              "source": "US advisory, via Al Jazeera"
+            },
+            {
+              "label": "US agencies behind the notice",
+              "value": "3",
+              "source": "The Guardian"
+            },
+            {
+              "label": "Trump–Xi summits since 2025",
+              "value": "4",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "China’s robot export licences start",
+              "value": "29 Dec",
+              "source": "BBC"
+            }
+          ],
+          "place": {
+            "name": "Washington",
+            "lat": 38.91,
+            "lon": -77.04,
+            "region": "United States"
+          },
+          "terms": [
+            {
+              "term": "State Council",
+              "note": "China’s cabinet, headed by the premier; its decrees carry the force of regulation."
+            },
+            {
+              "term": "intellectual property",
+              "note": "Legal ownership of ideas such as designs, patents and software, which others may not copy freely."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "ABD şirketlerini Çin konusunda uyardı",
+          "title": "ABD, şirketlerini Çin’de iş yapmanın artan riskleri konusunda uyardı",
+          "summary": {
+            "what": "Üç ABD kurumu, Çin’in altı yeni kararnamesinin Amerikan şirketlerini mal varlığına el koyma, ceza ve çıkış yasağı riskine soktuğunu bildirdi.",
+            "why": "Nadir görülen uyarı, Trump’ın G20 için Miami’de Şi Cinping’i ağırlamasından haftalar önce Çin’de yatırım ortamının ciddi biçimde kötüleştiğini söylüyor.",
+            "next": "Trump aralık ortasında Miami’deki Doral golf tesisinde Şi’yi ağırlayacak; BBC Çin Büyükelçiliği’nden yorum istedi."
+          },
+          "body": [
+            {
+              "subhead": "Nadir bir uyarı",
+              "blocks": [
+                {
+                  "text": "The Guardian, Al Jazeera ve BBC’nin haberlerine göre ABD Dışişleri Bakanlığı, İç Güvenlik Bakanlığı ve ABD Ticaret Temsilciliği pazartesi günü ortak bir duyuru yayımlayarak Amerikan şirketlerini Çin’de iş yapmanın riskleri konusunda uyardı. BBC uyarıyı “nadir” diye niteledi."
+                },
+                {
+                  "quote": "Çin’de ticari çıkarı bulunan tüm ABD şirketleri endişe duymalı.",
+                  "speaker": "ABD hükümetinin ortak duyurusu",
+                  "sourceId": "guardian-world",
+                  "translated": true
+                },
+                {
+                  "text": "Duyuruya göre şirketler, özel bilgilerine ve ürünlerine el konulması, ABD ihracat yasalarına uydukları için cezalandırılması, yöneticilerinin ve çalışanlarının Çin’e giriş çıkışlarında sorun yaşaması riskiyle karşı karşıya. Al Jazeera, duyuruda şirketler, hissedarlar, yöneticiler ve yakın aileleri için cezai kovuşturma, mal varlığına el koyma ve giriş-çıkış yasaklarının riskler arasında sayıldığını yazdı."
+                }
+              ]
+            },
+            {
+              "subhead": "Altı kararname",
+              "blocks": [
+                {
+                  "text": "Duyuru, Çin Devlet Konseyi’nin nisandan bu yana çıkardığı altı kararnameye dikkat çekiyor. Al Jazeera’ye göre bunlar arasında yabancı şirketlerin tedarik zincirlerini Çin dışına taşımasını engelleyebilecek, yabancı yaptırımlara ve ihracat kontrollerine uyan şirketlerin Çin’deki varlıklarına el konulmasını mümkün kılan, ihracat kontrolü ya da teknoloji transferi ihlallerine giriş-çıkış yasağı getiren ve çip tasarımlarındaki fikri mülkiyet korumasını geçersiz kılacak yollar açan düzenlemeler var."
+                },
+                {
+                  "text": "BBC’ye göre duyuru, Pekin’in “nadir toprak elementleri tedarik zincirlerindeki hâkimiyetini bir ekonomik baskı aracı olarak” kullanmasına da değiniyor. The Guardian’ın aktardığına göre adının açıklanmaması koşuluyla konuşan üst düzey bir Dışişleri yetkilisi, uyarının Çin hukukunun dikkatli bir incelemesinin sonucu olduğunu, Nvidia ya da Trump’ın Şi ile görüşmeleriyle ilgili bir zamanlamaya bağlı olmadığını söyledi."
+                }
+              ]
+            },
+            {
+              "subhead": "Miami zirvesi öncesinde",
+              "blocks": [
+                {
+                  "text": "Duyuru, Washington’da Nvidia tartışmasının sürdüğü bir dönemde geldi: Şirketin CEO’su Jensen Huang, Nvidia çiplerinin Çin’e kaçırıldığı iddiaları nedeniyle bu hafta Kongre’de ifade veriyor. Trump, aralık ortasında G20 zirvesi için Şi’yi Miami’deki Doral golf tesisinde ağırlayacak. Al Jazeera, Trump’ın göreve dönüşünden bu yana Şi ile dört kez yüz yüze zirve yaptığını, bazı çip ihracatı kısıtlamalarını gevşetirken Çin mallarına gümrük vergisi koyduğunu hatırlattı."
+                },
+                {
+                  "text": "BBC’ye göre Çin de aynı gün askeri amaçla kullanılabilecek insansı ve diğer robotlara ihracat kontrolü getirdiğini açıkladı; bazı gelişmiş bacaklı robotlar için 29 Aralık’tan itibaren ihracat lisansı gerekecek. Washington da geçen hafta Pekin’e yeni gümrük vergileri açıklamıştı."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Duyuruda anılan Çin kararnamesi",
+              "value": "6",
+              "source": "ABD duyurusu, Al Jazeera aracılığıyla"
+            },
+            {
+              "label": "Duyuruyu yayımlayan ABD kurumu",
+              "value": "3",
+              "source": "The Guardian"
+            },
+            {
+              "label": "2025’ten bu yana Trump-Şi zirvesi",
+              "value": "4",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Çin’in robot ihracat lisansı başlangıcı",
+              "value": "29 Aralık",
+              "source": "BBC"
+            }
+          ],
+          "place": {
+            "name": "Washington",
+            "lat": 38.91,
+            "lon": -77.04,
+            "region": "ABD"
+          },
+          "terms": [
+            {
+              "term": "Devlet Konseyi",
+              "note": "Başbakanın başında olduğu Çin hükümeti; kararnameleri yönetmelik gücü taşır."
+            },
+            {
+              "term": "fikri mülkiyet",
+              "note": "Tasarım, patent ve yazılım gibi fikirlerin yasal sahipliği; başkaları bunları serbestçe kopyalayamaz."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-11-30T21:23:57.000Z",
+          "sourceId": "guardian-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-11-30T22:10:16.000Z",
+          "sourceId": "al-jazeera"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-11-30T22:10:16.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-01T01:55:03.000Z",
+          "sourceId": "bbc-business"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/fb5a/live/0ce64200-ed1c-11f1-a07b-076357835428.png",
+        "sourceId": "bbc-business",
+        "sourceName": "BBC News Business",
+        "articleUrl": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-business",
+          "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-01T12:30:00+03:00",
+      "updatedAt": "2026-12-01T12:30:00+03:00"
+    }
+  ],
+  "quiz": [
+    {
+      "storyId": "c6255217e2f7416d",
+      "answer": 1,
+      "versions": {
+        "en": {
+          "question": "How much did Türkiye’s economy grow in the third quarter from a year earlier?",
+          "options": ["2.2%", "3%", "3.8%"]
+        },
+        "tr": {
+          "question": "Türkiye ekonomisi üçüncü çeyrekte geçen yılın aynı dönemine göre yüzde kaç büyüdü?",
+          "options": ["%2,2", "%3", "%3,8"]
+        }
+      }
+    },
+    {
+      "storyId": "99b996f9bbeba2e3",
+      "answer": 2,
+      "versions": {
+        "en": {
+          "question": "Which Canadian government system did the foreign ministry find breached on 25 November?",
+          "options": ["The tax filing site", "The passport office", "The export permit portal"]
+        },
+        "tr": {
+          "question": "Kanada Dışişleri Bakanlığı 25 Kasım’da hangi sistemde sızıntı tespit etti?",
+          "options": ["Vergi beyan sitesinde", "Pasaport sisteminde", "İhracat izni portalında"]
+        }
+      }
+    },
+    {
+      "storyId": "dbd91fe412009307",
+      "answer": 0,
+      "versions": {
+        "en": {
+          "question": "When did a North Korean leader last make a state visit to China before this week?",
+          "options": ["1982", "2018", "2019"]
+        },
+        "tr": {
+          "question": "Bu haftadan önce bir Kuzey Kore lideri Çin’e en son ne zaman devlet ziyareti yaptı?",
+          "options": ["1982", "2018", "2019"]
+        }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401910064",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "away": {
+        "name": "Los Angeles Lakers",
+        "short": "Lakers",
+        "ours": false,
+        "team": "los-angeles-lakers"
+      },
+      "startsAt": "2026-12-01T00:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910064"
+      },
+      "result": {
+        "home": 110,
+        "away": 105
+      },
+      "lines": [
+        {
+          "person": "alperen-sengun",
+          "points": 27,
+          "minutes": 36,
+          "rebounds": 3,
+          "assists": 8
+        }
+      ]
+    },
+    {
+      "id": "espn-401910069",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "away": {
+        "name": "Memphis Grizzlies",
+        "short": "Grizzlies",
+        "ours": false,
+        "team": "memphis-grizzlies"
+      },
+      "startsAt": "2026-12-02T00:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910069"
+      }
+    },
+    {
+      "id": "espn-401910072",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "away": {
+        "name": "Toronto Raptors",
+        "short": "Raptors",
+        "ours": false,
+        "team": "toronto-raptors"
+      },
+      "startsAt": "2026-12-02T01:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910072"
+      }
+    }
+  ]
+}
