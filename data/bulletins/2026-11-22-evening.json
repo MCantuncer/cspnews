@@ -1307,12 +1307,6 @@
           "sourceId": "bbc-world"
         }
       ],
-      "image": {
-        "url": "https://s.france24.com/media/display/f94de65e-e66c-11f1-93f4-1bac47ab2f5d/w:1024/p:16x9/EN-20261122-120836-121007-CS.jpg",
-        "sourceId": "france-24",
-        "sourceName": "France 24",
-        "articleUrl": "https://www.france24.com/en/indonesia-factory-hit-by-deadly-blaze-three-killed-and-36-missing"
-      },
       "sources": [
         {
           "sourceId": "dw-world",
@@ -1431,10 +1425,40 @@
         "source": "espn",
         "ref": "soccer/ita.1/401875008"
       },
+      "scorers": [
+        {
+          "side": "home",
+          "name": "Nick Woltemade",
+          "minutes": ["53'"]
+        },
+        {
+          "side": "home",
+          "name": "Teun Koopmeiners",
+          "minutes": ["59'"],
+          "photo": "espn-258968"
+        },
+        {
+          "side": "home",
+          "name": "Juan Cabal",
+          "minutes": ["65'"]
+        },
+        {
+          "side": "home",
+          "name": "Randal Kolo Muani",
+          "minutes": ["71'"],
+          "penalty": true
+        }
+      ],
       "result": {
         "home": 4,
         "away": 0
-      }
+      },
+      "lines": [
+        {
+          "person": "kenan-yildiz",
+          "didNotPlay": "notInSquad"
+        }
+      ]
     },
     {
       "id": "espn-401879234",
@@ -1467,11 +1491,23 @@
         "source": "espn",
         "ref": "soccer/eng.1/401879234"
       },
+      "scorers": [
+        {
+          "side": "home",
+          "name": "Oliver McBurnie",
+          "minutes": ["90+2'", "90+5'"]
+        }
+      ],
+      "result": {
+        "home": 2,
+        "away": 0
+      },
       "lines": [
         {
           "person": "ferdi-kadioglu",
           "goals": 0,
-          "assists": 0
+          "assists": 0,
+          "minutes": 10
         }
       ]
     },
@@ -1504,7 +1540,39 @@
       "live": {
         "source": "espn",
         "ref": "soccer/eng.1/401878755"
-      }
+      },
+      "scorers": [
+        {
+          "side": "home",
+          "name": "Dominik Szoboszlai",
+          "minutes": ["10'"]
+        },
+        {
+          "side": "home",
+          "name": "Florian Wirtz",
+          "minutes": ["13'"]
+        },
+        {
+          "side": "home",
+          "name": "Rio Ngumoha",
+          "minutes": ["66'"]
+        },
+        {
+          "side": "home",
+          "name": "Víctor Muñoz",
+          "minutes": ["82'"]
+        }
+      ],
+      "result": {
+        "home": 4,
+        "away": 0
+      },
+      "lines": [
+        {
+          "person": "altay-bayindir",
+          "didNotPlay": "notInSquad"
+        }
+      ]
     },
     {
       "id": "espn-401875001",
@@ -1535,7 +1603,48 @@
       "live": {
         "source": "espn",
         "ref": "soccer/ita.1/401875001"
-      }
+      },
+      "scorers": [
+        {
+          "side": "away",
+          "name": "Pio Esposito",
+          "minutes": ["16'", "32'", "52'"]
+        },
+        {
+          "side": "home",
+          "name": "Eljif Elmas",
+          "minutes": ["35'"]
+        },
+        {
+          "side": "home",
+          "name": "Charles De Ketelaere",
+          "minutes": ["72'", "80'"]
+        },
+        {
+          "side": "away",
+          "name": "Petar Sucic",
+          "minutes": ["76'"],
+          "penalty": true
+        },
+        {
+          "side": "home",
+          "name": "Franck Kessié",
+          "minutes": ["90+1'"],
+          "penalty": true
+        }
+      ],
+      "result": {
+        "home": 4,
+        "away": 4
+      },
+      "lines": [
+        {
+          "person": "hakan-calhanoglu",
+          "goals": 0,
+          "assists": 0,
+          "minutes": 33
+        }
+      ]
     }
   ]
 }

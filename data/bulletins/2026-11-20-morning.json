@@ -896,12 +896,6 @@
           "to": "confirmed"
         }
       ],
-      "image": {
-        "url": "https://s.france24.com/media/display/fe47626a-e465-11f1-a3ac-ebb478925cf0/w:1024/p:16x9/4699281-US-Anthropic-IPO-Explainer-0-1080i50ESSENCE-23792.png",
-        "sourceId": "france-24",
-        "sourceName": "France 24",
-        "articleUrl": "https://www.france24.com/en/tv-shows/business/20261119-anthropic-goes-public-after-blockbuster-ipo-but-fails-to-revive-ai-trade"
-      },
       "sources": [
         {
           "sourceId": "france-24",
@@ -2153,7 +2147,25 @@
       "live": {
         "source": "euroleague",
         "ref": "E2026/127"
-      }
+      },
+      "result": {
+        "home": 107,
+        "away": 81
+      },
+      "scorers": [
+        {
+          "side": "home",
+          "name": "Jordan Loyd",
+          "points": 20,
+          "photo": "euroleague-009754"
+        },
+        {
+          "side": "away",
+          "name": "Marc-Owen Fodzo Dada",
+          "points": 16,
+          "photo": "euroleague-015161"
+        }
+      ]
     },
     {
       "id": "espn-401909312",
@@ -2185,7 +2197,20 @@
       "live": {
         "source": "espn",
         "ref": "basketball/nba/401909312"
-      }
+      },
+      "result": {
+        "home": 133,
+        "away": 124
+      },
+      "lines": [
+        {
+          "person": "alperen-sengun",
+          "points": 28,
+          "minutes": 36,
+          "rebounds": 11,
+          "assists": 10
+        }
+      ]
     }
   ]
 }

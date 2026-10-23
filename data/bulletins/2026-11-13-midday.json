@@ -952,12 +952,6 @@
           "sourceId": "al-jazeera"
         }
       ],
-      "image": {
-        "url": "https://s.france24.com/media/display/eb157cac-ded1-11f1-b7cf-29048b396e03/w:1024/p:16x9/EN-20261112-201030-201228-CS.jpg",
-        "sourceId": "france-24",
-        "sourceName": "France 24",
-        "articleUrl": "https://www.france24.com/en/zelensky-warns-europe-over-us-russia-talks-on-broader-security-arrangements"
-      },
       "sources": [
         {
           "sourceId": "scmp-world",
@@ -992,6 +986,170 @@
       ],
       "publishedAt": "2026-11-13T12:30:00+03:00",
       "updatedAt": "2026-11-13T12:30:00+03:00"
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401909976",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "away": {
+        "name": "Toronto Raptors",
+        "short": "Raptors",
+        "ours": false,
+        "team": "toronto-raptors"
+      },
+      "startsAt": "2026-11-13T00:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401909976"
+      },
+      "result": {
+        "home": 123,
+        "away": 112
+      }
+    },
+    {
+      "id": "euroleague-e2026-109",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "club",
+      "name": {
+        "en": "Anadolu Efes Istanbul",
+        "tr": "Anadolu Efes Istanbul"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Anadolu Efes Istanbul",
+        "ours": true,
+        "team": "anadolu-efes-istanbul"
+      },
+      "away": {
+        "name": "Virtus Bologna",
+        "ours": false,
+        "team": "virtus-bologna"
+      },
+      "startsAt": "2026-11-13T17:30:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/109"
+      },
+      "result": {
+        "home": 103,
+        "away": 91
+      },
+      "scorers": [
+        {
+          "side": "home",
+          "name": "Jordan Loyd",
+          "points": 22,
+          "photo": "euroleague-009754"
+        },
+        {
+          "side": "away",
+          "name": "Derrick Alston Jr.",
+          "points": 15,
+          "photo": "euroleague-014005"
+        }
+      ]
+    },
+    {
+      "id": "euroleague-e2026-110",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["cedi-osman"],
+      "name": {
+        "en": "Cedi Osman",
+        "tr": "Cedi Osman"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Panathinaikos AKTOR Athens",
+        "ours": true,
+        "team": "panathinaikos-aktor-athens"
+      },
+      "away": {
+        "name": "FC Barcelona",
+        "ours": false,
+        "team": "fc-barcelona"
+      },
+      "startsAt": "2026-11-13T19:15:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/110"
+      },
+      "result": {
+        "home": 74,
+        "away": 76
+      }
+    },
+    {
+      "id": "espn-401909301",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "away": {
+        "name": "Utah Jazz",
+        "short": "Jazz",
+        "ours": false,
+        "team": "utah-jazz"
+      },
+      "startsAt": "2026-11-14T01:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401909301"
+      },
+      "result": {
+        "home": 125,
+        "away": 118
+      },
+      "lines": [
+        {
+          "person": "alperen-sengun",
+          "points": 43,
+          "minutes": 37,
+          "rebounds": 12,
+          "assists": 5
+        }
+      ]
     }
   ]
 }

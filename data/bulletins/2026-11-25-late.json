@@ -1137,12 +1137,6 @@
           "sourceId": "bbc-world"
         }
       ],
-      "image": {
-        "url": "https://s.france24.com/media/display/62e27074-e8d6-11f1-b5d1-29d00e23de9a/w:1024/p:16x9/EN-20261125-141204-141323-CS.jpg",
-        "sourceId": "france-24",
-        "sourceName": "France 24",
-        "articleUrl": "https://www.france24.com/en/video/20261125-colombian-authorities-rescue-all-hostages-held-at-cartagena-supermarket"
-      },
       "sources": [
         {
           "sourceId": "euronews-en",
@@ -1452,7 +1446,25 @@
       "live": {
         "source": "euroleague",
         "ref": "E2026/138"
-      }
+      },
+      "result": {
+        "home": 86,
+        "away": 81
+      },
+      "scorers": [
+        {
+          "side": "home",
+          "name": "Chris Duarte",
+          "points": 14,
+          "photo": "euroleague-014735"
+        },
+        {
+          "side": "away",
+          "name": "Jordan Loyd",
+          "points": 16,
+          "photo": "euroleague-009754"
+        }
+      ]
     },
     {
       "id": "espn-401915375",
@@ -1482,6 +1494,17 @@
       "live": {
         "source": "espn",
         "ref": "soccer/uefa.champions/401915375"
+      },
+      "scorers": [
+        {
+          "side": "away",
+          "name": "Vedat Muriqi",
+          "minutes": ["56'"]
+        }
+      ],
+      "result": {
+        "home": 0,
+        "away": 1
       }
     },
     {
@@ -1514,7 +1537,30 @@
       "live": {
         "source": "espn",
         "ref": "soccer/uefa.champions/401915376"
-      }
+      },
+      "scorers": [
+        {
+          "side": "home",
+          "name": "Petar Sucic",
+          "minutes": ["57'"],
+          "penalty": true
+        },
+        {
+          "side": "home",
+          "name": "Lautaro Martínez",
+          "minutes": ["74'"]
+        }
+      ],
+      "result": {
+        "home": 2,
+        "away": 0
+      },
+      "lines": [
+        {
+          "person": "hakan-calhanoglu",
+          "didNotPlay": "notInSquad"
+        }
+      ]
     },
     {
       "id": "espn-401909317",
@@ -1546,7 +1592,20 @@
       "live": {
         "source": "espn",
         "ref": "basketball/nba/401909317"
-      }
+      },
+      "result": {
+        "home": 111,
+        "away": 104
+      },
+      "lines": [
+        {
+          "person": "adem-bona",
+          "points": 0,
+          "minutes": 13,
+          "rebounds": 6,
+          "assists": 0
+        }
+      ]
     },
     {
       "id": "espn-401909323",
@@ -1578,7 +1637,20 @@
       "live": {
         "source": "espn",
         "ref": "basketball/nba/401909323"
-      }
+      },
+      "result": {
+        "home": 116,
+        "away": 104
+      },
+      "lines": [
+        {
+          "person": "alperen-sengun",
+          "points": 23,
+          "minutes": 32,
+          "rebounds": 11,
+          "assists": 11
+        }
+      ]
     }
   ]
 }
