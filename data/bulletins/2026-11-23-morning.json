@@ -1794,6 +1794,12 @@
           "name": "Petar Sucic",
           "minutes": ["76'"],
           "penalty": true
+        },
+        {
+          "side": "home",
+          "name": "Franck Kessié",
+          "minutes": ["90+1'"],
+          "penalty": true
         }
       ],
       "result": {
@@ -1839,7 +1845,20 @@
       "live": {
         "source": "espn",
         "ref": "basketball/nba/401910037"
-      }
+      },
+      "result": {
+        "home": 111,
+        "away": 128
+      },
+      "lines": [
+        {
+          "person": "adem-bona",
+          "points": 4,
+          "minutes": 5,
+          "rebounds": 2,
+          "assists": 0
+        }
+      ]
     },
     {
       "id": "espn-401910043",
@@ -1871,7 +1890,20 @@
       "live": {
         "source": "espn",
         "ref": "basketball/nba/401910043"
-      }
+      },
+      "result": {
+        "home": 116,
+        "away": 104
+      },
+      "lines": [
+        {
+          "person": "alperen-sengun",
+          "points": 20,
+          "minutes": 31,
+          "rebounds": 8,
+          "assists": 7
+        }
+      ]
     }
   ]
 }

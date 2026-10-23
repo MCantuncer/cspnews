@@ -432,7 +432,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6af408fd3572349e3fc6ffb5.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6af408fd3572349e3fc6ffb5.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/fon-sorusturmasinda-yeni-gelisme-3-kisi-tutuklandi-43373679"
@@ -637,7 +637,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6af453ad3572349e3fc70201.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6af453ad3572349e3fc70201.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/chpnin-kurultay-davasi-ertelendi-43374290"
@@ -1955,6 +1955,100 @@
       ],
       "publishedAt": "2026-11-11T18:30:00+03:00",
       "updatedAt": "2026-11-11T18:30:00+03:00"
+    }
+  ],
+  "tonight": [
+    {
+      "id": "euroleague-e2026-101",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "club",
+      "name": {
+        "en": "Fenerbahce Tarfin Istanbul",
+        "tr": "Fenerbahce Tarfin Istanbul"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Paris Basketball",
+        "ours": false,
+        "team": "paris-basketball"
+      },
+      "away": {
+        "name": "Fenerbahce Tarfin Istanbul",
+        "ours": true,
+        "team": "fenerbahce-tarfin-istanbul"
+      },
+      "startsAt": "2026-11-11T19:45:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/101"
+      },
+      "result": {
+        "home": 111,
+        "away": 109
+      },
+      "scorers": [
+        {
+          "side": "home",
+          "name": "Frank Ntilikina",
+          "points": 22,
+          "photo": "euroleague-006591"
+        },
+        {
+          "side": "away",
+          "name": "Talen Horton Tucker",
+          "points": 32,
+          "photo": "euroleague-014124"
+        }
+      ]
+    },
+    {
+      "id": "espn-401909974",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "away": {
+        "name": "Golden State Warriors",
+        "short": "Warriors",
+        "ours": false,
+        "team": "golden-state-warriors"
+      },
+      "startsAt": "2026-11-12T02:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401909974"
+      },
+      "result": {
+        "home": 115,
+        "away": 108
+      },
+      "lines": [
+        {
+          "person": "alperen-sengun",
+          "points": 19,
+          "minutes": 37,
+          "rebounds": 13,
+          "assists": 9
+        }
+      ]
     }
   ]
 }
