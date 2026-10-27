@@ -491,7 +491,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b0e931fbb1c24f618127f23.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b0e931fbb1c24f618127f23.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/kuvvetli-yagis-ve-firtina-geliyor-18-ilde-alarm-aralarinda-istanbul-ve-izmir-de-var-hizi-90-kilometreyi-bulacak-meteoroloji-tarih-verdi-43396789"
@@ -770,7 +770,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b0e98ac5a65b27fdb57b45c.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b0e98ac5a65b27fdb57b45c.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/savci-ercan-kayhan-davasinda-karar-muebbet-hapis-cezasina-aileden-tepki-43397260"
@@ -816,7 +816,6 @@
         "en": {
           "shortTitle": "Claude finds post-quantum encryption flaw",
           "title": "Anthropic says Claude found a theoretical weakness in post-quantum encryption",
-          "news": "Anthropic published four papers: an unreleased Claude found a theoretical attack on the maths behind two post-quantum standards.",
           "summary": {
             "what": "Anthropic says an unreleased Claude model found an algorithm that, in theory, eases the maths behind the ML-KEM and ML-DSA encryption standards.",
             "why": "The standards are meant to protect banking, messaging and government traffic from future quantum computers; ML-KEM is used by Amazon, Signal and the NSA.",
@@ -904,6 +903,7 @@
               "source": "Euronews"
             }
           ],
+          "news": "Anthropic published four papers: an unreleased Claude found a theoretical attack on the maths behind two post-quantum standards.",
           "terms": [
             {
               "term": "lattice-based cryptography",
@@ -922,7 +922,6 @@
         "tr": {
           "shortTitle": "Claude kuantum sonrası şifrede açık buldu",
           "title": "Anthropic: Claude, kuantum sonrası şifrelemede teorik bir zayıflık buldu",
-          "news": "Anthropic dört makale yayımladı: henüz çıkmamış bir Claude, iki kuantum sonrası standardın matematiğinde teorik bir açık buldu.",
           "summary": {
             "what": "Anthropic, yayımlanmamış bir Claude modelinin ML-KEM ve ML-DSA standartlarının dayandığı problemleri teoride kolaylaştıran bir algoritma bulduğunu açıkladı.",
             "why": "Bu standartlar bankacılık, mesajlaşma ve devlet trafiğini gelecekteki kuantum bilgisayarlara karşı korumak için tasarlandı; ML-KEM’i Amazon, Signal ve NSA kullanıyor.",
@@ -1010,6 +1009,7 @@
               "source": "Euronews"
             }
           ],
+          "news": "Anthropic dört makale yayımladı: henüz çıkmamış bir Claude, iki kuantum sonrası standardın matematiğinde teorik bir açık buldu.",
           "terms": [
             {
               "term": "kafes tabanlı kriptografi",
@@ -1538,7 +1538,6 @@
         "en": {
           "shortTitle": "Xi gives Kim lavish welcome",
           "title": "Xi pledges closer ties as he welcomes Kim at the Great Hall",
-          "news": "Xi welcomed Kim at the Great Hall of the People and said China’s friendship with North Korea “will not change”.",
           "summary": {
             "what": "Xi Jinping gave Kim Jong Un a ceremonial welcome in Beijing and pledged more high-level exchanges and stable trade ties.",
             "why": "About 98% of North Korea’s trade is with China, and analysts say Xi may use closer ties with Kim as leverage with Donald Trump.",
@@ -1628,6 +1627,7 @@
             "lon": 116.41,
             "region": "China"
           },
+          "news": "Xi welcomed Kim at the Great Hall of the People and said China’s friendship with North Korea “will not change”.",
           "terms": [
             {
               "term": "Great Hall of the People",
@@ -1638,7 +1638,6 @@
         "tr": {
           "shortTitle": "Şi, Kim’i törenle karşıladı",
           "title": "Şi, Büyük Halk Salonu’nda karşıladığı Kim’e daha yakın ilişki sözü verdi",
-          "news": "Şi, Kim’i Büyük Halk Salonu’nda karşıladı ve Çin’in Kuzey Kore ile dostluğundaki tutumunun “değişmeyeceğini” söyledi.",
           "summary": {
             "what": "Şi Cinping, Kim Jong Un’u Pekin’de devlet töreniyle karşıladı; üst düzey temasları artırma ve istikrarlı ticaret sözü verdi.",
             "why": "Kuzey Kore’nin ticaretinin yaklaşık %98’i Çin’le; analistler Şi’nin Kim’le yakınlaşmayı Donald Trump’a karşı koz olarak kullanabileceğini söylüyor.",
@@ -1730,6 +1729,7 @@
             "lon": 116.41,
             "region": "Çin"
           },
+          "news": "Şi, Kim’i Büyük Halk Salonu’nda karşıladı ve Çin’in Kuzey Kore ile dostluğundaki tutumunun “değişmeyeceğini” söyledi.",
           "terms": [
             {
               "term": "Büyük Halk Salonu",
@@ -1838,7 +1838,6 @@
         "en": {
           "shortTitle": "Eisenkot signs Bennett and Lapid",
           "title": "Eisenkot seals a coalition deal with Bennett and Lapid, 13 seats short",
-          "news": "Eisenkot reached a coalition deal with Naftali Bennett and Yair Lapid, bringing his partners to 48 of the 61 seats he needs.",
           "summary": {
             "what": "Gadi Eisenkot reached a coalition deal with former prime ministers Naftali Bennett and Yair Lapid, a step towards replacing Benjamin Netanyahu.",
             "why": "His partners now hold 48 of the Knesset’s 120 seats; he needs 61, and Arab-led parties with 19 seats have offered support.",
@@ -1926,6 +1925,7 @@
               "source": "Al Jazeera"
             }
           ],
+          "news": "Eisenkot reached a coalition deal with Naftali Bennett and Yair Lapid, bringing his partners to 48 of the 61 seats he needs.",
           "terms": [
             {
               "term": "Knesset",
@@ -1940,7 +1940,6 @@
         "tr": {
           "shortTitle": "Eisenkot, Bennett ve Lapid’le anlaştı",
           "title": "Eisenkot, Bennett ve Lapid’le koalisyonda anlaştı; çoğunluğa 13 sandalye eksik",
-          "news": "Eisenkot, Naftali Bennett ve Yair Lapid ile koalisyon anlaşmasına vardı; ortaklarının sandalyesi gereken 61’in 48’ine ulaştı.",
           "summary": {
             "what": "Gadi Eisenkot, eski başbakanlar Naftali Bennett ve Yair Lapid ile koalisyon anlaşmasına vardı; Benjamin Netanyahu’nun yerine geçmeye bir adım yaklaştı.",
             "why": "Ortaklarının 120 sandalyeli Knesset’teki sandalyesi 48’e çıktı; 61 gerekiyor ve 19 sandalyeli Arap partileri destek teklif etti.",
@@ -2028,6 +2027,7 @@
               "source": "Al Jazeera"
             }
           ],
+          "news": "Eisenkot, Naftali Bennett ve Yair Lapid ile koalisyon anlaşmasına vardı; ortaklarının sandalyesi gereken 61’in 48’ine ulaştı.",
           "terms": [
             {
               "term": "Knesset",
@@ -2094,7 +2094,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b0ebec391770ee9b57dee75.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b0ebec391770ee9b57dee75.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/dunya/israilde-koalisyon-gorusmelerinde-kritik-anlasma-43397527"
@@ -2472,6 +2472,72 @@
           "question": "Eisenkot’un koalisyon ortaklarının Knesset’te şu an kaç sandalyesi var?",
           "options": ["53", "48", "61"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401910069",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "away": {
+        "name": "Memphis Grizzlies",
+        "short": "Grizzlies",
+        "ours": false,
+        "team": "memphis-grizzlies"
+      },
+      "startsAt": "2026-12-02T00:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910069"
+      }
+    },
+    {
+      "id": "espn-401910072",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "away": {
+        "name": "Toronto Raptors",
+        "short": "Raptors",
+        "ours": false,
+        "team": "toronto-raptors"
+      },
+      "startsAt": "2026-12-02T01:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910072"
       }
     }
   ]
