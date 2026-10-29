@@ -1953,5 +1953,223 @@
         }
       }
     }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401910069",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "away": {
+        "name": "Memphis Grizzlies",
+        "short": "Grizzlies",
+        "ours": false,
+        "team": "memphis-grizzlies"
+      },
+      "startsAt": "2026-12-02T00:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910069"
+      },
+      "result": {
+        "home": 103,
+        "away": 97
+      },
+      "lines": [
+        {
+          "person": "adem-bona",
+          "points": 0,
+          "minutes": 10,
+          "rebounds": 4,
+          "assists": 0
+        }
+      ]
+    },
+    {
+      "id": "espn-401910072",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "away": {
+        "name": "Toronto Raptors",
+        "short": "Raptors",
+        "ours": false,
+        "team": "toronto-raptors"
+      },
+      "startsAt": "2026-12-02T01:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910072"
+      },
+      "result": {
+        "home": 119,
+        "away": 114
+      },
+      "lines": [
+        {
+          "person": "alperen-sengun",
+          "points": 19,
+          "minutes": 39,
+          "rebounds": 10,
+          "assists": 8
+        }
+      ]
+    },
+    {
+      "id": "espn-401882698",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["arda-guler"],
+      "name": {
+        "en": "Arda Güler",
+        "tr": "Arda Güler"
+      },
+      "competition": {
+        "en": "LaLiga",
+        "tr": "LaLiga"
+      },
+      "home": {
+        "name": "Real Sociedad",
+        "ours": false,
+        "team": "real-sociedad"
+      },
+      "away": {
+        "name": "Real Madrid",
+        "ours": true,
+        "team": "real-madrid"
+      },
+      "startsAt": "2026-12-02T18:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/esp.1/401882698"
+      }
+    },
+    {
+      "id": "espn-401879223",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["ferdi-kadioglu"],
+      "name": {
+        "en": "Ferdi Kadıoğlu",
+        "tr": "Ferdi Kadıoğlu"
+      },
+      "competition": {
+        "en": "Premier League",
+        "tr": "Premier Lig"
+      },
+      "home": {
+        "name": "AFC Bournemouth",
+        "short": "Bournemouth",
+        "ours": false,
+        "team": "afc-bournemouth"
+      },
+      "away": {
+        "name": "Brighton & Hove Albion",
+        "short": "Brighton",
+        "ours": true,
+        "team": "brighton-hove-albion"
+      },
+      "startsAt": "2026-12-02T20:15:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/eng.1/401879223"
+      }
+    },
+    {
+      "id": "espn-401879217",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["altay-bayindir"],
+      "name": {
+        "en": "Altay Bayındır",
+        "tr": "Altay Bayındır"
+      },
+      "competition": {
+        "en": "Premier League",
+        "tr": "Premier Lig"
+      },
+      "home": {
+        "name": "Newcastle United",
+        "short": "Newcastle",
+        "ours": false,
+        "team": "newcastle-united"
+      },
+      "away": {
+        "name": "Manchester United",
+        "short": "Man Utd",
+        "ours": true,
+        "team": "manchester-united"
+      },
+      "startsAt": "2026-12-02T20:15:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/eng.1/401879217"
+      }
+    },
+    {
+      "id": "espn-401910077",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "away": {
+        "name": "Denver Nuggets",
+        "short": "Nuggets",
+        "ours": false,
+        "team": "denver-nuggets"
+      },
+      "startsAt": "2026-12-03T00:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910077"
+      }
+    }
   ]
 }
