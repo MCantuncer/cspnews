@@ -232,7 +232,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b0ef5f6e4260a756c079c05.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b0ef5f6e4260a756c079c05.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/dunya/son-dakika-trump-turkiyeye-f-35leri-verecegiz-43397813"
@@ -381,9 +381,9 @@
           ],
           "place": {
             "name": "Cologne",
-            "region": "Germany",
             "lat": 50.94,
-            "lon": 6.96
+            "lon": 6.96,
+            "region": "Germany"
           },
           "terms": [
             {
@@ -468,9 +468,9 @@
           ],
           "place": {
             "name": "Köln",
-            "region": "Almanya",
             "lat": 50.94,
-            "lon": 6.96
+            "lon": 6.96,
+            "region": "Almanya"
           },
           "terms": [
             {
@@ -1385,9 +1385,9 @@
           ],
           "place": {
             "name": "Taybeh",
-            "region": "West Bank",
             "lat": 31.95,
-            "lon": 35.3
+            "lon": 35.3,
+            "region": "West Bank"
           },
           "terms": [
             {
@@ -1484,9 +1484,9 @@
           ],
           "place": {
             "name": "Taybeh",
-            "region": "Batı Şeria",
             "lat": 31.95,
-            "lon": 35.3
+            "lon": 35.3,
+            "region": "Batı Şeria"
           },
           "terms": [
             {
@@ -1601,6 +1601,72 @@
           "question": "Michael Caine iki Oscar’ından birini hangi filmle kazandı?",
           "options": ["The Cider House Rules", "Alfie", "Educating Rita"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401910069",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "away": {
+        "name": "Memphis Grizzlies",
+        "short": "Grizzlies",
+        "ours": false,
+        "team": "memphis-grizzlies"
+      },
+      "startsAt": "2026-12-02T00:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910069"
+      }
+    },
+    {
+      "id": "espn-401910072",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "away": {
+        "name": "Toronto Raptors",
+        "short": "Raptors",
+        "ours": false,
+        "team": "toronto-raptors"
+      },
+      "startsAt": "2026-12-02T01:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910072"
       }
     }
   ]
