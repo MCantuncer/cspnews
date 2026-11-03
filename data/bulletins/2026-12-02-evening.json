@@ -15,7 +15,6 @@
         "en": {
           "shortTitle": "Ministers: İmamoğlu degree not valid",
           "title": "Two ministers say İmamoğlu’s Belgian degree is invalid without YÖK approval",
-          "news": "Education Minister Tekin said İmamoğlu’s Belgian degree has no validity in Türkiye until the Higher Education Board, YÖK, recognises it.",
           "summary": {
             "what": "Education Minister Yusuf Tekin said Ekrem İmamoğlu’s degree from Vrije Universiteit Brussel has no validity under Turkish law until the Higher Education Board, YÖK, recognises it.",
             "why": "A degree is a legal condition for running for president, and İmamoğlu’s Istanbul University diploma was annulled for good on 25 November.",
@@ -93,6 +92,7 @@
               "source": "NTV"
             }
           ],
+          "news": "Education Minister Tekin said İmamoğlu’s Belgian degree has no validity in Türkiye until the Higher Education Board, YÖK, recognises it.",
           "terms": [
             {
               "term": "YÖK",
@@ -107,7 +107,6 @@
         "tr": {
           "shortTitle": "Bakanlar: İmamoğlu’nun diploması geçersiz",
           "title": "İki bakan: İmamoğlu’nun Belçika diploması YÖK onayı olmadan geçersiz",
-          "news": "Milli Eğitim Bakanı Tekin, İmamoğlu’nun Belçika diplomasının YÖK tanımadıkça Türkiye’de geçerli olmadığını söyledi.",
           "summary": {
             "what": "Milli Eğitim Bakanı Yusuf Tekin, Ekrem İmamoğlu’nun Vrije Universiteit Brussel’den aldığı diplomanın YÖK onaylamadıkça iç hukukta geçerliliği olmadığını söyledi.",
             "why": "Yükseköğrenim, cumhurbaşkanı adaylığının şartlarından biri; İmamoğlu’nun İstanbul Üniversitesi diplomasının iptali 25 Kasım’da kesinleşmişti.",
@@ -183,6 +182,7 @@
               "source": "NTV"
             }
           ],
+          "news": "Milli Eğitim Bakanı Tekin, İmamoğlu’nun Belçika diplomasının YÖK tanımadıkça Türkiye’de geçerli olmadığını söyledi.",
           "terms": [
             {
               "term": "denklik",
@@ -580,7 +580,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b101cc25a65b27fdb57bdaa.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b101cc25a65b27fdb57bdaa.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-dem-heyetini-kulliyede-kabul-edecek-43398603"
@@ -1707,9 +1707,9 @@
           ],
           "place": {
             "name": "Brussels",
-            "region": "Belgium",
             "lat": 50.85,
-            "lon": 4.35
+            "lon": 4.35,
+            "region": "Belgium"
           },
           "terms": [
             {
@@ -1796,9 +1796,9 @@
           ],
           "place": {
             "name": "Brüksel",
-            "region": "Belçika",
             "lat": 50.85,
-            "lon": 4.35
+            "lon": 4.35,
+            "region": "Belçika"
           },
           "terms": [
             {
@@ -1882,7 +1882,6 @@
         "en": {
           "shortTitle": "Pope condemns attacks on churches",
           "title": "Pope Leo condemns ‘racist’ attacks on churches as Israel clears six outposts",
-          "news": "Pope Leo XIV called the attacks “racist and anti-Christian”, and Israel said it had dismantled six settler outposts.",
           "summary": {
             "what": "Pope Leo XIV condemned “racist and anti-Christian” attacks on Palestinian churches, as Israel said it had dismantled six settler outposts in the occupied West Bank.",
             "why": "Settler violence is surging and its perpetrators are rarely held to account, but the attacks on Christian sites drew a rare unanimous outcry from Israeli politicians.",
@@ -1950,6 +1949,7 @@
               "source": "Euronews"
             }
           ],
+          "news": "Pope Leo XIV called the attacks “racist and anti-Christian”, and Israel said it had dismantled six settler outposts.",
           "terms": [
             {
               "term": "outposts",
@@ -1964,7 +1964,6 @@
         "tr": {
           "shortTitle": "Papa, kiliselere saldırıları kınadı",
           "title": "Papa Leo kiliselere saldırıları “ırkçı” diye kınadı, İsrail altı karakolu söktü",
-          "news": "Papa 14. Leo saldırıları “ırkçı ve Hristiyan karşıtı” diye nitelendi; İsrail altı yerleşimci karakolunu söktüğünü açıkladı.",
           "summary": {
             "what": "Papa 14. Leo, Filistin kiliselerine yönelik “ırkçı ve Hristiyan karşıtı” saldırıları kınadı; aynı gün İsrail de işgal altındaki Batı Şeria’da altı yerleşimci karakolunu söktüğünü duyurdu.",
             "why": "Yerleşimci şiddeti artıyor ve failler nadiren hesap veriyor; ancak Hristiyan mekânlarına saldırılar İsrailli siyasetçilerden nadir görülen ortak bir tepki aldı.",
@@ -2033,6 +2032,7 @@
               "source": "Euronews"
             }
           ],
+          "news": "Papa 14. Leo saldırıları “ırkçı ve Hristiyan karşıtı” diye nitelendi; İsrail altı yerleşimci karakolunu söktüğünü açıkladı.",
           "terms": [
             {
               "term": "karakol",
@@ -2136,6 +2136,134 @@
           "question": "Reuters’a göre Çin’in uzay silahı testi ne zaman yapıldı?",
           "options": ["Ekim sonunda", "Eylül başında", "Kasım ortasında"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401882698",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["arda-guler"],
+      "name": {
+        "en": "Arda Güler",
+        "tr": "Arda Güler"
+      },
+      "competition": {
+        "en": "LaLiga",
+        "tr": "LaLiga"
+      },
+      "home": {
+        "name": "Real Sociedad",
+        "ours": false,
+        "team": "real-sociedad"
+      },
+      "away": {
+        "name": "Real Madrid",
+        "ours": true,
+        "team": "real-madrid"
+      },
+      "startsAt": "2026-12-02T18:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/esp.1/401882698"
+      }
+    },
+    {
+      "id": "espn-401879223",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["ferdi-kadioglu"],
+      "name": {
+        "en": "Ferdi Kadıoğlu",
+        "tr": "Ferdi Kadıoğlu"
+      },
+      "competition": {
+        "en": "Premier League",
+        "tr": "Premier Lig"
+      },
+      "home": {
+        "name": "AFC Bournemouth",
+        "short": "Bournemouth",
+        "ours": false,
+        "team": "afc-bournemouth"
+      },
+      "away": {
+        "name": "Brighton & Hove Albion",
+        "short": "Brighton",
+        "ours": true,
+        "team": "brighton-hove-albion"
+      },
+      "startsAt": "2026-12-02T20:15:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/eng.1/401879223"
+      }
+    },
+    {
+      "id": "espn-401879217",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["altay-bayindir"],
+      "name": {
+        "en": "Altay Bayındır",
+        "tr": "Altay Bayındır"
+      },
+      "competition": {
+        "en": "Premier League",
+        "tr": "Premier Lig"
+      },
+      "home": {
+        "name": "Newcastle United",
+        "short": "Newcastle",
+        "ours": false,
+        "team": "newcastle-united"
+      },
+      "away": {
+        "name": "Manchester United",
+        "short": "Man Utd",
+        "ours": true,
+        "team": "manchester-united"
+      },
+      "startsAt": "2026-12-02T20:15:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/eng.1/401879217"
+      }
+    },
+    {
+      "id": "espn-401910077",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "away": {
+        "name": "Denver Nuggets",
+        "short": "Nuggets",
+        "ours": false,
+        "team": "denver-nuggets"
+      },
+      "startsAt": "2026-12-03T00:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910077"
       }
     }
   ]
