@@ -323,7 +323,6 @@
       "continues": "6d8f1d6186c732d5",
       "versions": {
         "en": {
-          "news": "Former Halk TV news coordinator Kürşad Oğuz was detained at Istanbul Airport overnight as he returned from abroad.",
           "shortTitle": "Kürşad Oğuz detained at Istanbul Airport",
           "title": "Ex-Halk TV news chief Kürşad Oğuz detained on return to Istanbul",
           "summary": {
@@ -399,6 +398,7 @@
               "source": "Istanbul prosecutors"
             }
           ],
+          "news": "Former Halk TV news coordinator Kürşad Oğuz was detained at Istanbul Airport overnight as he returned from abroad.",
           "terms": [
             {
               "term": "trustee",
@@ -407,7 +407,6 @@
           ]
         },
         "tr": {
-          "news": "Halk TV’nin eski haber koordinatörü Kürşad Oğuz, gece yurt dışından dönerken İstanbul Havalimanı’nda gözaltına alındı.",
           "shortTitle": "Kürşad Oğuz havalimanında gözaltında",
           "title": "Halk TV’nin eski haber koordinatörü Kürşad Oğuz yurda dönüşte gözaltına alındı",
           "summary": {
@@ -482,6 +481,7 @@
               "source": "İstanbul Cumhuriyet Başsavcılığı"
             }
           ],
+          "news": "Halk TV’nin eski haber koordinatörü Kürşad Oğuz, gece yurt dışından dönerken İstanbul Havalimanı’nda gözaltına alındı.",
           "terms": [
             {
               "term": "kayyım",
@@ -559,7 +559,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1114365a65b27fdb57c121.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b112eb9e4260a756c07a45a.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/cafer-mahiroglu-sorusturmasi-halk-tvnin-eski-haber-koordinatoru-kursad-oguz-gozaltina-alindi-43399330"
@@ -633,7 +633,6 @@
       "continues": "8a5bcec5361c4f7d",
       "versions": {
         "en": {
-          "news": "Eight tech giants, Anthropic, Apple and Google among them, urged a fast switch to post-quantum encryption after an NSA warning.",
           "shortTitle": "Tech giants urge post-quantum switch",
           "title": "Eight tech giants urge a fast switch to post-quantum encryption",
           "summary": {
@@ -712,10 +711,10 @@
               "value": "1 Jan 2031",
               "source": "NCSC"
             }
-          ]
+          ],
+          "news": "Eight tech giants, Anthropic, Apple and Google among them, urged a fast switch to post-quantum encryption after an NSA warning."
         },
         "tr": {
-          "news": "Anthropic, Apple ve Google’ın da aralarında olduğu sekiz teknoloji devi, NSA uyarısının ardından “post-quantum” şifrelemeye hızla geçilmesini istedi.",
           "shortTitle": "Teknoloji devlerinden şifreleme çağrısı",
           "title": "Sekiz teknoloji devi “post-quantum” şifrelemeye hızla geçilmesini istedi",
           "summary": {
@@ -796,7 +795,8 @@
               "value": "1 Ocak 2031",
               "source": "NCSC"
             }
-          ]
+          ],
+          "news": "Anthropic, Apple ve Google’ın da aralarında olduğu sekiz teknoloji devi, NSA uyarısının ardından “post-quantum” şifrelemeye hızla geçilmesini istedi."
         }
       },
       "timeline": [
@@ -1075,7 +1075,6 @@
       "continues": "25c565860fa729de",
       "versions": {
         "en": {
-          "news": "All six of Naftali Bennett’s MPs broke with him to negotiate directly with Eisenkot, a day after he rejected an Arab-backed government.",
           "shortTitle": "Bennett’s six MPs desert him",
           "title": "Bennett’s six MPs defect to Eisenkot after he rejects Arab-backed government",
           "summary": {
@@ -1151,6 +1150,7 @@
               "source": "SCMP"
             }
           ],
+          "news": "All six of Naftali Bennett’s MPs broke with him to negotiate directly with Eisenkot, a day after he rejected an Arab-backed government.",
           "terms": [
             {
               "term": "rotation government",
@@ -1159,7 +1159,6 @@
           ]
         },
         "tr": {
-          "news": "Naftali Bennett’ın altı milletvekilinin tamamı, Arap destekli hükümete karşı çıkmasının ertesi günü onu bırakıp Eisenkot’la doğrudan görüşmeye başladı.",
           "shortTitle": "Bennett’ın altı vekili onu bıraktı",
           "title": "Arap destekli hükümete karşı çıkan Bennett’ın altı vekili Eisenkot’a geçti",
           "summary": {
@@ -1235,6 +1234,7 @@
               "source": "SCMP"
             }
           ],
+          "news": "Naftali Bennett’ın altı milletvekilinin tamamı, Arap destekli hükümete karşı çıkmasının ertesi günü onu bırakıp Eisenkot’la doğrudan görüşmeye başladı.",
           "terms": [
             {
               "term": "rotasyon hükümeti",
@@ -1542,6 +1542,111 @@
           "question": "İngiltere’de benzinin litresi kasımda ne kadar ucuzladı?",
           "options": ["10 peni", "13 peni", "16 peni"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401910077",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "away": {
+        "name": "Denver Nuggets",
+        "short": "Nuggets",
+        "ours": false,
+        "team": "denver-nuggets"
+      },
+      "startsAt": "2026-12-03T00:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910077"
+      },
+      "result": {
+        "home": 119,
+        "away": 103
+      },
+      "lines": [
+        {
+          "person": "adem-bona",
+          "points": 14,
+          "minutes": 27,
+          "rebounds": 15,
+          "assists": 3
+        }
+      ]
+    },
+    {
+      "id": "euroleague-e2026-142",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "club",
+      "name": {
+        "en": "Anadolu Efes Istanbul",
+        "tr": "Anadolu Efes Istanbul"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Anadolu Efes Istanbul",
+        "ours": true,
+        "team": "anadolu-efes-istanbul"
+      },
+      "away": {
+        "name": "Valencia Basket",
+        "ours": false,
+        "team": "valencia-basket"
+      },
+      "startsAt": "2026-12-03T17:30:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/142"
+      }
+    },
+    {
+      "id": "euroleague-e2026-144",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "club",
+      "name": {
+        "en": "Fenerbahce Tarfin Istanbul",
+        "tr": "Fenerbahce Tarfin Istanbul"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Fenerbahce Tarfin Istanbul",
+        "ours": true,
+        "team": "fenerbahce-tarfin-istanbul"
+      },
+      "away": {
+        "name": "Crvena Zvezda Meridianbet Belgrade",
+        "ours": false,
+        "team": "crvena-zvezda-meridianbet-belgrade"
+      },
+      "startsAt": "2026-12-03T17:45:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/144"
       }
     }
   ]
