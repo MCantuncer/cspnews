@@ -283,7 +283,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b115acd5a65b27fdb57c379.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b115acd5a65b27fdb57c379.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/live-son-dakika-ankarada-hissedilen-deprem-43400090"
@@ -357,7 +357,6 @@
       "continues": "4632f8c2f9b5fa96",
       "versions": {
         "en": {
-          "news": "Prosecutors sent Belgium a seven-page request with 19 sets of questions on İmamoğlu’s VUB degree, and Galatasaray University cut ties too.",
           "shortTitle": "Prosecutors send Belgium 19 questions",
           "title": "Prosecutors ask Belgium 19 sets of questions about İmamoğlu’s VUB degree",
           "summary": {
@@ -430,6 +429,7 @@
               "source": "Cumhuriyet"
             }
           ],
+          "news": "Prosecutors sent Belgium a seven-page request with 19 sets of questions on İmamoğlu’s VUB degree, and Galatasaray University cut ties too.",
           "terms": [
             {
               "term": "ECTS",
@@ -442,7 +442,6 @@
           ]
         },
         "tr": {
-          "news": "Başsavcılık, VUB diploması için Belçika’ya 19 başlıklı, yedi sayfalık istinabe talebi hazırladı; Galatasaray Üniversitesi de ilişkileri askıya aldı.",
           "shortTitle": "Belçika’ya 19 başlıkta soru",
           "title": "Başsavcılıktan İmamoğlu’nun VUB diploması için Belçika’ya 19 başlıkta soru",
           "summary": {
@@ -515,6 +514,7 @@
               "source": "Cumhuriyet"
             }
           ],
+          "news": "Başsavcılık, VUB diploması için Belçika’ya 19 başlıklı, yedi sayfalık istinabe talebi hazırladı; Galatasaray Üniversitesi de ilişkileri askıya aldı.",
           "terms": [
             {
               "term": "istinabe",
@@ -913,7 +913,6 @@
       "continues": "f171c9b3b361ab4d",
       "versions": {
         "en": {
-          "news": "Alice Huang asked Jensen Huang for a government relations job at Nvidia in China, Teter told lawmakers, according to Gregory Meeks.",
           "shortTitle": "Alice Huang sought an Nvidia job",
           "title": "Suspected spy Alice Huang sought an Nvidia job, lawmaker says",
           "summary": {
@@ -999,6 +998,7 @@
               "source": "The Verge"
             }
           ],
+          "news": "Alice Huang asked Jensen Huang for a government relations job at Nvidia in China, Teter told lawmakers, according to Gregory Meeks.",
           "terms": [
             {
               "term": "ranking member",
@@ -1011,7 +1011,6 @@
           ]
         },
         "tr": {
-          "news": "Meeks’e göre Teter, Alice Huang’ın Jensen Huang’dan Nvidia’nın Çin’deki hükümet ilişkileri biriminde iş istediğini anlattı.",
           "shortTitle": "Alice Huang Nvidia’da iş istemiş",
           "title": "Casuslukla suçlanan Alice Huang, Jensen Huang’dan Nvidia’da iş istemiş",
           "summary": {
@@ -1099,6 +1098,7 @@
               "source": "The Verge"
             }
           ],
+          "news": "Meeks’e göre Teter, Alice Huang’ın Jensen Huang’dan Nvidia’nın Çin’deki hükümet ilişkileri biriminde iş istediğini anlattı.",
           "terms": [
             {
               "term": "ihracat kısıtlamaları",
@@ -1415,7 +1415,6 @@
       "continues": "03f301a9489a6349",
       "versions": {
         "en": {
-          "news": "A Russian strike on a shopping centre in Kyiv’s Obolon district killed at least four people on Thursday morning, Mayor Vitali Klitschko said.",
           "shortTitle": "Strike on Kyiv mall kills four",
           "title": "Russian strike on Kyiv shopping centre kills four after 24 died",
           "summary": {
@@ -1499,10 +1498,10 @@
             "lat": 50.5,
             "lon": 30.5,
             "region": "Ukraine"
-          }
+          },
+          "news": "A Russian strike on a shopping centre in Kyiv’s Obolon district killed at least four people on Thursday morning, Mayor Vitali Klitschko said."
         },
         "tr": {
-          "news": "Kiev Belediye Başkanı Vitali Kliçko’ya göre perşembe sabahı Obolon’daki bir alışveriş merkezine düzenlenen Rus saldırısında en az dört kişi öldü.",
           "shortTitle": "Kiev’de AVM’ye saldırı: 4 ölü",
           "title": "Rusya Kiev’de alışveriş merkezini vurdu, en az dört kişi öldü",
           "summary": {
@@ -1586,7 +1585,8 @@
             "lat": 50.5,
             "lon": 30.5,
             "region": "Ukrayna"
-          }
+          },
+          "news": "Kiev Belediye Başkanı Vitali Kliçko’ya göre perşembe sabahı Obolon’daki bir alışveriş merkezine düzenlenen Rus saldırısında en az dört kişi öldü."
         }
       },
       "timeline": [
@@ -2189,6 +2189,66 @@
           "question": "Bu El Niño, hangi yıldan beri tutulan modern kayıtların en güçlüsü?",
           "options": ["1900", "1950", "1982"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "euroleague-e2026-142",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "club",
+      "name": {
+        "en": "Anadolu Efes Istanbul",
+        "tr": "Anadolu Efes Istanbul"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Anadolu Efes Istanbul",
+        "ours": true,
+        "team": "anadolu-efes-istanbul"
+      },
+      "away": {
+        "name": "Valencia Basket",
+        "ours": false,
+        "team": "valencia-basket"
+      },
+      "startsAt": "2026-12-03T17:30:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/142"
+      }
+    },
+    {
+      "id": "euroleague-e2026-144",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "club",
+      "name": {
+        "en": "Fenerbahce Tarfin Istanbul",
+        "tr": "Fenerbahce Tarfin Istanbul"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Fenerbahce Tarfin Istanbul",
+        "ours": true,
+        "team": "fenerbahce-tarfin-istanbul"
+      },
+      "away": {
+        "name": "Crvena Zvezda Meridianbet Belgrade",
+        "ours": false,
+        "team": "crvena-zvezda-meridianbet-belgrade"
+      },
+      "startsAt": "2026-12-03T17:45:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/144"
       }
     }
   ]
