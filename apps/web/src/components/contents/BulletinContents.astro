@@ -107,6 +107,7 @@ const now: StoryNow[] = storiesIn(published, lang).map((story) => {
           <b>{song.entryName}</b>
           <span data-song-line>{song.entryHint}</span>
         </span>
+        <span class="song-marks" data-song-marks hidden></span>
         <Icon name="more" size={18} class="ex-go" />
       </a>
     </li>
@@ -334,6 +335,69 @@ const now: StoryNow[] = storiesIn(published, lang).map((story) => {
   .word[data-state='solved'] .word-marks :global(.word-pips i.used),
   .word[data-state='lost'] .word-marks :global(.word-pips i.used) {
     background: var(--tone);
+  }
+
+  /* Once a level is started: its name over four short bars, one per song, in the genre's colour
+     when named, dim when missed, open while still to play. Easy first, then Spicy. */
+  .song-marks {
+    display: inline-flex;
+    flex: none;
+    gap: 12px;
+    margin-left: 4px;
+  }
+
+  .song-marks[hidden] {
+    display: none;
+  }
+
+  .song-marks :global(.song-level) {
+    display: grid;
+    gap: 5px;
+    justify-items: start;
+  }
+
+  .song-marks :global(small) {
+    color: var(--meta);
+    font: 600 11px / 1 var(--f-body);
+    letter-spacing: 0.02em;
+  }
+
+  .song-marks :global(.song-bars) {
+    display: flex;
+    gap: 3px;
+  }
+
+  .song-marks :global(.song-bars i) {
+    width: 9px;
+    height: 14px;
+    border-radius: 2px;
+    box-shadow: inset 0 0 0 1.5px var(--line2);
+  }
+
+  .song-marks :global(.song-bars i.named) {
+    background: var(--g);
+    box-shadow: none;
+  }
+
+  .song-marks :global(.song-bars i.missed) {
+    background: var(--line2);
+    box-shadow: none;
+  }
+
+  .song-marks :global(.g-pop-tr) {
+    --g: var(--sec-turkey);
+  }
+
+  .song-marks :global(.g-rap) {
+    --g: var(--gen-global);
+  }
+
+  .song-marks :global(.g-rock) {
+    --g: var(--sec-tech);
+  }
+
+  .song-marks :global(.g-hits) {
+    --g: var(--gen-indiedance);
   }
 
   /* Both song levels finished today: the mark turns green, as a solved word does. */
