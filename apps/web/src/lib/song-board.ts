@@ -11,6 +11,7 @@ import {
   nameProblem,
   type BoardRow,
   type BoardView,
+  type Level,
   type Round,
   type SongName,
 } from '@cspnews/songgame';
@@ -146,6 +147,8 @@ function readView(json: unknown): BoardView | undefined {
 
 export interface BoardContext {
   readonly lang: InterfaceLanguage;
+  /** Each level has its own board; Easy keeps the first one. */
+  readonly level: Level;
   readonly day: string;
   readonly rounds: readonly Round[];
   readonly answers: readonly SongName[];
@@ -163,9 +166,11 @@ export function mountSongBoard(section: HTMLElement, context: BoardContext): voi
   // A remembered name that would give away today's songs is swapped for a made-up one.
   while (nameProblem(name, context.answers)) name = madeUpName(context.lang);
 
+  const joinedKey = context.level === 'easy' ? context.day : `${context.level}:${context.day}`;
   const boardUrl = new URL(`${api}/song/board`);
   boardUrl.searchParams.set('day', context.day);
-  if (joinedDays().includes(context.day)) boardUrl.searchParams.set('me', id);
+  if (context.level !== 'easy') boardUrl.searchParams.set('level', context.level);
+  if (joinedDays().includes(joinedKey)) boardUrl.searchParams.set('me', id);
 
   void fetch(boardUrl)
     .then((response) => (response.ok ? response.json() : undefined))
@@ -230,7 +235,7 @@ export function mountSongBoard(section: HTMLElement, context: BoardContext): voi
   function joinForm(): HTMLFormElement {
     const form = el('form', 'sb-join');
     form.noValidate = true;
-    const fieldId = `sb-name-${context.day}`;
+    const fieldId = `sb-name-${joinedKey}`.replace(':', '-');
     const label = el('label', undefined, words.label);
     label.htmlFor = fieldId;
     const hint = el('p', 'sb-hint', words.hint);
@@ -287,6 +292,7 @@ export function mountSongBoard(section: HTMLElement, context: BoardContext): voi
         headers: { 'content-type': 'application/json' },
         body: JSON.stringify({
           day: context.day,
+          ...(context.level !== 'easy' && { level: context.level }),
           id,
           name: typed,
           rounds: context.rounds.map((round) => ({
@@ -300,7 +306,7 @@ export function mountSongBoard(section: HTMLElement, context: BoardContext): voi
           const view = response.ok ? readView(json) : undefined;
           if (view) {
             store(NAME_KEY, typed.trim());
-            store(JOINED_KEY, JSON.stringify([...joinedDays(), context.day].slice(-14)));
+            store(JOINED_KEY, JSON.stringify([...joinedDays(), joinedKey].slice(-14)));
             draw(view);
             return;
           }

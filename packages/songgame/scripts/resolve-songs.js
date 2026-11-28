@@ -18,6 +18,8 @@ import { join } from 'node:path';
 
 const ROOT = new URL('../data/', import.meta.url).pathname;
 const GENRES = ['pop-tr', 'rap', 'rock', 'hits'];
+/** Levels and their folders under picks/ and songs/: '' is Easy, the first level. */
+const LEVELS = ['', 'hard'];
 /** The longest clip the game plays, in seconds; the start must leave room for it. */
 const LONGEST_CLIP = 16;
 const PAUSE_MS = 3200; // iTunes allows about 20 calls a minute.
@@ -63,8 +65,10 @@ export function plain(text) {
     .trim();
 }
 
-function readPicks(genre) {
-  return readFileSync(join(ROOT, 'picks', `${genre}.txt`), 'utf8')
+function readPicks(level, genre) {
+  const file = join(ROOT, 'picks', level, `${genre}.txt`);
+  if (!existsSync(file)) return [];
+  return readFileSync(file, 'utf8')
     .split('\n')
     .map((line) => line.trim())
     .filter((line) => line && !line.startsWith('#'))
@@ -171,7 +175,7 @@ const readJson = (file, fallback) =>
 
 async function main() {
   const folder = mkdtempSync(join(tmpdir(), 'songs-'));
-  mkdirSync(join(ROOT, 'songs'), { recursive: true });
+  for (const level of LEVELS) mkdirSync(join(ROOT, 'songs', level), { recursive: true });
   const missing = [];
   const catalog = new Map(
     readJson(join(ROOT, 'songs', 'catalog.json'), []).map((song) => [
@@ -181,53 +185,63 @@ async function main() {
   );
   const artistIds = new Map();
 
-  for (const genre of GENRES) {
-    const file = join(ROOT, 'songs', `${genre}.json`);
-    const kept = readJson(file, []);
-    const known = new Set(kept.map((song) => song.pick));
-    const fresh = [];
-    for (const pick of readPicks(genre)) {
-      if (known.has(pick.pick)) continue;
-      const found = await findSong(pick);
-      if (!found) {
-        missing.push(`${genre}: ${pick.pick}`);
-        console.log(`missing  ${genre}: ${pick.pick}`);
-        continue;
+  for (const level of LEVELS)
+    for (const genre of GENRES) {
+      const name = level ? `${level}/${genre}` : genre;
+      const file = join(ROOT, 'songs', level, `${genre}.json`);
+      const kept = readJson(file, []);
+      const known = new Set(kept.map((song) => song.pick));
+      const fresh = [];
+      for (const pick of readPicks(level, genre)) {
+        if (known.has(pick.pick)) continue;
+        const found = await findSong(pick);
+        if (!found) {
+          missing.push(`${name}: ${pick.pick}`);
+          console.log(`missing  ${name}: ${pick.pick}`);
+          continue;
+        }
+        try {
+          const { start, previewSeconds } = await measureStart(found.previewUrl, folder);
+          fresh.push({
+            pick: pick.pick,
+            artist: pick.artist,
+            title: pick.title,
+            year: Number(String(found.releaseDate).slice(0, 4)) || undefined,
+            apple: String(found.trackId),
+            preview: found.previewUrl,
+            link: String(found.trackViewUrl).split('&uo=')[0],
+            artwork: String(found.artworkUrl100).replace(/\/\d+x\d+bb\./, '/600x600bb.'),
+            start,
+            previewSeconds,
+          });
+          artistIds.set(found.artistId, pick.artist);
+          console.log(`found    ${name}: ${pick.pick} (start ${String(start)} s)`);
+        } catch (error) {
+          missing.push(`${name}: ${pick.pick} (${error.message})`);
+        }
       }
-      try {
-        const { start, previewSeconds } = await measureStart(found.previewUrl, folder);
-        fresh.push({
-          pick: pick.pick,
-          artist: pick.artist,
-          title: pick.title,
-          year: Number(String(found.releaseDate).slice(0, 4)) || undefined,
-          apple: String(found.trackId),
-          preview: found.previewUrl,
-          link: String(found.trackViewUrl).split('&uo=')[0],
-          artwork: String(found.artworkUrl100).replace(/\/\d+x\d+bb\./, '/600x600bb.'),
-          start,
-          previewSeconds,
+      const songs = [
+        ...kept,
+        ...shuffled(
+          fresh,
+          `cspnews-song-${level ? `${level}-` : ''}${genre}-${String(kept.length)}`,
+        ),
+      ];
+      writeFileSync(file, `${JSON.stringify(songs, null, 2)}\n`);
+      for (const song of songs) {
+        catalog.set(plain(`${song.artist} ${song.title}`), {
+          artist: song.artist,
+          title: song.title,
+          art: artPath(song.artwork),
         });
-        artistIds.set(found.artistId, pick.artist);
-        console.log(`found    ${genre}: ${pick.pick} (start ${String(start)} s)`);
-      } catch (error) {
-        missing.push(`${genre}: ${pick.pick} (${error.message})`);
       }
     }
-    const songs = [...kept, ...shuffled(fresh, `cspnews-song-${genre}-${String(kept.length)}`)];
-    writeFileSync(file, `${JSON.stringify(songs, null, 2)}\n`);
-    for (const song of songs) {
-      catalog.set(plain(`${song.artist} ${song.title}`), {
-        artist: song.artist,
-        title: song.title,
-        art: artPath(song.artwork),
-      });
-    }
-  }
 
   // Names saved before covers were kept have none: look up every answer's artist again.
   if ([...catalog.values()].some((song) => !song.art)) {
-    const pools = GENRES.flatMap((genre) => readJson(join(ROOT, 'songs', `${genre}.json`), []));
+    const pools = LEVELS.flatMap((level) =>
+      GENRES.flatMap((genre) => readJson(join(ROOT, 'songs', level, `${genre}.json`), [])),
+    );
     for (let at = 0; at < pools.length; at += 150) {
       const batch = pools.slice(at, at + 150);
       const results = await itunes(`lookup?id=${batch.map((song) => song.apple).join(',')}`);

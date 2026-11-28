@@ -4,9 +4,12 @@ import { resolve } from 'node:path';
 import {
   GENRES,
   hideText,
+  LEVELS,
+  levelFolder,
   setNumber,
   songOn,
   type Genre,
+  type Level,
   type PoolSong,
   type SongName,
 } from '@cspnews/songgame';
@@ -25,21 +28,24 @@ const dataFile = (name: string) =>
     name,
   );
 
-function readPool(genre: Genre): PoolSong[] {
+function readPool(genre: Genre, level: Level = 'easy'): PoolSong[] {
+  const folder = levelFolder(level);
   try {
-    return JSON.parse(readFileSync(dataFile(`${genre}.json`), 'utf8')) as PoolSong[];
+    return JSON.parse(
+      readFileSync(dataFile(folder ? `${folder}/${genre}.json` : `${genre}.json`), 'utf8'),
+    ) as PoolSong[];
   } catch {
     return [];
   }
 }
 
 /** Yesterday's set up to the end of the window (the same days the word game ships). */
-export function songWindow(today: GameDay): WindowSet[] {
-  const pools = GENRES.map((genre) => [genre, readPool(genre)] as const);
+export function songWindow(today: GameDay, level: Level = 'easy'): WindowSet[] {
+  const pools = GENRES.map((genre) => [genre, readPool(genre, level)] as const);
   return windowDays(today).flatMap((day) => {
-    const number = setNumber(day);
+    const number = setNumber(day, level);
     const songs = pools.flatMap(([genre, pool]) => {
-      const song = songOn(pool, day);
+      const song = songOn(pool, day, level);
       if (!song) return [];
       const revealed: RevealedSong = {
         artist: song.artist,
@@ -64,7 +70,6 @@ export function songWindow(today: GameDay): WindowSet[] {
 const ALTERNATE_TAKE =
   /[([][^)\]]*\b(mix|remix|live|version|edit|acoustic|akustik|demo|remaster(ed)?)\b/i;
 
-/** Every name the guess box offers, as compact [artist, title] pairs. */
 /** One guess-box name: artist, title and, when known, the cover's path on Apple's image server. */
 export type CatalogEntry = [string, string] | [string, string, string];
 
@@ -75,7 +80,11 @@ export function songCatalog(): CatalogEntry[] {
     })[];
     // Answers always stay; other names lose mixes, live takes and alternate versions.
     const answers = new Set(
-      GENRES.flatMap((genre) => readPool(genre).map((song) => `${song.artist}|${song.title}`)),
+      LEVELS.flatMap((level) =>
+        GENRES.flatMap((genre) =>
+          readPool(genre, level).map((song) => `${song.artist}|${song.title}`),
+        ),
+      ),
     );
     return catalog
       .filter(
