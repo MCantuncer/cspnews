@@ -339,6 +339,9 @@ export function startSongGame(root: HTMLElement): void {
     return isRoundOver(round) ? seconds(30) : seconds(clipFor(round));
   }
 
+  /** How long the clip now playing runs; a skip while it plays makes it longer. */
+  let playingLength = 0;
+
   async function togglePlay(): Promise<void> {
     const clip = clipOf(current);
     const song = daySet.songs[current];
@@ -351,7 +354,7 @@ export function startSongGame(root: HTMLElement): void {
     const over = isRoundOver(round);
     // After the round, the whole preview plays from its own start.
     const from = over ? 0 : song.start;
-    const length = over ? 30 : clipFor(round);
+    playingLength = over ? 30 : clipFor(round);
     try {
       await clip.ready;
     } catch {
@@ -361,9 +364,9 @@ export function startSongGame(root: HTMLElement): void {
     setPlaying(true);
     clip.play(
       from,
-      length,
+      playingLength,
       (done) => {
-        if (!over) renderBar(done * length);
+        if (!over) renderBar(done * playingLength);
       },
       () => {
         setPlaying(false);
@@ -517,7 +520,6 @@ export function startSongGame(root: HTMLElement): void {
   }
 
   function play(guessed: SongName | null): void {
-    clipOf(current)?.stop();
     const before = rounds[current] ?? { guesses: [] };
     const answer = answers[current];
     const label = guessed ? songLabel(guessed) : null;
@@ -532,6 +534,12 @@ export function startSongGame(root: HTMLElement): void {
     if (input) input.value = '';
     showMessage('');
     const after = rounds[current] ?? before;
+    // A skip or a miss while the clip plays lets it run on to the longer clip, with no restart.
+    if (isRoundOver(after) || !playing || !clipOf(current)?.extend(clipFor(after))) {
+      clipOf(current)?.stop();
+    } else {
+      playingLength = clipFor(after);
+    }
     if (isRoundOver(after)) {
       viewingReveal = true;
       // Get the next song ready while the reader looks at this one.
@@ -860,7 +868,7 @@ export function startSongGame(root: HTMLElement): void {
       reveal.hidden = !over || !viewingReveal;
       if (over) renderReveal();
     }
-    setPlaying(false);
+    setPlaying(playing);
     if (skipButton) {
       const giveUp = isOnLastClip(round);
       const extra = seconds(
