@@ -14,11 +14,13 @@ describe('places', () => {
     expect(currentPlace('/word/tr')).toBe('word');
     expect(currentPlace('/song')).toBe('word');
     expect(currentPlace('/tr/song')).toBe('word');
+    expect(currentPlace('/tr/games')).toBe('word');
+    expect(currentPlace('/games')).toBe('word');
     expect(currentPlace('/tr/settings')).toBe('news');
   });
 
   it('links each place in the reader language', () => {
-    expect(placeLinks('tr').map((place) => place.href)).toEqual(['/tr', '/tr/music', '/word/tr']);
+    expect(placeLinks('tr').map((place) => place.href)).toEqual(['/tr', '/tr/music', '/tr/games']);
     expect(placeLinks('en').map((place) => place.label)).toEqual(['News', 'Music', 'Games']);
   });
 });
