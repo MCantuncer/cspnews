@@ -30,7 +30,7 @@ export const KEYBOARD: Readonly<Record<GameLanguage, readonly (readonly string[]
 
 const WORDS = {
   en: {
-    name: 'Daily Word',
+    name: 'Five Letters',
     language: 'English',
     languages: 'Puzzle language',
     howToPlay: 'How to play',
@@ -93,7 +93,7 @@ const WORDS = {
     letterMark: { correct: 'right spot', present: 'wrong spot', absent: 'not in the word' },
   },
   tr: {
-    name: 'Günün Kelimesi',
+    name: 'Beş Harf',
     language: 'Türkçe',
     languages: 'Bulmaca dili',
     howToPlay: 'Nasıl oynanır',
@@ -211,7 +211,7 @@ export function todayLine(state: TodayState, language: GameLanguage): string {
   const tr = language === 'tr';
   switch (state.kind) {
     case 'new':
-      return tr ? 'Beş harf, altı deneme.' : 'Five letters, six tries.';
+      return tr ? 'Günün kelimesi, altı denemede.' : 'The day’s word in six tries.';
     case 'playing': {
       const left = MAX_TRIES - state.tries;
       if (tr) return `Kalan deneme: ${String(left)}.`;

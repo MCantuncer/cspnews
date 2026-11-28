@@ -94,9 +94,9 @@ describe('shareText', () => {
       'https://example.com/word',
     );
     expect(text).toBe(
-      'CSPNews Daily Word 47 2/6\n\n⬛🟨⬛⬛🟩\n🟩🟩🟩🟩🟩\n\nhttps://example.com/word',
+      'CSPNews Five Letters 47 2/6\n\n⬛🟨⬛⬛🟩\n🟩🟩🟩🟩🟩\n\nhttps://example.com/word',
     );
-    expect(shareText('tr', 3, [], false, 'u')).toContain('Günün Kelimesi 3 X/6');
+    expect(shareText('tr', 3, [], false, 'u')).toContain('Beş Harf 3 X/6');
   });
 });
 
@@ -125,7 +125,7 @@ describe('the line to today’s word', () => {
     expect(todayState({ day: '2026-11-11', guesses: ['apple'] }, [], today)).toEqual({
       kind: 'new',
     });
-    expect(todayLine({ kind: 'new' }, 'en')).toBe('Five letters, six tries.');
+    expect(todayLine({ kind: 'new' }, 'en')).toBe('The day’s word in six tries.');
   });
 
   it('counts the tries left while a game is open', () => {
