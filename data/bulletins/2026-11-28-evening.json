@@ -1859,7 +1859,29 @@
       "live": {
         "source": "espn",
         "ref": "soccer/eng.1/401879226"
-      }
+      },
+      "scorers": [
+        {
+          "side": "away",
+          "name": "Callum Wilson",
+          "minutes": ["19'", "32'"]
+        },
+        {
+          "side": "away",
+          "name": "Kristoffer Ajer",
+          "minutes": ["82'"]
+        }
+      ],
+      "result": {
+        "home": 0,
+        "away": 4
+      },
+      "lines": [
+        {
+          "person": "altay-bayindir",
+          "didNotPlay": "notInSquad"
+        }
+      ]
     },
     {
       "id": "espn-401884726",
@@ -1891,7 +1913,24 @@
       "live": {
         "source": "espn",
         "ref": "soccer/ger.1/401884726"
-      }
+      },
+      "scorers": [
+        {
+          "side": "home",
+          "name": "Grischa Prömel",
+          "minutes": ["42'"]
+        },
+        {
+          "side": "home",
+          "name": "Luca Jaquez",
+          "minutes": ["53'"]
+        },
+        {
+          "side": "away",
+          "name": "Younes Ebnoutalib",
+          "minutes": ["62'"]
+        }
+      ]
     },
     {
       "id": "espn-401874977",
