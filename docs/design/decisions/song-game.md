@@ -1,4 +1,4 @@
-# Daily Song (Günün Şarkısı)
+# Song game (Şarkı oyunu), formerly Daily Song (Günün Şarkısı)
 
 A second daily game beside the word game, asked for by Can on 2026-11-27: hear a tiny piece of a song, guess it, and hear more only when you need to. The aim is to name each song with as little listening as possible.
 
@@ -42,7 +42,7 @@ Hand-picked songs most listeners know within seconds, one file per genre in `pac
 
 | English             | Türkçe                   |
 | ------------------- | ------------------------ |
-| Daily Song          | Günün Şarkısı            |
+| Song game           | Şarkı oyunu              |
 | Games / Word / Song | Oyunlar / Kelime / Şarkı |
 | Turkish pop         | Türkçe pop               |
 | Global hit          | Global hit               |
