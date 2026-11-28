@@ -13,6 +13,7 @@ import {
   type Round,
 } from './rounds.js';
 import { isSameSong, plain, type SongName } from './names.js';
+import type { Level } from './days.js';
 
 export const NAME_MIN = 2;
 export const NAME_MAX = 20;
@@ -20,6 +21,8 @@ export const NAME_MAX = 20;
 /** What the page sends when a reader joins the board. */
 export interface BoardEntry {
   readonly day: string;
+  /** Leaving it out means Easy, the level the board started with. */
+  readonly level?: Level;
   /** A random id the browser keeps, so one reader holds one row a day. */
   readonly id: string;
   readonly name: string;

@@ -14,6 +14,8 @@ import {
   revealText,
   searchSongs,
   shareCode,
+  levelFolder,
+  setNumber,
   songOn,
   songStats,
   totalPoints,
@@ -100,6 +102,15 @@ describe('days', () => {
     expect(songOn(['a', 'b'], FIRST_DAY)).toBe('a');
     expect(songOn(['a', 'b'], '2026-11-29')).toBe('a');
     expect(songOn(['a', 'b'], '2026-11-26')).toBeUndefined();
+  });
+
+  it('counts each level from its own first day', () => {
+    expect(setNumber('2026-11-28')).toBe(2);
+    expect(setNumber('2026-11-28', 'hard')).toBe(1);
+    expect(songOn(['a', 'b'], '2026-11-28', 'hard')).toBe('a');
+    expect(songOn(['a', 'b'], '2026-11-27', 'hard')).toBeUndefined();
+    expect(levelFolder('easy')).toBe('');
+    expect(levelFolder('hard')).toBe('hard');
   });
 
   it('scrambles and restores an answer', () => {

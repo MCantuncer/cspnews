@@ -122,4 +122,24 @@ describe('the song board', () => {
       status: 429,
     });
   });
+
+  it('checks a Spicy score against the Spicy songs', () => {
+    const hard = answersOn(DAY, 'hard');
+    expect(hard).toHaveLength(4);
+    expect(hard.map((song) => songLabel(song))).not.toEqual(right);
+    const sql = memoryStore();
+    prepare(sql);
+    const spicy = {
+      day: DAY,
+      level: 'hard' as const,
+      id: 'reader-hard',
+      name: 'Hot Sauce',
+      rounds: hard.map((song) => ({ guesses: [songLabel(song)] })),
+    };
+    expect(join(sql, spicy, 'n1', 1).ok).toBe(true);
+    // The Easy answers score nothing on the Spicy board.
+    expect(
+      join(sql, { ...entry('reader-easy', 'Mild Salsa', [1, 1, 1, 1]), level: 'hard' }, 'n2', 2),
+    ).toMatchObject({ ok: false, problem: 'score' });
+  });
 });
