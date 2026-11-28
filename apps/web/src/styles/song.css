@@ -1024,15 +1024,6 @@
   text-decoration: none;
 }
 
-/* The other level's chillies stay quieter until hovered. */
-.sg-levels a:not([aria-current='page']) .lvl-mark {
-  opacity: 0.55;
-}
-
-.sg-levels a:hover .lvl-mark {
-  opacity: 1;
-}
-
 .sg-levels a:hover {
   color: var(--ink);
 }

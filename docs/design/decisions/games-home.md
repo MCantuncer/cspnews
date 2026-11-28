@@ -16,12 +16,9 @@ Can, 2026-11-28: the Word / Song switch made the two games look like one page wi
 
 The Word / Song switch is gone. It replaces the "one bar for both games" rule in `games.md`. The top of each game now has a back chevron to Games and the game's own name ("Ne Çalıyor?", "Beş Harf"), with the help and stats icons at the right as before.
 
-## Level marks: a heat scale
+## Level marks: a volume knob
 
-Easy is **one green chilli** and Spicy is **three red chillies**, the way menus mark heat. The marks appear:
+Each level has a small volume knob, and its dial shows the level: Easy is turned a quarter of the way, Spicy all the way up. The knob is drawn in ink and the unlit part of the dial is faint. It is music's own way of saying "more", and it is calm enough to sit beside a headline. Can found the first try, chillies (one green for Easy, three red for Spicy), cringe, then asked for a mark that is "professional, with some swag".
 
-- on the level switch beside the round title, where the other level's chillies are dimmed;
-- on the Games page;
-- in `levelMark()` (lib/song.ts), with colours from `styles/song-levels.css` (green `--conf`, red `--disp`).
-
-On narrow phones the switch drops under the round title instead of running off the edge.
+- The marks sit on the level switch beside the round title and on the Games page, drawn by `levelMark()` (lib/song.ts) with `styles/song-levels.css`.
+- On narrow phones the switch drops under the round title instead of running off the edge.

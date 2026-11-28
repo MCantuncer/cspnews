@@ -77,7 +77,7 @@ const wave = [5, 9, 6, 12, 8, 14, 10, 7, 13, 9, 15, 11, 6, 10, 13, 8, 12, 7, 9, 
           LEVELS.map((level) => (
             <li>
               <a href={songPath(lang, level)} data-level-row={level} data-lang={lang}>
-                <span class="lvl" set:html={levelMark(level, 26)} />
+                <span class="lvl" set:html={levelMark(level, 30)} />
                 <span class="lvl-text">
                   <b>{song.levels[level]}</b>
                   <span>{words.levelWhat[level]}</span>
@@ -291,7 +291,8 @@ const wave = [5, 9, 6, 12, 8, 14, 10, 7, 13, 9, 15, 11, 6, 10, 13, 8, 12, 7, 9, 
     display: grid;
     flex: none;
     place-items: center start;
-    width: 50px;
+    width: 36px;
+    color: var(--ink);
   }
 
   .lvl-text {
