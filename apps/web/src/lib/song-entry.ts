@@ -34,7 +34,7 @@ const isDay = (value: unknown, day: string): value is { day: string; rounds: Rou
   (value as { day?: unknown }).day === day &&
   Array.isArray((value as { rounds?: unknown }).rounds);
 
-function stateOf(level: Level, day: string): LevelState {
+export function stateOf(level: Level, day: string): LevelState {
   const keys = songKeys(level);
   const results = read(keys.results);
   const done = Array.isArray(results) ? results.find((entry) => isDay(entry, day)) : undefined;
@@ -128,4 +128,29 @@ export function showSongToday(root: ParentNode): void {
     marks.removeAttribute('hidden');
   }
   if (LEVELS.every((level) => states[level].kind === 'done')) link.dataset.state = 'done';
+}
+
+/**
+ * The Games page's level rows: four bars for each level started today, and the points once it
+ * is done ("340"), beside the level's own line.
+ */
+export function showSongLevels(root: ParentNode): void {
+  const day = gameDayAt(new Date());
+  for (const row of root.querySelectorAll<HTMLElement>('[data-level-row]')) {
+    const level: Level = row.dataset.levelRow === 'hard' ? 'hard' : 'easy';
+    const lang: InterfaceLanguage = row.dataset.lang === 'tr' ? 'tr' : 'en';
+    const state = stateOf(level, day);
+    const holder = row.querySelector('[data-level-status]');
+    if (!holder || state.kind === 'new') continue;
+    const [group] = marksOf({ easy: { kind: 'new' }, hard: { kind: 'new' }, [level]: state }, lang);
+    group?.querySelector('small')?.remove();
+    if (state.kind === 'done' && group) {
+      group.append(
+        Object.assign(document.createElement('b'), { textContent: String(state.points) }),
+      );
+    }
+    if (group) holder.replaceChildren(group);
+    holder.removeAttribute('hidden');
+    row.dataset.state = state.kind;
+  }
 }

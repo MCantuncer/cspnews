@@ -19,11 +19,12 @@ import Base from '../../layouts/Base.astro';
 import type { InterfaceLanguage } from '../../lib/evidence';
 import { loadBulletins } from '../../lib/bulletins';
 import { editionHourFor } from '../../lib/edition';
-import { barPosition, secondsLabel, songPath, songWordsFor } from '../../lib/song';
+import { barPosition, levelMark, secondsLabel, songPath, songWordsFor } from '../../lib/song';
 import { songWindow } from '../../lib/song-data';
 import '../../styles/word.css';
 import '../../styles/song.css';
 import '../../styles/song-board.css';
+import '../../styles/song-levels.css';
 
 interface Props {
   lang: InterfaceLanguage;
@@ -83,7 +84,8 @@ const BARS = 56;
               href={songPath(lang, other)}
               aria-current={other === level ? 'page' : undefined}
             >
-              {words.levels[other]}
+              <Fragment set:html={levelMark(other, 20)} />
+              <span>{words.levels[other]}</span>
               <span class="sg-level-dot" data-level-dot={other} />
             </a>
           ))

@@ -1,4 +1,6 @@
-# Daily Song levels: Easy and Spicy
+# Daily Song levels: Rookie and Pro (first named Easy and Spicy)
+
+The levels were renamed Rookie / Pro (Çaylak / Usta) on 2026-11-28; see games-home.md. The text below keeps the first names where it records history.
 
 Asked for by Can on 2026-11-28: the songs were easier than he expected. Keep today's set as **Easy**, add a harder level that pushes "a bit, not gourmet", with a name that is funny but gives nothing away.
 

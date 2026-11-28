@@ -14,12 +14,12 @@ describe('the song game row in Contents', () => {
     const playing = { kind: 'playing', rounds: [named, open, open, open] } as const;
     const done = (points: number) => ({ kind: 'done', points, rounds: [named] }) as const;
     expect(songTodayLine({ easy: playing, hard: { kind: 'new' } }, 'en')).toBe(
-      '3 songs left in Easy.',
+      '3 songs left in Rookie.',
     );
     expect(songTodayLine({ easy: done(340), hard: { kind: 'new' } }, 'tr')).toBe(
-      'Kolay: 340 puan. Sırada Acılı.',
+      'Çaylak: 340 puan. Sırada Usta.',
     );
-    expect(songTodayLine({ easy: done(340), hard: playing }, 'en')).toBe('Easy: 340 points.');
+    expect(songTodayLine({ easy: done(340), hard: playing }, 'en')).toBe('Rookie: 340 points.');
     expect(songTodayLine({ easy: done(340), hard: done(180) }, 'tr')).toBe('Bugün 340 + 180 puan.');
   });
 });

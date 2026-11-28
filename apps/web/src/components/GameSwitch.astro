@@ -1,11 +1,11 @@
 ---
 /**
- * The two daily games side by side, at the top of each game page: Word · Song.
- * The header's "Games" place opens the word game; this switch moves between them.
+ * The top of each game page: a way back to Games and the game's own name. Each game is its own
+ * section under Games (docs/design/decisions/games-home.md), so there is no switch between them.
  */
 import type { InterfaceLanguage } from '../lib/evidence';
-import { songPath, songWordsFor } from '../lib/song';
-import { GAME_PATHS } from '../lib/word';
+import { gamesPath, gamesWordsFor } from '../lib/games';
+import Icon from './ui/Icon.astro';
 
 interface Props {
   lang: InterfaceLanguage;
@@ -13,49 +13,52 @@ interface Props {
 }
 
 const { lang, current } = Astro.props;
-const words = songWordsFor(lang);
-const games = [
-  { key: 'word', label: words.word, href: GAME_PATHS[lang] },
-  { key: 'song', label: words.song, href: songPath(lang) },
-] as const;
+const words = gamesWordsFor(lang);
 ---
 
-<nav class="games" aria-label={words.games}>
-  {
-    games.map((game) => (
-      <a href={game.href} aria-current={game.key === current ? 'page' : undefined}>
-        {game.label}
-      </a>
-    ))
-  }
-</nav>
+<div class="game-title">
+  <a class="back" href={gamesPath(lang)} aria-label={words.allGames}>
+    <Icon name="more" size={22} class="flip" />
+  </a>
+  <h1>{current === 'word' ? words.word : words.song}</h1>
+</div>
 
 <style>
-  .games {
-    display: flex;
-    gap: 28px;
-  }
-
-  a {
+  .game-title {
     display: flex;
     align-items: center;
-    min-height: 44px;
+    gap: 6px;
+    min-width: 0;
+  }
+
+  .back {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 40px;
+    height: 44px;
+    margin-left: -10px;
     color: var(--meta);
-    font: 600 17px / 1 var(--f-head);
-    text-decoration: none;
   }
 
-  a:hover {
+  .back :global(.flip) {
+    transform: scaleX(-1);
+  }
+
+  .back:hover {
     color: var(--ink);
   }
 
-  a[aria-current='page'] {
-    color: var(--ink);
-    box-shadow: inset 0 -2px 0 var(--ink);
-  }
-
-  a:focus-visible {
+  .back:focus-visible {
     outline: 2px solid var(--ink);
-    outline-offset: 2px;
+    outline-offset: -2px;
+  }
+
+  h1 {
+    overflow: hidden;
+    font: 800 20px / 1.1 var(--f-head);
+    letter-spacing: -0.01em;
+    text-overflow: ellipsis;
+    white-space: nowrap;
   }
 </style>

@@ -28,13 +28,13 @@ const WORDS = {
     dayScore: (level: string, n: number) => `${level}, set ${String(n)}`,
     daySongs: (weekday: string) => weekday,
     otherLevel: {
-      easy: 'Today’s Easy songs are still waiting',
-      hard: 'Up for more? Today’s Spicy songs',
+      easy: 'Today’s Rookie songs are still waiting',
+      hard: 'Up for more? Today’s Pro songs',
     } as Record<Level, string>,
-    levels: { easy: 'Easy', hard: 'Spicy' } as Record<Level, string>,
-    levelsLabel: 'Level',
+    levels: { easy: 'Rookie', hard: 'Pro' } as Record<Level, string>,
+    levelsLabel: 'Mode',
     entryName: 'What’s Playing?',
-    entryHint: 'Name the song from 0.1 s. Easy or Spicy.',
+    entryHint: 'Name the song from 0.1 s. Rookie or Pro.',
     entryLeft: (level: string, left: number) =>
       `${left === 1 ? '1 song' : `${String(left)} songs`} left in ${level}.`,
     entryDoneNext: (level: string, points: number, next: string) =>
@@ -104,7 +104,7 @@ const WORDS = {
     helpLadder:
       'A wrong guess or a skip opens the next clip. On 16 s, keep guessing until you get it or give up.',
     helpLevels:
-      'Two sets a day. Easy has the songs everyone knows; Spicy has well-known songs that are not the first hit.',
+      'Two modes a day. Rookie has the songs everyone knows; Pro has well-known songs that are not the first hit.',
     helpFriend: 'Send your score to a friend: the link opens the same songs for them.',
     helpNote: 'New songs every day at midnight, Istanbul time. Clips are Apple Music previews.',
     start: 'Play',
@@ -132,14 +132,14 @@ const WORDS = {
     dayScore: (level: string, n: number) => `${level}, ${String(n)}. set`,
     daySongs: (weekday: string) => weekday,
     otherLevel: {
-      easy: 'Bugünün Kolay şarkıları seni bekliyor',
-      hard: 'Daha fazlası? Bugünün Acılı şarkıları',
+      easy: 'Bugünün Çaylak şarkıları seni bekliyor',
+      hard: 'Daha fazlası? Bugünün Usta şarkıları',
     } as Record<Level, string>,
-    levels: { easy: 'Kolay', hard: 'Acılı' } as Record<Level, string>,
-    levelsLabel: 'Seviye',
+    levels: { easy: 'Çaylak', hard: 'Usta' } as Record<Level, string>,
+    levelsLabel: 'Mod',
     entryName: 'Ne Çalıyor?',
-    entryHint: 'Şarkıyı 0,1 saniyeden tanı. Kolay ya da Acılı.',
-    entryLeft: (level: string, left: number) => `${level}’da ${String(left)} şarkı kaldı.`,
+    entryHint: 'Şarkıyı 0,1 saniyeden tanı. Çaylak ya da Usta.',
+    entryLeft: (level: string, left: number) => `${level}: ${String(left)} şarkı kaldı.`,
     entryDoneNext: (level: string, points: number, next: string) =>
       `${level}: ${String(points)} puan. Sırada ${next}.`,
     entryDoneLeft: (level: string, points: number) => `${level}: ${String(points)} puan.`,
@@ -207,7 +207,7 @@ const WORDS = {
     helpLadder:
       'Yanlış tahmin ya da geçmek sıradaki parçayı açar. 16 saniyede bilene ya da pes edene kadar tahmin edebilirsin.',
     helpLevels:
-      'Her gün iki set. Kolay’da herkesin bildiği şarkılar var; Acılı’da bilinen ama ilk akla gelmeyen şarkılar.',
+      'Her gün iki mod. Çaylak modunda herkesin bildiği şarkılar var; Usta modunda bilinen ama ilk akla gelmeyen şarkılar.',
     helpFriend: 'Puanını arkadaşına gönder: bağlantı ona aynı şarkıları açar.',
     helpNote:
       'Her gün gece yarısı, İstanbul saatiyle yeni şarkılar. Parçalar Apple Music önizlemeleridir.',
@@ -281,4 +281,20 @@ export interface RevealedSong {
   readonly year?: number;
   readonly artwork: string;
   readonly link: string;
+}
+
+/**
+ * Each level's mark: a volume knob. Its dial is a 270° arc; Rookie turns it a quarter of the way,
+ * Pro all the way up, and the knob's notch points where the dial stops. Ink only; the unlit
+ * part of the dial is faint (styles/song-levels.css).
+ */
+const DIAL_TRACK = 'M4.93 19.07A10 10 0 1 1 19.07 19.07';
+const DIAL: Readonly<Record<Level, { arc: string; notch: string }>> = {
+  easy: { arc: 'M4.93 19.07A10 10 0 0 1 4.93 4.93', notch: 'M12 12 9.45 9.45' },
+  hard: { arc: 'M4.93 19.07A10 10 0 1 1 19.07 19.07', notch: 'M12 12 14.55 14.55' },
+};
+
+export function levelMark(level: Level, size = 20): string {
+  const dial = DIAL[level];
+  return `<svg class="lvl-mark lvl-${level}" width="${String(size)}" height="${String(size)}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" aria-hidden="true"><path class="track" d="${DIAL_TRACK}"/><path class="lit" d="${dial.arc}"/><circle cx="12" cy="12" r="5.6" fill="currentColor" stroke="none"/><path class="notch" d="${dial.notch}"/></svg>`;
 }
