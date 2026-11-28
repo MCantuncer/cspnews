@@ -7,7 +7,7 @@ Asked for by Can on 2026-11-28: the songs were easier than he expected. Keep tod
 Only the songs. Rules, clips and points are the same, so a score means the same thing on both.
 
 - **Easy** (Kolay): the songs everyone hums within seconds, `data/picks/<genre>.txt`, at `/song`.
-- **Spicy** (Acılı): well-known songs by well-known artists that are not the first hit anyone thinks of (Tarkan's "Pare Pare" rather than "Şımarık"), `data/picks/hard/<genre>.txt`, at `/song/hard`. No song is in both levels (a test checks it).
+- **Spicy** (Acılı): well-known songs by well-known artists that are not the first hit anyone thinks of (Tarkan's "Pare Pare" rather than "Şımarık"), `data/picks/hard/<genre>.txt`, at `/song/spicy`. No song is in both levels (a test checks it).
 
 Each level has its own set number (Spicy set 1 was 2026-11-28), its own day in progress, stats and streak in the browser (Easy keeps its first storage keys, so nobody loses a streak), its own friend link and its own board (Easy keeps the board name it started with).
 
