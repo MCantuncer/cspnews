@@ -33,7 +33,7 @@ const wave = [5, 9, 6, 12, 8, 14, 10, 7, 13, 9, 15, 11, 6, 10, 13, 8, 12, 7, 9, 
 
 <Base title={`${words.title} | CSPNews`} description={words.lede} hour={latest ? editionHourFor(latest.slot) : 'dawn'} lang={lang}>
   <Header lang={lang} />
-  <main class="gh">
+  <main id="main" tabindex="-1" class="gh">
     <h1>{words.title}</h1>
     <p class="lede">{words.lede}</p>
 

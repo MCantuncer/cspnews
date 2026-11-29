@@ -31,7 +31,7 @@ const latest = loadBulletins()[0];
     latest ? (
       <BulletinContents published={latest} lang={lang} />
     ) : (
-      <main class="empty">
+      <main id="main" tabindex="-1" class="empty">
         <h1>{words.noBulletin}</h1>
         <p>{words.noBulletinBody}</p>
       </main>

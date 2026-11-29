@@ -57,7 +57,7 @@ const now: StoryNow[] = storiesIn(published, lang).map((story) => {
 });
 ---
 
-<main class="screen">
+<main id="main" tabindex="-1" class="screen">
   <h1>{bulletinName(published.slot, lang)}</h1>
   <p class="meta">
     {

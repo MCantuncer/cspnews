@@ -112,7 +112,7 @@ const earlierReports = earlier
   .reverse();
 ---
 
-<Base
+<Base footer={false}
   title={`${story.title} | CSPNews`}
   description={story.summary.what}
   image={shareImagePath(story.id)}
@@ -133,7 +133,7 @@ const earlierReports = earlier
   <aside class="rail">
     <Contents published={published} lang={lang} currentId={story.id} compact />
   </aside>
-  <main class="page" data-read-key={readKey(published, story)} data-section={story.section}>
+  <main id="main" tabindex="-1" class="page" data-read-key={readKey(published, story)} data-section={story.section}>
     <article class="story">
       <div class="lead" lang={story.language}>
         <p class="section-name" lang={lang}>{sectionName(story.section, lang)}</p>
