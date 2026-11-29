@@ -11,3 +11,7 @@ The Saved page is `/saved` (`/tr/saved`). It is a plain list: section, title, an
 ## Earlier bulletins
 
 `/archive` (`/tr/archive`) lists every published bulletin by month and day, newest first, a chip per bulletin. It is built at publish time from the bulletins that exist, so it needs no script and grows with the site. It is linked from the same settings sheet. A month grid was left out: with up to four bulletins a day, a day cell cannot hold four honest links on a phone.
+
+## Earlier bulletins as the day line
+
+Each day is one row with four fixed places, one for each bulletin of the day in its hour's colour. A bulletin that ran is a filled station with its time and opens it; one that did not run is a ring. The four names are said once at the top of each month, not on every box.

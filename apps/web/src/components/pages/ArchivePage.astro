@@ -8,7 +8,10 @@ import Base from '../../layouts/Base.astro';
 import { archiveMonths } from '../../lib/archive';
 import { loadBulletins } from '../../lib/bulletins';
 import type { InterfaceLanguage } from '../../lib/evidence';
+import { BULLETIN_SLOTS } from '@cspnews/core';
+
 import { formatWeekday } from '../../lib/format';
+import { bulletinName } from '../../lib/i18n';
 import { savedWords } from '../../lib/saved-words';
 
 interface Props {
@@ -41,6 +44,14 @@ const dayName = (date: string) => {
       months.map(({ month, days }) => (
         <section>
           <h2>{monthName(month)}</h2>
+          <p class="key" aria-hidden="true">
+            <span />
+            <span class="slots">
+              {BULLETIN_SLOTS.map((slot) => (
+                <span>{bulletinName(slot.id, lang).split(' ')[0]}</span>
+              ))}
+            </span>
+          </p>
           <ol>
             {days.map((entry) => {
               const { day, weekday } = dayName(entry.date);
@@ -51,9 +62,19 @@ const dayName = (date: string) => {
                     <span>{weekday}</span>
                   </span>
                   <span class="slots">
-                    {entry.bulletins.map((bulletin) => (
-                      <a href={bulletin.href}>{bulletin.name}</a>
-                    ))}
+                    {BULLETIN_SLOTS.map((slot) => {
+                      const bulletin = entry.bulletins.find((b) => b.slot === slot.id);
+                      return bulletin ? (
+                        <a href={bulletin.href} data-slot={slot.id} aria-label={bulletin.name}>
+                          <i />
+                          {slot.time}
+                        </a>
+                      ) : (
+                        <span class="none" data-slot={slot.id} aria-hidden="true">
+                          <i />
+                        </span>
+                      );
+                    })}
                   </span>
                 </li>
               );
@@ -89,9 +110,7 @@ const dayName = (date: string) => {
 
   h2 {
     color: var(--meta);
-    font: 700 14px / 1.3 var(--f-body);
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
+    font: 700 16px / 1.3 var(--f-body);
   }
 
   ol {
@@ -103,8 +122,8 @@ const dayName = (date: string) => {
 
   li {
     display: grid;
-    gap: 10px;
-    padding: 14px 0;
+    gap: 2px;
+    padding: 10px 0;
     border-top: 1px solid var(--line);
   }
 
@@ -124,29 +143,83 @@ const dayName = (date: string) => {
   @media (width >= 560px) {
     li {
       grid-template-columns: 140px 1fr;
-      align-items: baseline;
+      align-items: center;
     }
   }
 
+  /* One row a day, four fixed places: the day line again. A bulletin that ran is a station in
+     its edition colour with its time; one that did not is a faint ring. */
   .slots {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 
-  .slots a {
-    display: inline-flex;
+  .slots a,
+  .slots .none {
+    display: flex;
     align-items: center;
+    gap: 8px;
     min-height: 44px;
-    padding: 0 14px;
-    border: 1.5px solid var(--line2);
-    border-radius: 10px;
     color: var(--ink);
     font: 600 15px / 1 var(--f-body);
+    font-variant-numeric: tabular-nums;
     text-decoration: none;
   }
 
+  .slots i {
+    flex: none;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--slot);
+  }
+
+  .slots .none i {
+    background: none;
+    box-shadow: inset 0 0 0 1.5px var(--line2);
+  }
+
   .slots a:hover {
-    border-color: var(--ink);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+  }
+
+  [data-slot='morning'] {
+    --slot: var(--dawn);
+  }
+
+  [data-slot='midday'] {
+    --slot: var(--noon);
+  }
+
+  [data-slot='evening'] {
+    --slot: var(--dusk);
+  }
+
+  [data-slot='late'] {
+    --slot: var(--night);
+  }
+
+  .key {
+    display: grid;
+    gap: 10px;
+    margin-top: 14px;
+    color: var(--meta);
+    font: 500 14px / 1.3 var(--f-body);
+  }
+
+  .key > span:first-child {
+    display: none;
+  }
+
+  @media (width >= 560px) {
+    .key {
+      grid-template-columns: 140px 1fr;
+    }
+
+    .key > span:first-child {
+      display: block;
+    }
   }
 </style>
