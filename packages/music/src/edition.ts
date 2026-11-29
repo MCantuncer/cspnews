@@ -160,6 +160,8 @@ export const PickSchema = z
     reason: bilingual(200),
     evidence: z.array(EvidenceSchema).max(8),
     bpm: BpmSchema.optional(),
+    /** The record label, when a source names it: an Indie Dance pick may count by its label. */
+    label: text(80).optional(),
     /** Length in seconds. */
     duration: z.number().int().min(30).max(1800).optional(),
     /** Saved cover art, `media/music/<file>`. */

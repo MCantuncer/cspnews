@@ -16,13 +16,19 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 
-import { canonKey } from '../canon.js';
+import { canonKey, pickable } from '../canon.js';
 import { GENRES, type Genre } from '../edition.js';
-import { readCanon, readTaste } from '../files.js';
+import { readCanon, readScene, readTaste } from '../files.js';
 import { songKey } from '../song.js';
 import { parseAppleChart, itunesSearchUrl, parseITunesSearch } from './apple.js';
 import { parseBeatportChart } from './beatport.js';
-import { buildCandidates, snapshotOf, technoTempo, type Candidate } from './candidates.js';
+import {
+  buildCandidates,
+  indieDanceTempo,
+  snapshotOf,
+  technoTempo,
+  type Candidate,
+} from './candidates.js';
 import { CHARTS } from './charts.js';
 import {
   deezerPlaylistTracksUrl,
@@ -195,7 +201,14 @@ async function main(): Promise<void> {
   if (entries.length === 0) throw new Error('No chart could be read.');
 
   const snapshots = readHistory(historyDir).filter((snapshot) => snapshot.date !== date);
-  const day = buildCandidates(date, readAt, entries, new History(snapshots), readTaste());
+  const day = buildCandidates(
+    date,
+    readAt,
+    entries,
+    new History(snapshots),
+    readTaste(),
+    readScene(),
+  );
 
   for (const candidates of Object.values(day.genres)) {
     for (const candidate of candidates) {
@@ -223,17 +236,31 @@ async function main(): Promise<void> {
     (candidate) => candidate.bpm !== undefined && technoTempo(candidate.bpm),
   );
 
+  // Indie Dance runs at 108 to 130 BPM: a preview measured outside that is not Indie Dance.
+  for (const candidate of day.genres.indiedance) {
+    try {
+      await measureTempo(candidate);
+    } catch (error) {
+      failures.push({ source: `tempo ${candidate.key}`, reason: String(error) });
+    }
+  }
+  day.genres.indiedance = day.genres.indiedance.filter(
+    (candidate) => candidate.bpm === undefined || indieDanceTempo(candidate.bpm),
+  );
+
   const alltime = Object.fromEntries(GENRES.map((genre) => [genre, [] as Candidate[]])) as Record<
     Genre,
     Candidate[]
   >;
   for (const entry of readCanon()) {
+    if (!pickable(entry, date)) continue;
     const song: Candidate = {
       key: canonKey(entry),
       genre: entry.genre,
       title: entry.title,
       artists: entry.artists,
       ...(entry.bpm === undefined ? {} : { bpm: entry.bpm }),
+      ...(entry.label === undefined ? {} : { label: entry.label }),
       genreTags: [],
       links: {},
       evidence: [],

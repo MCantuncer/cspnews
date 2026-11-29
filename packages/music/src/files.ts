@@ -4,6 +4,7 @@ import { join } from 'node:path';
 import { parseCanon, type CanonEntry } from './canon.js';
 import { parseMusicEdition, type MusicEdition } from './edition.js';
 import { checkMusicEdition } from './rules.js';
+import { parseScene, type Scene } from './scene.js';
 import { parseTaste, type Taste } from './taste.js';
 
 /** Reading the package's lists and a folder of editions, for the check script and the tests. */
@@ -16,6 +17,10 @@ export function readCanon(): CanonEntry[] {
 
 export function readTaste(): Taste {
   return parseTaste(JSON.parse(readFileSync(new URL('taste.json', DATA), 'utf8')));
+}
+
+export function readScene(): Scene {
+  return parseScene(JSON.parse(readFileSync(new URL('indie-scene.json', DATA), 'utf8')));
 }
 
 export interface EditionFile {
@@ -43,12 +48,13 @@ export function problemsIn(
   editions: readonly EditionFile[],
   canon: readonly CanonEntry[],
   file?: string,
+  scene: Scene = readScene(),
 ): string[] {
   const history = editions.map((item) => item.edition);
   return editions
     .filter((item) => !file || item.file === file)
     .flatMap((item) =>
-      checkMusicEdition(item.edition, { history, canon }).map(
+      checkMusicEdition(item.edition, { history, canon, scene }).map(
         (problem) => `${item.file}: ${problem}`,
       ),
     );
