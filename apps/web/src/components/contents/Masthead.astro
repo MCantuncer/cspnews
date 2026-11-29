@@ -1,0 +1,231 @@
+---
+/**
+ * The bulletin's masthead (docs/design/decisions/masthead.md): the edition's time set large, its
+ * name and size in one sentence, and the day as a line of stations. A station is a bulletin of
+ * this day: filled and linked once published, the one on screen in the hour colour, a ring when
+ * it has not run yet.
+ */
+import { allBulletins, briefPath, bulletinPath, readingMinutes, type PublishedBulletin } from '../../lib/bulletins';
+import { dayStations } from '../../lib/day-stations';
+import type { InterfaceLanguage } from '../../lib/evidence';
+import { formatLongDate, formatTime } from '../../lib/format';
+import { bulletinName, bulletinSize, wordsFor } from '../../lib/i18n';
+import Icon from '../ui/Icon.astro';
+
+interface Props {
+  published: PublishedBulletin;
+  lang: InterfaceLanguage;
+}
+
+const { published, lang } = Astro.props;
+const words = wordsFor(lang);
+const { publishAt, stories } = published.bulletin;
+const sameDay = allBulletins().filter((b) => b.date === published.date);
+const stations = dayStations(
+  published.date,
+  published.slot,
+  sameDay.map((b) => b.slot),
+).map((station) => {
+  const other = sameDay.find((b) => b.slot === station.slot);
+  return {
+    ...station,
+    id: station.slot,
+    name: bulletinName(station.slot, lang),
+    href: other && !station.here ? bulletinPath(other, lang) : undefined,
+  };
+});
+---
+
+<header class="mast">
+  <p class="date">{formatLongDate(publishAt, lang)}</p>
+  <h1>
+    <span class="time">{formatTime(publishAt, lang)}</span>
+    <span class="name">{bulletinName(published.slot, lang)}</span>
+  </h1>
+  <ol class="day" style={`--n: ${String(stations.length)}`} aria-label={formatLongDate(publishAt, lang)}>
+    {
+      stations.map((station) => (
+        <li class:list={{ here: station.here, out: station.out }} data-slot={station.id}>
+          {station.href ? (
+            <a href={station.href} aria-label={`${station.name}, ${station.time}`}>
+              <i />
+              <span>{station.time}</span>
+            </a>
+          ) : (
+            <span class="stop" aria-current={station.here ? 'page' : undefined}>
+              <i />
+              <span>{station.time}</span>
+            </span>
+          )}
+        </li>
+      ))
+    }
+  </ol>
+  <p class="size">
+    {bulletinSize(stories.length, readingMinutes(published, lang), lang)}.
+    <a class="brief" href={briefPath(published, lang)}>
+      {words.brief}
+      <Icon name="next" size={18} />
+    </a>
+  </p>
+</header>
+
+<style>
+  .mast {
+    display: grid;
+    gap: 0;
+  }
+
+  .date {
+    color: var(--meta);
+    font: 500 15px / 1.3 var(--f-body);
+  }
+
+  h1 {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0 14px;
+    margin-top: 2px;
+  }
+
+  /* The one loud thing on the screen: the edition's hour. */
+  .time {
+    color: var(--ink);
+    font: 800 72px / 0.95 var(--f-head);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.045em;
+  }
+
+  .name {
+    color: var(--ink);
+    font: 800 22px / 1.1 var(--f-head);
+    letter-spacing: -0.02em;
+  }
+
+  /* The day line: one station a bulletin, evenly spaced, the line running through them. */
+  .day {
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(var(--n), minmax(0, 1fr));
+    margin: 22px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .day::before {
+    position: absolute;
+    top: 8px;
+    right: 0;
+    left: 0;
+    height: 2px;
+    background: var(--line2);
+    content: '';
+  }
+
+  .day a,
+  .day .stop {
+    position: relative;
+    display: grid;
+    justify-items: start;
+    gap: 8px;
+    min-height: 48px;
+    color: var(--meta);
+    font: 600 14px / 1 var(--f-body);
+    font-variant-numeric: tabular-nums;
+    text-decoration: none;
+  }
+
+  .day i {
+    width: 10px;
+    height: 10px;
+    margin: 4px 0;
+    border-radius: 50%;
+    background: var(--bg);
+    box-shadow: inset 0 0 0 2px var(--line2);
+  }
+
+  .day .out i {
+    background: var(--ink);
+    box-shadow: 0 0 0 4px var(--bg);
+  }
+
+  .day .out a {
+    color: var(--ink);
+  }
+
+  .day .here i {
+    width: 18px;
+    height: 18px;
+    margin: 0 0 0 -4px;
+    background: var(--hour);
+    box-shadow: 0 0 0 4px var(--bg);
+  }
+
+  .day .here .stop {
+    color: var(--ink);
+    font-weight: 800;
+  }
+
+  .day a:hover span {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .size {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0 16px;
+    margin-top: 10px;
+    color: var(--meta);
+    font: 400 16px / 1.5 var(--f-body);
+  }
+
+  .brief {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    color: var(--ink);
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-color: var(--line2);
+    text-underline-offset: 4px;
+  }
+
+  .brief :global(svg) {
+    color: var(--hour);
+  }
+
+  @media (width >= 768px) {
+    .mast {
+      grid-template-columns: auto minmax(0, 1fr);
+      column-gap: 56px;
+      align-items: end;
+    }
+
+    .date {
+      grid-column: 1 / -1;
+    }
+
+    .time {
+      font-size: 104px;
+    }
+
+    .name {
+      font-size: 28px;
+    }
+
+    .day {
+      grid-row: 2;
+      grid-column: 2;
+      margin: 0 0 6px;
+    }
+
+    .size {
+      grid-column: 1 / -1;
+      margin-top: 14px;
+    }
+  }
+</style>
