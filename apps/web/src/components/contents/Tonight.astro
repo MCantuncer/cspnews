@@ -4,6 +4,7 @@
  * from the bulletin's `tonight` list, as one card each. The Contents spine draws the station and
  * its title at the bottom of the bulletin; this draws the cards. Nothing when there are no rows.
  */
+import { ABROAD_PEOPLE } from '@cspnews/config';
 import { sortTonight, tonightIn, type TonightSide } from '@cspnews/core';
 
 import type { PublishedBulletin } from '../../lib/bulletins';
@@ -43,6 +44,14 @@ const rows = sortTonight(published.bulletin.tonight ?? []).map((item) => {
     status: tonightStatus(item, lang, builtAt, board),
     outcome: tonightOutcome(item),
     settled: isSettled(item),
+    several: (item.lines ?? []).length > 1,
+    // Two followed people in one match: each line says whose it is.
+    names: Object.fromEntries(
+      (item.people ?? []).flatMap((id) => {
+        const person = ABROAD_PEOPLE.find((p) => p.id === id);
+        return person ? [[id, person.name]] : [];
+      }),
+    ),
     marks: (item.lines ?? []).map((line) => ({
       line,
       absence: personAbsence(line, lang, item.sport),
@@ -66,7 +75,7 @@ const logo = (side: TonightSide | undefined) => (side?.team ? teamLogoUrl(side.t
 {
   rows.length > 0 && (
     <ul class="cards">
-      {rows.map(({ local, board, scorers, status, data, outcome, marks, settled }) => (
+      {rows.map(({ local, board, scorers, status, data, outcome, marks, settled, names, several }) => (
         <li
           class:list={['card', { board }]}
           data-tonight-row={data}
@@ -77,6 +86,7 @@ const logo = (side: TonightSide | undefined) => (side?.team ? teamLogoUrl(side.t
           data-live-ref={local.live?.ref}
           data-sport={local.sport}
           data-people={local.people?.join(' ')}
+          data-people-names={Object.keys(names).length > 1 ? JSON.stringify(names) : undefined}
           data-ours={
             local.home?.ours && !local.away?.ours
               ? 'home'
@@ -99,23 +109,28 @@ const logo = (side: TonightSide | undefined) => (side?.team ? teamLogoUrl(side.t
                 </div>
               )}
               {local.focus === 'person' && (
-                <span class="marks-line" data-marks>
-                  {marks.map((person) =>
-                    person.absence ? (
-                      <span class="marks absent">{person.absence}</span>
-                    ) : (
-                      person.marks.length > 0 && (
-                        <span class="marks" role="img" aria-label={person.label}>
-                          {person.marks.map((mark) => (
-                            <span class="mark">
-                              <span class="count">{mark.count}</span>
-                              <span class="word">{words.unit(mark.kind, mark.count, local.sport)}</span>
-                            </span>
-                          ))}
-                        </span>
-                      )
-                    ),
-                  )}
+                <span class:list={['marks-line', { several }]} data-marks>
+                  {marks.filter((p) => p.absence ?? p.marks.length > 0).map((person) => (
+                    <span class="person">
+                      {several && names[person.line.person] && (
+                        <span class="who">{names[person.line.person]}</span>
+                      )}
+                      {person.absence ? (
+                        <span class="marks absent">{person.absence}</span>
+                      ) : (
+                        person.marks.length > 0 && (
+                          <span class="marks" role="img" aria-label={person.label}>
+                            {person.marks.map((mark) => (
+                              <span class="mark">
+                                <span class="count">{mark.count}</span>
+                                <span class="word">{words.unit(mark.kind, mark.count, local.sport)}</span>
+                              </span>
+                            ))}
+                          </span>
+                        )
+                      )}
+                    </span>
+                  ))}
                 </span>
               )}
               <button
@@ -305,6 +320,32 @@ const logo = (side: TonightSide | undefined) => (side?.team ? teamLogoUrl(side.t
   }
 
   .marks-line:empty {
+    display: none;
+  }
+
+  /* One person: their numbers alone. Several: each under their own name, and the names leave
+     the card's title so nobody is said twice. */
+  .person {
+    display: contents;
+  }
+
+  .marks-line.several {
+    display: grid;
+    gap: 2px;
+    margin-top: 0;
+  }
+
+  .several .who {
+    color: var(--ink);
+    font: 700 18px / 1.25 var(--f-head);
+    letter-spacing: -0.01em;
+  }
+
+  .several .person:not(:first-child) .who {
+    margin-top: 10px;
+  }
+
+  .card:has(.marks-line.several) .head .name {
     display: none;
   }
 
