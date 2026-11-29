@@ -74,7 +74,6 @@ const tonightCount = compact ? 0 : (published.bulletin.tonight ?? []).length;
               const lead = i === 0 && !compact;
               const visual = compact ? undefined : storyVisual(story);
               const logos = compact ? [] : outletLogos(story.sources);
-              const [firstLogo] = logos;
               // Only a photo earns the full width; charts, maps and logos stay small.
               const wide = lead && visual?.kind === 'photo';
               return (
@@ -95,11 +94,6 @@ const tonightCount = compact ? 0 : (published.bulletin.tonight ?? []).length;
                     {!wide && !compact && visual && visual.kind !== 'none' && (
                       <span class="thumb" aria-hidden="true">
                         <VisualView visual={visual} lang={lang} storyLang={story.language} size="thumb" />
-                      </span>
-                    )}
-                    {!compact && visual?.kind === 'none' && firstLogo && (
-                      <span class="thumb logo-thumb" aria-hidden="true">
-                        <img src={firstLogo.src} alt="" loading="lazy" decoding="async" />
                       </span>
                     )}
                     <span class="text">
@@ -571,7 +565,7 @@ const tonightCount = compact ? 0 : (published.bulletin.tonight ?? []).length;
 
   /* Wide screens: each section reads like a front page, the lead on the left and the rest
      stacked beside it, so the screen is used without stretching any line. */
-  @media (width >= 1100px) {
+  @media (width >= 768px) {
     .contents:not(.compact) .stories {
       display: grid;
       grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
@@ -620,7 +614,7 @@ const tonightCount = compact ? 0 : (published.bulletin.tonight ?? []).length;
   /* The widest screens lay the day line flat, like the story timeline: the sections become
      stations along it, each one a column of its own, so the whole bulletin fits on one
      screen without any line growing longer than it reads well. */
-  @media (width >= 1400px) {
+  @media (width >= 1100px) {
     .contents:not(.compact) .spine {
       display: grid;
       grid-template-columns: repeat(var(--sections), minmax(0, 1fr));
@@ -727,5 +721,87 @@ const tonightCount = compact ? 0 : (published.bulletin.tonight ?? []).length;
 
   .compact .end {
     font-size: 15px;
+  }
+
+  /* Second pass (docs/design/decisions/type-ladder.md): colour stays on the line and its
+     stations, words stay in ink; a section's name is a label, its lead is the headline. */
+  .station {
+    color: var(--ink);
+  }
+
+  .contents:not(.compact) .station {
+    font-size: 19px;
+    letter-spacing: -0.01em;
+  }
+
+  .contents:not(.compact) .lead .title {
+    font-size: 27px;
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+  }
+
+  .contents:not(.compact) .section:first-child .lead .title {
+    font-size: 32px;
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+  }
+
+  @media (width < 1100px) {
+    .contents:not(.compact) .spine {
+      padding-left: 26px;
+    }
+
+    .contents:not(.compact) .spine::before {
+      left: 5px;
+    }
+
+    .contents:not(.compact) .stories::before {
+      left: -21px;
+    }
+
+    .contents:not(.compact) .station::before {
+      left: -26px;
+      width: 12px;
+      height: 12px;
+    }
+
+    .contents:not(.compact) :is(.row, .fold)::before {
+      left: -21px;
+      width: 9px;
+    }
+
+    .contents:not(.compact) .current::after {
+      left: -23px;
+    }
+
+    .contents:not(.compact) .end::before {
+      left: -26px;
+      width: 12px;
+      height: 12px;
+    }
+  }
+
+  @media (width >= 768px) {
+    .contents:not(.compact) .station {
+      font-size: 21px;
+    }
+
+    .contents:not(.compact) .lead .title {
+      font-size: 30px;
+    }
+
+    .contents:not(.compact) .section:first-child .lead .title {
+      font-size: 40px;
+    }
+  }
+
+  @media (width >= 1100px) {
+    .contents:not(.compact) .lead .title {
+      font-size: 28px;
+    }
+
+    .contents:not(.compact) .section:first-child .lead .title {
+      font-size: 34px;
+    }
   }
 </style>
