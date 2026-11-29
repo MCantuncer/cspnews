@@ -1,0 +1,425 @@
+{
+  "date": "2026-11-29",
+  "publishAt": "2026-11-29T18:00:00+03:00",
+  "genres": {
+    "global": [
+      {
+        "id": "lil-baby-dead-fresh",
+        "title": "Dead Fresh",
+        "artists": ["Lil Baby"],
+        "released": "2026-07-17",
+        "kind": "climbing",
+        "reason": {
+          "en": "Up from 83 to 69 on Deezer's Rap/Hip Hop chart and from 32 to 28 on Apple Music's US most played.",
+          "tr": "Deezer Rap/Hip Hop listesinde 83'ten 69'a, Apple Music ABD en çok dinlenenler listesinde 32'den 28'e çıktı."
+        },
+        "evidence": [
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 28,
+            "chart": "Apple Music US most played",
+            "at": "2026-11-29T14:30:08Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 32,
+            "chart": "Apple Music US most played",
+            "at": "2026-11-29T14:30:08Z",
+            "before": "2026-11-28",
+            "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/songs.json"
+          },
+          {
+            "source": "deezer",
+            "metric": "rank",
+            "value": 69,
+            "chart": "Deezer Rap/Hip Hop chart",
+            "at": "2026-11-29T14:30:08Z",
+            "url": "https://api.deezer.com/chart/116/tracks?limit=100"
+          },
+          {
+            "source": "deezer",
+            "metric": "rankBefore",
+            "value": 83,
+            "chart": "Deezer Rap/Hip Hop chart",
+            "at": "2026-11-29T14:30:08Z",
+            "before": "2026-11-28",
+            "url": "https://api.deezer.com/chart/116/tracks?limit=100"
+          }
+        ],
+        "duration": 157,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/80/37/748037d7-71c1-feff-4d38-3ef0a25578b6/26UMGIM85451.rgb.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/24/7b/78/247b7861-44ac-2946-3793-eaa3031c2c0f/mzaf_6272364162715580095.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Lil%20Baby%20Dead%20Fresh",
+          "appleMusic": "https://music.apple.com/us/album/dead-fresh/6790569132?i=6790569133"
+        }
+      },
+      {
+        "id": "clipse-grindin",
+        "title": "Grindin'",
+        "artists": ["Clipse"],
+        "released": "2002-08-20",
+        "kind": "alltime",
+        "reason": {
+          "en": "Pusha T and Malice flexing over the Neptunes' bare lunch-table beat, a 2002 coke-rap landmark.",
+          "tr": "Pusha T ve Malice, Neptunes'un çıplak, masa vuruşlu beat'i üstünde caka satıyor; 2002'nin coke-rap kilometre taşı."
+        },
+        "evidence": [],
+        "duration": 265,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6a/ef/25/6aef259e-9776-f668-6f9e-b4decfe9c85d/mzi.xhrxhuay.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/c1/09/d5c109e5-256d-2e61-bdd6-770dc1ccbc26/mzaf_9377108154637763759.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Clipse%20Grindin%27",
+          "appleMusic": "https://music.apple.com/us/album/grindin/389140434?i=389140438"
+        }
+      },
+      {
+        "id": "gang-starr-mass-appeal",
+        "title": "Mass Appeal",
+        "artists": ["Gang Starr"],
+        "released": "2006-12-26",
+        "kind": "alltime",
+        "reason": {
+          "en": "Guru's calm, cutting flow over DJ Premier's two-note loop, from Hard to Earn.",
+          "tr": "Guru'nun sakin ama keskin flow'u, DJ Premier'in iki notalık döngüsü üstünde; Hard to Earn albümünden."
+        },
+        "evidence": [],
+        "duration": 218,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/87/9d/a0/879da0f2-a8a8-7fb7-6d6e-bb07fd4f9138/13UABIM53984.rgb.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/c6/41/5ac64179-0c71-c07f-833a-34edcdae14db/mzaf_913104939012741066.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Gang%20Starr%20Mass%20Appeal",
+          "appleMusic": "https://music.apple.com/us/album/mass-appeal/720099358?i=720099920"
+        }
+      },
+      {
+        "id": "public-enemy-fight-the-power",
+        "title": "Fight the Power",
+        "artists": ["Public Enemy"],
+        "released": "1989-05-26",
+        "kind": "alltime",
+        "reason": {
+          "en": "Chuck D and Flavor Flav over the Bomb Squad's wall of samples, the 1989 anthem from Do the Right Thing.",
+          "tr": "Chuck D ve Flavor Flav, Bomb Squad'ın sample duvarı üstünde; Do the Right Thing filminin 1989 marşı."
+        },
+        "evidence": [],
+        "duration": 285,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5f/56/ff/5f56ff7b-71b3-3e5f-208a-3b20d96bb4b0/06UMGIM21173.rgb.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/61/32/e1613217-35ee-c7f2-560c-450c1f9034c0/mzaf_6375906548184350106.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Public%20Enemy%20Fight%20the%20Power",
+          "appleMusic": "https://music.apple.com/us/album/fight-the-power/1440837282?i=1440838444"
+        }
+      },
+      {
+        "id": "kendrick-lamar-alright",
+        "title": "Alright",
+        "artists": ["Kendrick Lamar"],
+        "released": "2015-03-15",
+        "kind": "alltime",
+        "reason": {
+          "en": "Kendrick's 2015 rallying cry from To Pimp a Butterfly, quick bars over a Pharrell and Sounwave beat.",
+          "tr": "Kendrick'in To Pimp a Butterfly'dan 2015 tarihli çağrısı; Pharrell ve Sounwave beat'i üstünde hızlı dizeler."
+        },
+        "evidence": [],
+        "duration": 219,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b5/a6/91/b5a69171-5232-3d5b-9c15-8963802f83dd/15UMGIM15814.rgb.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3b/27/4e/3b274eab-c2de-84c5-a68d-4f78f3269bac/mzaf_16117050990489545534.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Kendrick%20Lamar%20Alright",
+          "appleMusic": "https://music.apple.com/us/album/alright/1440871877?i=1440871886"
+        }
+      }
+    ],
+    "turkey": [
+      {
+        "id": "eypio-yalan",
+        "title": "Yalan",
+        "artists": ["Eypio"],
+        "released": "2026-11-26",
+        "kind": "new",
+        "reason": {
+          "en": "Out 3 days ago and already in at number 28 on Apple Music's Türkiye Hip-Hop/Rap chart.",
+          "tr": "Çıkalı 3 gün oldu, Apple Music Türkiye Hip-Hop/Rap listesine şimdiden 28. sıradan girdi."
+        },
+        "evidence": [
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 28,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-11-29T14:30:08Z",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          }
+        ],
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/bc/4b/97bc4bf6-b7ff-c1c6-2405-bc818d7023d8/cover.jpg/600x600bb.png",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/83/64/f18364c4-5202-f706-3c99-c1dbd4cbbb2b/mzaf_7291382518181784881.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Eypio%20Yalan",
+          "appleMusic": "https://music.apple.com/tr/album/yalan/6838759414"
+        }
+      },
+      {
+        "id": "keisan-lelele",
+        "title": "LELELE",
+        "artists": ["Keisan", "No.1"],
+        "released": "2026-11-27",
+        "kind": "new",
+        "reason": {
+          "en": "Keisan's new track, out 2 days ago and in at 38 on Apple Music's Türkiye Hip-Hop/Rap chart.",
+          "tr": "Keisan'ın yeni parçası; 2 gün önce çıktı, Apple Music Türkiye Hip-Hop/Rap listesine 38. sıradan girdi."
+        },
+        "evidence": [
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 38,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-11-29T14:30:08Z",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          }
+        ],
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/b5/8b/67b58b18-0257-7546-1e84-eb118da9f007/711641307310.jpg/600x600bb.png",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/74/ea/24/74ea247c-690d-3404-f21e-9ac9568aec20/mzaf_14965597973827364268.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Keisan%20LELELE",
+          "appleMusic": "https://music.apple.com/tr/album/lelele/6834447710"
+        }
+      },
+      {
+        "id": "blok3-degistiremezsin-yazilmissa",
+        "title": "Değiştiremezsin Yazılmışsa",
+        "artists": ["BLOK3"],
+        "released": "2026-06-04",
+        "kind": "climbing",
+        "reason": {
+          "en": "Up 20 places, from 33 to 13, on Apple Music's Türkiye Hip-Hop/Rap chart, and 21 on Spotify Türkiye.",
+          "tr": "Apple Music Türkiye Hip-Hop/Rap listesinde 33'ten 13'e, 20 basamak çıktı; Spotify Türkiye'de 21. sırada."
+        },
+        "evidence": [
+          {
+            "source": "spotify",
+            "metric": "rank",
+            "value": 21,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-11-29T14:30:08Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "plays",
+            "value": 211754,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-11-29T14:30:08Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "rankBefore",
+            "value": 20,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-11-29T14:30:08Z",
+            "before": "2026-11-28",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 12,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-11-29T14:30:08Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 12,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-11-29T14:30:08Z",
+            "before": "2026-11-28",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 13,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-11-29T14:30:08Z",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 33,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-11-29T14:30:08Z",
+            "before": "2026-11-28",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          }
+        ],
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/9b/d0/a69bd0ba-76af-bedd-9857-a6e2cb3087e0/cover.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/74/73/85747328-c6ce-a5a5-4bab-c5fabc25ac3c/mzaf_2914756635093297593.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/track/49a0nrWtmWU78F0itzjDJh",
+          "appleMusic": "https://music.apple.com/tr/album/de%C4%9Fi%C5%9Ftiremezsin-yaz%C4%B1lm%C4%B1%C5%9Fsa/6773420726?i=6773421062"
+        }
+      },
+      {
+        "id": "ceza-suspus",
+        "title": "Suspus",
+        "artists": ["Ceza"],
+        "released": "2015-05-26",
+        "kind": "alltime",
+        "reason": {
+          "en": "From Rapstar: Ceza at full speed, flexing verse after verse at the height of his run.",
+          "tr": "Rapstar'dan: Ceza tam hızda, zirve döneminde dize üstüne dize caka satıyor."
+        },
+        "evidence": [],
+        "duration": 249,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/80/99/8e/80998e57-d384-a9ab-2f0c-451c4a49f5f6/cover.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/a1/c6/1da1c6d7-9699-7ab3-6b71-cd71f9d796a9/mzaf_13429240603127997449.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Ceza%20Suspus",
+          "appleMusic": "https://music.apple.com/tr/album/suspus/1215787273?i=1215788130"
+        }
+      },
+      {
+        "id": "sagopa-kajmer-bir-pesimistin-gozyaslari",
+        "title": "Bir Pesimistin Gözyaşları",
+        "artists": ["Sagopa Kajmer", "Kolera"],
+        "released": "2004-04-03",
+        "kind": "alltime",
+        "reason": {
+          "en": "Title track of Sagopa Kajmer and Kolera's 2004 album, a dark, wordy underground classic.",
+          "tr": "Sagopa Kajmer ile Kolera'nın 2004 albümünün adını taşıyan parça; karanlık, kelime yüklü bir underground klasiği."
+        },
+        "evidence": [],
+        "duration": 263,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/d2/7d/42/d27d422b-46d3-2d47-7f94-5088c696844e/cover.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/37/55/d1/3755d1c0-e128-f78c-f85a-f3d17db32858/mzaf_6322415266630605686.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Sagopa%20Kajmer%20Bir%20Pesimistin%20G%C3%B6zya%C5%9Flar%C4%B1",
+          "appleMusic": "https://music.apple.com/tr/album/bir-pesimistin-g%C3%B6zya%C5%9Flar%C4%B1/1191604913?i=1191605041"
+        }
+      }
+    ],
+    "indiedance": [
+      {
+        "id": "philipp-kolbe-the-hill",
+        "title": "The Hill",
+        "artists": ["Philipp Kolbe"],
+        "released": "2026-11-20",
+        "kind": "new",
+        "reason": {
+          "en": "Out 9 days and up from 24 to 14 on Bandcamp's best-selling Indie Dance list.",
+          "tr": "Çıkalı 9 gün oldu; Bandcamp'in en çok satan Indie Dance listesinde 24'ten 14'e yükseldi."
+        },
+        "evidence": [
+          {
+            "source": "bandcamp",
+            "metric": "rank",
+            "value": 14,
+            "chart": "Bandcamp Indie Dance, best-selling",
+            "at": "2026-11-29T14:30:08Z",
+            "url": "https://bandcamp.com/discover/indie-dance"
+          },
+          {
+            "source": "bandcamp",
+            "metric": "rankBefore",
+            "value": 24,
+            "chart": "Bandcamp Indie Dance, best-selling",
+            "at": "2026-11-29T14:30:08Z",
+            "before": "2026-11-28",
+            "url": "https://bandcamp.com/discover/indie-dance"
+          }
+        ],
+        "duration": 219,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b5/bb/09/b5bb09b7-7b7c-9407-88ea-fd1800a9cc51/4255940804157_cover.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/0d/f4/220df45b-26ff-f2e7-6a58-8c3c08b9a056/mzaf_9601483469183516719.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Philipp%20Kolbe%20The%20Hill",
+          "appleMusic": "https://music.apple.com/us/album/the-hill/6815290189?i=6815290472"
+        }
+      },
+      {
+        "id": "dinosaur-l-go-bang",
+        "title": "Go Bang!",
+        "artists": ["Dinosaur L"],
+        "released": "2005-07-12",
+        "kind": "alltime",
+        "reason": {
+          "en": "Arthur Russell's Dinosaur L: loose, cowbell-heavy downtown disco that DJs from Larry Levan on kept spinning.",
+          "tr": "Arthur Russell'ın Dinosaur L'i: gevşek, cowbell yüklü downtown disco; Larry Levan'dan bu yana DJ'lerin çaldığı bir kayıt."
+        },
+        "evidence": [],
+        "duration": 453,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f3/71/dc/f371dc6f-4d17-bc58-5fdd-f793a6b87f66/mzi.nzqytsgx.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/03/df/44/03df4453-806c-91ce-def1-2cb07385eb65/mzaf_10268529322355355163.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Dinosaur%20L%20Go%20Bang%21",
+          "appleMusic": "https://music.apple.com/us/album/go-bang/250951219?i=250951389"
+        }
+      },
+      {
+        "id": "junior-boys-in-the-morning",
+        "title": "In the Morning",
+        "artists": ["Junior Boys"],
+        "released": "2006-08-14",
+        "kind": "alltime",
+        "reason": {
+          "en": "Junior Boys' 2006 single from So This Is Goodbye: whispered vocals over a nervous, clipped synth groove.",
+          "tr": "Junior Boys'un So This Is Goodbye'dan 2006 single'ı: gergin, kesik bir synth groove üstünde fısıltı vokaller."
+        },
+        "evidence": [],
+        "duration": 282,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features/5f/a6/63/dj.wdkmbdjq.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/20/dd/77/20dd772d-b173-1db2-a9eb-655ba81fb6f1/mzaf_17635492382259325071.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Junior%20Boys%20In%20the%20Morning",
+          "appleMusic": "https://music.apple.com/us/album/in-the-morning/162998588?i=162998590"
+        }
+      },
+      {
+        "id": "discodeine-synchronize",
+        "title": "Synchronize",
+        "artists": ["Discodeine", "Jarvis Cocker"],
+        "released": "2011-01-31",
+        "kind": "alltime",
+        "reason": {
+          "en": "Paris duo Discodeine with Jarvis Cocker, a slow-building cosmic-disco cut from their Pschent album.",
+          "tr": "Paris ikilisi Discodeine ve Jarvis Cocker; Pschent'ten çıkan albümlerinden ağır ağır yükselen bir cosmic disco parçası."
+        },
+        "evidence": [],
+        "duration": 387,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/a4/62/b0a462f6-a28a-e000-54e4-0747d4e32978/3596972376429.png/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/cf/e2/bbcfe285-f3bd-5253-92a3-af2a44b5b132/mzaf_9570494965905772029.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Discodeine%20Synchronize",
+          "appleMusic": "https://music.apple.com/us/album/synchronize-feat-jarvis-cocker/414281994?i=414282046"
+        }
+      },
+      {
+        "id": "justin-cudmore-out-run",
+        "title": "Out Run",
+        "artists": ["Justin Cudmore", "Brooks Mosher"],
+        "released": "2021-06-04",
+        "kind": "alltime",
+        "reason": {
+          "en": "Justin Cudmore and Brooks Mosher's acid-streaked electro chugger, a dark-disco scene favourite.",
+          "tr": "Justin Cudmore ve Brooks Mosher'ın acid izli electro parçası; dark disco sahnesinin sevdiği bir kayıt."
+        },
+        "evidence": [],
+        "duration": 387,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/13/1e/5f/131e5fe7-285f-8151-661c-984689d7efdd/5053760077121.png/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f7/a1/c4/f7a1c46b-f16e-a3eb-fe2a-9d42c7d2decd/mzaf_1609677185301081130.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Justin%20Cudmore%20Out%20Run",
+          "appleMusic": "https://music.apple.com/us/album/out-run/1569381774?i=1569381775"
+        }
+      }
+    ]
+  }
+}
