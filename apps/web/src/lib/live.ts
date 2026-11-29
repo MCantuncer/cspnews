@@ -242,6 +242,25 @@ export function justStarted(row: string | undefined, now: Date): boolean {
   return since >= 0 && since < SOON_MINUTES * 60_000;
 }
 
+/**
+ * The lines that belong on one row. The live source answers for everyone we follow, so a
+ * finished match comes back with a "not in the squad" line for each person who was never part
+ * of it: a row shows only the people it follows, each of them once. A row that names nobody
+ * keeps the lines with numbers and drops the absences it cannot place.
+ */
+export function linesFor(
+  lines: readonly PersonLine[],
+  people: readonly string[] | undefined,
+): PersonLine[] {
+  const seen = new Set<string>();
+  return lines.filter((line) => {
+    if (seen.has(line.person)) return false;
+    if (people ? !people.includes(line.person) : line.didNotPlay === 'notInSquad') return false;
+    seen.add(line.person);
+    return true;
+  });
+}
+
 /** Puts one score on every element that shows that match. */
 export function applyScore(root: ParentNode, score: LiveScore, now = new Date()) {
   const line = scoreLine(score);
@@ -306,7 +325,10 @@ export function applyScore(root: ParentNode, score: LiveScore, now = new Date())
       }
     }
     const name = element.querySelector('[data-marks]');
-    if (name && score.lines) drawMarks(name, score.lines, lang, element.dataset.sport);
+    if (name && score.lines) {
+      const people = element.dataset.people?.split(' ').filter(Boolean);
+      drawMarks(name, linesFor(score.lines, people), lang, element.dataset.sport);
+    }
   }
 }
 

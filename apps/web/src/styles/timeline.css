@@ -55,8 +55,10 @@
 /* Folded: stations spaced evenly on one horizontal line. */
 .tl__across {
   position: relative;
-  display: grid;
-  grid-template-columns: repeat(var(--n), minmax(0, 1fr));
+  --gap-w: 30px;
+  --step-w: calc((100% - var(--gaps, 0) * var(--gap-w)) / (var(--n) - var(--gaps, 0)));
+
+  display: flex;
   margin: 14px 0 0;
   padding: 0;
   list-style: none;
@@ -69,8 +71,8 @@
 .tl__across::before {
   position: absolute;
   top: 41px;
-  right: calc(50% / var(--n));
-  left: calc(50% / var(--n));
+  right: calc(var(--step-w) / 2);
+  left: calc(var(--step-w) / 2);
   height: 2px;
   background: var(--ink);
   content: '';
@@ -80,10 +82,18 @@
   position: relative;
   display: flex;
   flex-direction: column;
+  flex: 1 1 0;
   align-items: center;
   min-width: 0;
-  padding: 0 4px;
+  padding: 0 2px;
   text-align: center;
+}
+
+/* The "+N" marker only needs its own width; the steps with words share the rest, so a word
+   like "Confirmed" stays whole on a phone. */
+.tl__across .tl__gap {
+  flex: 0 0 var(--gap-w);
+  padding: 0;
 }
 
 .tl__across .tl__when {
@@ -105,7 +115,7 @@
   max-width: 100%;
   color: var(--ink);
   font: 700 13px / 1.3 var(--f-body);
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
 }
 
 /* The "+N" marker sits on the line with the background behind it, so the line looks broken. */
@@ -288,5 +298,12 @@
 
   .tl--series .tl__across .tl__title {
     font-size: 22px;
+  }
+}
+
+/* Phones: the step words go one size down so the longest one fits its share of the line. */
+@media (width < 480px) {
+  .tl__across .tl__title {
+    font-size: 12px;
   }
 }
