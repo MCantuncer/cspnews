@@ -43,7 +43,7 @@ const reporters = transferReporters(move);
 const photo = move.image ? photoUrl(move.id) : undefined;
 ---
 
-<Base
+<Base footer={false}
   title={`${move.title} | CSPNews`}
   description={move.now}
   image={shareImagePath(move.id)}
@@ -58,7 +58,7 @@ const photo = move.image ? photoUrl(move.id) : undefined;
     contentsLabel={words.contents}
   />
   <HotLine lang={lang} />
-  <main class="move" data-section="transfers" lang={move.language}>
+  <main id="main" tabindex="-1" class="move" data-section="transfers" lang={move.language}>
     <a class="back" href={bulletinPath(published, lang)}>
       <Icon name="back" size={18} />
       {words.backToBulletin}

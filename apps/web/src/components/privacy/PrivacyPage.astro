@@ -22,7 +22,7 @@ const updated = new Intl.DateTimeFormat(lang === 'tr' ? 'tr-TR' : 'en-GB', {
 
 <Base title={`${t.title} | CSPNews`} lang={lang} description={t.intro}>
   <Header bulletinName={t.title} lang={lang} />
-  <main class="privacy">
+  <main id="main" tabindex="-1" class="privacy">
     <h1>{t.title}</h1>
     <p class="lead">{t.intro}</p>
     <p class="meta">

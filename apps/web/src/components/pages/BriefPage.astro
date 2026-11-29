@@ -51,7 +51,7 @@ const groups = storiesBySection(published, lang);
     contentsLabel={words.contents}
   />
   <HotLine lang={lang} />
-  <main class="brief">
+  <main id="main" tabindex="-1" class="brief">
     <h1>{words.brief}</h1>
     <p class="meta">{name}, {formatLongDate(published.bulletin.publishAt, lang)}. {words.briefHint}</p>
 

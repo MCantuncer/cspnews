@@ -40,7 +40,7 @@ const latest = loadBulletins()[0];
 const BARS = 56;
 ---
 
-<Base
+<Base footer={false}
   title={`${words.name}${level === 'easy' ? '' : ` ${words.levels[level]}`} | CSPNews`}
   description={words.helpTitle}
   hour={latest ? editionHourFor(latest.slot) : 'dawn'}
@@ -94,7 +94,7 @@ const BARS = 56;
       </div>
     </div>
 
-    <main class="sg-stage" data-stage>
+    <main id="main" tabindex="-1" class="sg-stage" data-stage>
       <div class="sg-wave" aria-hidden="true">
         <div class="sg-bars" data-bars>
           {Array.from({ length: BARS }, () => <i />)}

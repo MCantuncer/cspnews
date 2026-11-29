@@ -1,6 +1,7 @@
 ---
 import '../styles/base.css';
 
+import Footer from '../components/Footer.astro';
 import Ruler from '../components/Ruler.astro';
 
 import type { EditionHour } from '../lib/edition';
@@ -24,9 +25,12 @@ interface Props {
   image?: string;
   /** `article` for a story, `website` for everything else. */
   kind?: 'article' | 'website';
+  /** Stories and the games keep the screen to one thing and leave the closing line out. */
+  footer?: boolean;
 }
 
 const {
+  footer = true,
   title,
   description = 'A personal newsroom: four calm bulletins a day.',
   hour = 'dawn',
@@ -83,6 +87,8 @@ const picture = absoluteUrl(image);
       data-device="#11100e"
     />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
     <title>{title}</title>
     <script is:inline>
       // Apply saved reading settings before first paint, so the page never flashes the wrong theme.
@@ -120,7 +126,9 @@ const picture = absoluteUrl(image);
     </script>
   </head>
   <body>
+    <a class="skip-link" href="#main">{lang === 'tr' ? 'İçeriğe geç' : 'Skip to content'}</a>
     <slot />
+    {footer && <Footer lang={lang} />}
     <Ruler />
   </body>
 </html>
