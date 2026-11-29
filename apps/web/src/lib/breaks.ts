@@ -44,7 +44,7 @@ type Words = Record<InterfaceLanguage, { cue: string; how: string }>;
 export interface Move {
   id: string;
   words: Words;
-  keys: ReadonlyArray<readonly [number, Partial<Pose>]>;
+  keys: readonly (readonly [number, Partial<Pose>])[];
 }
 
 export interface Routine {
@@ -60,8 +60,8 @@ export type RoutineId = (typeof ROUTINE_IDS)[number];
 function repeat(
   times: number,
   every: number,
-  keys: ReadonlyArray<readonly [number, Partial<Pose>]>,
-): Array<readonly [number, Partial<Pose>]> {
+  keys: readonly (readonly [number, Partial<Pose>])[],
+): (readonly [number, Partial<Pose>])[] {
   return Array.from({ length: times }, (_, round) =>
     keys.map(([at, pose]) => [at + round * every, pose] as const),
   ).flat();
@@ -100,7 +100,10 @@ export const ROUTINES: readonly Routine[] = [
       {
         id: 'turn',
         words: {
-          en: { cue: 'Turn to one side', how: 'Only as far as is easy. Hold, then the other side.' },
+          en: {
+            cue: 'Turn to one side',
+            how: 'Only as far as is easy. Hold, then the other side.',
+          },
           tr: { cue: 'Bir yana dön', how: 'Rahat olduğu kadar. Bekle, sonra öbür yana.' },
         },
         keys: [
@@ -116,8 +119,14 @@ export const ROUTINES: readonly Routine[] = [
       {
         id: 'tilt',
         words: {
-          en: { cue: 'Ear towards your shoulder', how: 'Keep the shoulder down. Hold, then the other side.' },
-          tr: { cue: 'Kulağını omzuna yaklaştır', how: 'Omzun aşağıda kalsın. Bekle, sonra öbür yana.' },
+          en: {
+            cue: 'Ear towards your shoulder',
+            how: 'Keep the shoulder down. Hold, then the other side.',
+          },
+          tr: {
+            cue: 'Kulağını omzuna yaklaştır',
+            how: 'Omzun aşağıda kalsın. Bekle, sonra öbür yana.',
+          },
         },
         keys: [
           [0, {}],
@@ -132,8 +141,14 @@ export const ROUTINES: readonly Routine[] = [
       {
         id: 'half-circle',
         words: {
-          en: { cue: 'Half circles, in front', how: 'Shoulder to chest to shoulder. Never roll back.' },
-          tr: { cue: 'Önden yarım daireler', how: 'Omuzdan göğse, göğüsten omza. Asla arkaya değil.' },
+          en: {
+            cue: 'Half circles, in front',
+            how: 'Shoulder to chest to shoulder. Never roll back.',
+          },
+          tr: {
+            cue: 'Önden yarım daireler',
+            how: 'Omuzdan göğse, göğüsten omza. Asla arkaya değil.',
+          },
         },
         keys: [
           [0, {}],
@@ -207,8 +222,14 @@ export const ROUTINES: readonly Routine[] = [
       {
         id: 'far',
         words: {
-          en: { cue: 'Look at something far away', how: 'Six metres or more. Let your eyes rest on it.' },
-          tr: { cue: 'Uzakta bir noktaya bak', how: 'Altı metre ya da daha uzağa. Gözlerin orada dinlensin.' },
+          en: {
+            cue: 'Look at something far away',
+            how: 'Six metres or more. Let your eyes rest on it.',
+          },
+          tr: {
+            cue: 'Uzakta bir noktaya bak',
+            how: 'Altı metre ya da daha uzağa. Gözlerin orada dinlensin.',
+          },
         },
         keys: [
           [0, {}],
@@ -240,7 +261,10 @@ export const ROUTINES: readonly Routine[] = [
       {
         id: 'slow',
         words: {
-          en: { cue: 'In for four, out for six', how: 'Through the nose. Let the out-breath be longer.' },
+          en: {
+            cue: 'In for four, out for six',
+            how: 'Through the nose. Let the out-breath be longer.',
+          },
           tr: { cue: 'Dörtte al, altıda ver', how: 'Burundan. Verişin daha uzun olsun.' },
         },
         keys: [
@@ -292,9 +316,13 @@ export function poseAt(move: Move, at: number, still = false): Pose {
     if (!before || !after || at > after[0]) continue;
     const from = full(before[1]);
     const to = full(after[1]);
-    const share = still ? (at - before[0] >= (after[0] - before[0]) / 2 ? 1 : 0) : ease((at - before[0]) / (after[0] - before[0]));
+    const share = still
+      ? at - before[0] >= (after[0] - before[0]) / 2
+        ? 1
+        : 0
+      : ease((at - before[0]) / (after[0] - before[0]));
     const pose = { ...LEVEL };
-    for (const key of Object.keys(pose) as Array<keyof Pose>) {
+    for (const key of Object.keys(pose) as (keyof Pose)[]) {
       pose[key] = from[key] + (to[key] - from[key]) * share;
     }
     return pose;
@@ -405,7 +433,9 @@ export function suggest(state: BreakState, after?: RoutineId): RoutineId {
   const order = ROUTINE_IDS.filter((id) => id !== after);
   const never = order.find((id) => !state.done[id]);
   if (never) return never;
-  return [...order].sort((a, b) => (state.done[a] ?? '').localeCompare(state.done[b] ?? ''))[0] ?? 'neck';
+  return (
+    [...order].sort((a, b) => (state.done[a] ?? '').localeCompare(state.done[b] ?? ''))[0] ?? 'neck'
+  );
 }
 
 /** The local calendar day, as stored in `day`. */
@@ -460,8 +490,7 @@ const WORDS = {
     skip: 'Sonraki hareket',
     hold: 'Bekle',
     doneTitle: 'Tamam',
-    doneCount: (n: number) =>
-      n === 1 ? 'Bugünkü ilk molan.' : `Bugünkü ${String(n)}. molan.`,
+    doneCount: (n: number) => (n === 1 ? 'Bugünkü ilk molan.' : `Bugünkü ${String(n)}. molan.`),
     oneMore: (name: string) => `Bir tane daha: ${name}`,
     back: 'Okumaya dön',
     remind: 'Hatırlat',

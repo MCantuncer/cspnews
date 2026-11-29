@@ -33,7 +33,11 @@ function orient(point: Vec, pose: Pose): Vec {
   const roll = rad(pose.roll);
   const x3 = x1 * Math.cos(roll) - y2 * Math.sin(roll);
   const y3 = x1 * Math.sin(roll) + y2 * Math.cos(roll);
-  return [x3, y3 * Math.cos(CAMERA) + z2 * Math.sin(CAMERA), -y3 * Math.sin(CAMERA) + z2 * Math.cos(CAMERA)];
+  return [
+    x3,
+    y3 * Math.cos(CAMERA) + z2 * Math.sin(CAMERA),
+    -y3 * Math.sin(CAMERA) + z2 * Math.cos(CAMERA),
+  ];
 }
 
 /** Where the head's centre is: tilting swings it around the neck base. */
@@ -83,7 +87,7 @@ export interface Figure {
 export function drawFigure(pose: Pose): Figure {
   const centre = headCentre(pose);
   const [fx, fy, fz] = orient([0, 0, 1], pose);
-  const lift = pose.lift * 14;
+  const lift = pose.lift * 20;
   const inward = pose.back * 10;
   const top = 168 - lift;
   // The neck: two short lines from under the head to the shoulders.

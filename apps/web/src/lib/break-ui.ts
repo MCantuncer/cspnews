@@ -60,18 +60,17 @@ export function startBreaks(): void {
   if (!button || !sheet) return;
   const lang: InterfaceLanguage = sheet.dataset.lang === 'tr' ? 'tr' : 'en';
   const words = breakWords(lang);
-  const q = <T extends Element>(selector: string) => sheet.querySelector<T>(selector);
   const ring = button.querySelector<SVGCircleElement>('[data-break-fill]');
-  const since = q<HTMLElement>('[data-break-since]');
-  const cue = q<HTMLElement>('[data-break-cue]');
-  const how = q<HTMLElement>('[data-break-how]');
-  const hold = q<HTMLElement>('[data-break-hold]');
-  const go = q<HTMLButtonElement>('[data-break-go]');
-  const next = q<HTMLButtonElement>('[data-break-next]');
-  const more = q<HTMLButtonElement>('[data-break-more]');
-  const stations = q<HTMLElement>('[data-break-stations]');
-  const run = q<HTMLElement>('[data-break-run]');
-  const figure = q<SVGSVGElement>('[data-break-figure]');
+  const since = sheet.querySelector<HTMLElement>('[data-break-since]');
+  const cue = sheet.querySelector<HTMLElement>('[data-break-cue]');
+  const how = sheet.querySelector<HTMLElement>('[data-break-how]');
+  const hold = sheet.querySelector<HTMLElement>('[data-break-hold]');
+  const go = sheet.querySelector<HTMLButtonElement>('[data-break-go]');
+  const next = sheet.querySelector<HTMLButtonElement>('[data-break-next]');
+  const more = sheet.querySelector<HTMLButtonElement>('[data-break-more]');
+  const stations = sheet.querySelector<HTMLElement>('[data-break-stations]');
+  const run = sheet.querySelector<HTMLElement>('[data-break-run]');
+  const figure = sheet.querySelector<SVGSVGElement>('[data-break-figure]');
   const choices = [...sheet.querySelectorAll<HTMLButtonElement>('[data-routine]')];
   const everyButtons = [...sheet.querySelectorAll<HTMLButtonElement>('[data-every]')];
   const still = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -164,8 +163,11 @@ export function startBreaks(): void {
     const total = routineLength(routine);
     const place = at === null ? null : placeIn(routine, at);
     const index = finished ? routine.moves.length : (place?.index ?? 0);
-    for (const [stopIndex, stop] of [...(stations?.querySelectorAll<HTMLElement>('.brk-stop') ?? [])].entries()) {
-      stop.dataset.state = stopIndex < index ? 'done' : stopIndex === index && at !== null ? 'now' : '';
+    for (const [stopIndex, stop] of [
+      ...(stations?.querySelectorAll<HTMLElement>('.brk-stop') ?? []),
+    ].entries()) {
+      stop.dataset.state =
+        stopIndex < index ? 'done' : stopIndex === index && at !== null ? 'now' : '';
     }
     run?.style.setProperty('width', `${String(finished ? 100 : ((at ?? 0) / total) * 100)}%`);
     for (const choice of choices) {
@@ -250,7 +252,7 @@ export function startBreaks(): void {
       sheet.close();
       return;
     }
-    if (at === null) at = 0;
+    at ??= 0;
     if (playing) {
       stop();
       show();
