@@ -428,9 +428,31 @@ const now: StoryNow[] = storiesIn(published, lang).map((story) => {
   }
 
   @media (width >= 1100px) {
+    /* The masthead leaves the right of the first row free: the music and the two games take
+       it as three quiet rows, so they are one glance away without pushing the news down. */
     .screen {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(400px, 500px);
+      column-gap: 72px;
       max-width: 1600px;
       padding-top: 56px;
+    }
+
+    .screen > :global(*) {
+      grid-column: 1 / -1;
+    }
+
+    .screen > :global(.mast) {
+      grid-row: 1;
+      grid-column: 1;
+    }
+
+    .screen > .extras {
+      display: block;
+      grid-row: 1;
+      grid-column: 2;
+      align-self: end;
+      margin: 0;
     }
   }
 
