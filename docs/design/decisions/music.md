@@ -39,3 +39,7 @@ Every pick is kept: `/music/crate` lists them all, newest day first, filterable 
 | Play all 15           | 15’ini de çal                |
 | Crate                 | Plak kutusu                  |
 | Kept by you           | Sakladıkların                |
+
+## Say it once
+
+A track row does not repeat "30-second preview" or "Full song" on every row: the play button is the preview, and Spotify and Apple Music are plain links on the same line as the keep button, each at least 44 px tall.
