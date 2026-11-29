@@ -33,28 +33,22 @@ const rows = [
 </dl>
 
 <style>
-  /* A faint field in the section's hue holds the three lines together (falls back to plain
-     hairlines outside a section). */
+  /* No tinted box (docs/design/decisions/story-page.md). One rule in the section's hue opens the three lines, hairlines
+     part them, and the first line (what happened) reads as the story's standfirst. */
   .summary {
     margin-top: 32px;
-    padding: 4px 20px;
-    border-radius: 14px;
-    background: color-mix(in srgb, var(--sec) 8%, transparent);
+    border-top: 2px solid var(--sec, var(--line2));
   }
 
   .row {
     display: grid;
     gap: 4px;
     padding: 16px 0;
-    border-bottom: 1px solid color-mix(in srgb, var(--sec) 22%, transparent);
-  }
-
-  .row:last-child {
-    border-bottom: 0;
+    border-bottom: 1px solid var(--line);
   }
 
   dt {
-    color: color-mix(in srgb, var(--sec) 55%, var(--ink));
+    color: var(--meta);
     font: 700 15px / 1.5 var(--f-body);
   }
 
@@ -62,6 +56,10 @@ const rows = [
     margin: 0;
     color: var(--ink);
     font: 400 18px / 1.5 var(--f-body);
+  }
+
+  .row:first-child dd {
+    font: 600 20px / 1.4 var(--f-body);
   }
 
   @media (width >= 720px) {
@@ -73,6 +71,10 @@ const rows = [
     dt {
       font-size: 16px;
       line-height: 1.7;
+    }
+
+    .row:first-child dt {
+      line-height: 1.75;
     }
   }
 </style>
