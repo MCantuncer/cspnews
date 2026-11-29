@@ -1,0 +1,585 @@
+---
+/**
+ * The break circle: a small ring in the header, left of the reader corner, that fills as the
+ * reader reads. It never pops up, sounds or blinks; when the ring is full it takes the hour's
+ * colour and waits. Tapping it opens a sheet with short guided routines (neck, shoulders, eyes,
+ * breathing) shown by an animated figure (lib/break-figure.ts). Everything is kept in this
+ * browser (lib/breaks.ts). Design notes: docs/design/decisions/breaks.md.
+ */
+import type { InterfaceLanguage } from '../../lib/evidence';
+import { drawFigure, VIEW } from '../../lib/break-figure';
+import { breakWords, LEVEL, REMIND_EVERY, ROUTINES, routineLength } from '../../lib/breaks';
+import { wordsFor } from '../../lib/i18n';
+import Icon from '../ui/Icon.astro';
+
+interface Props {
+  lang: InterfaceLanguage;
+}
+
+const { lang } = Astro.props;
+const words = breakWords(lang);
+const close = wordsFor(lang).close;
+const figure = drawFigure(LEVEL);
+const first = ROUTINES[0];
+const firstMove = first?.moves[0];
+const routineData = ROUTINES.map((routine) => ({
+  id: routine.id,
+  name: routine.name[lang],
+  minutes: Math.max(1, Math.round(routineLength(routine) / 60)),
+}));
+---
+
+<button
+  type="button"
+  class="brk-button"
+  aria-haspopup="dialog"
+  aria-label={words.open}
+  data-break-button
+>
+  <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true" focusable="false">
+    <circle class="brk-track" cx="18" cy="18" r="16" />
+    <circle class="brk-fill" cx="18" cy="18" r="16" pathLength="100" data-break-fill />
+    <circle class="brk-head" cx="18" cy="17" r="8" />
+    <path class="brk-globe-s" d="M18 9a4.8 8 0 0 1 0 16M10 17a8 2.4 0 0 0 16 0" />
+    <circle class="brk-dot" cx="22.6" cy="19" r="2" />
+  </svg>
+</button>
+
+<dialog
+  class="brk-sheet"
+  aria-labelledby="brk-title"
+  data-break-sheet
+  data-lang={lang}
+  data-routines={JSON.stringify(routineData)}
+>
+  <div class="brk-panel" tabindex="-1">
+    <div class="brk-top">
+      <div>
+        <h2 id="brk-title">{words.title}</h2>
+        <p class="brk-since" data-break-since></p>
+      </div>
+      <form method="dialog">
+        <button type="submit" class="brk-close" aria-label={close}>
+          <Icon name="close" size={22} />
+        </button>
+      </form>
+    </div>
+
+    <div class="brk-choose" role="radiogroup" aria-label={words.routines} data-break-choose>
+      {
+        routineData.map((routine, index) => (
+          <button
+            type="button"
+            role="radio"
+            class="brk-choice"
+            aria-checked={index === 0 ? 'true' : 'false'}
+            data-routine={routine.id}
+          >
+            <b>{routine.name}</b>
+            <span>{words.length(routine.minutes)}</span>
+          </button>
+        ))
+      }
+    </div>
+
+    <div class="brk-stage">
+      <svg
+        class="brk-figure"
+        viewBox={`0 0 ${String(VIEW)} ${String(VIEW)}`}
+        aria-hidden="true"
+        focusable="false"
+        data-break-figure
+      >
+        <g class="brk-far" data-part="far" opacity="0">
+          <line x1="20" y1="14" x2="220" y2="14" />
+          <circle cx="200" cy="14" r="4" />
+        </g>
+        <circle class="brk-breath" cx="120" cy="196" r={figure.breath} data-part="breath" opacity="0" />
+        <path class="brk-line" d={figure.shoulders} data-part="shoulders" />
+        <path class="brk-line" d={figure.neck} data-part="neck" />
+        <circle
+          class="brk-line brk-skull"
+          cx={figure.head.x}
+          cy={figure.head.y}
+          r={figure.head.r}
+          data-part="head"
+        />
+        <g class="brk-back" data-part="back">
+          <path d="" data-part="meridian-back" />
+          <path d="" data-part="equator-back" />
+        </g>
+        <g data-part="globe">
+          <path class="brk-globe" d={figure.meridian} data-part="meridian" />
+          <path class="brk-globe" d={figure.equator} data-part="equator" />
+        </g>
+        <circle class="brk-face" cx={figure.face.x} cy={figure.face.y} r="6" data-part="face" />
+        <line class="brk-shut" x1="0" y1="0" x2="0" y2="0" data-part="shut" />
+      </svg>
+    </div>
+
+    <div class="brk-say" aria-live="polite">
+      <div class="brk-cue-row">
+        <h3 class="brk-cue" data-break-cue>{firstMove?.words[lang].cue}</h3>
+        <span class="brk-hold" data-break-hold></span>
+      </div>
+      <p class="brk-how" data-break-how>{firstMove?.words[lang].how}</p>
+    </div>
+
+    <div class="brk-stations" aria-hidden="true" data-break-stations>
+      <span class="brk-rail"><span class="brk-run" data-break-run></span></span>
+    </div>
+
+    <div class="brk-actions">
+      <button type="button" class="brk-go" data-break-go>{words.start}</button>
+      <button type="button" class="brk-next" data-break-next aria-label={words.skip} hidden>
+        <Icon name="more" size={22} />
+      </button>
+    </div>
+    <button type="button" class="brk-more" data-break-more hidden></button>
+
+    <div class="brk-remind">
+      <h3 id="brk-remind">{words.remind}</h3>
+      <div class="brk-seg" role="radiogroup" aria-labelledby="brk-remind" data-break-every>
+        {
+          REMIND_EVERY.map((every) => (
+            <button type="button" role="radio" class="brk-every" aria-checked="false" data-every={every}>
+              {words.every(every)}
+            </button>
+          ))
+        }
+      </div>
+      <p class="brk-note">{words.care}</p>
+    </div>
+  </div>
+</dialog>
+
+<script>
+  import { startBreaks } from '../../lib/break-ui';
+
+  startBreaks();
+</script>
+
+<style>
+  .brk-button {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    margin-left: auto;
+    padding: 0;
+    border: 0;
+    border-radius: 10px;
+    background: none;
+    color: var(--ink);
+    cursor: pointer;
+  }
+
+  .brk-button:hover {
+    background: var(--surf);
+  }
+
+  .brk-button svg {
+    display: block;
+    fill: none;
+    stroke-linecap: round;
+  }
+
+  .brk-track {
+    stroke: var(--line);
+    stroke-width: 2;
+  }
+
+  .brk-fill {
+    stroke: var(--meta);
+    stroke-width: 2;
+    stroke-dasharray: 100;
+    stroke-dashoffset: 100;
+    transform: rotate(-90deg);
+    transform-origin: 18px 18px;
+    transition: stroke-dashoffset 600ms var(--ease-out);
+  }
+
+  .brk-head {
+    stroke: var(--ink);
+    stroke-width: 1.75;
+  }
+
+  .brk-globe-s {
+    stroke: var(--meta);
+    stroke-width: 1.25;
+  }
+
+  .brk-dot {
+    fill: var(--ink);
+  }
+
+  /* Full: the ring and the head take the hour's colour, and stay still. */
+  .brk-button[data-due] .brk-fill {
+    stroke: var(--hour);
+  }
+
+  .brk-button[data-due] .brk-dot {
+    fill: var(--hour);
+  }
+
+  .brk-button[data-off] .brk-fill {
+    display: none;
+  }
+
+  /* The sheet: a bottom sheet on phones, a side panel from 720px (like the reader corner). */
+  .brk-sheet {
+    width: 100%;
+    max-width: 100%;
+    max-height: 94dvh;
+    margin: auto 0 0;
+    padding: 0;
+    border: 0;
+    border-top: 1px solid var(--line);
+    border-radius: 16px 16px 0 0;
+    background: var(--bg);
+    color: var(--ink);
+  }
+
+  .brk-sheet::backdrop {
+    background: var(--scrim);
+  }
+
+  .brk-sheet[open] {
+    animation: brk-up var(--dur-base) var(--ease-out);
+  }
+
+  @keyframes brk-up {
+    from {
+      transform: translateY(24px);
+      opacity: 0;
+    }
+  }
+
+  @media (width >= 720px) {
+    .brk-sheet {
+      width: 420px;
+      height: 100dvh;
+      max-height: 100dvh;
+      margin: 0 0 0 auto;
+      border-top: 0;
+      border-left: 1px solid var(--line);
+      border-radius: 0;
+    }
+
+    .brk-sheet[open] {
+      animation-name: brk-in;
+    }
+
+    @keyframes brk-in {
+      from {
+        transform: translateX(24px);
+        opacity: 0;
+      }
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .brk-sheet[open] {
+      animation: none;
+    }
+
+    .brk-fill {
+      transition: none;
+    }
+  }
+
+  .brk-panel {
+    display: grid;
+    padding: 12px 24px max(28px, env(safe-area-inset-bottom));
+    outline: none;
+  }
+
+  .brk-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    padding-top: 6px;
+  }
+
+  .brk-top h2 {
+    font: 800 24px / 1.2 var(--f-head);
+    letter-spacing: -0.015em;
+  }
+
+  .brk-since {
+    margin-top: 4px;
+    color: var(--meta);
+    font: 500 15px / 1.35 var(--f-body);
+  }
+
+  .brk-close {
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    margin: -4px -10px 0 0;
+    border: 0;
+    border-radius: 10px;
+    background: none;
+    color: var(--ink);
+    cursor: pointer;
+  }
+
+  .brk-close:hover {
+    background: var(--surf);
+  }
+
+  .brk-choose {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin-top: 20px;
+  }
+
+  .brk-choice,
+  .brk-every {
+    min-height: 48px;
+    padding: 6px 4px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: none;
+    color: var(--ink);
+    cursor: pointer;
+  }
+
+  .brk-choice {
+    display: grid;
+    gap: 2px;
+    min-height: 56px;
+    text-align: center;
+  }
+
+  .brk-choice b {
+    font: 700 15px / 1.2 var(--f-body);
+  }
+
+  .brk-choice span {
+    color: var(--meta);
+    font: 500 13px / 1.2 var(--f-body);
+  }
+
+  .brk-choice[aria-checked='true'],
+  .brk-every[aria-checked='true'] {
+    border-color: var(--ink);
+    box-shadow: inset 0 0 0 1px var(--ink);
+  }
+
+  .brk-choice:disabled {
+    cursor: default;
+  }
+
+  .brk-choice:disabled:not([aria-checked='true']) {
+    opacity: 0.45;
+  }
+
+  .brk-stage {
+    display: grid;
+    place-items: center;
+    margin: 16px 0 4px;
+  }
+
+  .brk-figure {
+    width: min(100%, 240px, 27dvh);
+    height: auto;
+    overflow: visible;
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .brk-line {
+    stroke: var(--ink);
+    stroke-width: 2.5;
+  }
+
+  .brk-skull {
+    fill: var(--bg);
+  }
+
+  .brk-back path {
+    stroke: var(--line);
+    stroke-width: 1.25;
+    stroke-dasharray: 2 4;
+  }
+
+  .brk-globe {
+    stroke: var(--line2);
+    stroke-width: 1.5;
+  }
+
+  .brk-face {
+    fill: var(--hour);
+  }
+
+  .brk-shut {
+    stroke: var(--hour);
+    stroke-width: 3;
+  }
+
+  .brk-breath {
+    stroke: var(--hour);
+    stroke-width: 1.5;
+  }
+
+  .brk-far line {
+    stroke: var(--line2);
+    stroke-width: 1.5;
+  }
+
+  .brk-far circle {
+    fill: var(--hour);
+  }
+
+  .brk-say {
+    min-height: 92px;
+  }
+
+  .brk-cue-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .brk-cue {
+    font: 800 24px / 1.2 var(--f-head);
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+
+  .brk-hold {
+    flex: none;
+    color: var(--ink);
+    font: 800 28px / 1 var(--f-head);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .brk-how {
+    margin-top: 6px;
+    color: var(--ink2);
+    font: 400 17px / 1.45 var(--f-body);
+  }
+
+  /* The routine as stations on a line: one per move, the current one in the hour's colour. */
+  .brk-stations {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 20px;
+    margin: 16px 0 20px;
+  }
+
+  .brk-rail {
+    position: absolute;
+    inset: 9.5px 0 auto;
+    height: 1px;
+    background: var(--line2);
+  }
+
+  .brk-run {
+    display: block;
+    width: 0;
+    height: 2px;
+    margin-top: -0.5px;
+    background: var(--ink);
+  }
+
+  .brk-stations :global(.brk-stop) {
+    position: relative;
+    width: 10px;
+    height: 10px;
+    border: 1.5px solid var(--line2);
+    border-radius: 50%;
+    background: var(--bg);
+  }
+
+  .brk-stations :global(.brk-stop[data-state='done']) {
+    border-color: var(--ink);
+    background: var(--ink);
+  }
+
+  .brk-stations :global(.brk-stop[data-state='now']) {
+    border-color: var(--hour);
+    background: var(--hour);
+  }
+
+  .brk-actions {
+    display: flex;
+    gap: 8px;
+  }
+
+  .brk-go {
+    flex: 1;
+    min-height: 52px;
+    border: 0;
+    border-radius: 12px;
+    background: var(--ink);
+    color: var(--bg);
+    font: 700 17px / 1 var(--f-body);
+    cursor: pointer;
+  }
+
+  .brk-next {
+    display: grid;
+    place-items: center;
+    width: 52px;
+    min-height: 52px;
+    border: 1px solid var(--line2);
+    border-radius: 12px;
+    background: none;
+    color: var(--ink);
+    cursor: pointer;
+  }
+
+  .brk-next[hidden],
+  .brk-more[hidden] {
+    display: none;
+  }
+
+  .brk-more {
+    min-height: 48px;
+    margin-top: 8px;
+    border: 1px solid var(--line2);
+    border-radius: 12px;
+    background: none;
+    color: var(--ink);
+    font: 600 16px / 1 var(--f-body);
+    cursor: pointer;
+  }
+
+  .brk-remind {
+    display: grid;
+    gap: 10px;
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+  }
+
+  .brk-remind h3 {
+    font: 700 16px / 1.2 var(--f-body);
+  }
+
+  .brk-seg {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+  }
+
+  .brk-every {
+    font: 600 15px / 1 var(--f-body);
+  }
+
+  .brk-note {
+    color: var(--meta);
+    font: 400 15px / 1.45 var(--f-body);
+  }
+</style>

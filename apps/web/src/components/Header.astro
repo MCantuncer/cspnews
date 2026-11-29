@@ -3,6 +3,7 @@ import type { InterfaceLanguage } from '../lib/evidence';
 import { wordsFor } from '../lib/i18n';
 import { localePath } from '../lib/locale';
 import { currentPlace, placeLinks } from '../lib/places';
+import BreakCorner from './breaks/BreakCorner.astro';
 import ReaderCorner from './ReaderCorner.astro';
 import Icon from './ui/Icon.astro';
 
@@ -84,6 +85,7 @@ const position = progress === undefined ? undefined : Math.min(1, Math.max(0, pr
         </nav>
       )
     }
+    <BreakCorner lang={lang} />
     <ReaderCorner lang={lang} inSettings={inSettings} />
   </div>
   {
@@ -275,6 +277,11 @@ const position = progress === undefined ? undefined : Math.min(1, Math.max(0, pr
     display: none;
   }
 
+  /* The break circle sits just left of the reader corner (components/breaks/BreakCorner.astro). */
+  .bar :global(.brk-button ~ .rc-button) {
+    margin-left: 0;
+  }
+
   @media (width >= 900px) {
     .narrow {
       display: none;
@@ -291,7 +298,7 @@ const position = progress === undefined ? undefined : Math.min(1, Math.max(0, pr
       text-underline-offset: 8px;
     }
 
-    .bar:has(.wide) :global(.rc-button) {
+    .bar:has(.wide) :global(.brk-button) {
       margin-left: 12px;
     }
   }
