@@ -22,7 +22,6 @@ import { editionHourFor } from '../../lib/edition';
 import type { InterfaceLanguage } from '../../lib/evidence';
 import { formatLongDate } from '../../lib/format';
 import { bulletinName, sectionName, wordsFor } from '../../lib/i18n';
-import { outletLogos } from '../../lib/media';
 import { storyVisual } from '../../lib/story-visual';
 import { bulletinDescription, leadShareImage } from '../../lib/share';
 
@@ -62,19 +61,12 @@ const groups = storiesBySection(published, lang);
           <ol>
             {group.stories.map(({ story }) => {
               const visual = storyVisual(story);
-              // Without a picture, chart, map or logo of its own, the lead outlet's logo stands in.
-              const [outlet] = visual.kind === 'none' ? outletLogos(story.sources, 1) : [];
               return (
                 <li>
                   <a href={storyPath(published, story, lang)} lang={story.language}>
                     {visual.kind !== 'none' && (
                       <span class="thumb" aria-hidden="true">
                         <VisualView visual={visual} lang={lang} storyLang={story.language} size="thumb" />
-                      </span>
-                    )}
-                    {outlet && (
-                      <span class="thumb logo-thumb" aria-hidden="true">
-                        <img src={outlet.src} alt="" loading="lazy" decoding="async" />
                       </span>
                     )}
                     <span class="title">
@@ -121,7 +113,7 @@ const groups = storiesBySection(published, lang);
     margin-top: 40px;
     padding-bottom: 10px;
     border-bottom: 2px solid var(--sec);
-    color: var(--sec);
+    color: var(--ink);
     font: 800 20px / 1.2 var(--f-head);
     letter-spacing: -0.015em;
   }
@@ -138,7 +130,9 @@ const groups = storiesBySection(published, lang);
 
   /* flow-root keeps the floated picture inside its line. */
   li a {
-    display: flow-root;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 16px;
     padding: 16px 0;
     color: var(--ink);
     text-decoration: none;
@@ -147,12 +141,11 @@ const groups = storiesBySection(published, lang);
   /* The picture floats beside the title; the sentence wraps under it once it ends. */
   .thumb {
     display: grid;
-    float: right;
+    grid-row: 1 / span 2;
+    grid-column: 2;
     place-items: center;
-    margin-left: 16px;
-    margin-bottom: 6px;
-    width: 84px;
-    height: 84px;
+    width: 72px;
+    height: 72px;
     margin-top: 4px;
     overflow: hidden;
     border-radius: 10px;
@@ -176,6 +169,11 @@ const groups = storiesBySection(published, lang);
     width: 52px;
     height: 52px;
     object-fit: contain;
+  }
+
+  .title,
+  .what {
+    grid-column: 1;
   }
 
   .title {
