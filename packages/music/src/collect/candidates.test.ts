@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 
-import { readTaste } from '../files.js';
+import { readScene, readTaste } from '../files.js';
 import { buildCandidates } from './candidates.js';
 import { CHARTS, TECHNO_CHARTS } from './charts.js';
 import { History } from './history.js';
@@ -233,5 +233,43 @@ describe('iTunes genre chart', () => {
     expect(day.genres.indiedance[0]?.links.bandcamp).toBe(
       'https://2020vision.bandcamp.com/track/red-box',
     );
+  });
+
+  it('reads a Various Artists credit and the label that sells the record', () => {
+    const json = JSON.stringify({
+      results: [
+        {
+          itemType: 'a',
+          title: 'Five Years of Iptamenos Discos',
+          bandName: 'Iptamenos Discos',
+          releaseDate: '2026-11-27 00:00:00 UTC',
+          playerData: {
+            title: 'Dina Summer - Who Am I (Club Version)',
+            artistName: 'Various Artists',
+          },
+        },
+      ],
+    });
+    const [read] = parseBandcampDiscover(json, chart('bandcamp-indie-dance'), '2026-11-29');
+    expect(read?.artists).toEqual(['Dina Summer']);
+    expect(read?.title).toBe('Who Am I (Club Version)');
+    expect(read?.label).toBe('Iptamenos Discos');
+  });
+
+  it('ranks Indie Dance scene records above disco edits and marks the rest', () => {
+    const scene = readScene();
+    const day = buildCandidates(
+      '2026-11-29',
+      '2026-11-29T15:00:00Z',
+      [
+        entry('test-indie-dance', 1, 'Psychemagik', 'Juicy'),
+        entry('test-indie-dance', 2, 'Red Axes', 'Red Box'),
+      ],
+      new History([]),
+      readTaste(),
+      scene,
+    );
+    expect(day.genres.indiedance.map((c) => c.title)).toEqual(['Red Box', 'Juicy']);
+    expect(day.genres.indiedance[1]?.notes.join(' ')).toMatch(/not on the Indie Dance scene list/);
   });
 });
