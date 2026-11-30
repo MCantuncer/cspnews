@@ -461,7 +461,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b0d80c7e4260a756c079466.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b0d80c7e4260a756c079466.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/ak-partinin-izleme-komisyonu-uyeleri-belli-oldu-43396444"
@@ -789,7 +789,6 @@
         "en": {
           "shortTitle": "Nvidia tightens chip export checks",
           "title": "Nvidia adds chip tracking and three security chiefs before Huang testifies",
-          "news": "Nvidia created three senior security and compliance posts and will make overseas neocloud customers track where its chips end up.",
           "summary": {
             "what": "Nvidia announced new export-control and national security measures on Monday, a day before chief executive Jensen Huang faces three House committees behind closed doors.",
             "why": "Lawmakers of both parties want to know whether Nvidia did enough to stop its best chips reaching China, and about Huang’s ties to Alice Huang.",
@@ -854,6 +853,7 @@
               "source": "The Guardian, Al Jazeera"
             }
           ],
+          "news": "Nvidia created three senior security and compliance posts and will make overseas neocloud customers track where its chips end up.",
           "terms": [
             {
               "term": "neocloud",
@@ -868,7 +868,6 @@
         "tr": {
           "shortTitle": "Nvidia çip ihracat denetimini sıkılaştırıyor",
           "title": "Nvidia, Huang’ın ifadesi öncesi çip takibi ve üç güvenlik yöneticisi getirdi",
-          "news": "Nvidia üç üst düzey güvenlik ve uyum görevi oluşturdu; yurt dışındaki neocloud müşterileri çiplerin nereye gittiğini izlemek zorunda kalacak.",
           "summary": {
             "what": "Nvidia, CEO Jensen Huang’ın üç Temsilciler Meclisi komitesine kapalı kapılar ardında ifade vermesinden bir gün önce yeni ihracat denetimi ve ulusal güvenlik önlemleri açıkladı.",
             "why": "İki partiden milletvekilleri, Nvidia’nın en iyi çiplerinin Çin’e ulaşmasını önlemek için yeterince şey yapıp yapmadığını ve Huang’ın Alice Huang’la ilişkisini soruyor.",
@@ -934,6 +933,7 @@
               "source": "The Guardian, Al Jazeera"
             }
           ],
+          "news": "Nvidia üç üst düzey güvenlik ve uyum görevi oluşturdu; yurt dışındaki neocloud müşterileri çiplerin nereye gittiğini izlemek zorunda kalacak.",
           "terms": [
             {
               "term": "neocloud",
@@ -1526,6 +1526,40 @@
           "question": "Estonya, Rusya’yla sınır kapılarını en az ne kadar süre kapalı tutacak?",
           "options": ["Üç ay", "Bir yıl", "Altı ay"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401910064",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "away": {
+        "name": "Los Angeles Lakers",
+        "short": "Lakers",
+        "ours": false,
+        "team": "los-angeles-lakers"
+      },
+      "startsAt": "2026-12-01T00:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910064"
       }
     }
   ]
