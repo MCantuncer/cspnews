@@ -22,7 +22,7 @@ import { editionHourFor } from '../../lib/edition';
 import type { InterfaceLanguage } from '../../lib/evidence';
 import { formatLongDate } from '../../lib/format';
 import { bulletinName, sectionName, wordsFor } from '../../lib/i18n';
-import { storyVisual } from '../../lib/story-visual';
+import { listVisuals } from '../../lib/story-visual';
 import { bulletinDescription, leadShareImage } from '../../lib/share';
 
 interface Props {
@@ -34,6 +34,10 @@ const { published, lang } = Astro.props;
 const words = wordsFor(lang);
 const name = bulletinName(published.slot, lang);
 const groups = storiesBySection(published, lang);
+// A house illustration shows once per bulletin, never repeated in the list.
+const listed = groups.flatMap((group) => group.stories.map(({ story }) => story));
+const visuals = listVisuals(listed);
+const visualOf = new Map(listed.map((story, i) => [story.id, visuals[i]]));
 ---
 
 <Base
@@ -60,7 +64,7 @@ const groups = storiesBySection(published, lang);
           <h2>{sectionName(group.section, lang)}</h2>
           <ol>
             {group.stories.map(({ story }) => {
-              const visual = storyVisual(story);
+              const visual = visualOf.get(story.id) ?? { kind: 'none' as const };
               return (
                 <li>
                   <a href={storyPath(published, story, lang)} lang={story.language}>

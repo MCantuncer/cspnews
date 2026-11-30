@@ -49,6 +49,24 @@ describe('saveStoryPhotos', () => {
     );
   });
 
+  it('does not save a known graphic, and removes an older copy of it', async () => {
+    const directory = mkdtempSync(join(tmpdir(), 'media-'));
+    const first = withImage[0];
+    if (!first) throw new Error('The sample needs a story photo');
+    writeFileSync(join(directory, `${first.id}.jpg`), JPEG);
+    const fetchBytes: FetchBytes = () =>
+      Promise.resolve({ bytes: JPEG, contentType: 'image/jpeg' });
+    const results = await saveStoryPhotos(bulletin, directory, fetchBytes, () =>
+      Promise.resolve('Stock seismograph drawing'),
+    );
+    expect(results[0]).toEqual({
+      storyId: first.id,
+      error: 'a known graphic: Stock seismograph drawing',
+      notPhoto: true,
+    });
+    expect(readdirSync(directory)).toEqual([]);
+  });
+
   it('saves the photos of And finally light stories too', async () => {
     const directory = mkdtempSync(join(tmpdir(), 'media-'));
     const image = withImage[0]?.image;

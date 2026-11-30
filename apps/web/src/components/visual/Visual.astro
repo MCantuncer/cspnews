@@ -6,6 +6,7 @@
  */
 import type { InterfaceLanguage } from '../../lib/evidence';
 import { wordsFor } from '../../lib/i18n';
+import { ILLUSTRATIONS } from '../../lib/illustrations';
 import { locatorMap } from '../../lib/map';
 import { formatValue, type Visual } from '../../lib/visual';
 
@@ -26,6 +27,12 @@ const W = thumb ? 64 : 640;
 const H = thumb ? 64 : 360;
 const map =
   visual.kind === 'map' ? locatorMap(visual.place, W, H, thumb ? 1400 : 900) : undefined;
+
+const illustration = visual.kind === 'illustration' ? ILLUSTRATIONS[visual.topic] : undefined;
+const [thumbX, thumbY, thumbSide] = illustration?.thumb ?? [0, 0, 0];
+const illustrationBox = thumb
+  ? `${String(thumbX)} ${String(thumbY)} ${String(thumbSide)} ${String(thumbSide)}`
+  : '0 0 640 360';
 
 // Chart: two bars from zero, so the change is shown at its true size.
 const chart =
@@ -102,6 +109,10 @@ const chart =
         </svg>
       )}
 
+      {illustration && (
+        <svg viewBox={illustrationBox} aria-hidden="true" class="illustration" set:html={illustration.svg} />
+      )}
+
       {visual.kind === 'logo' && (
         <span class="logo-box">
           <img src={visual.src} alt="" loading="lazy" decoding="async" />
@@ -125,6 +136,7 @@ const chart =
             </span>
           )}
           {visual.kind === 'logo' && words.logo}
+          {visual.kind === 'illustration' && words.illustration}
         </figcaption>
       )}
     </figure>
@@ -145,6 +157,7 @@ const chart =
 
   .full img,
   .full.is-map svg,
+  .full.is-illustration svg,
   .wide img,
   .wide.is-map svg {
     aspect-ratio: 16 / 9;
@@ -177,6 +190,63 @@ const chart =
   figcaption a {
     color: var(--ink);
     text-underline-offset: 3px;
+  }
+
+  /* House illustration (lib/illustrations.ts): drawn in tokens, with the station in the section's hue. */
+  .illustration {
+    background: var(--surf);
+  }
+
+  .illustration :global(.d),
+  .illustration :global(.q),
+  .illustration :global(.h),
+  .illustration :global(.seat) {
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .illustration :global(.d) {
+    stroke: var(--ink2);
+    stroke-width: 3;
+  }
+
+  .illustration :global(.q),
+  .illustration :global(.seat) {
+    stroke: var(--line2);
+    stroke-width: 2.5;
+  }
+
+  .illustration :global(.h) {
+    stroke: var(--line);
+    stroke-width: 1.5;
+  }
+
+  .illustration :global(.o),
+  .illustration :global(.planet) {
+    fill: var(--surf);
+    stroke: var(--ink2);
+    stroke-width: 3;
+  }
+
+  /* The thumbnail shows a crop at about a quarter size: thicker lines keep it legible. */
+  .thumb .illustration :global(.d),
+  .thumb .illustration :global(.o),
+  .thumb .illustration :global(.planet) {
+    stroke-width: 6;
+  }
+
+  .thumb .illustration :global(.q),
+  .thumb .illustration :global(.seat) {
+    stroke-width: 4.5;
+  }
+
+  .illustration :global(.seat-on) {
+    fill: var(--line2);
+  }
+
+  .illustration :global(.s) {
+    fill: var(--sec, var(--ink));
   }
 
   /* Map */

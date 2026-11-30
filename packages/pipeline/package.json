@@ -18,7 +18,8 @@
     "save-media": "node dist/save-media.js",
     "check-edition": "node dist/check-edition.js",
     "check-parts": "node dist/check-parts.js",
-    "monitor-hot": "node dist/monitor-hot.js"
+    "monitor-hot": "node dist/monitor-hot.js",
+    "not-a-photo": "node dist/not-a-photo.js"
   },
   "dependencies": {
     "@cspnews/collector": "workspace:*",
@@ -26,6 +27,7 @@
     "@cspnews/core": "workspace:*",
     "@cspnews/grouping": "workspace:*",
     "@cspnews/hotnews": "workspace:*",
-    "@cspnews/verify": "workspace:*"
+    "@cspnews/verify": "workspace:*",
+    "sharp": "0.35.5"
   }
 }
