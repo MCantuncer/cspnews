@@ -1,0 +1,2016 @@
+{
+  "version": 2,
+  "slot": "evening",
+  "publishAt": "2026-11-30T18:30:00+03:00",
+  "writtenAt": "2026-11-30T17:59:02+03:00",
+  "stories": [
+    {
+      "id": "69fae1bd25ca0a7a",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Probe into İmamoğlu’s Belgian degree",
+          "title": "Prosecutors open forgery probe into İmamoğlu’s new Belgian degree",
+          "summary": {
+            "what": "Ankara prosecutors opened a forgery investigation into a business degree that Brussels university VUB confirmed it awarded to the jailed Ekrem İmamoğlu.",
+            "why": "His Istanbul University diploma was cancelled for good on 25 November, and a university degree is a condition for running for president.",
+            "next": "His separate trial over the cancelled diploma resumes on 25 December 2026, Diken reported."
+          },
+          "body": [
+            {
+              "subhead": "A degree from Brussels",
+              "blocks": [
+                {
+                  "text": "The Ankara Chief Public Prosecutor’s Office has opened an investigation for “forgery of an official document” into a bachelor’s degree issued in Ekrem İmamoğlu’s name by the Vrije Universiteit Brussel (VUB), Hürriyet and Diken reported on Monday. The office said the probe targets “the people who prepared and submitted the fake document”, after claims that İmamoğlu held a false degree from Belgium. The translator who put the document into Turkish and officials at the notary have been asked for statements, Hürriyet said."
+                },
+                {
+                  "text": "The story was first reported by the pro-government newspaper Sabah. According to Hürriyet, the Turkish translation of the diploma, dated 2 July 2026, was certified at Ankara’s 20th Notary on 25 November. The document names VUB’s Faculty of Social Sciences and its Solvay Business School and awards a 180-credit bachelor’s degree in business economics. Hürriyet said the notary’s invoice was allegedly issued in the name of Turan Taşkın Özer, an Istanbul MP for YENİ Parti."
+                }
+              ]
+            },
+            {
+              "subhead": "The university says it is genuine",
+              "blocks": [
+                {
+                  "text": "Within hours VUB confirmed the degree. In a statement carried by Diken and Hürriyet, the university said İmamoğlu applied to its business economics programme in 2025, met the admission requirements and was enrolled under Flemish rules, with exemptions for credits he had already earned. Because of his detention, individual written assignments replaced exams or group work where those were not possible, but the academic requirements for a VUB degree “remained entirely unchanged”, it said. He formally graduated on 2 July 2026."
+                },
+                {
+                  "quote": "Democracy is never self-sustaining. It lives through people who dare to speak, to ask questions and to stand up for freedom and justice.",
+                  "speaker": "Jan Danckaert, rector of VUB",
+                  "sourceId": "a-haber",
+                  "translated": true
+                },
+                {
+                  "text": "A Haber, which is close to the government, argued that a degree completed while its holder was in jail raised suspicions that it was fake. It also noted that a foreign degree only counts in Türkiye once the higher education council YÖK recognises it as equivalent."
+                }
+              ]
+            },
+            {
+              "subhead": "Why the degree matters",
+              "blocks": [
+                {
+                  "text": "İmamoğlu has been held since 23 March 2025 in a corruption investigation into the Istanbul municipality. Istanbul University cancelled his diploma on 18 March 2025 over his transfer from Girne American University in northern Cyprus. Lower courts rejected his appeals and the Council of State’s 8th Chamber upheld the cancellation, a ruling that became public on 25 November, Diken reported. A university degree is one of the conditions for running for president."
+                },
+                {
+                  "text": "He is also on trial over the old diploma, charged with forgery of official documents, where prosecutors seek between two years and six months and eight years and nine months in prison and a political ban. The next hearing is on 25 December 2026, Diken said."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Date on the VUB degree",
+              "value": "2 Jul 2026",
+              "source": "VUB, via Diken"
+            },
+            {
+              "label": "Credits (ECTS)",
+              "value": "180",
+              "source": "Hürriyet"
+            },
+            {
+              "label": "Translation certified",
+              "value": "25 Nov",
+              "source": "Hürriyet"
+            },
+            {
+              "label": "Next hearing on old diploma",
+              "value": "25 Dec",
+              "source": "Diken"
+            }
+          ],
+          "terms": [
+            {
+              "term": "Council of State",
+              "note": "Türkiye’s highest administrative court. Its ruling made the cancellation of İmamoğlu’s old diploma final."
+            },
+            {
+              "term": "YÖK",
+              "note": "Türkiye’s Council of Higher Education, which decides whether a foreign degree counts as equal to a Turkish one."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Belçika diplomasına sahtecilik soruşturması",
+          "title": "İmamoğlu’nun Belçika’dan aldığı diplomaya sahtecilik soruşturması",
+          "summary": {
+            "what": "Ankara Cumhuriyet Başsavcılığı, Brüksel’deki VUB’nin tutuklu Ekrem İmamoğlu’na verdiğini doğruladığı işletme ekonomisi diplomasına soruşturma başlattı.",
+            "why": "İstanbul Üniversitesi diplomasının iptali 25 Kasım’da kesinleşmişti; yükseköğrenim mezuniyeti cumhurbaşkanı adaylığının şartlarından biri.",
+            "next": "Diken’e göre eski diploması nedeniyle yargılandığı davanın sonraki duruşması 25 Aralık 2026’da."
+          },
+          "body": [
+            {
+              "subhead": "Brüksel’den gelen diploma",
+              "blocks": [
+                {
+                  "text": "Ankara Cumhuriyet Başsavcılığı, Ekrem İmamoğlu adına Brüksel Özgür Üniversitesi (Vrije Universiteit Brussel, VUB) tarafından düzenlenen lisans diploması hakkında “resmi belgede sahtecilik” suçundan soruşturma başlattı. Hürriyet ve Diken’in aktardığına göre başsavcılık, soruşturmanın “sahte belgeyi hazırlayan, sunan kişiler” hakkında açıldığını duyurdu. Hürriyet’e göre belgeyi Türkçeye çeviren tercüman ile noter yetkililerinin ifadesine başvuruldu."
+                },
+                {
+                  "text": "Haberi ilk olarak iktidara yakın Sabah gazetesi yayımladı. Hürriyet’in aktardığına göre 2 Temmuz 2026 tarihli diplomanın Türkçe tercümesi 25 Kasım’da Ankara 20. Noterliği’nde onaylatıldı. Belgede üniversitenin Sosyal Bilimler Fakültesi ile Solvay İşletme Okulu’nun adı geçiyor ve İmamoğlu’na 180 AKTS’lik “İşletme Ekonomisi Lisans Derecesi” verildiği yazıyor. Noter faturasının YENİ Parti İstanbul Milletvekili Turan Taşkın Özer adına kesildiği iddia edildi."
+                }
+              ]
+            },
+            {
+              "subhead": "Üniversite: Diploma gerçek",
+              "blocks": [
+                {
+                  "text": "VUB kısa süre içinde diplomayı doğruladı. Diken ve Hürriyet’in yayımladığı açıklamaya göre İmamoğlu 2025’te işletme ekonomisi programına başvurdu, kabul şartlarını karşıladı ve Flaman mevzuatına göre kaydedildi; daha önce aldığı kredilere dayanan muafiyetler de tanındı. Tutukluluğu nedeniyle sınav ya da grup ödevinin mümkün olmadığı derslerde bireysel yazılı ödevler verildi, ancak VUB diploması için gereken akademik şartlar “tamamen değişmeden kaldı”. İmamoğlu resmen 2 Temmuz 2026’da mezun oldu."
+                },
+                {
+                  "quote": "Demokrasi asla kendiliğinden var olmaz. Konuşmaya, soru sormaya, özgürlük ve adalet için ayağa kalkmaya cesaret eden insanlar sayesinde yaşar.",
+                  "speaker": "VUB Rektörü Jan Danckaert",
+                  "sourceId": "a-haber",
+                  "translated": true
+                },
+                {
+                  "text": "Hükümete yakın A Haber, cezaevindeyken tamamlanan bir lisans eğitiminin belgenin sahte olduğu şüphesini artırdığını öne sürdü. A Haber ayrıca yurt dışından alınan bir diplomanın, YÖK denklik vermeden Türkiye’de geçerli sayılmadığını hatırlattı."
+                }
+              ]
+            },
+            {
+              "subhead": "Diploma neden önemli",
+              "blocks": [
+                {
+                  "text": "İmamoğlu, İBB’ye yönelik yolsuzluk soruşturması kapsamında 23 Mart 2025’ten beri tutuklu. İstanbul Üniversitesi, Girne Amerikan Üniversitesi’nden yatay geçişini gerekçe göstererek diplomasını 18 Mart 2025’te iptal etmişti. Alt mahkemeler itirazları reddetti, Danıştay 8. Dairesi de iptali onadı; Diken’e göre karar 25 Kasım’da ortaya çıktı. Yükseköğrenim mezuniyeti cumhurbaşkanı adaylığının şartlarından biri."
+                },
+                {
+                  "text": "İmamoğlu eski diploması nedeniyle “resmi belgede sahtecilik” suçlamasıyla da yargılanıyor. Bu davada iki yıl altı aydan sekiz yıl dokuz aya kadar hapis ve siyasi yasak isteniyor. Diken’e göre bir sonraki duruşma 25 Aralık 2026’da."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "VUB diplomasının tarihi",
+              "value": "2 Tem 2026",
+              "source": "VUB, Diken üzerinden"
+            },
+            {
+              "label": "Kredi (AKTS)",
+              "value": "180",
+              "source": "Hürriyet"
+            },
+            {
+              "label": "Tercüme onayı",
+              "value": "25 Kas",
+              "source": "Hürriyet"
+            },
+            {
+              "label": "Eski diploma davası",
+              "value": "25 Ara",
+              "source": "Diken"
+            }
+          ],
+          "terms": [
+            {
+              "term": "Danıştay",
+              "note": "İdari davalara bakan en üst mahkeme. Kararı, İmamoğlu’nun eski diplomasının iptalini kesinleştirdi."
+            },
+            {
+              "term": "AKTS",
+              "note": "Avrupa’da derslerin ağırlığını ölçen kredi sistemi. A Haber’e göre VUB’nin bu programı üç yılda 180 AKTS."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-11-30T04:01:01.000Z",
+          "sourceId": "a-haber"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-11-30T09:18:00.000Z",
+          "sourceId": "hurriyet"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-11-30T09:18:00.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-11-30T09:29:53.000Z",
+          "sourceId": "diken"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-11-30T09:30:04.000Z",
+          "sourceId": "medyascope"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-11-30T10:08:29.000Z",
+          "sourceId": "ntv"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-11-30T10:30:44.000Z",
+          "sourceId": "euronews-tr"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-11-30T11:05:00.000Z",
+          "sourceId": "dw-turkce"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-11-30T12:05:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-11-30T12:35:00.000Z",
+          "sourceId": "sozcu"
+        }
+      ],
+      "image": {
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b0d3f52e4260a756c07909f.jpg",
+        "sourceId": "hurriyet",
+        "sourceName": "Hürriyet",
+        "articleUrl": "https://www.hurriyet.com.tr/gundem/ekrem-imamoglunun-ikinci-diplomasina-sorusturma-43396013"
+      },
+      "sources": [
+        {
+          "sourceId": "a-haber",
+          "url": "https://www.ahaber.com.tr/gundem/2026/11/30/ekrem-imamogluna-ikinci-diploma-sorusturmasi",
+          "confirms": true
+        },
+        {
+          "sourceId": "hurriyet",
+          "url": "https://www.hurriyet.com.tr/gundem/ekrem-imamoglunun-ikinci-diplomasina-sorusturma-43396013",
+          "confirms": true
+        },
+        {
+          "sourceId": "diken",
+          "url": "https://www.diken.com.tr/vub-ekrem-imamoglu-lisans-diplomasini-aldi/",
+          "confirms": true
+        },
+        {
+          "sourceId": "medyascope",
+          "url": "https://medyascope.tv/2026/11/30/bruksel-universitesi-ekrem-imamoglu-isletme-ekonomisi-alaninda-lisans-derecesinde-mezun-olmustur/",
+          "confirms": true
+        },
+        {
+          "sourceId": "onedio",
+          "url": "https://onedio.com/haber/sorusturma-baslatildi-ekrem-imamoglu-nun-bir-diplomasi-daha-ortaya-cikti-1398765",
+          "confirms": false
+        },
+        {
+          "sourceId": "ntv",
+          "url": "https://www.ntv.com.tr/turkiye/imamoglu-yeni-diplomaya-nasil-aldi-universite-sureci-anlatti-1753286",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/gundem/son-dakika-imamoglu-hakkinda-ikinci-diploma-sorusturmasi-3931202",
+          "confirms": false
+        },
+        {
+          "sourceId": "euronews-tr",
+          "url": "https://tr.euronews.com/2026/11/30/ekrem-imamoglu-lisans-diplomasi-aldi-bruksel-ozgur-universitesi-dogruladi",
+          "confirms": true
+        },
+        {
+          "sourceId": "dw-turkce",
+          "url": "https://www.dw.com/tr/i%CC%87mamo%C4%9Flu-nun-diplomas%C4%B1-savc%C4%B1l%C4%B1k-soru%C5%9Fturma-ba%C5%9Flatt%C4%B1-bel%C3%A7ika-do%C4%9Frulad%C4%B1/a-80096780?maca=tur-rss-tur-all-1495-rdf",
+          "confirms": true
+        },
+        {
+          "sourceId": "sabah",
+          "url": "https://www.sabah.com.tr/yasam/son-dakika-ekrem-imamogluna-belcikadan-hediye-diploma-universiteden-skandal-sinavsiz-ve-odevle-mezuniyet-aciklamasi-7712465",
+          "confirms": false
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/siyaset/imamoglu-nun-ikinci-diplomasina-sorusturma-ozgur-ozel-diplomayi-gosterdi-erdogan-a-seslendi-cik-adayimin-karsisina-2560725",
+          "confirms": true
+        },
+        {
+          "sourceId": "sozcu",
+          "url": "https://www.sozcu.com.tr/son-dakika-ekrem-imamoglu-na-diploma-sorusturmasi-p385568",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-11-30T18:30:00+03:00",
+      "updatedAt": "2026-11-30T18:30:00+03:00"
+    },
+    {
+      "id": "0fac69698f14553e",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "beIN keeps Süper Lig rights",
+          "title": "beIN keeps Süper Lig TV rights with a $342m-a-season bid",
+          "summary": {
+            "what": "beIN Media Group won the Süper Lig and 1. Lig broadcast rights for five seasons from 2027-28 with a $342 million bid, just ahead of Turkcell.",
+            "why": "It is close to double the $182 million plus VAT a season beIN pays now, but still well below the $500 million record set in 2016.",
+            "next": "The new deal starts in summer 2027; half of the money will be paid in dollars and half in lira, the clubs’ union said."
+          },
+          "body": [
+            {
+              "subhead": "A last-minute $2 million",
+              "blocks": [
+                {
+                  "text": "The Turkish Football Federation’s tender at its Riva training complex ended on Monday afternoon with the current broadcaster, beIN Media Group, keeping the rights, Cumhuriyet, Anadolu Agency and BBC Türkçe reported. The deal covers the Süper Lig and the second-tier 1. Lig for five seasons from 2027-28."
+                },
+                {
+                  "text": "Three companies, beIN, Turkcell and Türk Telekom, handed in sealed bids by the 14:10 deadline, and two of them bid for package E, which bundles all the rights, Cumhuriyet reported. The tender was then halted for about an hour and three quarters because some of Digiturk’s documents did not meet the specification, federation president İbrahim Hacıosmanoğlu said. Digiturk is beIN’s Turkish platform."
+                },
+                {
+                  "text": "The open auction started at $330 million. Turkcell, bidding with its TV+ service, stopped at $339 million and beIN at $340 million. After Hacıosmanoğlu and then Ertuğrul Doğan, head of the Süper Lig clubs’ union, asked beIN for a final gesture, it raised its offer to $342 million, according to Cumhuriyet."
+                }
+              ]
+            },
+            {
+              "subhead": "“Close to a 100 percent increase”",
+              "blocks": [
+                {
+                  "quote": "Turkcell taking part in the tender was very important. They made a very big contribution to the figures getting here. There is an increase of close to 100 percent.",
+                  "speaker": "Ertuğrul Doğan, head of the Süper Lig clubs’ union",
+                  "sourceId": "cumhuriyet",
+                  "translated": true
+                },
+                {
+                  "text": "Doğan said half of beIN’s payment would be in US dollars and half in Turkish lira, with increases linked to inflation. Hacıosmanoğlu thanked Turkcell and its chief executive, Şenol Kazancı, and said he hoped the next tender would bring in even bigger figures."
+                }
+              ]
+            },
+            {
+              "subhead": "Still short of the old record",
+              "blocks": [
+                {
+                  "text": "The current contract, which beIN won in 2024, is worth $182 million plus VAT a season and ends with the league’s last round on 23 May 2027, Onedio reported. Before the tender Hacıosmanoğlu had said the federation expected around $400 million, and the clubs hoped to return to the $500 million a season that Digiturk agreed in November 2016, Onedio and Habertürk reported. Habertürk said that deal later shrank to about $215 million a year after half of it was fixed in lira, the pandemic and the lira’s fall."
+                },
+                {
+                  "text": "Habertürk argued that Turkish football earns little from television compared with its value: annual broadcast income is about 10% of the Süper Lig’s €1.6 billion market value, against 32% to 36% in England, Spain and Germany. It blamed piracy, citing research that 65 of every 100 viewers watch matches on illegal streams."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Winning bid, per season",
+              "value": "$342m",
+              "source": "Cumhuriyet"
+            },
+            {
+              "label": "Turkcell’s last bid",
+              "value": "$339m",
+              "source": "Cumhuriyet"
+            },
+            {
+              "label": "Current deal, per season",
+              "value": "$182m + VAT",
+              "source": "Onedio"
+            },
+            {
+              "label": "Length of the new deal",
+              "value": "5 seasons",
+              "source": "Cumhuriyet"
+            }
+          ],
+          "series": [
+            {
+              "date": "2016-11-21",
+              "value": "$500m",
+              "label": "Digiturk wins five seasons from 2017-18"
+            },
+            {
+              "date": "2024-03-02",
+              "value": "$182m",
+              "label": "beIN wins, plus VAT"
+            },
+            {
+              "date": "2026-11-30",
+              "value": "$342m",
+              "label": "beIN wins five seasons from 2027-28"
+            }
+          ],
+          "keyNumber": {
+            "label": "Süper Lig TV rights a season",
+            "unit": "$m",
+            "before": 182,
+            "after": 342,
+            "source": "Onedio, Cumhuriyet"
+          }
+        },
+        "tr": {
+          "shortTitle": "Süper Lig yine beIN’de",
+          "title": "Süper Lig yayın ihalesini sezonluk 342 milyon dolarla beIN kazandı",
+          "summary": {
+            "what": "beIN Media Group, Süper Lig ve 1. Lig’in 2027-28’den itibaren beş sezonluk yayın haklarını 342 milyon dolarla, Turkcell’in hemen önünde kazandı.",
+            "why": "Rakam, beIN’in bugün ödediği sezonluk 182 milyon dolar artı KDV’nin neredeyse iki katı, ama 2016’daki 500 milyon dolarlık rekorun hayli altında.",
+            "next": "Yeni dönem 2027 yazında başlıyor; Kulüpler Birliği’ne göre ödemenin yarısı dolar, yarısı TL olacak."
+          },
+          "body": [
+            {
+              "subhead": "Son dakikada 2 milyon dolar",
+              "blocks": [
+                {
+                  "text": "Türkiye Futbol Federasyonu’nun Riva’daki tesislerde düzenlediği yayın ihalesi pazartesi öğleden sonra mevcut yayıncı beIN Media Group’un zaferiyle bitti. Cumhuriyet, Anadolu Ajansı ve BBC Türkçe’nin aktardığına göre anlaşma Süper Lig ile 1. Lig’i 2027-28’den itibaren beş sezon boyunca kapsıyor."
+                },
+                {
+                  "text": "Cumhuriyet’e göre 14.10’a kadar beIN, Turkcell ve Türk Telekom kapalı zarfla teklif verdi; bunlardan ikisi bütün hakları içeren E paketine teklif sundu. TFF Başkanı İbrahim Hacıosmanoğlu’nun açıklamasına göre ihaleye, Digiturk’ün şartnameye uygun olmayan evrakı nedeniyle yaklaşık 1 saat 45 dakika ara verildi. Digiturk, beIN’in Türkiye’deki platformu."
+                },
+                {
+                  "text": "Açık artırma 330 milyon dolardan başladı. TV+ ile yarışan Turkcell 339 milyon dolarda, beIN ise 340 milyon dolarda durdu. Cumhuriyet’in aktardığına göre önce Hacıosmanoğlu, ardından Kulüpler Birliği Başkanı Ertuğrul Doğan “jest” isteyince beIN teklifini 342 milyon dolara çıkardı."
+                }
+              ]
+            },
+            {
+              "subhead": "“Yüzde 100’e yakın artış var”",
+              "blocks": [
+                {
+                  "quote": "Turkcell’in ihaleye katılması çok önemliydi. Bu rakamların buraya gelmesinde çok önemli katkıları var. Yüzde 100’e yakın artış var.",
+                  "speaker": "Kulüpler Birliği Başkanı Ertuğrul Doğan",
+                  "sourceId": "cumhuriyet"
+                },
+                {
+                  "text": "Doğan, beIN’in ödemesinin yarısının ABD doları, yarısının Türk lirası olacağını ve TEFE, TÜFE artışlarının uygulanacağını söyledi. Hacıosmanoğlu da Turkcell’e ve CEO’su Şenol Kazancı’ya teşekkür ederek bir sonraki ihalede daha büyük rakamlara ulaşmayı umduğunu belirtti."
+                }
+              ]
+            },
+            {
+              "subhead": "Rekorun hâlâ gerisinde",
+              "blocks": [
+                {
+                  "text": "Onedio’ya göre beIN’in 2024’te kazandığı mevcut sözleşme sezonluk 182 milyon dolar artı KDV ve ligin 23 Mayıs 2027’deki son haftasıyla sona eriyor. İhaleden önce Hacıosmanoğlu beklentinin 400 milyon dolar civarında olduğunu söylemişti; kulüpler ise Digiturk’ün Kasım 2016’da verdiği sezonluk 500 milyon dolara dönmeyi hedefliyordu. Habertürk’e göre o bedel, yarısının TL’ye sabitlenmesi, pandemi ve kur artışıyla yıllık 215 milyon dolar civarına geriledi."
+                },
+                {
+                  "text": "Habertürk, Türk futbolunun değerine göre yayından az kazandığını yazdı: Yıllık yayın geliri, 1,6 milyar avroluk Süper Lig piyasa değerinin yüzde 10’u kadar; bu oran İngiltere, İspanya ve Almanya’da yüzde 32 ile 36 arasında. Gazete bunun nedeni olarak kaçak yayını gösterdi; araştırmalara göre her 100 izleyiciden 65’i maçları kaçak izliyor."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Kazanan teklif, sezonluk",
+              "value": "342 milyon $",
+              "source": "Cumhuriyet"
+            },
+            {
+              "label": "Turkcell’in son teklifi",
+              "value": "339 milyon $",
+              "source": "Cumhuriyet"
+            },
+            {
+              "label": "Mevcut sözleşme, sezonluk",
+              "value": "182 milyon $ + KDV",
+              "source": "Onedio"
+            },
+            {
+              "label": "Yeni sözleşmenin süresi",
+              "value": "5 sezon",
+              "source": "Cumhuriyet"
+            }
+          ],
+          "series": [
+            {
+              "date": "2016-11-21",
+              "value": "500 milyon $",
+              "label": "Digiturk 2017-18’den itibaren beş sezonu aldı"
+            },
+            {
+              "date": "2024-03-02",
+              "value": "182 milyon $",
+              "label": "beIN kazandı, artı KDV"
+            },
+            {
+              "date": "2026-11-30",
+              "value": "342 milyon $",
+              "label": "beIN 2027-28’den itibaren beş sezonu aldı"
+            }
+          ],
+          "keyNumber": {
+            "label": "Süper Lig sezonluk yayın bedeli",
+            "unit": "milyon $",
+            "before": 182,
+            "after": 342,
+            "source": "Onedio, Cumhuriyet"
+          }
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-11-30T05:51:58.000Z",
+          "sourceId": "onedio"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-11-30T11:05:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-11-30T11:15:42.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-11-30T11:15:42.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-11-30T13:26:00.000Z",
+          "sourceId": "hurriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-11-30T13:27:12.000Z",
+          "sourceId": "bloomberg-ht"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-11-30T13:27:59.000Z",
+          "sourceId": "sabah"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-11-30T13:32:54.000Z",
+          "sourceId": "aa-tr"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-11-30T13:47:30.000Z",
+          "sourceId": "bbc-turkce"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-11-30T14:27:37.000Z",
+          "sourceId": "medyascope"
+        }
+      ],
+      "image": {
+        "url": "https://media.cumhuriyet.com.tr/Archive/e56e6695-da3a-478d-a020-92228a832db6.jpg",
+        "sourceId": "cumhuriyet",
+        "sourceName": "Cumhuriyet",
+        "articleUrl": "https://www.cumhuriyet.com.tr/spor/ihale-sona-erdi-super-lig-ve-1-lig-in-yayincisi-belli-oldu-2560702"
+      },
+      "sources": [
+        {
+          "sourceId": "onedio",
+          "url": "https://onedio.com/haber/super-lig-in-bes-sezonluk-yeni-yayincisi-icin-riva-da-gozler-saat-14-00-e-cevrildi-1398669",
+          "confirms": false
+        },
+        {
+          "sourceId": "shiftdelete",
+          "url": "https://shiftdelete.net/super-lig-yayin-ihalesi-bugun-saat-14-riva",
+          "confirms": false
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/spor/ihale-sona-erdi-super-lig-ve-1-lig-in-yayincisi-belli-oldu-2560702",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/spor/super-lig-de-yayin-gelirleri-yillar-icinde-nasil-degisti-3931201",
+          "confirms": true
+        },
+        {
+          "sourceId": "hurriyet",
+          "url": "https://www.hurriyet.com.tr/sporarena/canli-super-lig-ve-tff-1-lig-yayin-haklari-ihalesi-sonuclandi-bein-media-kazanan-taraf-oldu-43395976",
+          "confirms": true
+        },
+        {
+          "sourceId": "bloomberg-ht",
+          "url": "https://www.bloomberght.com/super-lig-yayin-ihalesinde-en-yuksek-teklifi-bein-verdi-3796082",
+          "confirms": true
+        },
+        {
+          "sourceId": "sabah",
+          "url": "https://www.sabah.com.tr/spor/futbol/2026/11/30/son-dakika-haberi-super-ligin-yeni-yayincisi-belli-oldu-iste-ihale-bedeli",
+          "confirms": true
+        },
+        {
+          "sourceId": "aa-tr",
+          "url": "https://www.aa.com.tr/tr/spor/super-lig-ve-1-lig-yayin-ihalesini-bein-media-group-kazandi/4142962",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-turkce",
+          "url": "https://www.bbc.com/turkce/articles/c60mdx48jp9zo?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "medyascope",
+          "url": "https://medyascope.tv/2026/11/30/super-lig-yayin-ihalesini-342-milyon-dolarlik-teklifle-bein-media-kazandi/",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-11-30T18:30:00+03:00",
+      "updatedAt": "2026-11-30T18:30:00+03:00"
+    },
+    {
+      "id": "f0e094cbd3f18bee",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": false,
+      "continues": "f3751d2dbe67ebcb",
+      "versions": {
+        "en": {
+          "shortTitle": "Kılıçdaroğlu against lifting Özel’s immunity",
+          "title": "Kılıçdaroğlu says lifting a party leader’s immunity would be wrong",
+          "summary": {
+            "what": "CHP leader Kemal Kılıçdaroğlu told parliamentary reporters he opposes lifting the immunity of YENİ Parti leader Özgür Özel, a day after the MHP said the same.",
+            "why": "Prosecutors want Özel’s immunity lifted in a corruption file; the CHP backed lifting the HDP co-chairs’ immunity in 2016.",
+            "next": "Kılıçdaroğlu said the CHP will hold its congress as soon as the Court of Cassation rules, “not in June or July”."
+          },
+          "body": [
+            {
+              "subhead": "“I would not find it right”",
+              "blocks": [
+                {
+                  "text": "Kemal Kılıçdaroğlu, leader of the Republican People’s Party (CHP), said on Monday that he opposed lifting the parliamentary immunity of Özgür Özel, leader of YENİ Parti, Habertürk, BBC Türkçe and NTV reported. He was answering questions at a breakfast with parliamentary reporters in Ankara."
+                },
+                {
+                  "quote": "If an MP is being tried in a corruption case, he should go and say: ‘I need to be cleared, I cannot bear corruption, lift my immunity, I want to go, be cleared and come back.’ I don’t know whether that will happen, but I would not find it right to lift the immunity of a party’s leader.",
+                  "speaker": "Kemal Kılıçdaroğlu, CHP leader",
+                  "sourceId": "haberturk",
+                  "translated": true
+                },
+                {
+                  "text": "He added that the party did not know what was in the files and was “not very interested” in the subject. MPs, he said, should work for the people, “not for themselves, not for their circle, not for the contractors” they give tenders to."
+                }
+              ]
+            },
+            {
+              "subhead": "A different line from 2016",
+              "blocks": [
+                {
+                  "text": "Diken recalled that in 2016 Kılıçdaroğlu backed the AKP proposal to lift the immunity of the HDP’s then co-chairs, Selahattin Demirtaş and Figen Yüksekdağ, saying it was against the constitution “but we will say yes”. The proposal passed with 376 votes, with the CHP’s support, and the two politicians have now been in prison for 10 years, Diken said."
+                },
+                {
+                  "text": "On Sunday the MHP’s deputy chairman, Feti Yıldız, told tv100 that lifting Özel’s immunity would “wound the public conscience” and that this was the view of party leader Devlet Bahçeli, Diken and BBC Türkçe reported."
+                }
+              ]
+            },
+            {
+              "subhead": "İmamoğlu’s diploma and the congress",
+              "blocks": [
+                {
+                  "text": "Kılıçdaroğlu also said he had “never” found the cancellation of Ekrem İmamoğlu’s university diploma right, calling it “a political choice”, NTV and BBC Türkçe reported. “There may be a problem at the source, but in the end he graduated from the university and received his diploma,” he said."
+                },
+                {
+                  "text": "Asked about criticism from Istanbul MP Oğuz Kaan Salıcı that the congress was being delayed, he said the party was waiting for a ruling from the Court of Cassation, because a congress held now could be annulled again. Once the ruling comes, the congress will be held as soon as possible, “not in June or July”, he said. He added that he had never declared himself a candidate at any congress: “The ship is not yet in a safe harbour.”"
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Votes for the 2016 immunity proposal",
+              "value": "376",
+              "source": "Diken"
+            },
+            {
+              "label": "Years Demirtaş and Yüksekdağ in prison",
+              "value": "10",
+              "source": "Diken"
+            }
+          ],
+          "news": "CHP leader Kemal Kılıçdaroğlu said he would not find it right to lift the immunity of a party leader such as Özgür Özel.",
+          "terms": [
+            {
+              "term": "immunity",
+              "note": "MPs cannot be prosecuted while in office unless parliament votes to lift this protection."
+            },
+            {
+              "term": "Court of Cassation",
+              "note": "Türkiye’s top appeals court for civil and criminal cases. The CHP says it is waiting for its ruling before holding a congress."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Kılıçdaroğlu: Özel’in dokunulmazlığı kaldırılmasın",
+          "title": "Kılıçdaroğlu: Bir genel başkanın dokunulmazlığının kaldırılmasını doğru bulmam",
+          "summary": {
+            "what": "CHP Genel Başkanı Kılıçdaroğlu, MHP’nin ardından YENİ Parti Genel Başkanı Özgür Özel’in dokunulmazlığının kaldırılmasına karşı olduğunu söyledi.",
+            "why": "Savcılık yolsuzluk dosyasında Özel’in dokunulmazlığının kaldırılmasını istiyor; CHP 2016’da HDP eş genel başkanlarının dokunulmazlığına “evet” demişti.",
+            "next": "Kılıçdaroğlu, Yargıtay kararı çıkar çıkmaz kurultayın “hazirana, temmuza kalmadan” yapılacağını söyledi."
+          },
+          "body": [
+            {
+              "subhead": "“Doğru bulmam”",
+              "blocks": [
+                {
+                  "text": "Cumhuriyet Halk Partisi (CHP) Genel Başkanı Kemal Kılıçdaroğlu, YENİ Parti Genel Başkanı Özgür Özel’in dokunulmazlığının kaldırılmasına karşı olduğunu söyledi. Habertürk, BBC Türkçe ve NTV’nin aktardığına göre Kılıçdaroğlu, Ankara’da parlamento muhabirleriyle bir araya geldiği kahvaltıda soruları yanıtladı."
+                },
+                {
+                  "quote": "Bir milletvekili yolsuzluk davası dolayısıyla yargılanıyorsa gidip ‘Benim aklanmaya ihtiyacım var, ben yolsuzluğu kaldıramam, benim dokunulmazlığımı kaldırın, ben gidip aklanma ve gelmek istiyorum’ demesi lazım. Ama bu olur mu, olmaz mı bilmiyorum; ama ben bir partinin genel başkanının dokunulmazlığının kaldırılmasını doğru bulmam.",
+                  "speaker": "CHP Genel Başkanı Kemal Kılıçdaroğlu",
+                  "sourceId": "haberturk"
+                },
+                {
+                  "text": "Kılıçdaroğlu, dosyalarda ne olduğunu bilmediklerini ve konuyla “çok fazla ilgilenmediklerini” de ekledi. Milletvekillerinin “kendilerine değil, yakın çevrelerine değil”, ihale verdikleri müteahhitlere değil, halka hizmet etmesi gerektiğini söyledi."
+                }
+              ]
+            },
+            {
+              "subhead": "2016’dan farklı bir tavır",
+              "blocks": [
+                {
+                  "text": "Diken, Kılıçdaroğlu’nun 2016’da HDP’nin o dönemki eş genel başkanları Selahattin Demirtaş ve Figen Yüksekdağ’ın dokunulmazlığını kaldıracak AKP teklifini “Anayasaya aykırı ama ‘Evet’ diyeceğiz” sözleriyle desteklediğini hatırlattı. Teklif CHP’nin de desteğiyle 376 oyla kabul edilmişti; Diken’e göre iki isim 10 yıldır hapiste."
+                },
+                {
+                  "text": "MHP Genel Başkan Yardımcısı Feti Yıldız da pazar günü tv100’de Özel’in dokunulmazlığının kaldırılmasının “kamu vicdanını yaralayacağını” ve bunun Genel Başkan Devlet Bahçeli’nin görüşü olduğunu söylemişti."
+                }
+              ]
+            },
+            {
+              "subhead": "İmamoğlu’nun diploması ve kurultay",
+              "blocks": [
+                {
+                  "text": "NTV ve BBC Türkçe’nin aktardığına göre Kılıçdaroğlu, Ekrem İmamoğlu’nun diplomasının iptalini “asla doğru bulmadığını” ve bunun “siyasi bir tercih” olduğunu söyledi: “Kaynakta sorun olabilir ama sonuçta eylemde gereken yapılmıştır, üniversiteden mezun olmuştur, diplomasını almıştır.”"
+                },
+                {
+                  "text": "İstanbul Milletvekili Oğuz Kaan Salıcı’nın kurultayın geciktirildiği eleştirisi sorulunca, Yargıtay kararını beklediklerini, şimdi yapılacak bir kurultayın yeniden iptal edilebileceğini söyledi. Karar çıktığı anda kurultayın “hazirana, temmuza kalmadan” en kısa sürede yapılacağını belirtti. Hiçbir kurultayda “adayım” diye çıkmadığını hatırlatan Kılıçdaroğlu, “Gemi henüz güvenli limanda değil” dedi."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "2016 teklifine verilen oy",
+              "value": "376",
+              "source": "Diken"
+            },
+            {
+              "label": "Demirtaş ve Yüksekdağ’ın hapiste geçen yılı",
+              "value": "10",
+              "source": "Diken"
+            }
+          ],
+          "news": "CHP Genel Başkanı Kemal Kılıçdaroğlu, Özgür Özel gibi bir parti genel başkanının dokunulmazlığının kaldırılmasını doğru bulmadığını söyledi.",
+          "terms": [
+            {
+              "term": "dokunulmazlığı",
+              "note": "Milletvekilinin, Meclis kaldırmadıkça görevi süresince yargılanamaması."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-11-30T08:45:15.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-11-30T08:47:29.000Z",
+          "sourceId": "diken"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-11-30T08:47:29.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-11-30T11:13:00.000Z",
+          "sourceId": "medyascope"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-11-30T11:46:06.000Z",
+          "sourceId": "bbc-turkce"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-11-30T12:03:12.000Z",
+          "sourceId": "ntv"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-11-30T12:17:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-11-30T12:50:00.000Z",
+          "sourceId": "dw-turkce"
+        }
+      ],
+      "image": {
+        "url": "https://im.haberturk.com/l/2026/11/30/ver1796028286/3931180/jpg/1920x1080",
+        "sourceId": "haberturk",
+        "sourceName": "Habertürk",
+        "articleUrl": "https://www.haberturk.com/gundem/son-dakika-haberler-chp-lideri-kilicdaroglu-bir-genel-baskanin-dokunulmazliginin-kaldirilmasini-dogru-bulmam-3931180"
+      },
+      "sources": [
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/gundem/son-dakika-haberler-chp-lideri-kilicdaroglu-bir-genel-baskanin-dokunulmazliginin-kaldirilmasini-dogru-bulmam-3931180",
+          "confirms": true
+        },
+        {
+          "sourceId": "diken",
+          "url": "https://www.diken.com.tr/kilicdaroglu-bir-genel-baskanin-dokunulmazliginin-kaldirilmasini-dogru-bulmam/",
+          "confirms": true
+        },
+        {
+          "sourceId": "medyascope",
+          "url": "https://medyascope.tv/2026/11/30/kemal-kilicdaroglu-bir-genel-baskanin-dokunulmazliginin-kaldirilmasini-dogru-bulmam/",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-turkce",
+          "url": "https://www.bbc.com/turkce/articles/c615epk94578o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "ntv",
+          "url": "https://www.ntv.com.tr/turkiye/kilicdaroglundan-ozgur-ozel-aciklamasi-dokunulmazliginin-kaldirilmasini-dogru-bulmam-1753273",
+          "confirms": true
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/siyaset/mhp-den-ozgur-ozel-in-dokunulmazligiyla-ilgili-yeni-aciklama-bize-gore-uygun-degil-2560730",
+          "confirms": true
+        },
+        {
+          "sourceId": "dw-turkce",
+          "url": "https://www.dw.com/tr/dokunulmazl%C4%B1k-%C3%A7%C4%B1k%C4%B1%C5%9F%C4%B1-%C3%B6zel-hakk%C4%B1ndaki-kritik-dosyalar/a-77675587?maca=tur-rss-tur-all-1495-rdf",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-11-30T18:30:00+03:00",
+      "updatedAt": "2026-11-30T18:30:00+03:00"
+    },
+    {
+      "id": "137e9670a5492dbf",
+      "section": "tech",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": true,
+      "versions": {
+        "en": {
+          "shortTitle": "Amazon takes on Office with AI",
+          "title": "Amazon launches AI-first Docs, Sheets and Slides to take on Microsoft",
+          "summary": {
+            "what": "Amazon Web Services announced Quick Docs, Quick Sheets and Quick Slides, office apps designed for people and AI agents to work on the same files.",
+            "why": "It is Amazon’s second attempt to challenge Microsoft 365 and Google Workspace, after its earlier WorkDocs service failed to catch on.",
+            "next": "Quick Docs enters preview in December, with Quick Sheets and Quick Slides following in January 2027, AWS said."
+          },
+          "body": [
+            {
+              "subhead": "Agents with their own cursor",
+              "blocks": [
+                {
+                  "text": "Amazon Web Services (AWS) on Monday announced Quick Docs, Quick Sheets and Quick Slides, a new set of apps for documents, spreadsheets and presentations, The Verge and TechCrunch reported. They are being added to AWS Quick, Amazon’s AI workspace for businesses, and are designed to let employees and AI agents work together on files in the cloud, in contrast to what Amazon calls the “bolted-on experiences” of older apps such as Word and PowerPoint."
+                },
+                {
+                  "text": "According to AWS, the agents inside the tools can update information, leave comments, respond to feedback and make tracked changes directly in a file. They have their own visible cursor, so employees can see exactly where an agent is working. Each user can also bring their own context, such as details of their projects and past decisions: TechCrunch gave the example of a sales manager asking an agent to update a slide using customer feedback from an email sent the week before."
+                },
+                {
+                  "text": "Quick can also spot new information that might affect a draft, such as a colleague’s comment, a customer email or breaking news, and suggest changes, TechCrunch said."
+                }
+              ]
+            },
+            {
+              "subhead": "“Simply was not the right tool”",
+              "blocks": [
+                {
+                  "text": "AWS marketing chief Julia White told Bloomberg that the new tools were built with help from AI coding agents, which significantly cut their development time, The Verge reported. Swami Sivasubramanian, vice president for agentic AI, told CNBC the company started work on Quick Docs after finding that Microsoft Word “simply was not the right tool” for people and agents working together."
+                },
+                {
+                  "text": "Users will be able to import Word, Excel and PowerPoint files and export them in Microsoft formats, he said, adding that Amazon itself has not fully moved away from Microsoft’s apps. The apps will run online, with native versions planned for HP devices."
+                }
+              ]
+            },
+            {
+              "subhead": "A second try at office software",
+              "blocks": [
+                {
+                  "text": "This is not Amazon’s first attempt at the market. WorkDocs, its earlier alternative to Word, struggled to gain traction and support for it ended in April last year, both outlets noted. Quick itself launched last year as Amazon Quick Suite and later gained integrations for Word, Excel, PowerPoint and Outlook."
+                },
+                {
+                  "text": "Competition is growing: OpenAI introduced Space and Pages in ChatGPT in September, and other AI companies have launched document and slide tools of their own, TechCrunch reported. AWS Quick starts at $20 per user per month. The Verge said it had asked Amazon whether the new apps would be limited to AWS customers after the preview."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "AWS Quick price",
+              "value": "$20 per user a month",
+              "source": "TechCrunch"
+            },
+            {
+              "label": "Quick Docs preview",
+              "value": "December",
+              "source": "AWS, via The Verge"
+            },
+            {
+              "label": "Sheets and Slides preview",
+              "value": "January 2027",
+              "source": "AWS, via TechCrunch"
+            },
+            {
+              "label": "WorkDocs support ended",
+              "value": "April 2025",
+              "source": "The Verge"
+            }
+          ],
+          "terms": [
+            {
+              "term": "AI agents",
+              "note": "AI software that carries out tasks by itself, such as editing a file or answering a comment, instead of only replying to a prompt."
+            },
+            {
+              "term": "tracked changes",
+              "note": "Edits that stay marked in a document until someone accepts or rejects them."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Amazon’dan yapay zekâlı ofis uygulamaları",
+          "title": "Amazon, Microsoft’a rakip yapay zekâ odaklı Docs, Sheets ve Slides’ı tanıttı",
+          "summary": {
+            "what": "Amazon Web Services, insanların ve yapay zekâ “agent”larının aynı dosya üzerinde birlikte çalışması için tasarlanan Quick Docs, Quick Sheets ve Quick Slides’ı duyurdu.",
+            "why": "Bu, Amazon’un Microsoft 365 ve Google Workspace’e rakip olma yolundaki ikinci denemesi; önceki ürünü WorkDocs tutunamamıştı.",
+            "next": "AWS’ye göre Quick Docs aralıkta, Quick Sheets ve Quick Slides ise Ocak 2027’de önizlemeye açılacak."
+          },
+          "body": [
+            {
+              "subhead": "Kendi imleci olan “agent”lar",
+              "blocks": [
+                {
+                  "text": "The Verge ve TechCrunch’ın aktardığına göre Amazon Web Services (AWS) pazartesi günü belge, tablo ve sunum için Quick Docs, Quick Sheets ve Quick Slides uygulamalarını tanıttı. Uygulamalar, Amazon’un şirketlere yönelik yapay zekâ çalışma alanı AWS Quick’e ekleniyor. Amaç, çalışanlarla yapay zekâ “agent”larının bulutta aynı dosya üzerinde birlikte çalışması; Amazon, Word ve PowerPoint gibi eski uygulamalardaki yapay zekâyı “sonradan eklenmiş” deneyimler olarak niteliyor."
+                },
+                {
+                  "text": "AWS’ye göre araçlardaki agent’lar bilgileri güncelleyebiliyor, yorum bırakıp geri bildirimlere yanıt verebiliyor ve dosyada doğrudan izlenen değişiklik yapabiliyor. Agent’ların kendi görünür imleci var; böylece çalışanlar agent’ın dosyanın neresinde çalıştığını görebiliyor. Kullanıcılar projeleri ve geçmiş kararları gibi kendi bağlamlarını da ekleyebiliyor. TechCrunch’ın örneğinde bir satış müdürü, bir önceki hafta gelen e-postadaki müşteri geri bildirimiyle sunumdaki bir paragrafı güncellemesini agent’tan istiyor."
+                },
+                {
+                  "text": "TechCrunch’a göre Quick, bir meslektaşın yorumu, bir müşteri e-postası ya da son dakika haberi gibi taslağı etkileyebilecek yeni bilgileri fark edip değişiklik de önerebiliyor."
+                }
+              ]
+            },
+            {
+              "subhead": "“Doğru araç değildi”",
+              "blocks": [
+                {
+                  "text": "The Verge’ün aktardığına göre AWS pazarlama yöneticisi Julia White, Bloomberg’e yeni araçların yapay zekâ kodlama agent’larının yardımıyla geliştirildiğini ve bunun geliştirme süresini önemli ölçüde kısalttığını söyledi. Agent’lı yapay zekâdan sorumlu başkan yardımcısı Swami Sivasubramanian da CNBC’ye, Quick Docs üzerinde çalışmaya Microsoft Word’ün insanlarla agent’ların birlikte çalışması için “doğru araç olmadığını” görünce başladıklarını anlattı."
+                },
+                {
+                  "text": "Sivasubramanian’a göre kullanıcılar Word, Excel ve PowerPoint dosyalarını içe aktarıp Microsoft biçimlerinde dışa aktarabilecek; Amazon’un kendisi de bu uygulamaları tamamen bırakmış değil. Uygulamalar internet üzerinden çalışacak, HP cihazları için yerel sürümler de planlanıyor."
+                }
+              ]
+            },
+            {
+              "subhead": "Ofis yazılımında ikinci deneme",
+              "blocks": [
+                {
+                  "text": "Amazon bu pazara ilk kez girmiyor. İki yayına göre Word’e alternatif olarak sunduğu WorkDocs tutunamadı ve desteği geçen yıl nisanda sona erdi. Quick de geçen yıl Amazon Quick Suite adıyla çıkmış, sonra Word, Excel, PowerPoint ve Outlook entegrasyonları eklenmişti."
+                },
+                {
+                  "text": "TechCrunch’a göre rekabet büyüyor: OpenAI eylülde ChatGPT’ye Space ve Pages’i ekledi, başka yapay zekâ şirketleri de kendi belge ve sunum araçlarını çıkardı. AWS Quick’in fiyatı kullanıcı başına aylık 20 dolardan başlıyor. The Verge, uygulamaların önizleme sonrasında yalnızca AWS müşterilerine açık olup olmayacağını Amazon’a sorduğunu yazdı."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "AWS Quick fiyatı",
+              "value": "Kullanıcı başına aylık 20 $",
+              "source": "TechCrunch"
+            },
+            {
+              "label": "Quick Docs önizlemesi",
+              "value": "Aralık",
+              "source": "AWS, The Verge üzerinden"
+            },
+            {
+              "label": "Sheets ve Slides önizlemesi",
+              "value": "Ocak 2027",
+              "source": "AWS, TechCrunch üzerinden"
+            },
+            {
+              "label": "WorkDocs desteğinin bitişi",
+              "value": "Nisan 2025",
+              "source": "The Verge"
+            }
+          ],
+          "terms": [
+            {
+              "term": "agent",
+              "note": "Yalnızca soruya yanıt vermek yerine dosya düzenlemek, yoruma cevap vermek gibi işleri kendi başına yapan yapay zekâ yazılımı."
+            },
+            {
+              "term": "izlenen değişiklik",
+              "note": "Biri kabul ya da reddedene kadar belgede işaretli kalan düzeltmeler (“tracked changes”)."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-11-30T13:14:30.000Z",
+          "sourceId": "the-verge"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-11-30T13:47:50.000Z",
+          "sourceId": "techcrunch"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-11-30T13:47:50.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "the-verge",
+          "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+          "confirms": true
+        },
+        {
+          "sourceId": "techcrunch",
+          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-11-30T18:30:00+03:00",
+      "updatedAt": "2026-11-30T18:30:00+03:00"
+    },
+    {
+      "id": "47b335b0ec6b5a99",
+      "section": "tech",
+      "sourceLanguage": "en",
+      "label": "single-source",
+      "developing": true,
+      "versions": {
+        "en": {
+          "shortTitle": "Nuvacore valued at $2.2bn",
+          "title": "Ex-Apple engineers’ CPU startup Nuvacore valued at $2.2bn",
+          "summary": {
+            "what": "Nuvacore, a chip startup founded eight months ago by former Apple engineers, raised more than $200 million in a round led by Coatue, TechCrunch reported.",
+            "why": "Its founders bet that AI agents will move more inference work from GPUs to general-purpose processors, opening a gap for a new CPU maker.",
+            "next": "The company is “very early in the chip design phase” and wants its first chip on the market within a few years."
+          },
+          "body": [
+            {
+              "subhead": "The team behind Nuvia",
+              "blocks": [
+                {
+                  "text": "Nuvacore has raised more than $200 million in a Series A round led by Coatue that values the company above $2.2 billion, TechCrunch reported on Monday. The startup was founded just eight months ago by Gerard Williams, John Bruno and Ram Srinivasan, former Apple engineers who sold their previous startup, Nuvia, to Qualcomm for $1.4 billion in 2021."
+                },
+                {
+                  "text": "Nuvacore plans to build an energy-efficient CPU. Williams, its chief executive, told TechCrunch that the company is “very early in the chip design phase”. It has about 140 employees across four offices, including in Silicon Valley and Austin, and its seed round, which closed only months earlier, was led by Sequoia Capital."
+                }
+              ]
+            },
+            {
+              "subhead": "A bet on the CPU",
+              "blocks": [
+                {
+                  "text": "GPUs have dominated the AI boom, but the spread of AI agents, which carry out processing-heavy tasks such as searching the web and running code, is also driving demand for CPUs, TechCrunch noted. Williams said he believes demand for CPUs could eventually overtake GPUs as more AI inference work is handled by general-purpose processors."
+                },
+                {
+                  "quote": "CPU is going to come back into the limelight.",
+                  "speaker": "Gerard Williams, Nuvacore chief executive",
+                  "sourceId": "techcrunch"
+                },
+                {
+                  "text": "The goal is ambitious: to bring a first chip to market within a few years and become a market leader, which means competing with giants such as Intel and Arm. Arm is also a strategic investor in Nuvacore."
+                }
+              ]
+            },
+            {
+              "subhead": "An unusual deal for Coatue",
+              "blocks": [
+                {
+                  "quote": "We don’t want to be number two or number three, and that means going against all the incumbents.",
+                  "speaker": "Gerard Williams, Nuvacore chief executive",
+                  "sourceId": "techcrunch"
+                },
+                {
+                  "text": "Coatue has largely avoided leading early-stage rounds in recent years, TechCrunch said, and its co-founder Thomas Laffont, who rarely takes board seats, has joined Nuvacore’s board. Williams recalled Laffont telling the founders: “I believe you guys have the stamina to do this.”"
+                },
+                {
+                  "text": "Chip startups have drawn huge sums of venture money in the AI boom, often raising hundreds of millions of dollars before they have a product. But many, such as Etched, last valued at $21 billion, and d-Matrix, reportedly raising at a $5 billion valuation, are building specialised AI inference chips rather than general-purpose CPUs, TechCrunch noted."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Valuation",
+              "value": "$2.2bn+",
+              "source": "TechCrunch"
+            },
+            {
+              "label": "Series A raised",
+              "value": "$200m+",
+              "source": "TechCrunch"
+            },
+            {
+              "label": "Employees",
+              "value": "~140",
+              "source": "TechCrunch"
+            },
+            {
+              "label": "Nuvia sold to Qualcomm, 2021",
+              "value": "$1.4bn",
+              "source": "TechCrunch"
+            }
+          ],
+          "terms": [
+            {
+              "term": "inference",
+              "note": "The work an AI model does when it answers or acts, as opposed to training it."
+            },
+            {
+              "term": "Series A",
+              "note": "A startup’s first big funding round from venture investors, after its seed money."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Nuvacore’a 2,2 milyar dolar değer",
+          "title": "Eski Apple mühendislerinin işlemci girişimi Nuvacore 2,2 milyar dolar değerlendi",
+          "summary": {
+            "what": "Eski Apple mühendislerinin sekiz ay önce kurduğu çip girişimi Nuvacore, TechCrunch’a göre Coatue liderliğindeki turda 200 milyon doların üzerinde yatırım aldı.",
+            "why": "Kurucular, yapay zekâ agent’larının “inference” yükünü GPU’lardan genel amaçlı işlemcilere kaydıracağına ve yeni bir CPU üreticisine yer açılacağına inanıyor.",
+            "next": "Şirket çip tasarımının “çok başında” ve ilk çipini birkaç yıl içinde piyasaya çıkarmayı hedefliyor."
+          },
+          "body": [
+            {
+              "subhead": "Nuvia’nın ekibi yeniden sahada",
+              "blocks": [
+                {
+                  "text": "TechCrunch’ın pazartesi günkü haberine göre Nuvacore, Coatue liderliğindeki A serisi yatırım turunda 200 milyon doların üzerinde para topladı ve şirketin değeri 2,2 milyar doları aştı. Girişim sekiz ay önce Gerard Williams, John Bruno ve Ram Srinivasan tarafından kuruldu. Eski Apple mühendisleri olan üçlü, önceki girişimleri Nuvia’yı 2021’de 1,4 milyar dolara Qualcomm’a satmıştı."
+                },
+                {
+                  "text": "Nuvacore enerji verimli bir CPU geliştirmeyi planlıyor. CEO Williams TechCrunch’a şirketin “çip tasarımının çok başında” olduğunu söyledi. Silikon Vadisi ve Austin dahil dört ofiste yaklaşık 140 çalışanı olan şirketin birkaç ay önce kapanan tohum yatırım turunu Sequoia Capital yönetmişti."
+                }
+              ]
+            },
+            {
+              "subhead": "CPU’ya oynanan bahis",
+              "blocks": [
+                {
+                  "text": "TechCrunch’a göre yapay zekâ patlamasına GPU’lar damga vurdu, ama internette arama yapmak, kod çalıştırmak gibi yoğun işlem gerektiren görevleri üstlenen yapay zekâ agent’larının yaygınlaşması CPU talebini de artırıyor. Williams, inference işlerinin daha fazlası genel amaçlı işlemcilere kaydıkça CPU talebinin bir gün GPU’yu geçebileceğini düşünüyor."
+                },
+                {
+                  "quote": "CPU yeniden sahne ışıklarının altına dönecek.",
+                  "speaker": "Nuvacore CEO’su Gerard Williams",
+                  "sourceId": "techcrunch",
+                  "translated": true
+                },
+                {
+                  "text": "Hedef iddialı: İlk çipi birkaç yıl içinde piyasaya çıkarmak ve pazar lideri olmak. Bu da Intel ve Arm gibi devlerle rekabet etmek demek. Arm aynı zamanda Nuvacore’un stratejik yatırımcılarından biri."
+                }
+              ]
+            },
+            {
+              "subhead": "Coatue için alışılmadık bir anlaşma",
+              "blocks": [
+                {
+                  "quote": "İkinci ya da üçüncü olmak istemiyoruz; bu da mevcut bütün oyunculara karşı yarışmak demek.",
+                  "speaker": "Nuvacore CEO’su Gerard Williams",
+                  "sourceId": "techcrunch",
+                  "translated": true
+                },
+                {
+                  "text": "TechCrunch’a göre Coatue son yıllarda erken aşama turlara liderlik etmekten büyük ölçüde kaçınıyordu. Şirketlerde nadiren yönetim kurulu koltuğu alan kurucu ortak Thomas Laffont da Nuvacore’un yönetim kuruluna girdi. Williams, Laffont’un kendilerine “Bunu yapacak dayanıklılığınız olduğuna inanıyorum” dediğini anlattı."
+                },
+                {
+                  "text": "Yapay zekâ patlamasında çip girişimleri, daha ürünleri yokken yüz milyonlarca dolar toplayabiliyor. Ancak son değerlemesi 21 milyar dolar olan Etched ya da 5 milyar dolar değerlemeyle yatırım topladığı bildirilen d-Matrix gibi pek çoğu, genel amaçlı CPU yerine yapay zekâya özel inference çipleri geliştiriyor."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Değerleme",
+              "value": "2,2 milyar $+",
+              "source": "TechCrunch"
+            },
+            {
+              "label": "A serisi yatırım",
+              "value": "200 milyon $+",
+              "source": "TechCrunch"
+            },
+            {
+              "label": "Çalışan sayısı",
+              "value": "~140",
+              "source": "TechCrunch"
+            },
+            {
+              "label": "Nuvia’nın satışı, 2021",
+              "value": "1,4 milyar $",
+              "source": "TechCrunch"
+            }
+          ],
+          "terms": [
+            {
+              "term": "inference",
+              "note": "Bir yapay zekâ modelinin eğitilmesi değil, soruya yanıt verirken ya da iş yaparken harcadığı işlem."
+            },
+            {
+              "term": "A serisi",
+              "note": "Bir girişimin tohum yatırımından sonra risk sermayesinden aldığı ilk büyük yatırım turu."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-11-30T14:11:43.000Z",
+          "sourceId": "techcrunch"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "techcrunch",
+          "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-11-30T18:30:00+03:00",
+      "updatedAt": "2026-11-30T18:30:00+03:00"
+    },
+    {
+      "id": "18224910bf41b1e4",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Israel clears Gaza force pilot",
+          "title": "Israel approves a pilot deployment of the Gaza stabilisation force",
+          "summary": {
+            "what": "Israel approved an initial “pilot” deployment of the US-led International Stabilization Force in Gaza, but says its one mission is to disarm Hamas.",
+            "why": "The UN gave the force a wider role, including protecting civilians; more than 1,700 Palestinians have been killed since the October 2025 ceasefire.",
+            "next": "Israel and the Board of Peace have not said when the pilot will begin or how big it will be, Al Jazeera reported."
+          },
+          "body": [
+            {
+              "subhead": "“One defined mission”",
+              "blocks": [
+                {
+                  "text": "Israel said on Sunday it had approved an initial “pilot” deployment of the International Stabilization Force (ISF) into Gaza, the South China Morning Post and Al Jazeera reported. The force was agreed as part of the US-brokered ceasefire of October 2025 and could bring the first foreign troops into the territory under President Donald Trump’s plan, which his Board of Peace oversees."
+                },
+                {
+                  "text": "But Israel’s Foreign Ministry said the pilot would have “one defined mission: disarming Hamas”, leaving out most of the tasks the UN Security Council set for the force in November 2025: protecting civilians and aid operations, securing borders, training a new Palestinian police force and helping to demilitarise the territory, Al Jazeera reported. Israel’s conditions do not formally change the UN mandate, but they are set out in an agreement between Israel and the board, and Israel has kept the right to approve which countries send troops."
+                },
+                {
+                  "text": "More than 1,700 Palestinians have been killed since the ceasefire took effect, according to Al Jazeera. Israel has refused to withdraw before Hamas disarms, and on 18 November launched its first ground offensive in central Gaza since the truce."
+                }
+              ]
+            },
+            {
+              "subhead": "Few countries signed up",
+              "blocks": [
+                {
+                  "text": "Commanded by US Major General Jasper Jeffers, the ISF is expected to grow to 20,000 soldiers. Only six countries have pledged troops, and Indonesia paused its deployment in March. Under the board’s roadmap, a Palestinian committee of technocrats was to collect weapons under ISF supervision as Israeli forces withdrew, but that committee’s entry is outside the pilot."
+                },
+                {
+                  "quote": "Israel may have approved this pilot project here, but we don’t know who is signing on from this stabilisation side of things.",
+                  "speaker": "Omar H Rahman, Middle East Council on Global Affairs",
+                  "sourceId": "al-jazeera"
+                },
+                {
+                  "quote": "The ISF needs to be much more than a force to disarm Hamas. It must be a force that protects Palestinian civilians, facilitates an Israeli withdrawal and enables Palestinian local governance to emerge.",
+                  "speaker": "Hady Amr, former US special representative for Palestinian affairs",
+                  "sourceId": "al-jazeera"
+                }
+              ]
+            },
+            {
+              "subhead": "Pressure from Washington",
+              "blocks": [
+                {
+                  "text": "The approval comes as Israel faces mounting pressure from the Trump administration. The Times of Israel reported last week that the board’s director general, Nickolay Mladenov, warned Prime Minister Benjamin Netanyahu that it would hand back its Gaza mandate unless Israel kept its commitments, Al Jazeera said. Israel first approved the force in July but withdrew the approval within weeks."
+                },
+                {
+                  "text": "Netanyahu has led a caretaker government since the 27 October election, and his rival Gadi Eisenkot has until Sunday, extendable to 20 December, to form a coalition. Hamas said the pilot should not distract from Israel’s ceasefire obligations, including an end to attacks and the blockade. About 100,000 tents remain stuck outside Gaza, Al Jazeera reported, and more than 90% of its 2.3 million people are displaced."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Planned size of the force",
+              "value": "20,000",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Countries pledging troops",
+              "value": "6",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Killed since the ceasefire",
+              "value": "1,700+",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Tents held outside Gaza",
+              "value": "~100,000",
+              "source": "Al Jazeera"
+            }
+          ],
+          "place": {
+            "name": "Gaza City",
+            "lat": 31.5,
+            "lon": 34.47,
+            "region": "Gaza Strip"
+          },
+          "terms": [
+            {
+              "term": "Board of Peace",
+              "note": "The body that oversees Trump’s Gaza plan. Trump chairs it for life and it has no Palestinian member, Al Jazeera notes."
+            },
+            {
+              "term": "caretaker government",
+              "note": "A government that stays in office with limited powers until a new one is formed."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "İsrail’den Gazze gücüne pilot onay",
+          "title": "İsrail, Gazze’deki istikrar gücünün pilot olarak konuşlanmasını onayladı",
+          "summary": {
+            "what": "İsrail, ABD liderliğindeki Uluslararası İstikrar Gücü’nün Gazze’ye “pilot” olarak girmesini onayladı, ama gücün tek görevinin Hamas’ı silahsızlandırmak olduğunu söylüyor.",
+            "why": "BM, güce sivilleri korumak dahil daha geniş bir rol vermişti; Ekim 2025 ateşkesinden bu yana 1.700’den fazla Filistinli öldürüldü.",
+            "next": "Al Jazeera’ya göre İsrail ve Barış Kurulu pilot uygulamanın ne zaman başlayacağını ve büyüklüğünü açıklamadı."
+          },
+          "body": [
+            {
+              "subhead": "“Tek bir görev”",
+              "blocks": [
+                {
+                  "text": "South China Morning Post ve Al Jazeera’nın aktardığına göre İsrail pazar günü Uluslararası İstikrar Gücü’nün (ISF) Gazze’ye ilk “pilot” konuşlanmasını onayladığını açıkladı. Güç, Ekim 2025’te ABD arabuluculuğuyla varılan ateşkesin parçası olarak kararlaştırılmıştı; onay, Başkan Donald Trump’ın Barış Kurulu’nun denetlediği planı kapsamında bölgeye ilk yabancı askerlerin girmesinin yolunu açabilir."
+                },
+                {
+                  "text": "Ancak İsrail Dışişleri Bakanlığı, pilot uygulamanın “tek bir tanımlı görevi” olacağını söyledi: Hamas’ı silahsızlandırmak. Al Jazeera’ya göre bu, BM Güvenlik Konseyi’nin Kasım 2025’te güce verdiği görevlerin çoğunu dışarıda bırakıyor: sivilleri ve yardım operasyonlarını korumak, sınırları güvenceye almak, yeni bir Filistin polis gücü yetiştirmek. İsrail’in şartları BM yetkisini resmen değiştirmiyor, ama İsrail ile kurul arasındaki anlaşmada yer alıyor; İsrail hangi ülkelerin asker göndereceğini onaylama hakkını da saklı tuttu."
+                },
+                {
+                  "text": "Al Jazeera’ya göre ateşkesin yürürlüğe girmesinden bu yana 1.700’den fazla Filistinli öldürüldü. İsrail, Hamas silah bırakmadan çekilmeyi reddediyor ve 18 Kasım’da ateşkesten bu yana ilk kara harekâtını orta Gazze’de başlattı."
+                }
+              ]
+            },
+            {
+              "subhead": "Katılan ülke az",
+              "blocks": [
+                {
+                  "text": "ABD’li Tümgeneral Jasper Jeffers komutasındaki ISF’nin 20 bin askere ulaşması bekleniyor. Ancak yalnızca altı ülke asker sözü verdi, Endonezya da martta konuşlanmayı askıya aldı. Kurulun yol haritasına göre silahları ISF gözetiminde toplayacak Filistinli teknokratlar komitesinin Gazze’ye girişi pilot uygulamanın dışında kaldı."
+                },
+                {
+                  "quote": "İsrail bu pilot projeyi onaylamış olabilir, ama istikrar gücü tarafında kimin imza atacağını bilmiyoruz.",
+                  "speaker": "Orta Doğu Küresel İlişkiler Konseyi’nden Omar H Rahman",
+                  "sourceId": "al-jazeera",
+                  "translated": true
+                },
+                {
+                  "quote": "ISF, Hamas’ı silahsızlandıran bir güçten çok daha fazlası olmalı. Filistinli sivilleri koruyan, İsrail’in çekilmesini kolaylaştıran ve Filistin yerel yönetiminin ortaya çıkmasını sağlayan bir güç olmalı.",
+                  "speaker": "Eski ABD Filistin İşleri Özel Temsilcisi Hady Amr",
+                  "sourceId": "al-jazeera",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Washington’dan baskı",
+              "blocks": [
+                {
+                  "text": "Onay, İsrail’in Trump yönetiminden artan baskı gördüğü bir döneme denk geliyor. Al Jazeera’nın aktardığına göre Times of Israel geçen hafta kurulun genel direktörü Nickolay Mladenov’un, İsrail taahhütlerini yerine getirmezse kurulun Gazze yetkisini iade edeceği uyarısında bulunduğunu yazdı. İsrail güce ilk kez temmuzda onay vermiş, ama birkaç hafta içinde geri çekmişti."
+                },
+                {
+                  "text": "Netanyahu 27 Ekim seçimlerinden bu yana geçici hükümete başkanlık ediyor; rakibi Gadi Eisenkot’un hükümeti kurmak için pazar gününe kadar, uzatılırsa 20 Aralık’a kadar süresi var. Hamas, pilot uygulamanın İsrail’in saldırıları ve ablukayı sona erdirme gibi ateşkes yükümlülüklerinden dikkati dağıtmaması gerektiğini söyledi. Al Jazeera’ya göre yaklaşık 100 bin çadır hâlâ Gazze dışında bekliyor ve 2,3 milyonluk nüfusun yüzde 90’ından fazlası yerinden edilmiş durumda."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Gücün planlanan büyüklüğü",
+              "value": "20.000",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Asker sözü veren ülke",
+              "value": "6",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Ateşkesten bu yana ölen",
+              "value": "1.700+",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Gazze dışında bekleyen çadır",
+              "value": "~100.000",
+              "source": "Al Jazeera"
+            }
+          ],
+          "place": {
+            "name": "Gazze",
+            "lat": 31.5,
+            "lon": 34.47,
+            "region": "Gazze Şeridi"
+          },
+          "terms": [
+            {
+              "term": "Barış Kurulu",
+              "note": "Trump’ın Gazze planını denetleyen kurul. Al Jazeera’ya göre Trump ömür boyu başkanı ve Filistinli üyesi yok."
+            },
+            {
+              "term": "teknokrat",
+              "note": "Siyasetçi değil, alanında uzman olduğu için göreve getirilen yönetici."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-11-30T03:52:01.000Z",
+          "sourceId": "scmp-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-11-30T13:22:22.000Z",
+          "sourceId": "al-jazeera"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-11-30T13:22:22.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3376235/israel-approves-international-stabilisation-force-enter-gaza",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next?traffic_source=rss",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-11-30T18:30:00+03:00",
+      "updatedAt": "2026-11-30T18:30:00+03:00"
+    },
+    {
+      "id": "4f52dc91cdc7f0f8",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "India moves to enlarge parliament",
+          "title": "India bill would grow lower house from 543 to about 815 seats",
+          "summary": {
+            "what": "India’s government introduced a revised bill to raise the number of seats in the lower house by 50% and redraw constituency boundaries.",
+            "why": "It is one of the biggest electoral reforms in decades and would speed up reserving a third of seats for women; opposition leader Rahul Gandhi warned of the “death of democracy”.",
+            "next": "The lower house is due to vote on Tuesday; the bill then goes to the upper house, the Rajya Sabha, which meets on Wednesday."
+          },
+          "body": [
+            {
+              "subhead": "A second attempt",
+              "blocks": [
+                {
+                  "text": "Law Minister Arjun Ram Meghwal introduced the bill amid protests from opposition MPs on Monday, as parliament opened a special session convened to vote on it, the BBC reported. The bill would increase the number of lawmakers in the lower house by 50% and redraw India’s electoral map, in one of the most significant electoral reforms in decades."
+                },
+                {
+                  "text": "The government’s first attempt was defeated in April, when it fell 54 votes short of the two-thirds majority it needed. Prime Minister Narendra Modi’s government has long argued that boundaries must be redrawn to reflect population changes, an exercise known as delimitation, because the distribution of seats among states is still based on the 1971 census. In a statement before the bill was introduced, Modi vowed “unwavering resolve” to ensure greater political representation for women, the South China Morning Post reported."
+                }
+              ]
+            },
+            {
+              "subhead": "What the new version changes",
+              "blocks": [
+                {
+                  "text": "How the new seats are shared has been especially contentious in the south. Southern states have recorded slower population growth than northern ones, partly thanks to successful population control, and their leaders argue that allocating seats on newer population figures would punish them for it, the BBC said."
+                },
+                {
+                  "text": "Unlike the earlier version, the revised bill guarantees a 50% increase in seats for every state and federal territory, which could expand the lower house from 543 to around 815 seats. It would also raise the maximum size of state assemblies from 500 to 650 seats. Each state’s share of seats would stay broadly unchanged for another 25 years, but boundaries within states would still be redrawn using the latest census, from 2011. Analysts say that could change which communities vote together and affect parties’ chances."
+                },
+                {
+                  "text": "The bill is also tied to a 2023 law reserving a third of seats in the lower house and state assemblies for women, which can only take effect after a new census and redrawing. The new bill would allow the boundaries to be redrawn using existing census data."
+                }
+              ]
+            },
+            {
+              "subhead": "The opposition splits",
+              "blocks": [
+                {
+                  "text": "The changes have won over some parties that voted against the bill in April, including the DMK, an influential party in the southern state of Tamil Nadu whose 22 MPs opposed it then, the BBC reported. Some opposition parties still accuse the government of redrawing the map in its favour, which it denies."
+                },
+                {
+                  "text": "The main opposition Congress party remains opposed. Rahul Gandhi warned of the “death of democracy”, the South China Morning Post reported, and the party said after meetings with its allies on Sunday that the opposition would “unite to defend the constitution”. BJP leaders are confident of securing the votes, according to media reports cited by the BBC. About 16 hours have been set aside for debate before Tuesday’s vote."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Lower house seats now",
+              "value": "543",
+              "source": "BBC"
+            },
+            {
+              "label": "Seats under the bill",
+              "value": "~815",
+              "source": "BBC"
+            },
+            {
+              "label": "Votes short in April",
+              "value": "54",
+              "source": "BBC"
+            },
+            {
+              "label": "Census seats are still based on",
+              "value": "1971",
+              "source": "BBC"
+            }
+          ],
+          "keyNumber": {
+            "label": "Seats in India’s lower house",
+            "unit": "seats",
+            "before": 543,
+            "after": 815,
+            "source": "BBC"
+          },
+          "terms": [
+            {
+              "term": "delimitation",
+              "note": "Redrawing electoral boundaries and sharing seats among states to match population."
+            },
+            {
+              "term": "two-thirds majority",
+              "note": "Two of every three votes rather than a simple majority. The bill needs it to pass."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Hindistan meclisini büyütmeye hazırlanıyor",
+          "title": "Hindistan, alt meclisi 543’ten yaklaşık 815 sandalyeye çıkaracak tasarıyı sundu",
+          "summary": {
+            "what": "Hindistan hükümeti, alt meclisteki sandalye sayısını yüzde 50 artıracak ve seçim bölgelerinin sınırlarını yeniden çizecek tasarının yeni halini Meclis’e sundu.",
+            "why": "Son on yılların en büyük seçim reformlarından biri, sandalyelerin üçte birini kadınlara ayırmayı da hızlandıracak; muhalefet lideri Rahul Gandhi “demokrasinin ölümü” uyarısı yaptı.",
+            "next": "Alt mecliste oylama salı günü; tasarı ardından çarşamba toplanacak üst meclis Rajya Sabha’ya gidecek."
+          },
+          "body": [
+            {
+              "subhead": "İkinci deneme",
+              "blocks": [
+                {
+                  "text": "BBC’nin aktardığına göre Hukuk Bakanı Arjun Ram Meghwal tasarıyı pazartesi günü, oylama için toplanan olağanüstü oturumun açılışında muhalefet milletvekillerinin protestoları arasında sundu. Tasarı alt meclisteki milletvekili sayısını yüzde 50 artırıyor ve ülkenin seçim haritasını yeniden çiziyor; son on yılların en önemli seçim reformlarından biri sayılıyor."
+                },
+                {
+                  "text": "Hükümetin ilk denemesi nisanda reddedilmişti: Gereken üçte iki çoğunluk için 54 oy eksik kalmıştı. Başbakan Narendra Modi hükümeti, eyaletler arasındaki sandalye dağılımı hâlâ 1971 nüfus sayımına dayandığı için sınırların nüfus değişimine göre yeniden çizilmesi gerektiğini savunuyor. South China Morning Post’a göre Modi, tasarı sunulmadan önce yaptığı açıklamada kadınların siyasette daha fazla temsil edilmesi için “sarsılmaz kararlılık” sözü verdi."
+                }
+              ]
+            },
+            {
+              "subhead": "Yeni metin neyi değiştiriyor",
+              "blocks": [
+                {
+                  "text": "Yeni sandalyelerin nasıl dağıtılacağı özellikle güneyde tartışma konusu. BBC’ye göre güney eyaletlerinde nüfus, kısmen başarılı nüfus planlaması sayesinde kuzeydekinden yavaş arttı; bu eyaletlerin liderleri, sandalyelerin yeni nüfus verilerine göre dağıtılmasının bu başarıyı cezalandıracağını savunuyor."
+                },
+                {
+                  "text": "Önceki metinden farklı olarak yeni tasarı her eyalet ve federal bölgeye yüzde 50 sandalye artışı garanti ediyor; böylece alt meclis 543’ten yaklaşık 815 sandalyeye çıkabilir. Eyalet meclislerinin en fazla sandalye sayısı da 500’den 650’ye yükseliyor. Eyaletlerin meclisteki payı 25 yıl daha aşağı yukarı aynı kalacak, ancak eyalet içindeki seçim bölgeleri en son 2011 sayımına göre yeniden çizilecek. Analistlere göre bu, hangi toplulukların birlikte oy kullandığını ve partilerin şansını değiştirebilir."
+                },
+                {
+                  "text": "Tasarı, 2023’te çıkan ve alt meclis ile eyalet meclislerinde sandalyelerin üçte birini kadınlara ayıran yasaya da bağlı. O yasa ancak yeni bir sayım ve sınır düzenlemesinden sonra yürürlüğe girebiliyor; yeni tasarı mevcut sayım verileriyle düzenleme yapılmasına izin veriyor."
+                }
+              ]
+            },
+            {
+              "subhead": "Muhalefet bölündü",
+              "blocks": [
+                {
+                  "text": "BBC’ye göre değişiklikler, nisanda tasarıya karşı oy veren bazı partileri ikna etti. Bunlardan biri, güneydeki Tamil Nadu eyaletinin etkili partisi DMK; partinin 22 milletvekili nisanda ret oyu vermişti. Bazı muhalefet partileri hükümeti haritayı kendi lehine çizmekle suçluyor, hükümet bunu reddediyor."
+                },
+                {
+                  "text": "Ana muhalefet partisi Kongre ise karşı çıkmayı sürdürüyor. South China Morning Post’a göre Rahul Gandhi “demokrasinin ölümü” uyarısında bulundu; parti pazar günü müttefikleriyle görüştükten sonra muhalefetin “anayasayı savunmak için birleşeceğini” açıkladı. BBC’nin aktardığı haberlere göre BJP liderleri gereken oyları bulacaklarından emin. Salı günkü oylamadan önce tartışma için yaklaşık 16 saat ayrıldı."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Alt meclisteki sandalye",
+              "value": "543",
+              "source": "BBC"
+            },
+            {
+              "label": "Tasarıyla sandalye sayısı",
+              "value": "~815",
+              "source": "BBC"
+            },
+            {
+              "label": "Nisanda eksik kalan oy",
+              "value": "54",
+              "source": "BBC"
+            },
+            {
+              "label": "Dağılımın dayandığı sayım",
+              "value": "1971",
+              "source": "BBC"
+            }
+          ],
+          "keyNumber": {
+            "label": "Hindistan alt meclisindeki sandalye",
+            "unit": "sandalye",
+            "before": 543,
+            "after": 815,
+            "source": "BBC"
+          },
+          "terms": [
+            {
+              "term": "üçte iki çoğunluk",
+              "note": "Basit çoğunluk değil, oyların üçte ikisi. Tasarının geçmesi için bu gerekiyor."
+            },
+            {
+              "term": "Rajya Sabha",
+              "note": "Hindistan parlamentosunun üst meclisi. Tasarının yasalaşması için orada da kabul edilmesi gerekiyor."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-11-30T06:58:59.000Z",
+          "sourceId": "scmp-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-11-30T10:07:27.000Z",
+          "sourceId": "bbc-world"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-11-30T10:07:27.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/40fb/live/6b798430-eca9-11f1-b49d-d3d9eece4b14.jpg",
+        "sourceId": "bbc-world",
+        "sourceName": "BBC News World",
+        "articleUrl": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3376267/indias-gandhi-warns-death-democracy-over-modis-parliament-expansion",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-11-30T18:30:00+03:00",
+      "updatedAt": "2026-11-30T18:30:00+03:00"
+    },
+    {
+      "id": "21efed5fdc34725f",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": true,
+      "versions": {
+        "en": {
+          "shortTitle": "7.4 quake shakes Aleutian Islands",
+          "title": "7.4 quake in the Bering Sea triggers brief Alaska tsunami warning",
+          "summary": {
+            "what": "A magnitude 7.4 earthquake struck in the Bering Sea near Alaska’s Aleutian Islands late on Sunday, prompting a tsunami warning that was lifted within two hours.",
+            "why": "Washington state sounded tsunami sirens before it knew there was no threat, and the alert centre that raised the warning had been threatened by federal cuts.",
+            "next": "Washington’s emergency management division said it will review its response so that mistakes are not repeated."
+          },
+          "body": [
+            {
+              "subhead": "A shallow quake far out at sea",
+              "blocks": [
+                {
+                  "text": "The earthquake struck shortly after 18:00 local time on Sunday (03:00 GMT on Monday) at a relatively shallow depth of six miles, according to the US Geological Survey, the BBC reported. Its epicentre was in the Bering Sea about 295km (183 miles) east-south-east of Attu Island, one of the westernmost points of the United States, near the uninhabited island of Kiska in the volcanic Rat Islands, about 1,130km from the mainland, the Guardian said."
+                },
+                {
+                  "text": "A tsunami warning for the Aleutian and Pribilof islands was cancelled within two hours, and there was no danger to mainland Alaska or to the Pacific coasts of the US and Canada, the National Tsunami Warning Center in Palmer, Alaska, said. The nearest islands are uninhabited, but several thousand people live on the wider Aleutian chain, according to the BBC. The main quake was followed by several more, including one of magnitude 6."
+                },
+                {
+                  "text": "Earthquakes of magnitude 7 or above are considered major. Alaska sits on the Pacific Ring of Fire, one of the world’s most geologically active zones, the BBC noted."
+                }
+              ]
+            },
+            {
+              "subhead": "Sirens in Washington",
+              "blocks": [
+                {
+                  "text": "The quake caused confusion and anxiety in several coastal counties of Washington state, where officials switched on tsunami warning sirens, the Guardian reported. In a Facebook post on Monday, the state’s emergency management division said officials had acted out of “an abundance of caution” after the first report of the earthquake."
+                },
+                {
+                  "quote": "That decision was made before we understood the complete picture, and we soon determined there was not a tsunami threat to Washington.",
+                  "speaker": "Washington emergency management division",
+                  "sourceId": "guardian-world"
+                }
+              ]
+            },
+            {
+              "subhead": "A day after Los Angeles shook",
+              "blocks": [
+                {
+                  "text": "The Alaska quake came a day after a magnitude 5 earthquake hit southern California on Saturday morning, the largest in the region in 12 years, but geologists said the two were unrelated, the Guardian reported. No deaths or significant injuries were reported in California. Several properties in and around Manhattan Beach, 6km from the epicentre at sea, were damaged, video showed water pouring through a ceiling at Los Angeles international airport, and a Delta airliner had to abort its landing as the runway shook."
+                },
+                {
+                  "text": "Allen Husker, a geophysics researcher at Caltech, told the Associated Press that the aftershocks were already starting to diminish and should keep fading through the early part of the week."
+                },
+                {
+                  "text": "The Alaska warning centre, which gave the first data on Sunday’s quake, had been threatened by federal funding cuts under President Donald Trump. It was saved in March by a deal between the University of Alaska Fairbanks earthquake centre and the National Oceanic and Atmospheric Administration, the local channel KTUU reported, according to the Guardian."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Magnitude",
+              "value": "7.4",
+              "source": "US Geological Survey"
+            },
+            {
+              "label": "Depth",
+              "value": "6 miles",
+              "source": "USGS, via the BBC"
+            },
+            {
+              "label": "From Attu Island",
+              "value": "295km",
+              "source": "BBC"
+            },
+            {
+              "label": "Warning lifted within",
+              "value": "2 hours",
+              "source": "The Guardian"
+            },
+            {
+              "label": "One follow-on quake",
+              "value": "M6",
+              "source": "The Guardian"
+            }
+          ],
+          "place": {
+            "name": "Kiska Island",
+            "lat": 51.98,
+            "lon": 177.53,
+            "region": "Aleutian Islands, Alaska"
+          },
+          "terms": [
+            {
+              "term": "Ring of Fire",
+              "note": "The horseshoe of fault lines and volcanoes around the Pacific where most of the world’s large earthquakes happen."
+            },
+            {
+              "term": "aftershocks",
+              "note": "Smaller quakes that follow a big one as the ground settles; they usually fade over days."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Aleut Adaları’nda 7,4 büyüklüğünde deprem",
+          "title": "Bering Denizi’nde 7,4 büyüklüğünde deprem, Alaska’da kısa süreli tsunami uyarısı",
+          "summary": {
+            "what": "Pazar gecesi Alaska’nın Aleut Adaları yakınında, Bering Denizi’nde 7,4 büyüklüğünde deprem oldu; verilen tsunami uyarısı iki saat içinde kaldırıldı.",
+            "why": "Washington eyaleti tehdit olmadığını anlamadan tsunami sirenlerini çaldı; uyarıyı veren merkez de federal kesintiler nedeniyle kapanma tehlikesi yaşamıştı.",
+            "next": "Washington acil durum yönetimi, hataların tekrarlanmaması için müdahalesini gözden geçireceğini açıkladı."
+          },
+          "body": [
+            {
+              "subhead": "Açık denizde sığ bir deprem",
+              "blocks": [
+                {
+                  "text": "BBC’nin aktardığına göre ABD Jeoloji Araştırmaları Kurumu (USGS), depremin pazar günü yerel saatle 18.00’den kısa süre sonra (pazartesi 03.00 GMT) altı mil gibi görece sığ bir derinlikte olduğunu bildirdi. Merkez üssü, ABD’nin en batı noktalarından Attu Adası’nın yaklaşık 295 kilometre doğu-güneydoğusunda, Bering Denizi’ndeydi. Guardian’a göre deprem, ana karadan yaklaşık 1.130 kilometre uzaktaki volkanik Rat Adaları’ndan ıssız Kiska Adası yakınında oldu."
+                },
+                {
+                  "text": "Alaska’nın Palmer kentindeki Ulusal Tsunami Uyarı Merkezi, Aleut ve Pribilof adaları için verilen tsunami uyarısını iki saat içinde kaldırdı; ana kara Alaska ile ABD ve Kanada’nın Pasifik kıyıları için tehlike yoktu. BBC’ye göre en yakın adalar ıssız, ama Aleut zincirinin genelinde birkaç bin kişi yaşıyor. Ana depremi, biri 6 büyüklüğünde olmak üzere başka sarsıntılar izledi."
+                },
+                {
+                  "text": "7 ve üzeri depremler büyük deprem sayılıyor. BBC’nin hatırlattığı gibi Alaska, dünyanın en aktif bölgelerinden Pasifik Ateş Çemberi üzerinde."
+                }
+              ]
+            },
+            {
+              "subhead": "Washington’da sirenler",
+              "blocks": [
+                {
+                  "text": "Guardian’ın aktardığına göre deprem, Washington eyaletinin birkaç kıyı ilçesinde kafa karışıklığına ve endişeye yol açtı; yetkililer tsunami sirenlerini çalıştırdı. Eyaletin acil durum yönetimi pazartesi Facebook’ta yaptığı paylaşımda, depremin ilk haberi üzerine “fazlasıyla temkinli” davranıldığını söyledi."
+                },
+                {
+                  "quote": "Bu karar, tablonun tamamını anlamadan önce verildi; kısa süre sonra Washington için bir tsunami tehdidi olmadığını belirledik.",
+                  "speaker": "Washington Acil Durum Yönetimi",
+                  "sourceId": "guardian-world",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Los Angeles’tan bir gün sonra",
+              "blocks": [
+                {
+                  "text": "Guardian’a göre Alaska depremi, cumartesi sabahı güney Kaliforniya’da son 12 yılın en büyüğü olan 5 büyüklüğündeki depremden bir gün sonra geldi; jeologlar iki depremin bağlantılı olmadığını söylüyor. Kaliforniya’da ölen ya da ciddi yaralanan olmadı. Merkez üssüne 6 kilometre uzaklıktaki Manhattan Beach ve çevresinde bazı binalar hasar gördü, Los Angeles havalimanında tavandan su aktığı görüntülendi, bir Delta uçağı pist sallanırken inişten vazgeçmek zorunda kaldı."
+                },
+                {
+                  "text": "Caltech’ten jeofizik araştırmacısı Allen Husker, Associated Press’e artçı sarsıntıların azalmaya başladığını ve haftanın başında giderek seyreleceğini söyledi."
+                },
+                {
+                  "text": "Depremle ilgili ilk verileri sağlayan Alaska’daki uyarı merkezi, Başkan Donald Trump döneminde federal bütçe kesintileriyle tehdit altına girmişti. Guardian’ın aktardığına göre yerel kanal KTUU, merkezin martta Alaska Fairbanks Üniversitesi deprem merkezi ile Ulusal Okyanus ve Atmosfer Dairesi (NOAA) arasındaki bir anlaşmayla kurtarıldığını bildirdi."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Büyüklük",
+              "value": "7,4",
+              "source": "ABD Jeoloji Araştırmaları Kurumu"
+            },
+            {
+              "label": "Derinlik",
+              "value": "6 mil",
+              "source": "USGS, BBC üzerinden"
+            },
+            {
+              "label": "Attu Adası’na uzaklık",
+              "value": "295 km",
+              "source": "BBC"
+            },
+            {
+              "label": "Uyarının kalkma süresi",
+              "value": "2 saat",
+              "source": "The Guardian"
+            },
+            {
+              "label": "Artçılardan biri",
+              "value": "6 büyüklüğünde",
+              "source": "The Guardian"
+            }
+          ],
+          "place": {
+            "name": "Kiska Adası",
+            "lat": 51.98,
+            "lon": 177.53,
+            "region": "Aleut Adaları, Alaska"
+          },
+          "terms": [
+            {
+              "term": "Pasifik Ateş Çemberi",
+              "note": "Pasifik’i at nalı gibi saran, dünyadaki büyük depremlerin çoğunun yaşandığı fay hatları ve volkanlar kuşağı."
+            },
+            {
+              "term": "artçı",
+              "note": "Büyük depremden sonra zemin otururken gelen daha küçük sarsıntılar; genellikle günler içinde azalır."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-11-30T09:52:09.000Z",
+          "sourceId": "bbc-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-11-30T14:13:21.000Z",
+          "sourceId": "guardian-world"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-11-30T14:13:21.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3e0a/live/cc649670-eca1-11f1-b49d-d3d9eece4b14.jpg",
+        "sourceId": "bbc-world",
+        "sourceName": "BBC News World",
+        "articleUrl": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/alaska-tsunami-warning-earthquake-bering-sea",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-11-30T18:30:00+03:00",
+      "updatedAt": "2026-11-30T18:30:00+03:00"
+    }
+  ],
+  "quiz": [
+    {
+      "storyId": "0fac69698f14553e",
+      "answer": 1,
+      "versions": {
+        "en": {
+          "question": "How much a season did beIN bid to keep the Süper Lig broadcast rights?",
+          "options": ["$182 million", "$342 million", "$500 million"]
+        },
+        "tr": {
+          "question": "beIN, Süper Lig yayın haklarını korumak için sezonluk kaç dolar teklif etti?",
+          "options": ["182 milyon dolar", "342 milyon dolar", "500 milyon dolar"]
+        }
+      }
+    },
+    {
+      "storyId": "4f52dc91cdc7f0f8",
+      "answer": 0,
+      "versions": {
+        "en": {
+          "question": "How many seats could India’s lower house have under the new bill?",
+          "options": ["About 815", "About 650", "About 1,000"]
+        },
+        "tr": {
+          "question": "Yeni tasarıyla Hindistan’ın alt meclisinde kaç sandalye olabilir?",
+          "options": ["Yaklaşık 815", "Yaklaşık 650", "Yaklaşık 1.000"]
+        }
+      }
+    },
+    {
+      "storyId": "137e9670a5492dbf",
+      "answer": 2,
+      "versions": {
+        "en": {
+          "question": "When does Amazon’s Quick Docs enter preview, according to AWS?",
+          "options": ["March 2027", "June 2027", "December"]
+        },
+        "tr": {
+          "question": "AWS’ye göre Amazon’un Quick Docs uygulaması ne zaman önizlemeye açılıyor?",
+          "options": ["Mart 2027", "Haziran 2027", "Aralık"]
+        }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401910064",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "away": {
+        "name": "Los Angeles Lakers",
+        "short": "Lakers",
+        "ours": false,
+        "team": "los-angeles-lakers"
+      },
+      "startsAt": "2026-12-01T00:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910064"
+      }
+    }
+  ]
+}
