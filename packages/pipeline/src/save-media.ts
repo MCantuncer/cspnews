@@ -12,6 +12,7 @@ import { dirname, join, resolve } from 'node:path';
 
 import { parseBulletin, type StoryImage } from '@cspnews/core';
 
+import { knownGraphicCheck, readKnownGraphics } from './fingerprint.js';
 import { httpFetchBytes, saveStoryPhotos } from './media.js';
 
 const file = process.argv[2];
@@ -21,19 +22,34 @@ if (!file) {
 }
 const path = resolve(file);
 const bulletin = parseBulletin(JSON.parse(readFileSync(path, 'utf8')));
-const results = await saveStoryPhotos(bulletin, join(dirname(path), 'media'), httpFetchBytes());
+const known = readKnownGraphics(join(dirname(path), '..', 'not-photos.json'));
+const results = await saveStoryPhotos(
+  bulletin,
+  join(dirname(path), 'media'),
+  httpFetchBytes(),
+  knownGraphicCheck(known),
+);
 
-// Record the full-size photo's address where it replaced the feed thumbnail.
+// Record the full-size photo's address where it replaced the feed thumbnail, and drop the
+// image of a story whose picture turned out to be a known graphic.
 const upgraded = new Map(
   results.flatMap((result) => (result.url ? [[result.storyId, result.url]] : [])),
+);
+const graphics = new Set(
+  results.filter((result) => result.notPhoto).map((result) => result.storyId),
 );
 function withFullSize<Item extends { id: string; image?: StoryImage | undefined }>(
   item: Item,
 ): Item {
+  if (graphics.has(item.id) && item.image) {
+    const withoutImage = { ...item };
+    delete withoutImage.image;
+    return withoutImage;
+  }
   const url = upgraded.get(item.id);
   return url && item.image ? { ...item, image: { ...item.image, url } } : item;
 }
-if (upgraded.size > 0) {
+if (upgraded.size > 0 || graphics.size > 0) {
   const updated = {
     ...bulletin,
     stories: bulletin.stories.map(withFullSize),

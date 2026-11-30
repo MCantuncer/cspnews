@@ -2,7 +2,7 @@ import type { LocalStory } from '@cspnews/core';
 import { describe, expect, it } from 'vitest';
 
 import { locatorMap } from './map.js';
-import { formatValue, visualFor } from './visual.js';
+import { formatValue, visualFor, withoutRepeats } from './visual.js';
 
 const image = {
   url: 'https://example.com/a.jpg',
@@ -46,5 +46,29 @@ describe('locatorMap', () => {
     expect(map.x).toBeCloseTo(160);
     expect(map.y).toBeCloseTo(100);
     expect(map.land.filter((shape) => shape.home)).toHaveLength(1);
+  });
+});
+
+describe('illustrations', () => {
+  const topic = { ...saved, illustration: () => 'court' as const };
+
+  it('fill only a story that would otherwise show nothing', () => {
+    expect(visualFor(story({ orgId: 'o' }), topic).kind).toBe('logo');
+    expect(visualFor(story({ place }), topic).kind).toBe('map');
+    expect(visualFor(story({}), { ...missing, illustration: () => 'court' as const })).toEqual({
+      kind: 'illustration',
+      topic: 'court',
+    });
+  });
+
+  it('show once in a list', () => {
+    const court = { kind: 'illustration', topic: 'court' } as const;
+    const chip = { kind: 'illustration', topic: 'chip' } as const;
+    expect(withoutRepeats([court, chip, court, { kind: 'none' }]).map((v) => v.kind)).toEqual([
+      'illustration',
+      'illustration',
+      'none',
+      'none',
+    ]);
   });
 });
