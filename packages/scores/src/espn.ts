@@ -52,7 +52,7 @@ const GoalSchema = z.looseObject({
   scoringPlay: z.literal(true),
   ownGoal: z.boolean().optional(),
   penaltyKick: z.boolean().optional(),
-  clock: z.looseObject({ displayValue: z.string().regex(/^\d{1,3}(\+\d{1,2})?'$/) }),
+  clock: z.looseObject({ displayValue: z.string() }),
   team: z.looseObject({ id: z.string() }),
   athletesInvolved: z
     .array(
@@ -64,6 +64,18 @@ const GoalSchema = z.looseObject({
     )
     .min(1),
 });
+
+/**
+ * A goal's minute as the site writes it: "63'", or "45+1'" in stoppage time. ESPN writes
+ * stoppage time as "45'+1'", so that form is read too. Anything else reads as undefined.
+ */
+export function goalMinute(displayValue: string): string | undefined {
+  const match = /^(\d{1,3})'?(?:\+(\d{1,2}))?'$/.exec(displayValue.trim());
+  const base = match?.[1];
+  if (base === undefined) return undefined;
+  const extra = match?.[2];
+  return extra === undefined ? `${base}'` : `${base}+${extra}'`;
+}
 
 /**
  * The goal scorers in a scoreboard's `details`, one entry per player and side with every minute
@@ -80,17 +92,18 @@ export function goalScorers(
     const { team, athletesInvolved, clock, ownGoal, penaltyKick } = goal.data;
     const side = team.id === teamIds.home ? 'home' : team.id === teamIds.away ? 'away' : undefined;
     const athlete = athletesInvolved[0];
-    if (!side || !athlete) continue;
+    const minute = goalMinute(clock.displayValue);
+    if (!side || !athlete || !minute) continue;
     const key = `${side}-${athlete.id}-${ownGoal ? 'og' : ''}`;
     const known = scorers.get(key);
     if (known) {
-      if (known.minutes.length < 8) known.minutes.push(clock.displayValue);
+      if (known.minutes.length < 8) known.minutes.push(minute);
       continue;
     }
     scorers.set(key, {
       side,
       name: athlete.displayName,
-      minutes: [clock.displayValue],
+      minutes: [minute],
       ...(ownGoal && { own: true }),
       ...(penaltyKick && { penalty: true }),
       ...(athlete.headshot && { photo: { key: `espn-${athlete.id}`, url: athlete.headshot } }),
