@@ -1642,11 +1642,27 @@
         "source": "espn",
         "ref": "soccer/ger.1/401884734"
       },
+      "scorers": [
+        {
+          "side": "home",
+          "name": "Jonathan Burkardt",
+          "minutes": ["25'"]
+        }
+      ],
+      "result": {
+        "home": 1,
+        "away": 0
+      },
       "lines": [
+        {
+          "person": "can-uzun",
+          "didNotPlay": "notInSquad"
+        },
         {
           "person": "ozan-kabak",
           "goals": 0,
-          "assists": 0
+          "assists": 0,
+          "minutes": 90
         }
       ]
     },
@@ -1680,6 +1696,10 @@
       "live": {
         "source": "espn",
         "ref": "basketball/nba/401910023"
+      },
+      "result": {
+        "home": 132,
+        "away": 129
       }
     },
     {
@@ -1710,7 +1730,36 @@
       "live": {
         "source": "espn",
         "ref": "soccer/esp.1/401882798"
-      }
+      },
+      "scorers": [
+        {
+          "side": "away",
+          "name": "Pablo Durán",
+          "minutes": ["6'"]
+        },
+        {
+          "side": "home",
+          "name": "Jude Bellingham",
+          "minutes": ["66'"]
+        },
+        {
+          "side": "home",
+          "name": "Carlos Espí",
+          "minutes": ["85'"]
+        }
+      ],
+      "result": {
+        "home": 2,
+        "away": 1
+      },
+      "lines": [
+        {
+          "person": "arda-guler",
+          "goals": 0,
+          "assists": 0,
+          "minutes": 90
+        }
+      ]
     }
   ]
 }

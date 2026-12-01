@@ -2147,7 +2147,25 @@
       "live": {
         "source": "euroleague",
         "ref": "E2026/127"
-      }
+      },
+      "result": {
+        "home": 107,
+        "away": 81
+      },
+      "scorers": [
+        {
+          "side": "home",
+          "name": "Jordan Loyd",
+          "points": 20,
+          "photo": "euroleague-009754"
+        },
+        {
+          "side": "away",
+          "name": "Marc-Owen Fodzo Dada",
+          "points": 16,
+          "photo": "euroleague-015161"
+        }
+      ]
     },
     {
       "id": "espn-401909312",
@@ -2179,7 +2197,20 @@
       "live": {
         "source": "espn",
         "ref": "basketball/nba/401909312"
-      }
+      },
+      "result": {
+        "home": 133,
+        "away": 124
+      },
+      "lines": [
+        {
+          "person": "alperen-sengun",
+          "points": 28,
+          "minutes": 36,
+          "rebounds": 11,
+          "assists": 10
+        }
+      ]
     }
   ]
 }
