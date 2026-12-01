@@ -38,6 +38,13 @@ export const CanonEntrySchema = z
     /** The record label of the release, when known. */
     label: text(80).optional(),
     /**
+     * The song's page on the artist's or label's own SoundCloud account, when Can shared it
+     * (1 December 2026). The Collect checks it embeds and who uploaded it before the page plays it.
+     */
+    soundcloud: z.url({ protocol: /^https$/, hostname: /^soundcloud\.com$/ }).optional(),
+    /** The song's Beatport track page, when known. */
+    beatport: z.url({ protocol: /^https$/, hostname: /^www\.beatport\.com$/ }).optional(),
+    /**
      * The first day the entry may no longer be picked. Entries are retired, not deleted, so the
      * editions that picked them still check (Can, 29 November 2026: the old Indie Dance list was
      * disco, nu-disco and indie bands).
