@@ -15,7 +15,6 @@
         "en": {
           "shortTitle": "Snow shuts schools in 11 provinces",
           "title": "Snow shuts schools in 11 provinces and parts of 19 more",
-          "news": "Schools are closed on Monday across 11 provinces and in parts of 19 others, including Istanbul’s Çatalca and Silivri.",
           "summary": {
             "what": "Interior Minister Mustafa Çiftçi said teaching is suspended for Monday across 11 provinces and in districts of 19 more as heavy snow and ice set in.",
             "why": "Forecasters put six provinces on orange alert, and AFAD sent warning text messages to people living in them.",
@@ -86,6 +85,7 @@
               "source": "Interior Ministry, via Anadolu Ajansı"
             }
           ],
+          "news": "Schools are closed on Monday across 11 provinces and in parts of 19 others, including Istanbul’s Çatalca and Silivri.",
           "terms": [
             {
               "term": "orange alert",
@@ -100,7 +100,6 @@
         "tr": {
           "shortTitle": "11 ilde okullar kar tatilinde",
           "title": "Kar nedeniyle 11 ilin tamamında, 19 ilin bazı ilçelerinde okullar tatil",
-          "news": "Pazartesi 11 ilin tamamında ve aralarında İstanbul’un Çatalca ile Silivri’sinin de olduğu 19 ilin bazı ilçelerinde okullar kapalı.",
           "summary": {
             "what": "İçişleri Bakanı Mustafa Çiftçi, yoğun kar ve buzlanma nedeniyle pazartesi 11 ilin tamamında, 19 ilin bazı ilçelerinde eğitime ara verildiğini açıkladı.",
             "why": "Meteoroloji altı ili turuncu kodla uyardı; AFAD bu illerdeki vatandaşlara uyarı SMS’i gönderdi.",
@@ -171,6 +170,7 @@
               "source": "İçişleri Bakanlığı, Anadolu Ajansı’na göre"
             }
           ],
+          "news": "Pazartesi 11 ilin tamamında ve aralarında İstanbul’un Çatalca ile Silivri’sinin de olduğu 19 ilin bazı ilçelerinde okullar kapalı.",
           "terms": [
             {
               "term": "turuncu kod",
@@ -283,7 +283,6 @@
         "en": {
           "shortTitle": "Opposition CTP wins Northern Cyprus vote",
           "title": "Opposition CTP comes first in Northern Cyprus with 40% of the vote",
-          "news": "With all 998 ballot boxes counted, the opposition CTP came first with 40.18% of the vote, unofficial results show.",
           "summary": {
             "what": "The Republican Turkish Party (CTP) won Sunday’s general election in Northern Cyprus with about 40% of the vote, ahead of the governing UBP on about 32%.",
             "why": "It ends the National Unity Party’s run in government; the CTP’s leader, Sıla Usar İncirli, is expected to become prime minister.",
@@ -360,6 +359,7 @@
             "lon": 33.36,
             "region": "Northern Cyprus"
           },
+          "news": "With all 998 ballot boxes counted, the opposition CTP came first with 40.18% of the vote, unofficial results show.",
           "terms": [
             {
               "term": "guarantor",
@@ -370,7 +370,6 @@
         "tr": {
           "shortTitle": "KKTC’de seçimi CTP kazandı",
           "title": "KKTC’de ana muhalefetteki CTP yüzde 40 oyla birinci parti oldu",
-          "news": "998 sandığın tamamı sayıldı; resmi olmayan sonuçlara göre ana muhalefetteki CTP yüzde 40,18 oyla birinci oldu.",
           "summary": {
             "what": "KKTC’de pazar günkü genel seçimde Cumhuriyetçi Türk Partisi (CTP) yaklaşık yüzde 40 oyla birinci, iktidardaki UBP yüzde 32 civarında oyla ikinci oldu.",
             "why": "Sonuç, UBP iktidarının sonu anlamına geliyor; CTP Genel Başkanı Sıla Usar İncirli’nin başbakan olması bekleniyor.",
@@ -447,6 +446,7 @@
             "lon": 33.36,
             "region": "Kuzey Kıbrıs"
           },
+          "news": "998 sandığın tamamı sayıldı; resmi olmayan sonuçlara göre ana muhalefetteki CTP yüzde 40,18 oyla birinci oldu.",
           "terms": [
             {
               "term": "garantör",
@@ -779,7 +779,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b15bcfa5b4c3821c6ce7115.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b15bcfa5b4c3821c6ce7115.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/36-dagci-kayboldu-icisleri-bakani-ciftci-ekibe-ulasmak-icin-ekipleri-bolgeye-sevk-ettik-43404047"
@@ -1960,6 +1960,53 @@
           "options": ["23", "20", "18"]
         }
       }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401937096",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "away": {
+        "name": "Phoenix Suns",
+        "short": "Suns",
+        "ours": false,
+        "team": "phoenix-suns"
+      },
+      "startsAt": "2026-12-06T20:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401937096"
+      },
+      "result": {
+        "home": 121,
+        "away": 110
+      },
+      "lines": [
+        {
+          "person": "alperen-sengun",
+          "points": 35,
+          "minutes": 37,
+          "rebounds": 12,
+          "assists": 8
+        }
+      ]
     }
   ]
 }
