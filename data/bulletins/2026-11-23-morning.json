@@ -1672,12 +1672,6 @@
           "sourceId": "scmp-world"
         }
       ],
-      "image": {
-        "url": "https://s.france24.com/media/display/800f91a6-e690-11f1-94e1-e56ab3dc0809/w:1024/p:16x9/EN-20261122-160919-161053-CS.jpg",
-        "sourceId": "france-24",
-        "sourceName": "France 24",
-        "articleUrl": "https://www.france24.com/en/west-bank-attacks-opposition-leader-eisenkot-decries-jewish-terrorism"
-      },
       "sources": [
         {
           "sourceId": "guardian-world",
@@ -1800,6 +1794,12 @@
           "name": "Petar Sucic",
           "minutes": ["76'"],
           "penalty": true
+        },
+        {
+          "side": "home",
+          "name": "Franck Kessié",
+          "minutes": ["90+1'"],
+          "penalty": true
         }
       ],
       "result": {
@@ -1845,7 +1845,20 @@
       "live": {
         "source": "espn",
         "ref": "basketball/nba/401910037"
-      }
+      },
+      "result": {
+        "home": 111,
+        "away": 128
+      },
+      "lines": [
+        {
+          "person": "adem-bona",
+          "points": 4,
+          "minutes": 5,
+          "rebounds": 2,
+          "assists": 0
+        }
+      ]
     },
     {
       "id": "espn-401910043",
@@ -1877,7 +1890,20 @@
       "live": {
         "source": "espn",
         "ref": "basketball/nba/401910043"
-      }
+      },
+      "result": {
+        "home": 116,
+        "away": 104
+      },
+      "lines": [
+        {
+          "person": "alperen-sengun",
+          "points": 20,
+          "minutes": 31,
+          "rebounds": 8,
+          "assists": 7
+        }
+      ]
     }
   ]
 }

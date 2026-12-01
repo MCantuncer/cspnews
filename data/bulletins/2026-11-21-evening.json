@@ -1314,12 +1314,6 @@
           "sourceId": "guardian-world"
         }
       ],
-      "image": {
-        "url": "https://s.france24.com/media/display/1f0ff8e8-e58f-11f1-b96d-1bac47ab2f5d/w:1024/p:16x9/EN-20261121-100430-100556-CS.jpg",
-        "sourceId": "france-24",
-        "sourceName": "France 24",
-        "articleUrl": "https://www.france24.com/en/denmark-accuses-russia-of-assassination-plot-expels-diplomat"
-      },
       "sources": [
         {
           "sourceId": "france-24",
@@ -1648,11 +1642,27 @@
         "source": "espn",
         "ref": "soccer/ger.1/401884734"
       },
+      "scorers": [
+        {
+          "side": "home",
+          "name": "Jonathan Burkardt",
+          "minutes": ["25'"]
+        }
+      ],
+      "result": {
+        "home": 1,
+        "away": 0
+      },
       "lines": [
+        {
+          "person": "can-uzun",
+          "didNotPlay": "notInSquad"
+        },
         {
           "person": "ozan-kabak",
           "goals": 0,
-          "assists": 0
+          "assists": 0,
+          "minutes": 90
         }
       ]
     },
@@ -1686,6 +1696,10 @@
       "live": {
         "source": "espn",
         "ref": "basketball/nba/401910023"
+      },
+      "result": {
+        "home": 132,
+        "away": 129
       }
     },
     {
@@ -1716,7 +1730,36 @@
       "live": {
         "source": "espn",
         "ref": "soccer/esp.1/401882798"
-      }
+      },
+      "scorers": [
+        {
+          "side": "away",
+          "name": "Pablo Durán",
+          "minutes": ["6'"]
+        },
+        {
+          "side": "home",
+          "name": "Jude Bellingham",
+          "minutes": ["66'"]
+        },
+        {
+          "side": "home",
+          "name": "Carlos Espí",
+          "minutes": ["85'"]
+        }
+      ],
+      "result": {
+        "home": 2,
+        "away": 1
+      },
+      "lines": [
+        {
+          "person": "arda-guler",
+          "goals": 0,
+          "assists": 0,
+          "minutes": 90
+        }
+      ]
     }
   ]
 }
