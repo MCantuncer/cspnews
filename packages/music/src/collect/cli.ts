@@ -46,6 +46,7 @@ import { parseITunesGenreChart } from './itunes.js';
 import { parseKworbChart } from './kworb.js';
 import { MIN_TEMPO_CONFIDENCE, TEMPO_RATE, estimateTempo } from './tempo.js';
 import type { Chart, ChartEntry, FetchText, Failure } from './types.js';
+import { checkSoundCloud, isOfficialUploader } from './soundcloud.js';
 
 function parserFor(chart: Chart): (body: string, chart: Chart) => ChartEntry[] {
   if (chart.id.startsWith('itunes-')) return parseITunesGenreChart;
@@ -262,7 +263,7 @@ async function main(): Promise<void> {
       ...(entry.bpm === undefined ? {} : { bpm: entry.bpm }),
       ...(entry.label === undefined ? {} : { label: entry.label }),
       genreTags: [],
-      links: {},
+      links: entry.beatport === undefined ? {} : { beatport: entry.beatport },
       evidence: [],
       notes: [`all-time list (${entry.standing.kind}), first out ${String(entry.year)}`],
       score: 0,
@@ -271,6 +272,23 @@ async function main(): Promise<void> {
       await enrich(song, fetchText);
     } catch (error) {
       failures.push({ source: `itunes ${song.key}`, reason: String(error) });
+    }
+    if (entry.soundcloud !== undefined) {
+      const embed = await checkSoundCloud(entry.soundcloud, fetchText);
+      const official =
+        embed !== undefined &&
+        isOfficialUploader(embed.uploader, [
+          ...entry.artists,
+          ...(entry.label ? [entry.label] : []),
+        ]);
+      if (embed && official) song.soundcloud = { url: entry.soundcloud, uploader: embed.uploader };
+      else
+        failures.push({
+          source: `soundcloud ${song.key}`,
+          reason: embed
+            ? `uploaded by ${embed.uploader}, not the artist or label`
+            : 'does not embed',
+        });
     }
     alltime[entry.genre].push(song);
   }

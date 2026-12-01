@@ -38,6 +38,8 @@ export interface Candidate {
     bandcamp?: string;
   };
   preview?: string;
+  /** The song's own SoundCloud page, checked to embed, with the account that uploaded it. */
+  soundcloud?: { url: string; uploader: string };
   artwork?: string;
   durationSec?: number;
   evidence: Evidence[];

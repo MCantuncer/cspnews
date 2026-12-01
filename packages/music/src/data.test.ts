@@ -17,11 +17,12 @@ describe('music data in the repository', () => {
     }
   });
 
-  it('gives every Indie Dance favourite still open a published source, a label and a fitting tempo', () => {
+  it('gives every Indie Dance favourite still open a published source or Can’s word, a label and a fitting tempo', () => {
     for (const entry of readCanon()) {
       if (entry.genre !== 'indiedance' || entry.retired) continue;
       const name = canonKey(entry);
-      expect(entry.standing.kind, `${name} needs a published list`).toBe('list');
+      // Can's own favourites (1 December 2026) need no list; every other entry needs one.
+      expect(['list', 'can'], `${name} needs a published list`).toContain(entry.standing.kind);
       expect(entry.label, `${name} needs its label`).toBeDefined();
       if (entry.bpm !== undefined) {
         expect(entry.bpm, name).toBeGreaterThanOrEqual(INDIE_DANCE_BPM.min);
