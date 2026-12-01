@@ -91,7 +91,7 @@
             "label": "Annual growth, Q2 to Q3",
             "unit": "%",
             "before": 2.2,
-            "after": 3.0,
+            "after": 3,
             "source": "TÜİK, via Bloomberg HT"
           },
           "terms": [
@@ -184,7 +184,7 @@
             "label": "Yıllık büyüme, 2. çeyrekten 3. çeyreğe",
             "unit": "%",
             "before": 2.2,
-            "after": 3.0,
+            "after": 3,
             "source": "TÜİK, Bloomberg HT aracılığıyla"
           },
           "terms": [
@@ -299,7 +299,6 @@
         "en": {
           "shortTitle": "Six jailed, Üner under house arrest",
           "title": "Six jailed in Halk TV inquiry, Ece Üner under house arrest",
-          "news": "A judge jailed six of the nine suspects pending trial and put Ece Üner under house arrest; her husband got a travel ban.",
           "summary": {
             "what": "An Istanbul judge jailed six suspects pending trial and placed Halk TV anchor Ece Üner under house arrest with a travel ban.",
             "why": "Prosecutors say a front company won İzmir tenders through bribes and that the money was laundered through Halk TV and other firms.",
@@ -365,6 +364,7 @@
               "source": "Prosecutors, via Hürriyet"
             }
           ],
+          "news": "A judge jailed six of the nine suspects pending trial and put Ece Üner under house arrest; her husband got a travel ban.",
           "terms": [
             {
               "term": "criminal judgeship of peace",
@@ -383,7 +383,6 @@
         "tr": {
           "shortTitle": "Altı tutuklama, Üner’e ev hapsi",
           "title": "Halk TV soruşturmasında altı tutuklama, Ece Üner’e ev hapsi",
-          "news": "Dokuz şüpheliden altısı tutuklandı; Ece Üner’e ev hapsi, eşi Deniz Bayramoğlu’na yurt dışı çıkış yasağı verildi.",
           "summary": {
             "what": "İstanbul’da sulh ceza hakimliği altı şüpheliyi tutukladı, Halk TV spikeri Ece Üner’e ev hapsi ve yurt dışı çıkış yasağı verdi.",
             "why": "Savcılığa göre paravan bir şirket İzmir’de rüşvetle ihale aldı, para da Halk TV ve başka şirketler üzerinden aklandı.",
@@ -448,6 +447,7 @@
               "source": "Savcılık, Hürriyet aracılığıyla"
             }
           ],
+          "news": "Dokuz şüpheliden altısı tutuklandı; Ece Üner’e ev hapsi, eşi Deniz Bayramoğlu’na yurt dışı çıkış yasağı verildi.",
           "terms": [
             {
               "term": "sulh ceza hakimliği",
@@ -503,7 +503,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b0ddf50716333c09cfecb80.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b0ddf50716333c09cfecb80.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/halk-tv-sorusturmasi-ece-unerin-maasi-ortaya-cikti-banka-hesabina-300-bin-tl-siyah-posetle-850-bin-tl-43396711"
@@ -793,7 +793,6 @@
         "en": {
           "shortTitle": "Nvidia weighs board overhaul",
           "title": "Nvidia weighs a board overhaul as Huang faces Congress",
-          "news": "Nvidia is weighing an overhaul of its 10-member board, Semafor reported, and the House Intelligence Committee pulled out of Huang’s questioning.",
           "summary": {
             "what": "Nvidia is considering expanding or replacing its board over its handling of Jensen Huang’s ouster and return, Semafor reported.",
             "why": "Huang faces lawmakers on Tuesday over his affair with an alleged Chinese spy and claims that Nvidia chips were diverted to China.",
@@ -866,6 +865,7 @@
               "source": "BBC"
             }
           ],
+          "news": "Nvidia is weighing an overhaul of its 10-member board, Semafor reported, and the House Intelligence Committee pulled out of Huang’s questioning.",
           "terms": [
             {
               "term": "export control",
@@ -880,7 +880,6 @@
         "tr": {
           "shortTitle": "Nvidia yönetim kurulunu değiştirmeyi düşünüyor",
           "title": "Huang Kongre’ye çıkarken Nvidia yönetim kurulunu yenilemeyi düşünüyor",
-          "news": "Semafor’a göre Nvidia 10 kişilik yönetim kurulunu yenilemeyi düşünüyor; Temsilciler Meclisi İstihbarat Komitesi sorgudan çekildi.",
           "summary": {
             "what": "Semafor’a göre Nvidia, Jensen Huang’ın görevden alınıp geri dönme sürecine gelen eleştiriler üzerine yönetim kurulunu genişletmeyi ya da değiştirmeyi düşünüyor.",
             "why": "Huang salı günü Çin casusu olduğundan şüphelenilen bir kadınla ilişkisi ve Nvidia çiplerinin Çin’e kaçırıldığı iddiaları için sorgulanıyor.",
@@ -955,6 +954,7 @@
               "source": "BBC"
             }
           ],
+          "news": "Semafor’a göre Nvidia 10 kişilik yönetim kurulunu yenilemeyi düşünüyor; Temsilciler Meclisi İstihbarat Komitesi sorgudan çekildi.",
           "terms": [
             {
               "term": "ihracat kontrolü",
@@ -1545,6 +1545,117 @@
           "question": "Bu haftadan önce bir Kuzey Kore lideri Çin’e en son ne zaman devlet ziyareti yaptı?",
           "options": ["1982", "2018", "2019"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401910064",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "away": {
+        "name": "Los Angeles Lakers",
+        "short": "Lakers",
+        "ours": false,
+        "team": "los-angeles-lakers"
+      },
+      "startsAt": "2026-12-01T00:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910064"
+      },
+      "result": {
+        "home": 110,
+        "away": 105
+      },
+      "lines": [
+        {
+          "person": "alperen-sengun",
+          "points": 27,
+          "minutes": 36,
+          "rebounds": 3,
+          "assists": 8
+        }
+      ]
+    },
+    {
+      "id": "espn-401910069",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "away": {
+        "name": "Memphis Grizzlies",
+        "short": "Grizzlies",
+        "ours": false,
+        "team": "memphis-grizzlies"
+      },
+      "startsAt": "2026-12-02T00:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910069"
+      }
+    },
+    {
+      "id": "espn-401910072",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "away": {
+        "name": "Toronto Raptors",
+        "short": "Raptors",
+        "ours": false,
+        "team": "toronto-raptors"
+      },
+      "startsAt": "2026-12-02T01:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910072"
       }
     }
   ]
