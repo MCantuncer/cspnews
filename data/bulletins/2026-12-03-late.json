@@ -263,7 +263,6 @@
       "continues": "2930e43d5d6129c3",
       "versions": {
         "en": {
-          "news": "All 10 crew of the Alya Beren were brought ashore on a rope line after about 35 hours, and all are in good health, the governor’s office said.",
           "shortTitle": "Kilyos ship’s crew brought ashore",
           "title": "All 10 crew rescued by rope from the ship aground off Kilyos",
           "summary": {
@@ -345,6 +344,7 @@
             "lon": 29.02,
             "region": "Sarıyer, Istanbul"
           },
+          "news": "All 10 crew of the Alya Beren were brought ashore on a rope line after about 35 hours, and all are in good health, the governor’s office said.",
           "terms": [
             {
               "term": "breeches buoy",
@@ -353,7 +353,6 @@
           ]
         },
         "tr": {
-          "news": "Alya Beren’deki 10 denizcinin tamamı yaklaşık 35 saat sonra halatla karaya çıkarıldı; valilik sağlık durumlarının iyi olduğunu açıkladı.",
           "shortTitle": "Kilyos’taki 10 denizci kurtarıldı",
           "title": "Kilyos’ta karaya oturan gemideki 10 denizci halatla kurtarıldı",
           "summary": {
@@ -434,6 +433,7 @@
             "lon": 29.02,
             "region": "Sarıyer, İstanbul"
           },
+          "news": "Alya Beren’deki 10 denizcinin tamamı yaklaşık 35 saat sonra halatla karaya çıkarıldı; valilik sağlık durumlarının iyi olduğunu açıkladı.",
           "terms": [
             {
               "term": "varagele",
@@ -476,7 +476,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1117dce4260a756c07a353.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b1117dce4260a756c07a353.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/sariyerde-kargo-gemisi-karaya-oturdu-10-murettebat-mahsur-kaldi-tahliye-hatti-kurmaya-calisiliyor-43399473"
@@ -520,7 +520,6 @@
       "continues": "f6d39816f00b6aa3",
       "versions": {
         "en": {
-          "news": "In his first public testimony, Huang told senators he believes computers carrying Nvidia chips are being smuggled, but denied Alice Huang is a spy.",
           "shortTitle": "Huang concedes chips are smuggled",
           "title": "Huang admits Nvidia chips are being smuggled at first public hearing",
           "summary": {
@@ -595,6 +594,7 @@
               "source": "DW"
             }
           ],
+          "news": "In his first public testimony, Huang told senators he believes computers carrying Nvidia chips are being smuggled, but denied Alice Huang is a spy.",
           "terms": [
             {
               "term": "export controls",
@@ -603,7 +603,6 @@
           ]
         },
         "tr": {
-          "news": "Huang ilk açık ifadesinde Nvidia çipli bilgisayarların kaçırıldığına inandığını söyledi, Alice Huang’ın casus olduğunu ise kabul etmedi.",
           "shortTitle": "Huang çip kaçakçılığını kabul etti",
           "title": "Huang ilk açık oturumda Nvidia çiplerinin kaçırıldığını kabul etti",
           "summary": {
@@ -680,6 +679,7 @@
               "source": "DW"
             }
           ],
+          "news": "Huang ilk açık ifadesinde Nvidia çipli bilgisayarların kaçırıldığına inandığını söyledi, Alice Huang’ın casus olduğunu ise kabul etmedi.",
           "terms": [
             {
               "term": "ihracat kontrolleri",
@@ -1578,6 +1578,66 @@
           "question": "Norveç İşçi Partisi 2027’den itibaren Nobel Barış Ödülü komitesine başkan olarak kimi aday gösterdi?",
           "options": ["Sturla Johan Stålsett", "Henrik Syse", "Kristian Berg Harpviken"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "euroleague-e2026-142",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "club",
+      "name": {
+        "en": "Anadolu Efes Istanbul",
+        "tr": "Anadolu Efes Istanbul"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Anadolu Efes Istanbul",
+        "ours": true,
+        "team": "anadolu-efes-istanbul"
+      },
+      "away": {
+        "name": "Valencia Basket",
+        "ours": false,
+        "team": "valencia-basket"
+      },
+      "startsAt": "2026-12-03T17:30:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/142"
+      }
+    },
+    {
+      "id": "euroleague-e2026-144",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "club",
+      "name": {
+        "en": "Fenerbahce Tarfin Istanbul",
+        "tr": "Fenerbahce Tarfin Istanbul"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Fenerbahce Tarfin Istanbul",
+        "ours": true,
+        "team": "fenerbahce-tarfin-istanbul"
+      },
+      "away": {
+        "name": "Crvena Zvezda Meridianbet Belgrade",
+        "ours": false,
+        "team": "crvena-zvezda-meridianbet-belgrade"
+      },
+      "startsAt": "2026-12-03T17:45:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/144"
       }
     }
   ]
