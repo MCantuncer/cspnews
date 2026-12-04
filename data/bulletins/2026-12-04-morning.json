@@ -220,7 +220,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b11b9872e3f29d06ac14d2b.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b11b9872e3f29d06ac14d2b.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/michelin-rehberinde-buyuk-surpriz-turkiyenin-ilk-ulusal-seckisinde-286-restoran-19u-yildizli-43400653"
@@ -534,7 +534,6 @@
       "continues": "c9fa82a07b19099e",
       "versions": {
         "en": {
-          "news": "No one was hurt; 16 aftershocks followed, and schools in İskilip and its villages are closed today.",
           "shortTitle": "İskilip schools shut after quake",
           "title": "Schools close in İskilip after Çorum quake; no one hurt, AFAD says",
           "summary": {
@@ -611,6 +610,7 @@
             "lon": 34.47,
             "region": "Çorum, Türkiye"
           },
+          "news": "No one was hurt; 16 aftershocks followed, and schools in İskilip and its villages are closed today.",
           "terms": [
             {
               "term": "North Anatolian Fault",
@@ -619,7 +619,6 @@
           ]
         },
         "tr": {
-          "news": "Can kaybı ya da yaralı yok; 16 artçı sarsıntı oldu, İskilip merkez ve köylerinde okullar bugün tatil.",
           "shortTitle": "İskilip’te okullar tatil edildi",
           "title": "Çorum depremi sonrası İskilip’te okullar tatil; AFAD’a göre yaralı yok",
           "summary": {
@@ -695,6 +694,7 @@
             "lon": 34.47,
             "region": "Çorum, Türkiye"
           },
+          "news": "Can kaybı ya da yaralı yok; 16 artçı sarsıntı oldu, İskilip merkez ve köylerinde okullar bugün tatil.",
           "terms": [
             {
               "term": "artçı",
@@ -2097,6 +2097,70 @@
           "question": "Carney’ye göre Kanada’nın emisyonları 2030’a kadar 2005’e göre ne kadar azalacak?",
           "options": ["Yaklaşık %25", "Yaklaşık %40", "Yaklaşık %45"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "euroleague-e2026-146",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["cedi-osman"],
+      "name": {
+        "en": "Cedi Osman",
+        "tr": "Cedi Osman"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Besiktas Fuzul Istanbul",
+        "ours": false,
+        "team": "besiktas-fuzul-istanbul"
+      },
+      "away": {
+        "name": "Panathinaikos AKTOR Athens",
+        "ours": true,
+        "team": "panathinaikos-aktor-athens"
+      },
+      "startsAt": "2026-12-04T17:00:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/146"
+      }
+    },
+    {
+      "id": "espn-401909450",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Atlanta Hawks",
+        "short": "Hawks",
+        "ours": false,
+        "team": "atlanta-hawks"
+      },
+      "away": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "startsAt": "2026-12-05T00:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401909450"
       }
     }
   ]
