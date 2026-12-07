@@ -98,9 +98,9 @@
           ],
           "place": {
             "name": "Akşehir",
-            "region": "Konya, Türkiye",
             "lat": 38.36,
-            "lon": 31.42
+            "lon": 31.42,
+            "region": "Konya, Türkiye"
           },
           "terms": [
             {
@@ -194,9 +194,9 @@
           ],
           "place": {
             "name": "Akşehir",
-            "region": "Konya, Türkiye",
             "lat": 38.36,
-            "lon": 31.42
+            "lon": 31.42,
+            "region": "Konya, Türkiye"
           },
           "terms": [
             {
@@ -255,7 +255,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b165cad0b0ee21195c69206.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b165cad0b0ee21195c69206.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/bakim-merkezinde-olen-umutun-babasindan-tepki-boynundan-bile-baglamislar-43404347"
@@ -1442,7 +1442,6 @@
         "en": {
           "shortTitle": "Pakistan blames India for mine attack",
           "title": "Pakistan accuses India’s spy agency of planning the Reko Diq mine attack",
-          "news": "Pakistan’s interior minister says India’s RAW planned the Reko Diq attack but shows no proof; India calls the claim baseless.",
           "summary": {
             "what": "Interior Minister Mohsin Naqvi said Pakistan has evidence that India’s Research and Analysis Wing was the mastermind of the weekend attack on the Reko Diq copper and gold mine.",
             "why": "The claim raises tension with India and, analysts told Al Jazeera, deflects from Pakistan’s failure to protect a showcase mining project.",
@@ -1520,10 +1519,11 @@
           ],
           "place": {
             "name": "Reko Diq",
-            "region": "Chagai, Balochistan, Pakistan",
             "lat": 29.13,
-            "lon": 62.07
+            "lon": 62.07,
+            "region": "Chagai, Balochistan, Pakistan"
           },
+          "news": "Pakistan’s interior minister says India’s RAW planned the Reko Diq attack but shows no proof; India calls the claim baseless.",
           "terms": [
             {
               "term": "Research and Analysis Wing",
@@ -1538,7 +1538,6 @@
         "tr": {
           "shortTitle": "Pakistan maden saldırısında Hindistan’ı suçladı",
           "title": "Pakistan, Reko Diq maden saldırısını Hindistan istihbaratının planladığını öne sürdü",
-          "news": "Pakistan İçişleri Bakanı, Reko Diq saldırısını Hindistan’ın RAW’ının planladığını söyledi ama kanıt göstermedi; Hindistan iddiayı “asılsız” buldu.",
           "summary": {
             "what": "İçişleri Bakanı Mohsin Naqvi, hafta sonu Reko Diq bakır ve altın madenine düzenlenen saldırının beyni olarak Hindistan’ın dış istihbaratı RAW’ı gösteren kanıtları olduğunu söyledi.",
             "why": "İddia Hindistan’la gerilimi artırıyor; Al Jazeera’ya konuşan analistlere göre Pakistan’ın vitrin projesini koruyamamasını da gölgeliyor.",
@@ -1617,10 +1616,11 @@
           ],
           "place": {
             "name": "Reko Diq",
-            "region": "Chagai, Belucistan, Pakistan",
             "lat": 29.13,
-            "lon": 62.07
+            "lon": 62.07,
+            "region": "Chagai, Belucistan, Pakistan"
           },
+          "news": "Pakistan İçişleri Bakanı, Reko Diq saldırısını Hindistan’ın RAW’ının planladığını söyledi ama kanıt göstermedi; Hindistan iddiayı “asılsız” buldu.",
           "terms": [
             {
               "term": "RAW",
