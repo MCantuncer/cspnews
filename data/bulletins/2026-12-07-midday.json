@@ -249,7 +249,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b16243c0b0ee21195c68fb9.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/653f8f504e3fe110248c2e77.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/yazarlar/abdulkadir-selvi/yeni-partinin-diploma-ve-imamoglu-stratejisi-43404130"
@@ -527,7 +527,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b16580e0b0ee21195c691d1.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b16580e0b0ee21195c691d1.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/istanbulda-kuru-yuk-gemisi-karaya-oturdu-43404204"
@@ -578,7 +578,6 @@
         "en": {
           "shortTitle": "Washington to steer AI cryptography work",
           "title": "Altman says US government will set the rules for AI cryptography work",
-          "news": "Sam Altman says the US government will decide how AI labs’ cryptography findings are verified, rolled out and shared.",
           "summary": {
             "what": "OpenAI’s Sam Altman said in a podcast posted on Sunday that the US government wants to oversee leading AI companies’ work on cryptography.",
             "why": "It follows OpenAI and Anthropic’s statement that their models found weaknesses in the encryption that protects the internet, and reports of a requested pause.",
@@ -656,6 +655,7 @@
               "source": "Al Jazeera"
             }
           ],
+          "news": "Sam Altman says the US government will decide how AI labs’ cryptography findings are verified, rolled out and shared.",
           "terms": [
             {
               "term": "elliptic-curve cryptography",
@@ -670,7 +670,6 @@
         "tr": {
           "shortTitle": "Yapay zekâ şifrelemesinde söz Washington’da",
           "title": "Altman: Yapay zekânın şifreleme çalışmalarında kuralları ABD hükümeti koyacak",
-          "news": "Sam Altman, yapay zekâ şirketlerinin şifreleme bulgularının nasıl doğrulanıp paylaşılacağına ABD hükümetinin karar vereceğini söyledi.",
           "summary": {
             "what": "OpenAI CEO’su Sam Altman pazar günü yayımlanan podcast’te ABD hükümetinin öncü yapay zekâ şirketlerinin şifreleme çalışmalarını denetlemek istediğini söyledi.",
             "why": "Açıklama, OpenAI ve Anthropic’in modellerinin internetteki şifrelemede zayıflık bulduğunu duyurmasının ve çalışmaların dondurulması istendiği haberlerinin ardından geldi.",
@@ -750,6 +749,7 @@
               "source": "Al Jazeera"
             }
           ],
+          "news": "Sam Altman, yapay zekâ şirketlerinin şifreleme bulgularının nasıl doğrulanıp paylaşılacağına ABD hükümetinin karar vereceğini söyledi.",
           "terms": [
             {
               "term": "eliptik eğri kriptografisi",
@@ -1025,7 +1025,6 @@
         "en": {
           "shortTitle": "F-16 targeted by own side",
           "title": "US says another American aircraft targeted the F-16 lost near Hormuz",
-          "news": "US Central Command says the F-16 went down after “incorrect targeting” by another US aircraft.",
           "summary": {
             "what": "US Central Command said the F-16 that went down near the Strait of Hormuz on Friday was incorrectly targeted by another US aircraft; the pilot ejected safely.",
             "why": "The jet was lost amid Iranian drone and missile threats to shipping, more than nine months into the US war with Iran.",
@@ -1104,6 +1103,7 @@
             "lon": 56.25,
             "region": "Between Iran and Oman"
           },
+          "news": "US Central Command says the F-16 went down after “incorrect targeting” by another US aircraft.",
           "terms": [
             {
               "term": "Central Command",
@@ -1114,7 +1114,6 @@
         "tr": {
           "shortTitle": "F-16’yı kendi uçakları hedef almış",
           "title": "ABD: Hürmüz yakınında düşen F-16’yı başka bir Amerikan uçağı hedef aldı",
-          "news": "ABD Merkez Komutanlığı, F-16’nın başka bir ABD uçağının “yanlış hedeflemesi” sonucu düştüğünü açıkladı.",
           "summary": {
             "what": "ABD Merkez Komutanlığı, cuma günü Hürmüz Boğazı yakınında düşen F-16’nın başka bir ABD uçağınca yanlışlıkla hedef alındığını açıkladı; pilot sağ kurtuldu.",
             "why": "Uçak, İran’ın gemilere yönelik İHA ve füze tehditleri sırasında düştü; ABD’nin İran’la savaşı dokuz ayı geride bıraktı.",
@@ -1195,6 +1194,7 @@
             "lon": 56.25,
             "region": "İran ile Umman arası"
           },
+          "news": "ABD Merkez Komutanlığı, F-16’nın başka bir ABD uçağının “yanlış hedeflemesi” sonucu düştüğünü açıkladı.",
           "terms": [
             {
               "term": "CENTCOM",
@@ -1547,19 +1547,11 @@
       "versions": {
         "en": {
           "question": "When will prosecutors hear the three people called in the İmamoğlu diploma inquiry?",
-          "options": [
-            "2 December",
-            "9 December",
-            "25 December"
-          ]
+          "options": ["2 December", "9 December", "25 December"]
         },
         "tr": {
           "question": "İmamoğlu’nun diploma soruşturmasında üç ismin ifadesi hangi gün alınacak?",
-          "options": [
-            "2 Aralık",
-            "9 Aralık",
-            "25 Aralık"
-          ]
+          "options": ["2 Aralık", "9 Aralık", "25 Aralık"]
         }
       }
     },
@@ -1569,19 +1561,11 @@
       "versions": {
         "en": {
           "question": "What share of music uploaded to Tidal in the past three months was AI-generated?",
-          "options": [
-            "More than 43%",
-            "About 10%",
-            "Almost 90%"
-          ]
+          "options": ["More than 43%", "About 10%", "Almost 90%"]
         },
         "tr": {
           "question": "Son üç ayda Tidal’a yüklenen müziğin ne kadarı yapay zekâ ürünüydü?",
-          "options": [
-            "Yüzde 43’ten fazlası",
-            "Yüzde 10 kadarı",
-            "Yüzde 90’a yakını"
-          ]
+          "options": ["Yüzde 43’ten fazlası", "Yüzde 10 kadarı", "Yüzde 90’a yakını"]
         }
       }
     },
@@ -1591,19 +1575,11 @@
       "versions": {
         "en": {
           "question": "How much will Ocean Infinity be paid if it finds the MH370 wreckage?",
-          "options": [
-            "$7m",
-            "$700m",
-            "$70m"
-          ]
+          "options": ["$7m", "$700m", "$70m"]
         },
         "tr": {
           "question": "Ocean Infinity, MH370’in enkazını bulursa ne kadar alacak?",
-          "options": [
-            "7 milyon dolar",
-            "700 milyon dolar",
-            "70 milyon dolar"
-          ]
+          "options": ["7 milyon dolar", "700 milyon dolar", "70 milyon dolar"]
         }
       }
     }
