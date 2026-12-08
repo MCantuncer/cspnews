@@ -191,7 +191,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b183c472e3f29d06ac1619d.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b183c472e3f29d06ac1619d.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/son-dakika-msb-bakani-yasar-gulerden-eurofighter-ve-f-35-aciklamasi-43406955"
@@ -1466,6 +1466,37 @@
           "question": "Carney’nin Liberalleri Kanada parlamentosundaki 343 sandalyenin kaçına sahip?",
           "options": ["170", "176", "181"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401915289",
+      "kind": "match",
+      "sport": "football",
+      "focus": "club",
+      "name": {
+        "en": "Galatasaray",
+        "tr": "Galatasaray"
+      },
+      "competition": {
+        "en": "Champions League",
+        "tr": "Şampiyonlar Ligi"
+      },
+      "home": {
+        "name": "AEK Athens",
+        "ours": false,
+        "team": "aek-athens"
+      },
+      "away": {
+        "name": "Galatasaray",
+        "ours": true,
+        "team": "galatasaray"
+      },
+      "startsAt": "2026-12-08T20:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/uefa.champions/401915289"
       }
     }
   ]
