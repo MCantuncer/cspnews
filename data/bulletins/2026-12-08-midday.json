@@ -242,7 +242,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1796180b0ee21195c695bf.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b1796180b0ee21195c695bf.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/son-dakika-bekir-bozdag-hayatini-kaybetti-43405766"
@@ -551,7 +551,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b17a82f5b4c3821c6ce79fd.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b17a82f5b4c3821c6ce79fd.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/ibbye-yonelik-yolsuzluk-sorusturmasinda-kripto-para-operasyonu-20-kisi-gozaltina-alindi-43405814"
@@ -1487,6 +1487,37 @@
           "question": "Sidneyli muhasebecinin bir aktivistin bilgilerini toplatmak için kimi tuttuğu iddia ediliyor?",
           "options": ["Bir hacker", "Bir gazeteci", "Bir özel dedektif"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401915289",
+      "kind": "match",
+      "sport": "football",
+      "focus": "club",
+      "name": {
+        "en": "Galatasaray",
+        "tr": "Galatasaray"
+      },
+      "competition": {
+        "en": "Champions League",
+        "tr": "Şampiyonlar Ligi"
+      },
+      "home": {
+        "name": "AEK Athens",
+        "ours": false,
+        "team": "aek-athens"
+      },
+      "away": {
+        "name": "Galatasaray",
+        "ours": true,
+        "team": "galatasaray"
+      },
+      "startsAt": "2026-12-08T20:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/uefa.champions/401915289"
       }
     }
   ]
