@@ -2026,5 +2026,36 @@
         }
       }
     }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401915289",
+      "kind": "match",
+      "sport": "football",
+      "focus": "club",
+      "name": {
+        "en": "Galatasaray",
+        "tr": "Galatasaray"
+      },
+      "competition": {
+        "en": "Champions League",
+        "tr": "Şampiyonlar Ligi"
+      },
+      "home": {
+        "name": "AEK Athens",
+        "ours": false,
+        "team": "aek-athens"
+      },
+      "away": {
+        "name": "Galatasaray",
+        "ours": true,
+        "team": "galatasaray"
+      },
+      "startsAt": "2026-12-08T20:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/uefa.champions/401915289"
+      }
+    }
   ]
 }
