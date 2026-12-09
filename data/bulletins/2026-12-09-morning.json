@@ -1877,19 +1877,11 @@
       "versions": {
         "en": {
           "question": "What is Türkiye’s net monthly minimum wage before this year’s talks?",
-          "options": [
-            "₺33,030",
-            "₺28,075.50",
-            "₺36,497"
-          ]
+          "options": ["₺33,030", "₺28,075.50", "₺36,497"]
         },
         "tr": {
           "question": "Görüşmeler öncesinde net asgari ücret ne kadar?",
-          "options": [
-            "33.030 ₺",
-            "28.075,50 ₺",
-            "36.497 ₺"
-          ]
+          "options": ["33.030 ₺", "28.075,50 ₺", "36.497 ₺"]
         }
       }
     },
@@ -1899,19 +1891,11 @@
       "versions": {
         "en": {
           "question": "By when does Microsoft want the US Congress to pass AI safety laws, according to the Guardian?",
-          "options": [
-            "January 2027",
-            "December 2027",
-            "July 2027"
-          ]
+          "options": ["January 2027", "December 2027", "July 2027"]
         },
         "tr": {
           "question": "Guardian’a göre Microsoft, ABD Kongresi’nin yapay zekâ güvenliği yasalarını ne zamana kadar çıkarmasını istiyor?",
-          "options": [
-            "Ocak 2027",
-            "Aralık 2027",
-            "Temmuz 2027"
-          ]
+          "options": ["Ocak 2027", "Aralık 2027", "Temmuz 2027"]
         }
       }
     },
@@ -1921,20 +1905,161 @@
       "versions": {
         "en": {
           "question": "Which Riyadh landmark did a Houthi projectile hit early on Wednesday?",
-          "options": [
-            "Kingdom Tower",
-            "Al Faisaliah Tower",
-            "The Aramco offices"
-          ]
+          "options": ["Kingdom Tower", "Al Faisaliah Tower", "The Aramco offices"]
         },
         "tr": {
           "question": "Çarşamba sabaha karşı bir Husi mühimmatı Riyad’daki hangi simge yapıyı vurdu?",
-          "options": [
-            "Kingdom Tower",
-            "Faysaliye Kulesi",
-            "Aramco ofisleri"
-          ]
+          "options": ["Kingdom Tower", "Faysaliye Kulesi", "Aramco ofisleri"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401915289",
+      "kind": "match",
+      "sport": "football",
+      "focus": "club",
+      "name": {
+        "en": "Galatasaray",
+        "tr": "Galatasaray"
+      },
+      "competition": {
+        "en": "Champions League",
+        "tr": "Şampiyonlar Ligi"
+      },
+      "home": {
+        "name": "AEK Athens",
+        "ours": false,
+        "team": "aek-athens"
+      },
+      "away": {
+        "name": "Galatasaray",
+        "ours": true,
+        "team": "galatasaray"
+      },
+      "startsAt": "2026-12-08T20:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/uefa.champions/401915289"
+      },
+      "scorers": [
+        {
+          "side": "home",
+          "name": "Luka Jovic",
+          "minutes": ["25'"],
+          "penalty": true
+        },
+        {
+          "side": "away",
+          "name": "Lucas Torreira",
+          "minutes": ["41'"]
+        },
+        {
+          "side": "away",
+          "name": "Baris Alper Yilmaz",
+          "minutes": ["49'", "69'"]
+        },
+        {
+          "side": "home",
+          "name": "Zini",
+          "minutes": ["66'", "90+2'"]
+        }
+      ],
+      "result": {
+        "home": 3,
+        "away": 3
+      }
+    },
+    {
+      "id": "espn-401915281",
+      "kind": "match",
+      "sport": "football",
+      "focus": "club",
+      "name": {
+        "en": "Fenerbahce",
+        "tr": "Fenerbahce"
+      },
+      "competition": {
+        "en": "Champions League",
+        "tr": "Şampiyonlar Ligi"
+      },
+      "home": {
+        "name": "LASK Linz",
+        "ours": false,
+        "team": "lask-linz"
+      },
+      "away": {
+        "name": "Fenerbahce",
+        "ours": true,
+        "team": "fenerbahce"
+      },
+      "startsAt": "2026-12-09T20:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/uefa.champions/401915281"
+      }
+    },
+    {
+      "id": "espn-401915367",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["arda-guler"],
+      "name": {
+        "en": "Arda Güler",
+        "tr": "Arda Güler"
+      },
+      "competition": {
+        "en": "Champions League",
+        "tr": "Şampiyonlar Ligi"
+      },
+      "home": {
+        "name": "Arsenal",
+        "ours": false,
+        "team": "arsenal"
+      },
+      "away": {
+        "name": "Real Madrid",
+        "ours": true,
+        "team": "real-madrid"
+      },
+      "startsAt": "2026-12-09T20:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/uefa.champions/401915367"
+      }
+    },
+    {
+      "id": "espn-401915368",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["hakan-calhanoglu"],
+      "name": {
+        "en": "Hakan Çalhanoğlu",
+        "tr": "Hakan Çalhanoğlu"
+      },
+      "competition": {
+        "en": "Champions League",
+        "tr": "Şampiyonlar Ligi"
+      },
+      "home": {
+        "name": "Borussia Dortmund",
+        "short": "Dortmund",
+        "ours": false,
+        "team": "borussia-dortmund"
+      },
+      "away": {
+        "name": "Internazionale",
+        "short": "Inter Milan",
+        "ours": true,
+        "team": "internazionale"
+      },
+      "startsAt": "2026-12-09T20:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/uefa.champions/401915368"
       }
     }
   ]
