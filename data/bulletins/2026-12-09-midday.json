@@ -249,7 +249,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1903802e3f29d06ac164d7.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b1903802e3f29d06ac164d7.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/aym-baskanligina-muhterem-incesecildi-43407370"
@@ -407,7 +407,7 @@
           "place": {
             "name": "Fulya, Şişli",
             "lat": 41.06,
-            "lon": 29.0,
+            "lon": 29,
             "region": "Istanbul, Türkiye"
           },
           "terms": [
@@ -502,7 +502,7 @@
           "place": {
             "name": "Fulya, Şişli",
             "lat": 41.06,
-            "lon": 29.0,
+            "lon": 29,
             "region": "İstanbul, Türkiye"
           },
           "terms": [
@@ -565,7 +565,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b18ddd69a7be0d9c9fa8568.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b18ddd69a7be0d9c9fa8568.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/26-yillik-sir-cinayet-cagla-tugaltay-dosyasi-acildi-5-supheli-gozaltina-alindi-43407192"
@@ -1766,19 +1766,11 @@
       "versions": {
         "en": {
           "question": "How many of the Constitutional Court’s 15 members voted for Muhterem İnce?",
-          "options": [
-            "8",
-            "9",
-            "12"
-          ]
+          "options": ["8", "9", "12"]
         },
         "tr": {
           "question": "Muhterem İnce, AYM’nin 15 üyesinden kaçının oyunu aldı?",
-          "options": [
-            "8",
-            "9",
-            "12"
-          ]
+          "options": ["8", "9", "12"]
         }
       }
     },
@@ -1788,19 +1780,11 @@
       "versions": {
         "en": {
           "question": "How many full-time jobs did Scottish Enterprise expect £43.8bn of datacentre investment to create by 2040?",
-          "options": [
-            "3,240",
-            "12,500",
-            "40,000"
-          ]
+          "options": ["3,240", "12,500", "40,000"]
         },
         "tr": {
           "question": "Scottish Enterprise, 43,8 milyar sterlinlik veri merkezi yatırımının 2040’a kadar kaç tam zamanlı iş yaratacağını öngördü?",
-          "options": [
-            "3.240",
-            "12.500",
-            "40.000"
-          ]
+          "options": ["3.240", "12.500", "40.000"]
         }
       }
     },
@@ -1810,20 +1794,105 @@
       "versions": {
         "en": {
           "question": "Which court did Lebanon’s government send the Hezbollah explosives case to?",
-          "options": [
-            "The Constitutional Council",
-            "A military tribunal",
-            "The Judicial Council"
-          ]
+          "options": ["The Constitutional Council", "A military tribunal", "The Judicial Council"]
         },
         "tr": {
           "question": "Lübnan hükümeti Hizbullah’ın patlayıcı davasını hangi mahkemeye gönderdi?",
-          "options": [
-            "Anayasa Konseyi",
-            "Askeri mahkeme",
-            "Adalet Konseyi"
-          ]
+          "options": ["Anayasa Konseyi", "Askeri mahkeme", "Adalet Konseyi"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401915281",
+      "kind": "match",
+      "sport": "football",
+      "focus": "club",
+      "name": {
+        "en": "Fenerbahce",
+        "tr": "Fenerbahce"
+      },
+      "competition": {
+        "en": "Champions League",
+        "tr": "Şampiyonlar Ligi"
+      },
+      "home": {
+        "name": "LASK Linz",
+        "ours": false,
+        "team": "lask-linz"
+      },
+      "away": {
+        "name": "Fenerbahce",
+        "ours": true,
+        "team": "fenerbahce"
+      },
+      "startsAt": "2026-12-09T20:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/uefa.champions/401915281"
+      }
+    },
+    {
+      "id": "espn-401915367",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["arda-guler"],
+      "name": {
+        "en": "Arda Güler",
+        "tr": "Arda Güler"
+      },
+      "competition": {
+        "en": "Champions League",
+        "tr": "Şampiyonlar Ligi"
+      },
+      "home": {
+        "name": "Arsenal",
+        "ours": false,
+        "team": "arsenal"
+      },
+      "away": {
+        "name": "Real Madrid",
+        "ours": true,
+        "team": "real-madrid"
+      },
+      "startsAt": "2026-12-09T20:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/uefa.champions/401915367"
+      }
+    },
+    {
+      "id": "espn-401915368",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["hakan-calhanoglu"],
+      "name": {
+        "en": "Hakan Çalhanoğlu",
+        "tr": "Hakan Çalhanoğlu"
+      },
+      "competition": {
+        "en": "Champions League",
+        "tr": "Şampiyonlar Ligi"
+      },
+      "home": {
+        "name": "Borussia Dortmund",
+        "short": "Dortmund",
+        "ours": false,
+        "team": "borussia-dortmund"
+      },
+      "away": {
+        "name": "Internazionale",
+        "short": "Inter Milan",
+        "ours": true,
+        "team": "internazionale"
+      },
+      "startsAt": "2026-12-09T20:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/uefa.champions/401915368"
       }
     }
   ]
