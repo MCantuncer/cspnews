@@ -223,7 +223,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1abc959a08a601f67d1430.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b1abc959a08a601f67d1430.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/dunya/son-dakika-abd-baskani-trump-turkiyenin-ve-cumhurbaskani-erdoganin-hayraniyim-erdogan-ile-gorusecegim-43409516"
@@ -523,7 +523,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1addd19a08a601f67d1496.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b1addd19a08a601f67d1496.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/nijerde-ilk-altin-dokumu-bakan-bayraktar-hedefimiz-1-milyon-onsun-uzerinde-altin-uretmek-43409667"
@@ -766,7 +766,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1ad6919a7be0d9c9fa8eda.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b1ad6919a7be0d9c9fa8eda.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/sanayi-ve-teknoloji-bakani-mehmet-fatih-kacir-tbmm-genel-kurulunda-konusuyor-43409635"
@@ -1547,6 +1547,101 @@
           "question": "ABD-Çin ticaret ateşkesinin sona ereceği tarih neydi?",
           "options": ["10 Ocak", "1 Mart", "31 Aralık"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "euroleague-e2026-155",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "club",
+      "name": {
+        "en": "Fenerbahce Tarfin Istanbul",
+        "tr": "Fenerbahce Tarfin Istanbul"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Fenerbahce Tarfin Istanbul",
+        "ours": true,
+        "team": "fenerbahce-tarfin-istanbul"
+      },
+      "away": {
+        "name": "Anadolu Efes Istanbul",
+        "ours": true,
+        "team": "anadolu-efes-istanbul"
+      },
+      "startsAt": "2026-12-10T17:45:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/155"
+      }
+    },
+    {
+      "id": "espn-401938680",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "away": {
+        "name": "Detroit Pistons",
+        "short": "Pistons",
+        "ours": false,
+        "team": "detroit-pistons"
+      },
+      "startsAt": "2026-12-11T00:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401938680"
+      }
+    },
+    {
+      "id": "espn-401937117",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "LA Clippers",
+        "short": "Clippers",
+        "ours": false,
+        "team": "la-clippers"
+      },
+      "away": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "startsAt": "2026-12-11T03:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401937117"
       }
     }
   ]
