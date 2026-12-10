@@ -918,12 +918,6 @@
           "sourceId": "bloomberg-ht"
         }
       ],
-      "image": {
-        "url": "https://media.cumhuriyet.com.tr/Archive/8074cd61-2bc6-4945-bc0c-3b4668469da9.jpg",
-        "sourceId": "cumhuriyet",
-        "sourceName": "Cumhuriyet",
-        "articleUrl": "https://www.cumhuriyet.com.tr/bilim-teknoloji/siber-guvenlik-baskanligi-ndan-kritik-guvenlik-uyarisi-ulusal-olcekte-guvenlik-taramasi-baslatildi-2563565"
-      },
       "sources": [
         {
           "sourceId": "a-haber",
@@ -1598,12 +1592,6 @@
           "sourceId": "france-24"
         }
       ],
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3b0d/live/eaa6b870-f403-11f1-a177-cdd300155b36.jpg",
-        "sourceId": "bbc-business",
-        "sourceName": "BBC News Business",
-        "articleUrl": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss"
-      },
       "sources": [
         {
           "sourceId": "bbc-business",
@@ -1691,7 +1679,7 @@
               "subhead": "Netanyahu vows to fight on",
               "blocks": [
                 {
-                  "text": "Netanyahu called supporters to protest outside the Knesset on Wednesday evening. “I am not giving up and will fight to the end,” he said in a video message, adding: “I will lead a vigorous opposition,” The Guardian reported. He condemned Eisenkot’s reliance on the Arab-led parties, calling them “supporters of terror”, an accusation the parties rejected as racist, the BBC said."
+                  "text": "Netanyahu called supporters to protest outside the Knesset in Jerusalem on Wednesday evening. “I am not giving up and will fight to the end,” he said in a video message, adding: “I will lead a vigorous opposition,” The Guardian reported. He condemned Eisenkot’s reliance on the Arab-led parties, calling them “supporters of terror”, an accusation the parties rejected as racist, the BBC said."
                 },
                 {
                   "text": "Eisenkot, 66, a former military chief of staff whose son Gal was killed fighting in Gaza in December 2023, was given the mandate after an inconclusive election on 27 October. He founded his Yashar party only last year."
@@ -1721,6 +1709,12 @@
               "source": "The Guardian"
             }
           ],
+          "place": {
+            "name": "Jerusalem",
+            "lat": 31.78,
+            "lon": 35.21,
+            "region": "Israel"
+          },
           "terms": [
             {
               "term": "confidence vote",
@@ -1767,7 +1761,7 @@
               "subhead": "Netanyahu mücadeleyi sürdüreceğini söylüyor",
               "blocks": [
                 {
-                  "text": "Netanyahu çarşamba akşamı destekçilerini Knesset önünde protestoya çağırdı. The Guardian’a göre bir video mesajında “Pes etmiyorum ve sonuna kadar savaşacağım” diyen Netanyahu, “Güçlü bir muhalefete liderlik edeceğim” diye ekledi. BBC’ye göre Netanyahu, Eisenkot’un Arap partilerine dayanmasını eleştirerek onları “terör destekçileri” olarak niteledi; partiler bu suçlamayı ırkçı bularak reddetti."
+                  "text": "Netanyahu çarşamba akşamı destekçilerini Kudüs’teki Knesset önünde protestoya çağırdı. The Guardian’a göre bir video mesajında “Pes etmiyorum ve sonuna kadar savaşacağım” diyen Netanyahu, “Güçlü bir muhalefete liderlik edeceğim” diye ekledi. BBC’ye göre Netanyahu, Eisenkot’un Arap partilerine dayanmasını eleştirerek onları “terör destekçileri” olarak niteledi; partiler bu suçlamayı ırkçı bularak reddetti."
                 },
                 {
                   "text": "Oğlu Gal Aralık 2023’te Gazze’de çatışırken hayatını kaybeden eski genelkurmay başkanı 66 yaşındaki Eisenkot, 27 Ekim’deki sonuçsuz seçimin ardından hükümeti kurma görevini almıştı. Yashar partisini ancak geçen yıl kurdu."
@@ -1797,6 +1791,12 @@
               "source": "The Guardian"
             }
           ],
+          "place": {
+            "name": "Kudüs",
+            "lat": 31.78,
+            "lon": 35.21,
+            "region": "İsrail"
+          },
           "terms": [
             {
               "term": "güven oylaması",
@@ -1832,12 +1832,6 @@
           "sourceId": "bbc-world"
         }
       ],
-      "image": {
-        "url": "https://s.france24.com/media/display/e558923a-f3e0-11f1-85f1-79671445f994/w:1024/p:16x9/capture-9c38e400.jpg",
-        "sourceId": "france-24",
-        "sourceName": "France 24",
-        "articleUrl": "https://www.france24.com/en/video/20261209-israel-s-eisenkot-set-to-oust-netanyahu-after-sealing-deal-with-ultra-orthodox-party"
-      },
       "sources": [
         {
           "sourceId": "france-24",
