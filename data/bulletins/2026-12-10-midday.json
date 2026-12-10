@@ -81,9 +81,9 @@
           ],
           "place": {
             "name": "Beylikdüzü",
-            "region": "Istanbul, Türkiye",
             "lat": 40.98,
-            "lon": 28.64
+            "lon": 28.64,
+            "region": "Istanbul, Türkiye"
           },
           "terms": [
             {
@@ -166,9 +166,9 @@
           ],
           "place": {
             "name": "Beylikdüzü",
-            "region": "İstanbul, Türkiye",
             "lat": 40.98,
-            "lon": 28.64
+            "lon": 28.64,
+            "region": "İstanbul, Türkiye"
           },
           "terms": [
             {
@@ -240,7 +240,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1a457c0b0ee21195c69f4f.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b1a4b8b0b0ee21195c69fb4.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/imamoglu-insaata-sorusturma-mevlut-imamoglu-hakkinda-gozalti-karari-43408598"
@@ -832,9 +832,9 @@
           ],
           "place": {
             "name": "London",
-            "region": "United Kingdom",
             "lat": 51.51,
-            "lon": -0.13
+            "lon": -0.13,
+            "region": "United Kingdom"
           },
           "terms": [
             {
@@ -920,9 +920,9 @@
           ],
           "place": {
             "name": "Londra",
-            "region": "Birleşik Krallık",
             "lat": 51.51,
-            "lon": -0.13
+            "lon": -0.13,
+            "region": "Birleşik Krallık"
           },
           "terms": [
             {
@@ -1241,9 +1241,9 @@
           ],
           "place": {
             "name": "Moscow",
-            "region": "Russia",
             "lat": 55.76,
-            "lon": 37.62
+            "lon": 37.62,
+            "region": "Russia"
           },
           "terms": [
             {
@@ -1324,9 +1324,9 @@
           ],
           "place": {
             "name": "Moskova",
-            "region": "Rusya",
             "lat": 55.76,
-            "lon": 37.62
+            "lon": 37.62,
+            "region": "Rusya"
           },
           "terms": [
             {
@@ -1415,6 +1415,101 @@
           "question": "Kash Patel’den önce bir FBI direktörü Moskova’yı en son ne zaman ziyaret etmişti?",
           "options": ["2019", "2013", "2008"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "euroleague-e2026-155",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "club",
+      "name": {
+        "en": "Fenerbahce Tarfin Istanbul",
+        "tr": "Fenerbahce Tarfin Istanbul"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Fenerbahce Tarfin Istanbul",
+        "ours": true,
+        "team": "fenerbahce-tarfin-istanbul"
+      },
+      "away": {
+        "name": "Anadolu Efes Istanbul",
+        "ours": true,
+        "team": "anadolu-efes-istanbul"
+      },
+      "startsAt": "2026-12-10T17:45:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/155"
+      }
+    },
+    {
+      "id": "espn-401938680",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "away": {
+        "name": "Detroit Pistons",
+        "short": "Pistons",
+        "ours": false,
+        "team": "detroit-pistons"
+      },
+      "startsAt": "2026-12-11T00:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401938680"
+      }
+    },
+    {
+      "id": "espn-401937117",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "LA Clippers",
+        "short": "Clippers",
+        "ours": false,
+        "team": "la-clippers"
+      },
+      "away": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "startsAt": "2026-12-11T03:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401937117"
       }
     }
   ]
