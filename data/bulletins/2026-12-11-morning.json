@@ -1,0 +1,1983 @@
+{
+  "version": 2,
+  "slot": "morning",
+  "publishAt": "2026-12-11T07:30:00+03:00",
+  "writtenAt": "2026-12-11T06:57:31+03:00",
+  "stories": [
+    {
+      "id": "2a8559e06de3407f",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Snow shuts Ankara and Eskişehir schools",
+          "title": "Snow shuts schools in Ankara and Eskişehir on Friday",
+          "summary": {
+            "what": "The governors of Ankara, Eskişehir and Kütahya suspended classes for Friday, 11 December, ahead of heavy snow, icing and frost.",
+            "why": "The closure covers all public and private schools, Quran courses and public nurseries; some public staff get the day off too.",
+            "next": "The forecast cited by NTV shows snow in Ankara on Friday, sleet on Saturday and snow again on Sunday."
+          },
+          "body": [
+            {
+              "subhead": "Schools shut for a day",
+              "blocks": [
+                {
+                  "text": "Schools across Ankara and Eskişehir are closed on Friday, 11 December, after the governors of both provinces suspended classes for a day ahead of heavy snow. Kütahya did the same, and Diken reported that lessons were called off for a day in six provinces in all, in full or in part."
+                },
+                {
+                  "text": "Ankara’s governor’s office said the Turkish State Meteorological Service (MGM) expected heavy snow, icing and frost across the province from Friday morning. The closure covers every public and private school under the education ministry, Quran courses, and nurseries and day-care centres run by public bodies, Hürriyet, NTV and Diken reported."
+                },
+                {
+                  "quote": "To prevent the risks that adverse weather may create in daily life, above all in transport, and to ensure the safety of our students and citizens",
+                  "speaker": "Ankara governor’s office",
+                  "sourceId": "hurriyet",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "A day off for some public staff",
+              "blocks": [
+                {
+                  "text": "In Ankara, public employees who are veterans, disabled, pregnant or have a serious chronic illness are on administrative leave for the day, as are women whose children attend a nursery, kindergarten or primary school, the governor’s office said. Eskişehir and Kütahya gave similar leave to pregnant and disabled staff."
+                },
+                {
+                  "text": "Eskişehir governor Erdinç Yılmaz announced the closure on social media after the regional meteorological office warned of strong snow in Eskişehir, Kütahya and Bilecik from Thursday night. He asked residents to watch for ice on roads and pavements and to help older people and children, and advised pupils to read books, Sözcü reported."
+                },
+                {
+                  "quote": "Your safety and health matter more to us than anything.",
+                  "speaker": "Erdinç Yılmaz, governor of Eskişehir",
+                  "sourceId": "hurriyet",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Other provinces and the weekend",
+              "blocks": [
+                {
+                  "text": "Elsewhere, Hürriyet reported, bused schooling was suspended for the day in the Doğanyurt, Pınarbaşı and Azdavay districts of Kastamonu. In Van, all schools in Özalp and Çatak closed, while in Başkale, Muradiye and Erciş only pupils who travel to school by bus stay at home."
+                },
+                {
+                  "text": "According to the MGM five-day forecast cited by NTV, Ankara will see heavy snow on Friday with temperatures between minus 1 and 3 degrees Celsius. Sleet is expected on Saturday and snow again on Sunday, before skies turn partly cloudy early next week and night-time temperatures fall as low as minus 6 degrees."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Day without classes",
+              "value": "Fri 11 Dec",
+              "source": "Ankara governor’s office, via Hürriyet"
+            },
+            {
+              "label": "Provinces with classes called off",
+              "value": "6",
+              "source": "Diken"
+            },
+            {
+              "label": "Ankara on Friday, low to high",
+              "value": "−1 to 3°C",
+              "source": "MGM forecast, via NTV"
+            },
+            {
+              "label": "Lowest night temperature next week",
+              "value": "−6°C",
+              "source": "MGM forecast, via NTV"
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Ankara ve Eskişehir’de okullara kar tatili",
+          "title": "Ankara ve Eskişehir’de okullar kar nedeniyle cuma günü tatil",
+          "summary": {
+            "what": "Ankara, Eskişehir ve Kütahya valilikleri, beklenen yoğun kar, buzlanma ve don nedeniyle 11 Aralık Cuma günü eğitime bir gün ara verdi.",
+            "why": "Karar resmi ve özel tüm okulları, Kur’an kurslarını ve kamu kreşlerini kapsıyor; bazı kamu çalışanları da idari izinli sayıldı.",
+            "next": "NTV’nin aktardığı tahmine göre Ankara’da cuma kar, cumartesi karla karışık yağmur, pazar yine kar bekleniyor."
+          },
+          "body": [
+            {
+              "subhead": "Okullar bir gün kapalı",
+              "blocks": [
+                {
+                  "text": "Ankara ve Eskişehir’de okullar 11 Aralık Cuma günü tatil. İki ilin valiliği, beklenen yoğun kar yağışı nedeniyle eğitime bir gün ara verdi. Kütahya da aynı kararı aldı; Diken’in haberine göre toplam altı ilde eğitime tamamen ya da kısmen bir gün ara verildi."
+                },
+                {
+                  "text": "Ankara Valiliği, Meteoroloji Genel Müdürlüğünden (MGM) alınan verilere göre il genelinde cuma sabahından itibaren yoğun kar, buzlanma ve don beklendiğini açıkladı. Hürriyet, NTV ve Diken’in aktardığına göre karar, Milli Eğitim Bakanlığına bağlı resmi ve özel tüm örgün ve yaygın eğitim kurumlarını, Kur’an kurslarını, kamuya bağlı kreş ve gündüz bakımevlerini kapsıyor."
+                },
+                {
+                  "quote": "Olumsuz hava koşullarının başta ulaşım olmak üzere günlük yaşamda oluşturabileceği risklerin önüne geçmek, öğrencilerimizin ve vatandaşlarımızın can güvenliğini sağlamak amacıyla",
+                  "speaker": "Ankara Valiliği",
+                  "sourceId": "hurriyet"
+                }
+              ]
+            },
+            {
+              "subhead": "Bazı kamu çalışanlarına izin",
+              "blocks": [
+                {
+                  "text": "Valiliğin açıklamasına göre Ankara’da kamu kurumlarında çalışan gazi, malul, engelli, hamile ve ağır kronik rahatsızlığı bulunan personel ile çocuğu kreşe, anaokuluna ya da ilkokula giden kadın çalışanlar cuma günü idari izinli sayılacak. Eskişehir ve Kütahya da hamile ve engelli personele benzer izin verdi."
+                },
+                {
+                  "text": "Eskişehir Valisi Erdinç Yılmaz, bölge meteoroloji müdürlüğünün perşembe gecesinden itibaren Eskişehir, Kütahya ve Bilecik’te kuvvetli kar uyarısı üzerine kararı sosyal medyadan duyurdu. Sözcü’nün aktardığına göre Yılmaz, yol ve kaldırımlardaki buzlanmaya karşı dikkat çağrısı yaptı, yaşlılara ve çocuklara yardım edilmesini istedi, öğrencilere de kitap okumalarını tavsiye etti."
+                },
+                {
+                  "quote": "Sizlerin güvenliği ve sağlığı bizim için her şeyden önemli.",
+                  "speaker": "Erdinç Yılmaz, Eskişehir Valisi",
+                  "sourceId": "hurriyet"
+                }
+              ]
+            },
+            {
+              "subhead": "Diğer iller ve hafta sonu",
+              "blocks": [
+                {
+                  "text": "Hürriyet’in haberine göre Kastamonu’nun Doğanyurt, Pınarbaşı ve Azdavay ilçelerinde taşımalı eğitime bir gün ara verildi. Van’da Özalp ve Çatak’taki tüm okullar kapandı; Başkale, Muradiye ve Erciş’te ise yalnızca taşımalı eğitimdeki öğrenciler evde kalıyor."
+                },
+                {
+                  "text": "NTV’nin aktardığı MGM’nin beş günlük tahminine göre Ankara’da cuma günü yoğun kar bekleniyor, sıcaklık eksi 1 ile 3 derece arasında olacak. Cumartesi karla karışık yağmur, pazar günü yeniden kar bekleniyor; yeni haftayla birlikte hava parçalı bulutluya dönecek, gece sıcaklıkları eksi 6 dereceye kadar düşecek."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Eğitime ara verilen gün",
+              "value": "11 Aralık Cuma",
+              "source": "Ankara Valiliği, Hürriyet aracılığıyla"
+            },
+            {
+              "label": "Eğitime ara verilen il sayısı",
+              "value": "6",
+              "source": "Diken"
+            },
+            {
+              "label": "Ankara’da cuma, en düşük ve en yüksek",
+              "value": "−1 / 3°C",
+              "source": "MGM tahmini, NTV aracılığıyla"
+            },
+            {
+              "label": "Gelecek hafta en düşük gece sıcaklığı",
+              "value": "−6°C",
+              "source": "MGM tahmini, NTV aracılığıyla"
+            }
+          ]
+        }
+      },
+      "publishedAt": "2026-12-11T07:30:00+03:00",
+      "updatedAt": "2026-12-11T07:30:00+03:00",
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-10T15:51:00.000Z",
+          "sourceId": "hurriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-10T15:52:48.000Z",
+          "sourceId": "diken"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-10T15:52:48.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-10T16:21:36.000Z",
+          "sourceId": "sozcu"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-10T16:26:39.000Z",
+          "sourceId": "ntv"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-10T17:28:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-10T22:26:21.000Z",
+          "sourceId": "haberturk"
+        }
+      ],
+      "image": {
+        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1acdbc9a08a601f67d145c.jpg",
+        "sourceId": "hurriyet",
+        "sourceName": "Hürriyet",
+        "articleUrl": "https://www.hurriyet.com.tr/gundem/ankarada-egitime-kar-engeli-43409596"
+      },
+      "sources": [
+        {
+          "sourceId": "hurriyet",
+          "url": "https://www.hurriyet.com.tr/gundem/ankarada-egitime-kar-engeli-43409596",
+          "confirms": true
+        },
+        {
+          "sourceId": "onedio",
+          "url": "https://onedio.com/haber/ankara-da-beklenen-kar-yagisi-nedeniyle-okullar-tatil-edildi-1401742",
+          "confirms": false
+        },
+        {
+          "sourceId": "diken",
+          "url": "https://www.diken.com.tr/ankarada-yarin-okullar-tatil/",
+          "confirms": true
+        },
+        {
+          "sourceId": "sozcu",
+          "url": "https://www.sozcu.com.tr/ankara-ve-eskisehir-de-egitim-ogretime-kar-engeli-p388544",
+          "confirms": true
+        },
+        {
+          "sourceId": "ntv",
+          "url": "https://www.ntv.com.tr/turkiye/ankarada-beklenen-kar-yagisi-nedeniyle-okullar-tatil-edildi-1754900",
+          "confirms": true
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/egitim/yarin-okullar-tatil-mi-11-aralik-cuma-gunu-okul-var-mi-yok-mu-ders-yapilacak-mi-iste-kar-tatili-olan-iller-2563856",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/gundem/son-dakika-baskent-te-egitime-kar-engeli-3934012",
+          "confirms": true
+        }
+      ]
+    },
+    {
+      "id": "98de34e2caa5999e",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "One-step HGS toll payments coming",
+          "title": "Drivers will see and pay all HGS toll crossings in one step",
+          "summary": {
+            "what": "Transport minister Abdulkadir Uraloğlu told parliament that drivers will soon see all HGS toll crossings on one screen and pay them at once.",
+            "why": "Drivers complained of tolls not collected despite a balance and of late notices, leaving fines and debt collection that grew into thousands of lira.",
+            "next": "Uraloğlu gave no launch date; on 24 November he promised refunds for improper debt collection and a change in the law."
+          },
+          "body": [
+            {
+              "subhead": "What the minister promised",
+              "blocks": [
+                {
+                  "text": "Drivers who use Türkiye’s HGS electronic toll system will soon be able to see all their crossings on one screen and pay for them in a single transaction, Transport and Infrastructure Minister Abdulkadir Uraloğlu told parliament on Thursday. He was speaking as the general assembly debated his ministry’s 2027 budget, Onedio and Sabah reported."
+                },
+                {
+                  "quote": "We will soon launch a fast and practical system in which citizens can see all their crossings on one screen in the mobile app and in their e-Devlet account, and pay for them in one transaction.",
+                  "speaker": "Abdulkadir Uraloğlu, transport minister",
+                  "sourceId": "a-haber",
+                  "translated": true
+                },
+                {
+                  "text": "Uraloğlu said the ministry was following complaints about HGS closely. On top of the notices the law requires for toll violations, e-Devlet notifications are now also being sent to drivers by text message, he said, according to Habertürk and A Haber."
+                }
+              ]
+            },
+            {
+              "subhead": "Why drivers complained",
+              "blocks": [
+                {
+                  "text": "The change follows weeks of complaints. Drivers said tolls had not been collected even though their HGS accounts had enough balance, that notices of unpaid crossings had not reached them in time, and that debts showed up in the system late, A Haber reported. Some said they learned of unpaid tolls only after penalties had multiplied and debt collection had begun."
+                },
+                {
+                  "text": "Onedio wrote that with fines, lawyers’ fees and file costs, some toll debts had grown to thousands of lira. Written questions were tabled in parliament on 19 October and 6 November. Justice Minister Akın Gürlek announced an investigation on 22 November, and debt collection by private motorway operators was halted."
+                },
+                {
+                  "quote": "I especially want to underline that our priority is not to punish our citizens but to let them pay tolls in easier ways.",
+                  "speaker": "Abdulkadir Uraloğlu, transport minister",
+                  "sourceId": "a-haber",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Refunds and the wider budget",
+              "blocks": [
+                {
+                  "text": "On 24 November Uraloğlu said that payments made under debt collection that had not been started according to the rules would be refunded, and that a legal change would follow, Onedio recalled. He gave no date on Thursday for the new payment system."
+                },
+                {
+                  "text": "In the same speech, according to Sabah and Cumhuriyet, the minister said Türkiye plans $47.8 billion of investment under the Middle Corridor trade route and $78.5 billion on its section of the Development Road, which runs from Iraq’s Faw port towards Europe. He also said a domestically built high-speed train with a top speed of 225 km/h is going into series production, at one train set every 45 days."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Investigation opened by justice minister",
+              "value": "22 Nov",
+              "source": "Onedio"
+            },
+            {
+              "label": "Refunds for improper collection announced",
+              "value": "24 Nov",
+              "source": "Onedio"
+            },
+            {
+              "label": "Planned Middle Corridor investment",
+              "value": "$47.8bn",
+              "source": "Uraloğlu, via Sabah"
+            },
+            {
+              "label": "Development Road, Turkish section",
+              "value": "$78.5bn",
+              "source": "Uraloğlu, via Sabah"
+            }
+          ],
+          "terms": [
+            {
+              "term": "e-Devlet",
+              "note": "Türkiye’s online government portal, where citizens deal with the state, from tax to fines; it now shows HGS notices too."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "HGS geçişleri tek işlemle ödenecek",
+          "title": "HGS’de tüm geçişler tek ekranda görülüp tek işlemle ödenecek",
+          "summary": {
+            "what": "Ulaştırma Bakanı Abdulkadir Uraloğlu, Meclis’te HGS geçişlerinin yakında tek ekranda görülüp tek işlemle ödenebileceğini açıkladı.",
+            "why": "Sürücüler bakiye olmasına rağmen ücretin çekilmemesinden ve geç bildirimden yakınıyordu; ceza ve icra masraflarıyla borçlar binlerce liraya ulaşmıştı.",
+            "next": "Uraloğlu tarih vermedi; 24 Kasım’da usulsüz icra ödemelerinin iade edileceğini ve yasal düzenleme yapılacağını açıklamıştı."
+          },
+          "body": [
+            {
+              "subhead": "Bakanın açıkladığı sistem",
+              "blocks": [
+                {
+                  "text": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Hızlı Geçiş Sistemi (HGS) kullanıcılarının yakında tüm geçişlerini tek ekranda görüp tek işlemle ödeyebileceğini açıkladı. Onedio ve Sabah’ın aktardığına göre Uraloğlu, perşembe günü TBMM Genel Kurulu’nda bakanlığının 2027 bütçesi görüşülürken konuştu."
+                },
+                {
+                  "quote": "Mobil uygulamada ve e-Devlet hesabında bütün geçişlerini tek ekranda görüp tek işlemle ödeyebileceği hızlı ve pratik bir sistemi yakında hayata geçireceğiz.",
+                  "speaker": "Abdulkadir Uraloğlu, Ulaştırma ve Altyapı Bakanı",
+                  "sourceId": "a-haber"
+                },
+                {
+                  "text": "Habertürk ve A Haber’in aktardığına göre Uraloğlu, HGS kaynaklı şikâyetleri yakından takip ettiklerini söyledi. Bakan, geçiş ihlallerinde kanunun öngördüğü bildirimlere ek olarak e-Devlet bildirimlerinin artık SMS ile de gönderildiğini belirtti."
+                }
+              ]
+            },
+            {
+              "subhead": "Şikâyetler nereden çıktı",
+              "blocks": [
+                {
+                  "text": "Düzenleme haftalardır süren şikâyetlerin ardından geldi. A Haber’e göre sürücüler, HGS hesaplarında yeterli bakiye olmasına rağmen geçiş ücretlerinin tahsil edilmediğini, ihlalli geçiş bildirimlerinin zamanında ulaşmadığını ve borçların sisteme geç yansıdığını söylüyordu. Bazı sürücüler borçtan ancak cezalar katlanıp icra takibi başladıktan sonra haberdar olduklarını anlattı."
+                },
+                {
+                  "text": "Onedio’nun haberine göre ceza, avukatlık ücreti ve dosya masraflarıyla bazı geçiş borçları binlerce liraya ulaştı. Konu 19 Ekim ve 6 Kasım’da yazılı soru önergeleriyle Meclis’e taşındı. Adalet Bakanı Akın Gürlek 22 Kasım’da soruşturma başlatıldığını açıkladı, özel otoyol şirketlerinin icra uygulamaları da durduruldu."
+                },
+                {
+                  "quote": "Özellikle altını çizmek isterim ki bizim önceliğimiz vatandaşlarımıza ceza uygulamak değil, geçiş ücretlerini daha kolay yöntemlerle ödeyebilmelerini sağlamaktır.",
+                  "speaker": "Abdulkadir Uraloğlu, Ulaştırma ve Altyapı Bakanı",
+                  "sourceId": "a-haber"
+                }
+              ]
+            },
+            {
+              "subhead": "İadeler ve bütçenin geri kalanı",
+              "blocks": [
+                {
+                  "text": "Onedio’nun hatırlattığına göre Uraloğlu 24 Kasım’da, usulüne uygun başlatılmayan icra takipleri kapsamında yapılan ödemelerin iade edileceğini ve yasal düzenleme yapılacağını duyurmuştu. Bakan perşembe günü yeni ödeme sistemi için tarih vermedi."
+                },
+                {
+                  "text": "Sabah ve Cumhuriyet’in aktardığına göre Uraloğlu aynı konuşmada Orta Koridor kapsamında 47,8 milyar dolarlık, Irak’ın Fav Limanı’ndan Avrupa’ya uzanacak Kalkınma Yolu’nun Türkiye kesiminde ise 78,5 milyar dolarlık yatırım öngördüklerini söyledi. Bakan, saatte 225 kilometre hıza ulaşacak milli hızlı trenin seri üretimine geçileceğini ve her 45 günde bir set üretileceğini de belirtti."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Adalet Bakanı’nın soruşturma açıklaması",
+              "value": "22 Kasım",
+              "source": "Onedio"
+            },
+            {
+              "label": "Usulsüz icra ödemelerine iade kararı",
+              "value": "24 Kasım",
+              "source": "Onedio"
+            },
+            {
+              "label": "Orta Koridor’da öngörülen yatırım",
+              "value": "47,8 milyar $",
+              "source": "Uraloğlu, Sabah aracılığıyla"
+            },
+            {
+              "label": "Kalkınma Yolu, Türkiye kesimi",
+              "value": "78,5 milyar $",
+              "source": "Uraloğlu, Sabah aracılığıyla"
+            }
+          ],
+          "terms": [
+            {
+              "term": "icra takibi",
+              "note": "Alacaklının, borcu icra dairesi aracılığıyla zorla tahsil etmek için başlattığı süreç; masraflar ve avukatlık ücreti borca eklenir."
+            }
+          ]
+        }
+      },
+      "publishedAt": "2026-12-11T07:30:00+03:00",
+      "updatedAt": "2026-12-11T07:30:00+03:00",
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-10T16:56:48.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-10T18:00:04.000Z",
+          "sourceId": "a-haber"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-10T18:00:04.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-10T19:27:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-10T20:12:06.000Z",
+          "sourceId": "ntv"
+        }
+      ],
+      "image": {
+        "url": "https://im.haberturk.com/l/2026/12/10/ver1796921749/3934021/jpg/1920x1080",
+        "sourceId": "haberturk",
+        "sourceName": "Habertürk",
+        "articleUrl": "https://www.haberturk.com/ekonomi/hgs-gecisleri-tek-ekrandan-goruntulenecek-odemeler-tek-islemle-yapilabilecek-3934021"
+      },
+      "sources": [
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/ekonomi/hgs-gecisleri-tek-ekrandan-goruntulenecek-odemeler-tek-islemle-yapilabilecek-3934021",
+          "confirms": true
+        },
+        {
+          "sourceId": "a-haber",
+          "url": "https://www.ahaber.com.tr/gundem/2026/12/10/hgsde-yeni-donem-tek-ekrandan-odeme-yapilabilecek",
+          "confirms": true
+        },
+        {
+          "sourceId": "onedio",
+          "url": "https://onedio.com/haber/bakan-uraloglu-hgs-odemeleri-icin-hazirlanan-yeni-sistemi-meclis-te-anlatti-1401771",
+          "confirms": false
+        },
+        {
+          "sourceId": "sabah",
+          "url": "https://www.sabah.com.tr/gundem/2026/12/10/bakan-uraloglundan-hgs-aciklamasi-hizli-ve-pratik-bir-gecisi-hayata-geciriyoruz",
+          "confirms": false
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/hgs-de-yeni-donem-bakan-uraloglu-acikladi-2563891",
+          "confirms": true
+        },
+        {
+          "sourceId": "ntv",
+          "url": "https://www.ntv.com.tr/turkiye/hgsde-yeni-donem-tum-gecisler-tek-islemle-odenebilecek-1754903",
+          "confirms": true
+        }
+      ]
+    },
+    {
+      "id": "b22d194a36b47a90",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Rize murder suspect caught",
+          "title": "Rize murder suspect Ali Apar caught wounded after six-day manhunt",
+          "summary": {
+            "what": "Ali Apar, wanted for killing Onur Hızır in Rize’s Güneysu district on 4 December, was shot and caught in Pazar on Thursday evening.",
+            "why": "Apar was on leave from an open prison when Hızır was killed; 670 police and gendarmes searched 5,182 houses in 17 villages.",
+            "next": "Apar is in hospital, seriously wounded; the chief prosecutor’s office will investigate the killing."
+          },
+          "body": [
+            {
+              "subhead": "Caught in Pazar",
+              "blocks": [
+                {
+                  "text": "Ali Apar, the suspect in the killing of Onur Hızır in Rize’s Güneysu district, was caught on Thursday evening after a six-day manhunt. Security forces found him in the garden of the TOKİ housing estate in Pazar’s Kocaköprü neighbourhood at around 20:00, Sabah reported; Hürriyet put the time at about 19:45."
+                },
+                {
+                  "text": "According to Sabah, Apar ignored an order to stop and tried to run, then reached for a gun at his waist and was shot by police special operations officers. A handgun was found on him. Onedio reported that he was hit in the leg. He was taken by ambulance to Rize Training and Research Hospital."
+                }
+              ]
+            },
+            {
+              "subhead": "What the governor said",
+              "blocks": [
+                {
+                  "text": "Rize governor İhsan Selim Baydaş said at the Pazar district office that Apar, born in Antalya in 1994, was caught in a joint police and gendarmerie operation after a chase and an exchange of fire, and was seriously wounded, Hürriyet reported."
+                },
+                {
+                  "quote": "Since the incident intensified, 5,182 houses in 17 of our villages have been checked one by one by our security forces.",
+                  "speaker": "İhsan Selim Baydaş, governor of Rize",
+                  "sourceId": "hurriyet",
+                  "translated": true
+                },
+                {
+                  "text": "Baydaş said 394 gendarmes and 276 police officers took part, backed by drones and a manned surveillance aircraft, and that they had worked in very heavy weather. He said investigators did not believe Apar had any link to or quarrel with Hızır, and that the chief prosecutor’s office would investigate how the killing happened."
+                }
+              ]
+            },
+            {
+              "subhead": "Six days on the run",
+              "blocks": [
+                {
+                  "text": "Hızır was killed on 4 December in Güneysu’s Küçükcami neighbourhood, and the suspect fled in the victim’s car, which was found abandoned between Pazar and Hemşin the next day, Sabah reported. Apar had been on leave from Bayburt open prison from 26 November until 7 December, Onedio reported."
+                },
+                {
+                  "text": "Investigators believe he broke into an empty house next door to Hızır’s home and stayed there for about three days before the killing, heating himself with an electric stove and watching television, according to Onedio. A security camera filmed him driving the stolen car towards Hemşin at 21:35 on 4 December and back towards Pazar seven minutes later."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Houses searched in 17 villages",
+              "value": "5,182",
+              "source": "Rize governor, via Hürriyet"
+            },
+            {
+              "label": "Gendarmes and police in the search",
+              "value": "394 + 276",
+              "source": "Rize governor, via Hürriyet"
+            },
+            {
+              "label": "Days on the run",
+              "value": "6",
+              "source": "Hürriyet"
+            },
+            {
+              "label": "Prison leave",
+              "value": "26 Nov – 7 Dec",
+              "source": "Onedio"
+            }
+          ],
+          "place": {
+            "name": "Pazar",
+            "lat": 41.18,
+            "lon": 40.88,
+            "region": "Rize, Türkiye"
+          }
+        },
+        "tr": {
+          "shortTitle": "Rize’deki cinayet zanlısı yakalandı",
+          "title": "Rize’de altı gündür aranan cinayet zanlısı Ali Apar yaralı yakalandı",
+          "summary": {
+            "what": "4 Aralık’ta Güneysu’da Onur Hızır’ı öldürmekle suçlanan Ali Apar, perşembe akşamı Pazar ilçesinde vurularak yakalandı.",
+            "why": "Apar, cinayet sırasında açık cezaevinden izinliydi; 670 jandarma ve polis 17 köyde 5 bin 182 evi tek tek aradı.",
+            "next": "Ağır yaralı olan Apar hastanede; olayı Cumhuriyet Başsavcılığı soruşturacak."
+          },
+          "body": [
+            {
+              "subhead": "Pazar’da yakalandı",
+              "blocks": [
+                {
+                  "text": "Rize’nin Güneysu ilçesinde Onur Hızır’ın öldürülmesinin şüphelisi Ali Apar, altı gün süren aramanın ardından perşembe akşamı yakalandı. Sabah’ın haberine göre güvenlik güçleri Apar’ı saat 20.00 sıralarında Pazar ilçesi Kocaköprü Mahallesi’ndeki TOKİ Konutları’nın bahçesinde tespit etti; Hürriyet saati 19.45 olarak verdi."
+                },
+                {
+                  "text": "Sabah’a göre Apar “dur” ihtarına uymayıp kaçmaya çalıştı, belindeki silaha yönelince Özel Harekât ekiplerinin müdahalesiyle vurularak etkisiz hale getirildi. Üzerinde bir tabanca bulundu. Onedio, Apar’ın ayağından vurulduğunu yazdı. Şüpheli ambulansla Rize Eğitim ve Araştırma Hastanesi’ne kaldırıldı."
+                }
+              ]
+            },
+            {
+              "subhead": "Valinin açıklaması",
+              "blocks": [
+                {
+                  "text": "Hürriyet’in aktardığına göre Rize Valisi İhsan Selim Baydaş, Pazar Kaymakamlığı’nda yaptığı açıklamada 1994 Antalya doğumlu Apar’ın emniyet ve jandarmanın ortak operasyonunda, kovalamaca ve çatışma sonucu ağır yaralı olarak ele geçirildiğini söyledi."
+                },
+                {
+                  "quote": "Olayın yoğunlaştığı andan itibaren 17 köyümüzde bugün itibarıyla 5 bin 182 ev güvenlik kuvvetlerimiz tarafından tek tek kontrol edildi.",
+                  "speaker": "İhsan Selim Baydaş, Rize Valisi",
+                  "sourceId": "hurriyet"
+                },
+                {
+                  "text": "Baydaş, aramalarda 394 jandarma ve 276 emniyet personelinin görev aldığını, dronların ve insanlı keşif uçağının kullanıldığını, ekiplerin çok ağır hava şartlarında çalıştığını anlattı. Vali, Apar’ın Onur Hızır’la bir yakınlığı ya da husumeti olmadığını düşündüklerini, olayın soruşturmasını Cumhuriyet Başsavcılığının yürüteceğini söyledi."
+                }
+              ]
+            },
+            {
+              "subhead": "Altı günlük firar",
+              "blocks": [
+                {
+                  "text": "Sabah’ın haberine göre Hızır, 4 Aralık’ta Güneysu’nun Küçükcami Mahallesi’nde öldürüldü; şüpheli maktulün aracıyla kaçtı, araç ertesi gün Pazar ile Hemşin arasında terk edilmiş halde bulundu. Onedio’ya göre Apar, Bayburt Açık Ceza İnfaz Kurumu’ndan 26 Kasım’dan 7 Aralık’a kadar izinli çıkmıştı."
+                },
+                {
+                  "text": "Onedio’nun aktardığına göre Apar’ın, Hızır’ın evinin hemen bitişiğindeki boş eve camı kırarak girdiği ve cinayetten önce yaklaşık üç gün orada kaldığı, elektrikli sobayla ısınıp televizyon izlediği değerlendiriliyor. Bir güvenlik kamerası, Apar’ın gasbettiği araçla 4 Aralık akşamı 21.35’te Hemşin yönüne gittiğini, yedi dakika sonra Pazar istikametine döndüğünü kaydetti."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "17 köyde aranan ev",
+              "value": "5 bin 182",
+              "source": "Rize Valisi, Hürriyet aracılığıyla"
+            },
+            {
+              "label": "Aramadaki jandarma ve polis",
+              "value": "394 + 276",
+              "source": "Rize Valisi, Hürriyet aracılığıyla"
+            },
+            {
+              "label": "Firarda geçen gün",
+              "value": "6",
+              "source": "Hürriyet"
+            },
+            {
+              "label": "Cezaevi izni",
+              "value": "26 Kasım – 7 Aralık",
+              "source": "Onedio"
+            }
+          ],
+          "place": {
+            "name": "Pazar",
+            "lat": 41.18,
+            "lon": 40.88,
+            "region": "Rize, Türkiye"
+          }
+        }
+      },
+      "publishedAt": "2026-12-11T07:30:00+03:00",
+      "updatedAt": "2026-12-11T07:30:00+03:00",
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-10T17:10:19.000Z",
+          "sourceId": "sabah"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-10T17:13:00.000Z",
+          "sourceId": "hurriyet"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-10T17:13:00.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-10T18:13:39.000Z",
+          "sourceId": "diken"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-10T19:32:21.000Z",
+          "sourceId": "sozcu"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-10T19:34:26.000Z",
+          "sourceId": "aa-tr"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-10T21:09:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-10T22:55:30.000Z",
+          "sourceId": "ntv"
+        }
+      ],
+      "image": {
+        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1addb39a7be0d9c9fa8ef5.jpg",
+        "sourceId": "hurriyet",
+        "sourceName": "Hürriyet",
+        "articleUrl": "https://www.hurriyet.com.tr/gundem/son-dakika-rizede-aranan-cinayet-suphelisi-yakalandi-43409668"
+      },
+      "sources": [
+        {
+          "sourceId": "sabah",
+          "url": "https://www.sabah.com.tr/yasam/son-dakika-onur-hiziri-olduren-katil-zanlisi-ali-apar-6-gun-sonra-yakalandi-7719594",
+          "confirms": true
+        },
+        {
+          "sourceId": "onedio",
+          "url": "https://onedio.com/haber/rize-de-bir-haftadir-aranan-cinayet-zanlisi-yakalandi-1401760",
+          "confirms": false
+        },
+        {
+          "sourceId": "hurriyet",
+          "url": "https://www.hurriyet.com.tr/gundem/son-dakika-rizede-aranan-cinayet-suphelisi-yakalandi-43409668",
+          "confirms": true
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/son-dakika-6-gundur-araniyordu-rize-de-onur-hizir-i-oldurup-aracini-gasbeden-ali-apar-yakalandi-2563855",
+          "confirms": true
+        },
+        {
+          "sourceId": "diken",
+          "url": "https://www.diken.com.tr/gunlerdir-aranan-rizedeki-cinayet-suphelisi-yakalandi/",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/gundem/son-dakika-rize-de-firari-katil-zanlisi-yakalandi-3934024",
+          "confirms": false
+        },
+        {
+          "sourceId": "sozcu",
+          "url": "https://www.sozcu.com.tr/son-dakika-rize-deki-katil-ali-apar-yakalandi-p388555",
+          "confirms": true
+        },
+        {
+          "sourceId": "aa-tr",
+          "url": "https://www.aa.com.tr/tr/gundem/rizede-aranan-cinayet-zanlisi-ali-apar-yarali-olarak-yakalandi/4155043",
+          "confirms": true
+        },
+        {
+          "sourceId": "ntv",
+          "url": "https://www.ntv.com.tr/turkiye/rizede-firari-katil-yakalandi-1754901",
+          "confirms": true
+        }
+      ]
+    },
+    {
+      "id": "b734a0c6d28a13e4",
+      "section": "tech",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Nvidia to keep owning cloud systems",
+          "title": "Huang says Nvidia will own the AI systems it supplies to clouds",
+          "summary": {
+            "what": "Jensen Huang told the House Intelligence Committee that Nvidia will keep ownership of systems it supplies to regional cloud providers, to stop chips reaching China.",
+            "why": "Lawmakers are pressing Huang over his affair with Alice Huang, an ex-Megaspeed executive accused of spying for China, and over diverted Nvidia chips.",
+            "next": "Senator Mark Warner wants Huang to testify again in January; Nvidia’s newest Vera Rubin chips go to regional clouds only under the new rules."
+          },
+          "body": [
+            {
+              "subhead": "A new way to sell",
+              "blocks": [
+                {
+                  "text": "Nvidia will supply complete computer systems to regional cloud providers and keep ownership of them for their entire useful life, chief executive Jensen Huang told the US House Intelligence Committee on Thursday, in a bid to stop its AI chips being diverted to China. It was his third appearance before Congress in recent weeks, TechCrunch reported, and this time it was behind closed doors."
+                },
+                {
+                  "text": "Under the plan, set out in Huang’s prepared remarks published by The Verge, Nvidia will carry out periodic physical inspections and use its Fleet Intelligence software to verify where each GPU is. Cloud providers will have to disclose their end users to Nvidia and obtain any required US Commerce Department licences before giving them access. Nvidia’s newest generation of chips, Vera Rubin, will be offered to regional cloud providers only under this framework."
+                },
+                {
+                  "quote": "Had this model been in place, it would have addressed the diversion concerns raised about Megaspeed: A cloud provider cannot resell systems it does not own.",
+                  "speaker": "Jensen Huang, Nvidia chief executive",
+                  "sourceId": "the-verge"
+                }
+              ]
+            },
+            {
+              "subhead": "An apology over Alice Huang",
+              "blocks": [
+                {
+                  "text": "Huang also apologised for his affair with Alice Huang, a former executive at the Singapore cloud company Megaspeed who is accused of being a Chinese spy. US prosecutors have tied Megaspeed to an alleged scheme to funnel Nvidia AI chips to China, The Verge reported. TechCrunch cited a Bloomberg report that Blackwell chips barred from export to China were installed in a Shanghai data centre linked to her."
+                },
+                {
+                  "quote": "My affair with Alice Huang was a serious personal mistake. It also reflected poor judgment about security.",
+                  "speaker": "Jensen Huang, Nvidia chief executive",
+                  "sourceId": "the-verge"
+                },
+                {
+                  "text": "He said he had seen no evidence that his personal devices were compromised, and that he had made Nvidia’s chief security officer an executive. He also acknowledged that he had held security clearances in the past, but gave no details, Wired reported."
+                }
+              ]
+            },
+            {
+              "subhead": "Lawmakers unconvinced",
+              "blocks": [
+                {
+                  "text": "Lawmakers left the nearly four-hour hearing angry, according to Wired. Republican Pat Fallon said he could not tell whether Huang’s conduct was criminal, and both Fallon and Democrat Jason Crow said they did not think Huang should remain chief executive. Senator Mark Warner has said he wants Huang to testify again in January, TechCrunch reported."
+                },
+                {
+                  "quote": "There are days in this job where you get sick to your stomach, and this is one of those days.",
+                  "speaker": "Pat Fallon, Republican congressman",
+                  "sourceId": "wired"
+                },
+                {
+                  "text": "Investors were not reassured either. Nvidia’s shares closed on Thursday at $125.57, down 5.5% and just 4 cents above where they stood before Huang returned as chief executive on 23 November, TechCrunch reported."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Huang’s appearances before Congress",
+              "value": "3",
+              "source": "TechCrunch"
+            },
+            {
+              "label": "Length of the closed-door hearing",
+              "value": "nearly 4 hours",
+              "source": "Wired"
+            },
+            {
+              "label": "Nvidia closing share price",
+              "value": "$125.57",
+              "source": "TechCrunch"
+            },
+            {
+              "label": "Share price fall on Thursday",
+              "value": "5.5%",
+              "source": "TechCrunch"
+            }
+          ],
+          "terms": [
+            {
+              "term": "security clearances",
+              "note": "Government permission to see classified information; lawmakers want to know what secrets Huang could reach."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Nvidia bulut sistemlerinin sahibi kalacak",
+          "title": "Huang: Nvidia, bulut şirketlerine verdiği yapay zekâ sistemlerinin sahibi kalacak",
+          "summary": {
+            "what": "Jensen Huang, ABD Temsilciler Meclisi İstihbarat Komitesi’ne Nvidia’nın bölgesel bulut şirketlerine verdiği sistemlerin sahibi kalacağını, böylece çiplerin Çin’e gitmesini önleyeceğini söyledi.",
+            "why": "Kongre, Huang’ı Çin adına casuslukla suçlanan eski Megaspeed yöneticisi Alice Huang’la ilişkisi ve Çin’e kaçırılan Nvidia çipleri yüzünden sorguluyor.",
+            "next": "Senatör Mark Warner, Huang’ı ocakta yeniden dinlemek istiyor; en yeni Vera Rubin çipleri bölgesel bulutlara yalnızca yeni kurallarla verilecek."
+          },
+          "body": [
+            {
+              "subhead": "Yeni satış modeli",
+              "blocks": [
+                {
+                  "text": "Nvidia CEO’su Jensen Huang perşembe günü ABD Temsilciler Meclisi İstihbarat Komitesi’ne, şirketin bölgesel bulut sağlayıcılarına parça yerine eksiksiz bilgisayar sistemleri vereceğini ve bu sistemlerin kullanım ömrü boyunca sahibi olarak kalacağını söyledi. Amaç, yapay zekâ çiplerinin Çin’e aktarılmasını önlemek. TechCrunch’a göre bu, Huang’ın son haftalarda Kongre’ye üçüncü çıkışıydı ve bu kez oturum kapalıydı."
+                },
+                {
+                  "text": "The Verge’ün yayımladığı hazırlanmış konuşma metnine göre Nvidia, sistemleri düzenli olarak yerinde denetleyecek ve her GPU’nun nerede olduğunu “Fleet Intelligence” yazılımıyla doğrulayacak. Bulut şirketleri müşterilerini Nvidia’ya bildirmek ve gerekirse ABD Ticaret Bakanlığından lisans almak zorunda olacak. Şirketin en yeni çip kuşağı Vera Rubin, bölgesel bulut sağlayıcılarına yalnızca bu çerçevede sunulacak."
+                },
+                {
+                  "quote": "Bu model yürürlükte olsaydı Megaspeed’le ilgili aktarma endişelerini gidermiş olurdu: Bir bulut sağlayıcısı, sahibi olmadığı sistemleri yeniden satamaz.",
+                  "speaker": "Jensen Huang, Nvidia CEO’su",
+                  "sourceId": "the-verge",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Alice Huang için özür",
+              "blocks": [
+                {
+                  "text": "Huang, Çin adına casuslukla suçlanan, Singapurlu bulut şirketi Megaspeed’in eski yöneticisi Alice Huang’la yaşadığı ilişki için de özür diledi. The Verge’e göre ABD savcıları Megaspeed’i Nvidia çiplerini Çin’e kaçırma iddiasıyla ilişkilendirdi. TechCrunch, Çin’e ihracatı yasak Blackwell çiplerinin Alice Huang’la bağlantılı bir Şanghay veri merkezine kurulduğunu bildiren Bloomberg haberini aktardı."
+                },
+                {
+                  "quote": "Alice Huang’la ilişkim ciddi bir kişisel hataydı. Aynı zamanda güvenlik konusunda kötü bir muhakemeyi de yansıtıyordu.",
+                  "speaker": "Jensen Huang, Nvidia CEO’su",
+                  "sourceId": "the-verge",
+                  "translated": true
+                },
+                {
+                  "text": "Huang, kişisel cihazlarının ele geçirildiğine dair bir kanıt görmediğini ve şirketin güvenlik şefini üst yönetime taşıdığını söyledi. Wired’a göre geçmişte güvenlik iznine sahip olduğunu da kabul etti, ancak ayrıntı vermedi."
+                }
+              ]
+            },
+            {
+              "subhead": "Milletvekilleri ikna olmadı",
+              "blocks": [
+                {
+                  "text": "Wired’ın haberine göre milletvekilleri yaklaşık dört saat süren oturumdan öfkeyle çıktı. Cumhuriyetçi Pat Fallon, Huang’ın davranışının suç olup olmadığını kestiremediğini söyledi; Fallon ve Demokrat Jason Crow, Huang’ın CEO olarak kalmaması gerektiğini düşündüklerini belirtti. TechCrunch’a göre Senatör Mark Warner, Huang’ı ocak ayında yeniden ifadeye çağırmak istiyor."
+                },
+                {
+                  "quote": "Bu işte midenizin bulandığı günler olur, bugün de onlardan biri.",
+                  "speaker": "Pat Fallon, Cumhuriyetçi milletvekili",
+                  "sourceId": "wired",
+                  "translated": true
+                },
+                {
+                  "text": "Yatırımcılar da rahatlamadı. TechCrunch’a göre Nvidia hisseleri perşembeyi %5,5 düşüşle 125,57 dolardan kapattı; bu, Huang’ın 23 Kasım’da CEO’luğa dönmesinden önceki seviyenin yalnızca 4 sent üzerinde."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Huang’ın Kongre’ye çıkış sayısı",
+              "value": "3",
+              "source": "TechCrunch"
+            },
+            {
+              "label": "Kapalı oturumun süresi",
+              "value": "yaklaşık 4 saat",
+              "source": "Wired"
+            },
+            {
+              "label": "Nvidia hissesi kapanış fiyatı",
+              "value": "125,57 $",
+              "source": "TechCrunch"
+            },
+            {
+              "label": "Perşembe günkü hisse düşüşü",
+              "value": "%5,5",
+              "source": "TechCrunch"
+            }
+          ],
+          "terms": [
+            {
+              "term": "güvenlik izni",
+              "note": "Gizli bilgilere erişim için devletin verdiği yetki; milletvekilleri Huang’ın hangi sırlara ulaşabildiğini öğrenmek istiyor."
+            }
+          ]
+        }
+      },
+      "publishedAt": "2026-12-11T07:30:00+03:00",
+      "updatedAt": "2026-12-11T07:30:00+03:00",
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-10T16:42:26.000Z",
+          "sourceId": "scmp-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-10T21:20:03.000Z",
+          "sourceId": "techcrunch"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-10T21:20:03.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-10T21:28:16.000Z",
+          "sourceId": "the-verge"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-10T22:13:24.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-11T01:34:40.000Z",
+          "sourceId": "al-jazeera"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-11T02:42:20.000Z",
+          "sourceId": "bbc-business"
+        }
+      ],
+      "image": {
+        "url": "https://s.france24.com/media/display/ad00195a-f4d3-11f1-8965-f7e012e49acf/w:1024/p:16x9/6698a4b01151bed0736e8b97752caf5f8b130b65.jpg",
+        "sourceId": "france-24",
+        "sourceName": "France 24",
+        "articleUrl": "https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china"
+      },
+      "sources": [
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377643/nvidias-jensen-huang-faces-classified-capitol-hill-interview-over-ai-chip-sales-china",
+          "confirms": true
+        },
+        {
+          "sourceId": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "confirms": true
+        },
+        {
+          "sourceId": "the-verge",
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+          "confirms": true
+        },
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-business",
+          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "wired",
+          "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+          "confirms": true
+        }
+      ]
+    },
+    {
+      "id": "071c28da033fe4c6",
+      "section": "tech",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "FBI hack hit 100,000 people",
+          "title": "FBI jobs portal hack exposed data of 100,000 people, Raskin says",
+          "summary": {
+            "what": "Hackers who breached the FBI’s careers portal in September stole personal data of at least 100,000 people, Representative Jamie Raskin said.",
+            "why": "The data included security clearance files of White House staff, judges and FBI agents; Raskin says a second breach was covered up.",
+            "next": "Raskin wants FBI director Kash Patel to testify about both breaches; the FBI says it told Congress before the legal deadline."
+          },
+          "body": [
+            {
+              "subhead": "What Raskin said",
+              "blocks": [
+                {
+                  "text": "A cyberattack on the FBI’s careers and hiring portal in September let hackers steal the personal information of at least 100,000 people, Representative Jamie Raskin said on Thursday, TechCrunch reported. Raskin is the most senior Democrat on the House Judiciary Committee, which is investigating the hack. The South China Morning Post also reported the figure."
+                },
+                {
+                  "text": "According to Raskin, the stolen data included the security clearance files of White House staff, federal judges, congressional staff and FBI agents. TechCrunch reported that the records held people’s names, addresses, job titles and Social Security numbers."
+                }
+              ]
+            },
+            {
+              "subhead": "A second breach",
+              "blocks": [
+                {
+                  "text": "Raskin also accused FBI director Kash Patel of a “cover-up” of a second breach. He said a November intrusion into the National Crime Information Center, an FBI-run database used by police and federal prosecutors that holds more than 18 million records of people and missing children, was never formally disclosed to lawmakers."
+                },
+                {
+                  "quote": "obtained information indicating that FBI Director Kash Patel told FBI personnel to put nothing in writing about an investigation into the November breach of the FBI’s national crime database",
+                  "speaker": "Jamie Raskin, on the Judiciary Committee",
+                  "sourceId": "techcrunch"
+                },
+                {
+                  "text": "Raskin called for Patel to testify about both breaches. An FBI spokesperson pointed TechCrunch to a post on X in which the bureau said it had notified Congress ahead of the legal deadline."
+                }
+              ]
+            },
+            {
+              "subhead": "Who did it, and how",
+              "blocks": [
+                {
+                  "text": "The FBI reportedly declared a “cyber security incident” after the portal hack, which triggers a duty to notify the lawmakers who oversee the bureau. TechCrunch reported that the ShinyHunters hacking and extortion group took the records by exploiting an unpatched flaw in the website. The hackers had told TechCrunch that instead of a ransom, they wanted the FBI to correct what they called false information it had put out about them."
+                },
+                {
+                  "text": "Raskin’s letter, which cited TechCrunch’s reporting, described the unpatched server as one of a “string of failures” as the Trump administration cut back America’s cyber defences, including through layoffs at the US cyber agency CISA."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "People whose data was stolen",
+              "value": "100,000+",
+              "source": "Jamie Raskin, via TechCrunch"
+            },
+            {
+              "label": "Records in the crime database",
+              "value": "18 million+",
+              "source": "TechCrunch"
+            },
+            {
+              "label": "Portal hacked",
+              "value": "September",
+              "source": "TechCrunch"
+            },
+            {
+              "label": "Second, undisclosed breach",
+              "value": "November",
+              "source": "Jamie Raskin, via TechCrunch"
+            }
+          ],
+          "place": {
+            "name": "Washington",
+            "lat": 38.9,
+            "lon": -77.04,
+            "region": "District of Columbia, United States"
+          },
+          "terms": [
+            {
+              "term": "security clearance",
+              "note": "Government permission to see classified material; the files hold personal details gathered in background checks."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "FBI saldırısında 100 bin kişinin verisi",
+          "title": "Raskin: FBI iş başvuru sitesine saldırıda 100 bin kişinin verisi çalındı",
+          "summary": {
+            "what": "ABD’li milletvekili Jamie Raskin, FBI’ın kariyer sitesine eylülde düzenlenen siber saldırıda en az 100 bin kişinin kişisel verisinin çalındığını söyledi.",
+            "why": "Çalınan veriler arasında Beyaz Saray çalışanları, hâkimler ve FBI ajanlarının güvenlik izni dosyaları var; Raskin ikinci bir sızıntının örtbas edildiğini öne sürüyor.",
+            "next": "Raskin, FBI Direktörü Kash Patel’in iki sızıntı hakkında ifade vermesini istiyor; FBI ise Kongre’yi yasal süre dolmadan bilgilendirdiğini söylüyor."
+          },
+          "body": [
+            {
+              "subhead": "Raskin ne dedi",
+              "blocks": [
+                {
+                  "text": "TechCrunch’ın haberine göre Temsilciler Meclisi Yargı Komitesi’nin en kıdemli Demokrat üyesi Jamie Raskin perşembe günü, FBI’ın kariyer ve işe alım sitesine eylülde yapılan siber saldırıda en az 100 bin kişinin kişisel bilgilerinin çalındığını açıkladı. Saldırıyı Yargı Komitesi soruşturuyor. South China Morning Post da aynı rakamı aktardı."
+                },
+                {
+                  "text": "Raskin’e göre çalınan veriler arasında Beyaz Saray çalışanları, federal hâkimler, Kongre çalışanları ve FBI ajanlarının güvenlik izni dosyaları da var. TechCrunch, kayıtlarda isim, adres, unvan ve sosyal güvenlik numaralarının bulunduğunu yazdı."
+                }
+              ]
+            },
+            {
+              "subhead": "İkinci sızıntı",
+              "blocks": [
+                {
+                  "text": "Raskin, FBI Direktörü Kash Patel’i ikinci bir sızıntıyı “örtbas etmekle” de suçladı. Raskin’e göre polis ve federal savcıların kullandığı, kişiler ve kayıp çocuklarla ilgili 18 milyondan fazla kayıt barındıran FBI veri tabanı Ulusal Suç Bilgi Merkezi’ne (NCIC) kasımda sızılmış, ancak bu durum milletvekillerine hiçbir zaman resmen bildirilmemişti."
+                },
+                {
+                  "quote": "FBI Direktörü Kash Patel’in, FBI’ın ulusal suç veri tabanındaki kasım sızıntısına ilişkin soruşturma hakkında FBI personeline hiçbir şeyi yazıya dökmemelerini söylediğini gösteren bilgiler elde etti",
+                  "speaker": "Jamie Raskin, Yargı Komitesi üyesi",
+                  "sourceId": "techcrunch",
+                  "translated": true
+                },
+                {
+                  "text": "Raskin, Patel’in iki sızıntı hakkında ifade vermesini istedi. Bir FBI sözcüsü TechCrunch’ı, kurumun Kongre’yi yasal süre dolmadan bilgilendirdiğini söylediği X paylaşımına yönlendirdi."
+                }
+              ]
+            },
+            {
+              "subhead": "Saldırıyı kim, nasıl yaptı",
+              "blocks": [
+                {
+                  "text": "FBI’ın site saldırısının ardından “siber güvenlik olayı” ilan ettiği bildiriliyor; bu, FBI’ı denetleyen milletvekillerine bilgi verme yükümlülüğü doğuruyor. TechCrunch’a göre ShinyHunters adlı bilgisayar korsanlığı ve şantaj grubu, kayıtları sitedeki yamalanmamış bir açıktan yararlanarak çaldı. Korsanlar TechCrunch’a fidye yerine FBI’ın kendileri hakkında yaydığını söyledikleri yanlış bilgileri düzeltmesini istediklerini söylemişti."
+                },
+                {
+                  "text": "TechCrunch’ın haberlerine dayanan Raskin’in mektubu, yamalanmamış sunucuyu Trump yönetiminin ABD’nin siber savunmasında yaptığı kesintiler sırasında yaşanan “bir dizi başarısızlıktan” biri olarak niteledi; bu kesintiler arasında siber güvenlik ajansı CISA’daki işten çıkarmalar da var."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Verisi çalınan kişi",
+              "value": "100 bin+",
+              "source": "Jamie Raskin, TechCrunch aracılığıyla"
+            },
+            {
+              "label": "Suç veri tabanındaki kayıt",
+              "value": "18 milyon+",
+              "source": "TechCrunch"
+            },
+            {
+              "label": "Sitenin hacklendiği ay",
+              "value": "Eylül",
+              "source": "TechCrunch"
+            },
+            {
+              "label": "Bildirilmeyen ikinci sızıntı",
+              "value": "Kasım",
+              "source": "Jamie Raskin, TechCrunch aracılığıyla"
+            }
+          ],
+          "place": {
+            "name": "Washington",
+            "lat": 38.9,
+            "lon": -77.04,
+            "region": "Columbia Bölgesi, ABD"
+          },
+          "terms": [
+            {
+              "term": "güvenlik izni",
+              "note": "Gizli bilgilere erişim için devletin verdiği yetki; dosyalarında geçmiş soruşturmasında toplanan kişisel bilgiler bulunur."
+            }
+          ]
+        }
+      },
+      "publishedAt": "2026-12-11T07:30:00+03:00",
+      "updatedAt": "2026-12-11T07:30:00+03:00",
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-10T17:29:20.000Z",
+          "sourceId": "scmp-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-10T21:09:39.000Z",
+          "sourceId": "techcrunch"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-10T21:09:39.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377646/fbi-jobs-portal-hack-compromised-personal-data-over-100000-people-lawmaker-says",
+          "confirms": true
+        },
+        {
+          "sourceId": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
+          "confirms": true
+        }
+      ]
+    },
+    {
+      "id": "1e1626da55eafefd",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "continues": "dc1e0e698af7456c",
+      "versions": {
+        "en": {
+          "news": "Gadi Eisenkot won the Knesset vote 58–50 and is now Israel’s 15th prime minister.",
+          "shortTitle": "Eisenkot becomes prime minister",
+          "title": "Knesset backs Eisenkot 58–50, ending Netanyahu’s time in office",
+          "summary": {
+            "what": "Israel’s parliament approved Gadi Eisenkot’s government by 58 votes to 50, making him the 15th prime minister and ousting Benjamin Netanyahu.",
+            "why": "Eisenkot leads a fragile minority government that relies on Arab lawmakers outside the coalition and ultra-Orthodox members who once backed Netanyahu.",
+            "next": "Eisenkot held his first cabinet meeting early on Friday; Netanyahu says he will lead the next government."
+          },
+          "body": [
+            {
+              "subhead": "The vote",
+              "blocks": [
+                {
+                  "text": "Israel’s parliament approved a new government led by Gadi Eisenkot on Thursday by 58 votes to 50, making the former military chief of staff the country’s 15th prime minister and ending Benjamin Netanyahu’s time in office, Euronews reported. Twelve lawmakers abstained or were absent."
+                },
+                {
+                  "text": "Eisenkot leads a government of factions from across the spectrum that together fall short of a majority in the 120-seat Knesset. France 24 reported that it passed with the support of Arab lawmakers outside the coalition and of ultra-Orthodox members who had previously backed Netanyahu. Eisenkot held his first cabinet meeting early on Friday, telling ministers they were taking office at a very difficult time."
+                }
+              ]
+            },
+            {
+              "subhead": "Eisenkot’s promises",
+              "blocks": [
+                {
+                  "text": "In his speech, Eisenkot pledged to uphold democracy, judicial independence and press freedom, and to repeal the outgoing government’s judicial overhaul. He also said he would implement Trump’s 20-point post-war plan for Gaza in full and dismantle Hamas’s rule there, Euronews reported. Members of Netanyahu’s coalition heckled him throughout, and two lawmakers were removed from the chamber."
+                },
+                {
+                  "quote": "No Israeli should feel unwanted in their own country. We will provide unifying and worthy leadership.",
+                  "speaker": "Gadi Eisenkot, prime minister",
+                  "sourceId": "euronews-en",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Netanyahu vows to return",
+              "blocks": [
+                {
+                  "text": "Netanyahu, Israel’s longest-serving prime minister, was given 20 minutes to speak but talked for 35, Euronews reported. He told the incoming government not to budge from Israel’s present lines in Gaza until Hamas is disarmed, and said he was sure he would lead the next government."
+                },
+                {
+                  "quote": "I am certain that we will continue to do great work together, both in this Knesset, and in the next government that we will establish.",
+                  "speaker": "Benjamin Netanyahu",
+                  "sourceId": "euronews-en",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Reactions",
+              "blocks": [
+                {
+                  "text": "Hundreds of Israelis celebrated in Tel Aviv with drums and champagne, France 24 reported. US Secretary of State Marco Rubio congratulated the new foreign minister, Yair Lapid, and restated an “unwavering commitment” to Israel’s security, while Iranian security chief Mohsen Rezaei hailed Netanyahu’s fall. Lapid said he had spoken to his Emirati and Bahraini counterparts and would visit the UAE."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Knesset vote for the government",
+              "value": "58–50",
+              "source": "Euronews"
+            },
+            {
+              "label": "Lawmakers abstaining or absent",
+              "value": "12",
+              "source": "Euronews"
+            },
+            {
+              "label": "Netanyahu’s speech (20 min allowed)",
+              "value": "35 min",
+              "source": "Euronews"
+            },
+            {
+              "label": "Seats in the Knesset",
+              "value": "120",
+              "source": "Euronews"
+            }
+          ]
+        },
+        "tr": {
+          "news": "Gadi Eisenkot, Knesset’teki oylamayı 58’e karşı 50 oyla kazandı ve İsrail’in 15. başbakanı oldu.",
+          "shortTitle": "Eisenkot başbakan oldu",
+          "title": "Knesset, Eisenkot hükümetini 58’e karşı 50 oyla onayladı; Netanyahu dönemi bitti",
+          "summary": {
+            "what": "İsrail parlamentosu, Gadi Eisenkot hükümetini 58’e karşı 50 oyla onayladı; Eisenkot 15. başbakan oldu, Benjamin Netanyahu iktidardan düştü.",
+            "why": "Eisenkot’un kırılgan azınlık hükümeti, koalisyon dışındaki Arap milletvekillerine ve daha önce Netanyahu’yu destekleyen ultra-Ortodoks üyelere dayanıyor.",
+            "next": "Eisenkot cuma sabahı ilk kabine toplantısını yaptı; Netanyahu bir sonraki hükümeti kendisinin kuracağını söylüyor."
+          },
+          "body": [
+            {
+              "subhead": "Oylama",
+              "blocks": [
+                {
+                  "text": "Euronews’in haberine göre İsrail parlamentosu Knesset perşembe günü Gadi Eisenkot liderliğindeki yeni hükümeti 58’e karşı 50 oyla onayladı. Eski genelkurmay başkanı Eisenkot böylece ülkenin 15. başbakanı oldu, Benjamin Netanyahu’nun iktidarı sona erdi. On iki milletvekili çekimser kaldı ya da oylamaya katılmadı."
+                },
+                {
+                  "text": "Eisenkot’un hükümeti siyasi yelpazenin her yerinden gelen partilerden oluşuyor ve 120 sandalyeli Knesset’te çoğunluğa sahip değil. France 24’e göre hükümet, koalisyon dışındaki Arap milletvekillerinin ve daha önce Netanyahu’yu destekleyen ultra-Ortodoks üyelerin desteğiyle güvenoyu aldı. Eisenkot cuma sabahı ilk kabine toplantısını yaptı ve bakanlara çok zor bir dönemde göreve geldiklerini söyledi."
+                }
+              ]
+            },
+            {
+              "subhead": "Eisenkot’un vaatleri",
+              "blocks": [
+                {
+                  "text": "Eisenkot konuşmasında demokrasiyi, yargı bağımsızlığını ve basın özgürlüğünü koruma sözü verdi, önceki hükümetin yargı reformunu yürürlükten kaldıracağını söyledi. Euronews’e göre Trump’ın Gazze için 20 maddelik savaş sonrası planını eksiksiz uygulayacağını ve Hamas’ın Gazze’deki yönetimini sona erdireceğini de açıkladı. Netanyahu koalisyonunun üyeleri konuşma boyunca Eisenkot’a laf attı, iki milletvekili salondan çıkarıldı."
+                },
+                {
+                  "quote": "Hiçbir İsrailli kendi ülkesinde istenmediğini hissetmemeli. Birleştirici ve layık bir liderlik sunacağız.",
+                  "speaker": "Gadi Eisenkot, başbakan",
+                  "sourceId": "euronews-en",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Netanyahu geri dönme sözü verdi",
+              "blocks": [
+                {
+                  "text": "Euronews’e göre İsrail’in en uzun süre görev yapan başbakanı Netanyahu’ya 20 dakika söz verildi, ancak 35 dakika konuştu. Netanyahu yeni hükümete Hamas silahsızlandırılana kadar Gazze’deki mevcut hatlardan geri adım atmamasını söyledi ve bir sonraki hükümeti kendisinin kuracağından emin olduğunu belirtti."
+                },
+                {
+                  "quote": "Hem bu Knesset’te hem de kuracağımız bir sonraki hükümette birlikte büyük işler yapmaya devam edeceğimizden eminim.",
+                  "speaker": "Benjamin Netanyahu",
+                  "sourceId": "euronews-en",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Tepkiler",
+              "blocks": [
+                {
+                  "text": "France 24’ün haberine göre Tel Aviv’de yüzlerce kişi davullar ve şampanyalarla kutlama yaptı. ABD Dışişleri Bakanı Marco Rubio yeni Dışişleri Bakanı Yair Lapid’i tebrik ederek İsrail’in güvenliğine “sarsılmaz bağlılığını” yineledi; İranlı güvenlik yetkilisi Muhsin Rızai ise Netanyahu’nun düşüşünü memnuniyetle karşıladı. Lapid, Birleşik Arap Emirlikleri ve Bahreynli mevkidaşlarıyla görüştüğünü ve BAE’yi ziyaret edeceğini söyledi."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Hükümete güvenoyu",
+              "value": "58–50",
+              "source": "Euronews"
+            },
+            {
+              "label": "Çekimser ya da katılmayan milletvekili",
+              "value": "12",
+              "source": "Euronews"
+            },
+            {
+              "label": "Netanyahu’nun konuşması (20 dk hakkı vardı)",
+              "value": "35 dk",
+              "source": "Euronews"
+            },
+            {
+              "label": "Knesset’teki sandalye sayısı",
+              "value": "120",
+              "source": "Euronews"
+            }
+          ]
+        }
+      },
+      "publishedAt": "2026-12-11T07:30:00+03:00",
+      "updatedAt": "2026-12-11T07:30:00+03:00",
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-10T17:00:59.000Z",
+          "sourceId": "euronews-en"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-10T19:50:36.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-10T19:50:36.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-10T20:21:38.000Z",
+          "sourceId": "al-jazeera"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-10T20:43:49.000Z",
+          "sourceId": "scmp-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-10T22:55:10.000Z",
+          "sourceId": "guardian-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-11T00:11:25.000Z",
+          "sourceId": "bbc-world"
+        }
+      ],
+      "image": {
+        "url": "https://s.france24.com/media/display/9e4fcf1a-f4cc-11f1-8caf-79671445f994/w:1024/p:16x9/2026-12-10T183620Z-1183868886-RC225PA9S6SQ-RTRMADP-3-ISRAEL-POLITICS.jpg",
+        "sourceId": "france-24",
+        "sourceName": "France 24",
+        "articleUrl": "https://www.france24.com/en/tv-shows/the-debate/20261210-new-era-for-israel-eisenkot-s-bid-to-break-with-the-netanyahu-years"
+      },
+      "sources": [
+        {
+          "sourceId": "euronews-en",
+          "url": "https://www.euronews.com/2026/12/10/israeli-parliament-to-vote-on-new-government-that-could-replace-netanyahu",
+          "confirms": true
+        },
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/tv-shows/the-debate/20261210-new-era-for-israel-eisenkot-s-bid-to-break-with-the-netanyahu-years",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/news/world/middle-east/article/3377653/israels-gadi-eisenkot-ousts-netanyahu-takes-power-fragile-new-government",
+          "confirms": true
+        },
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        }
+      ]
+    },
+    {
+      "id": "e3cbb0a81d1ae18c",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Canada launches foreign spy service",
+          "title": "Canada reveals it has secretly built its first foreign spy service",
+          "summary": {
+            "what": "Prime Minister Mark Carney said Canada has been quietly building and running its first foreign human intelligence service.",
+            "why": "Canada was the only G7 country without one and has relied on allies such as the CIA and MI6, as ties with Trump’s US have frayed.",
+            "next": "A law setting out the service’s powers comes next year; officials expect it to be fully running by 2030."
+          },
+          "body": [
+            {
+              "subhead": "What Carney revealed",
+              "blocks": [
+                {
+                  "text": "Canada has been quietly building and running its first foreign intelligence service, Prime Minister Mark Carney said on Thursday, and will bring in a law next year to set out its powers, the BBC reported. Canada is the only G7 country without a dedicated foreign human intelligence service and has relied on allies such as Britain’s MI6 and the US CIA."
+                },
+                {
+                  "text": "For the past 18 months, officials have been secretly recruiting agents and sending them to countries around the world, where they are now operating, the South China Morning Post reported. The operation was code-named Arcturus, after a red giant star, and was known only to a small group of officials."
+                },
+                {
+                  "quote": "All our rivals and adversaries have foreign spy agencies and they use them against us. This vulnerability has been repeatedly highlighted. This gap is being filled.",
+                  "speaker": "Mark Carney, prime minister of Canada",
+                  "sourceId": "guardian-world"
+                }
+              ]
+            },
+            {
+              "subhead": "How it will work",
+              "blocks": [
+                {
+                  "text": "The service will start inside the existing Canadian Security Intelligence Service (CSIS) and focus on diplomacy, economic issues and geopolitics abroad, the Guardian reported; Carney said it could later become an agency of its own. Officials expect it to be fully running by 2030, according to the BBC. Ottawa proposed C$6bn over 10 years for the agency in its November budget."
+                },
+                {
+                  "text": "Carney called the work “necessarily secret” but said it would be governed by law and subject to independent scrutiny. Asked whether its agents would have a “licence to kill”, he said the aim was not offensive but to gather intelligence."
+                }
+              ]
+            },
+            {
+              "subhead": "Less reliance on the US",
+              "blocks": [
+                {
+                  "text": "The announcement came a day after Canada’s first major foreign policy update in two decades, which set out a turn away from dependence on the United States, the Guardian reported. Donald Trump has repeatedly mused about annexing Canada, and the Pentagon recently criticised Canada openly for its “shortfalls”, the BBC reported."
+                },
+                {
+                  "text": "Carney said Canada still saw “tremendous value” in its partnership with the CIA and the Five Eyes network, which also includes the UK, Australia and New Zealand, but wanted its own view of the world."
+                },
+                {
+                  "quote": "Part of the motivation here is to have that independent, Canadian perspective on intelligence.",
+                  "speaker": "Mark Carney, prime minister of Canada",
+                  "sourceId": "bbc-world"
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Proposed funding over 10 years",
+              "value": "C$6bn",
+              "source": "The Guardian"
+            },
+            {
+              "label": "Agents recruited in secret for",
+              "value": "18 months",
+              "source": "South China Morning Post"
+            },
+            {
+              "label": "Expected to be fully running by",
+              "value": "2030",
+              "source": "Canadian officials, via BBC"
+            },
+            {
+              "label": "G7 countries without such a service until now",
+              "value": "1",
+              "source": "BBC"
+            }
+          ],
+          "terms": [
+            {
+              "term": "Five Eyes",
+              "note": "The intelligence-sharing alliance of the US, the UK, Canada, Australia and New Zealand."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Kanada dış istihbarat servisi kurdu",
+          "title": "Kanada, ilk dış istihbarat servisini gizlice kurduğunu açıkladı",
+          "summary": {
+            "what": "Başbakan Mark Carney, Kanada’nın sessizce ilk dış insan istihbaratı servisini kurup çalıştırdığını açıkladı.",
+            "why": "Kanada, böyle bir servisi olmayan tek G7 ülkesiydi ve CIA ile MI6 gibi müttefiklere dayanıyordu; Trump’ın ABD’siyle ilişkiler de gerildi.",
+            "next": "Servisin yetkilerini belirleyen yasa gelecek yıl gelecek; yetkililer servisin 2030’a kadar tam olarak çalışmasını bekliyor."
+          },
+          "body": [
+            {
+              "subhead": "Carney ne açıkladı",
+              "blocks": [
+                {
+                  "text": "BBC’nin haberine göre Kanada Başbakanı Mark Carney perşembe günü, ülkenin ilk dış istihbarat servisini sessizce kurup çalıştırdığını ve yetkilerini genişletecek yasayı gelecek yıl getireceklerini açıkladı. Kanada, kendine ait bir dış insan istihbaratı servisi olmayan tek G7 ülkesi ve bugüne kadar İngiltere’nin MI6’i ile ABD’nin CIA’i gibi müttefiklerine dayanıyordu."
+                },
+                {
+                  "text": "South China Morning Post’a göre yetkililer son 18 ayda gizlice ajan devşirip onları dünyanın çeşitli ülkelerine gönderdi; bu ajanlar şu anda görevde. Bir kırmızı dev yıldızın adından esinlenerek “Arcturus” kod adı verilen operasyonu yalnızca küçük bir yetkili grubu biliyordu."
+                },
+                {
+                  "quote": "Tüm rakiplerimizin ve hasımlarımızın dış istihbarat servisleri var ve bunları bize karşı kullanıyorlar. Bu zafiyet defalarca dile getirildi. Bu boşluk dolduruluyor.",
+                  "speaker": "Mark Carney, Kanada Başbakanı",
+                  "sourceId": "guardian-world",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Servis nasıl çalışacak",
+              "blocks": [
+                {
+                  "text": "Guardian’a göre servis önce mevcut Kanada Güvenlik İstihbarat Servisi (CSIS) içinde kurulacak ve yurt dışında diplomasi, ekonomi ve jeopolitik konularına odaklanacak; Carney ileride ayrı bir kurum olabileceğini söyledi. BBC’ye göre yetkililer servisin 2030’a kadar tam olarak çalışmasını bekliyor. Ottawa, kasım bütçesinde servis için 10 yılda 6 milyar Kanada doları önerdi."
+                },
+                {
+                  "text": "Carney, çalışmaların “zorunlu olarak gizli” olduğunu, ancak yasayla yönetileceğini ve bağımsız denetime tabi olacağını söyledi. Ajanların “öldürme yetkisi” olup olmayacağı sorusuna, amacın saldırı değil istihbarat toplamak olduğu yanıtını verdi."
+                }
+              ]
+            },
+            {
+              "subhead": "ABD’ye daha az bağımlılık",
+              "blocks": [
+                {
+                  "text": "Guardian’ın haberine göre açıklama, Kanada’nın ABD’ye bağımlılıktan uzaklaşmayı öngören, son yirmi yılın ilk kapsamlı dış politika güncellemesini yayımlamasından bir gün sonra geldi. BBC’ye göre Donald Trump Kanada’yı ilhak etme fikrini defalarca dile getirdi, Pentagon da yakın zamanda Kanada’nın “eksikliklerini” açıkça eleştirdi."
+                },
+                {
+                  "text": "Carney, CIA ve İngiltere, Avustralya ve Yeni Zelanda’yı da kapsayan “Five Eyes” ağıyla ortaklıkta hâlâ “muazzam bir değer” gördüklerini, ancak dünyaya kendi gözleriyle bakmak istediklerini söyledi."
+                },
+                {
+                  "quote": "Buradaki motivasyonun bir kısmı, istihbaratta bağımsız, Kanadalı bir bakış açısına sahip olmak.",
+                  "speaker": "Mark Carney, Kanada Başbakanı",
+                  "sourceId": "bbc-world",
+                  "translated": true
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "10 yıl için önerilen bütçe",
+              "value": "6 milyar C$",
+              "source": "Guardian"
+            },
+            {
+              "label": "Gizlice ajan devşirilen süre",
+              "value": "18 ay",
+              "source": "South China Morning Post"
+            },
+            {
+              "label": "Tam olarak çalışması beklenen yıl",
+              "value": "2030",
+              "source": "Kanadalı yetkililer, BBC aracılığıyla"
+            },
+            {
+              "label": "Şimdiye kadar böyle servisi olmayan G7 ülkesi",
+              "value": "1",
+              "source": "BBC"
+            }
+          ],
+          "terms": [
+            {
+              "term": "Five Eyes",
+              "note": "“Beş Göz”: ABD, İngiltere, Kanada, Avustralya ve Yeni Zelanda’nın istihbarat paylaşım ittifakı."
+            }
+          ]
+        }
+      },
+      "publishedAt": "2026-12-11T07:30:00+03:00",
+      "updatedAt": "2026-12-11T07:30:00+03:00",
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-10T18:01:01.000Z",
+          "sourceId": "bbc-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-10T20:12:34.000Z",
+          "sourceId": "guardian-world"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-10T20:12:34.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-10T21:37:27.000Z",
+          "sourceId": "scmp-world"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/127b/live/d3143f90-f4ba-11f1-adce-d13ac0b54061.jpg",
+        "sourceId": "bbc-world",
+        "sourceName": "BBC News World",
+        "articleUrl": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+          "confirms": true
+        },
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/news/us/article/3377655/first-canada-secretly-launched-its-own-overseas-spy-service-pm-mark-carney",
+          "confirms": true
+        }
+      ]
+    },
+    {
+      "id": "12872dffb700eebe",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Pillay receives Nobel Peace Prize",
+          "title": "Navi Pillay accepts Nobel Peace Prize and defends her Gaza genocide report",
+          "summary": {
+            "what": "South African jurist Navi Pillay, 85, received the 2026 Nobel Peace Prize in Oslo “for her efforts to promote peace and international law”.",
+            "why": "In her lecture she stood by the UN inquiry she chaired that found Israel committed genocide in Gaza; Israel called the award “a shameful betrayal”.",
+            "next": "Pillay urged countries to support the International Criminal Court and defend it against what she called existential threats."
+          },
+          "body": [
+            {
+              "subhead": "The ceremony",
+              "blocks": [
+                {
+                  "text": "South African jurist Navi Pillay received the 2026 Nobel Peace Prize at Oslo City Hall on Thursday, Euronews reported. The 85-year-old was handed the Nobel diploma and gold medal by Jørgen Watne Frydnes, chair of the Norwegian Nobel Committee, which gave her the prize “for her efforts to promote peace and international law”."
+                },
+                {
+                  "text": "Pillay represented Nelson Mandela and other members of the African National Congress jailed on Robben Island during apartheid, France 24 reported. She later served as UN High Commissioner for Human Rights and as a judge on several international courts, including the International Criminal Court (ICC), and is now an ad hoc judge at the International Court of Justice in The Hague."
+                }
+              ]
+            },
+            {
+              "subhead": "Defending the Gaza report",
+              "blocks": [
+                {
+                  "text": "In her lecture, Pillay defended her work as chair of the UN Commission of Inquiry on the Occupied Palestinian Territory, which concluded that Israel had committed genocide in Gaza, Al Jazeera reported. The report was heavily criticised by the Trump administration, and Israel dismissed it last year as “scandalous”."
+                },
+                {
+                  "quote": "I was not deterred by the attacks levelled against me in efforts to undermine our findings, and I stand by the work I did with the commission.",
+                  "speaker": "Navi Pillay",
+                  "sourceId": "al-jazeera"
+                },
+                {
+                  "text": "Israel’s foreign ministry called her award “a shameful betrayal of the prize’s moral legacy and an insult to genuine peacemakers everywhere” in a post on X, and has accused her of “relentless anti-Israel bias”."
+                }
+              ]
+            },
+            {
+              "subhead": "A defence of the ICC",
+              "blocks": [
+                {
+                  "text": "Pillay also condemned attacks on the ICC by the world’s biggest powers. While the US and the Soviet Union both backed an international system of justice after the Second World War, she said, US and Russian leaders now put the immunity of state officials ahead of international law, Al Jazeera reported."
+                },
+                {
+                  "quote": "This court is still in its infancy, and it is not perfect, but we should support the ICC and work to strengthen it where it is weak, while defending it against these existential threats.",
+                  "speaker": "Navi Pillay",
+                  "sourceId": "al-jazeera"
+                },
+                {
+                  "text": "Speaking on Thursday, she said that seeing the defeat of apartheid and South Africa’s move to democracy had taught her change was possible, France 24 reported."
+                },
+                {
+                  "quote": "I am reminded that fundamental change is possible and does happen.",
+                  "speaker": "Navi Pillay",
+                  "sourceId": "al-jazeera"
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Pillay’s age",
+              "value": "85",
+              "source": "Euronews"
+            },
+            {
+              "label": "Prize ceremony",
+              "value": "10 Dec",
+              "source": "Euronews"
+            },
+            {
+              "label": "Prize year",
+              "value": "2026",
+              "source": "Euronews"
+            }
+          ],
+          "place": {
+            "name": "Oslo",
+            "lat": 59.91,
+            "lon": 10.75,
+            "region": "Norway"
+          },
+          "terms": [
+            {
+              "term": "ad hoc judge",
+              "note": "A judge added to the International Court of Justice for a single case, usually picked by a country that is a party to it."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Pillay Nobel Barış Ödülü’nü aldı",
+          "title": "Navi Pillay Nobel Barış Ödülü’nü aldı, Gazze soykırım raporunu savundu",
+          "summary": {
+            "what": "Güney Afrikalı hukukçu Navi Pillay (85), 2026 Nobel Barış Ödülü’nü “barışı ve uluslararası hukuku geliştirme çabaları” için Oslo’da aldı.",
+            "why": "Pillay konuşmasında, İsrail’in Gazze’de soykırım yaptığı sonucuna varan BM komisyonunun arkasında durdu; İsrail ödülü “utanç verici bir ihanet” olarak niteledi.",
+            "next": "Pillay ülkeleri Uluslararası Ceza Mahkemesi’ni desteklemeye ve onu varoluşsal tehditlere karşı savunmaya çağırdı."
+          },
+          "body": [
+            {
+              "subhead": "Tören",
+              "blocks": [
+                {
+                  "text": "Euronews’in haberine göre Güney Afrikalı hukukçu Navi Pillay, 2026 Nobel Barış Ödülü’nü perşembe günü Oslo Belediye Binası’nda aldı. 85 yaşındaki Pillay’a Nobel diplomasını ve altın madalyayı, ödülü “barışı ve uluslararası hukuku geliştirme çabaları” için veren Norveç Nobel Komitesi’nin başkanı Jørgen Watne Frydnes takdim etti."
+                },
+                {
+                  "text": "France 24’ün aktardığına göre Pillay, apartheid döneminde Nelson Mandela’yı ve Robben Adası’nda tutuklu Afrika Ulusal Kongresi üyelerini avukat olarak savundu. Daha sonra BM İnsan Hakları Yüksek Komiseri oldu, Uluslararası Ceza Mahkemesi (UCM) dahil birçok uluslararası mahkemede yargıçlık yaptı; şu anda Lahey’deki Uluslararası Adalet Divanı’nda “ad hoc” yargıç olarak görev yapıyor."
+                }
+              ]
+            },
+            {
+              "subhead": "Gazze raporunu savundu",
+              "blocks": [
+                {
+                  "text": "Al Jazeera’nin haberine göre Pillay ödül konuşmasında, İsrail’in Gazze’de soykırım yaptığı sonucuna varan BM İşgal Altındaki Filistin Toprakları Soruşturma Komisyonu’nun başkanı olarak yaptığı çalışmayı savundu. Rapor Trump yönetimi tarafından sert biçimde eleştirilmiş, İsrail de geçen yıl raporu “skandal” diye reddetmişti."
+                },
+                {
+                  "quote": "Bulgularımızı zayıflatmak için bana yöneltilen saldırılar beni yıldırmadı; komisyonla yaptığım çalışmanın arkasındayım.",
+                  "speaker": "Navi Pillay",
+                  "sourceId": "al-jazeera",
+                  "translated": true
+                },
+                {
+                  "text": "İsrail Dışişleri Bakanlığı X’te yaptığı paylaşımda ödülü “ödülün ahlaki mirasına utanç verici bir ihanet ve dünyanın dört bir yanındaki gerçek barış insanlarına hakaret” olarak niteledi; Pillay’ı daha önce “amansız İsrail karşıtı önyargıyla” suçlamıştı."
+                }
+              ]
+            },
+            {
+              "subhead": "UCM’ye destek çağrısı",
+              "blocks": [
+                {
+                  "text": "Pillay, dünyanın en büyük güçlerinin UCM’ye yönelik saldırılarını da kınadı. Al Jazeera’ye göre Pillay, İkinci Dünya Savaşı’ndan sonra ABD’nin de Sovyetler Birliği’nin de uluslararası bir adalet sistemini desteklediğini, bugün ise ABD ve Rus liderlerin devlet yetkililerinin dokunulmazlığını uluslararası hukukun önüne koyduğunu söyledi."
+                },
+                {
+                  "quote": "Bu mahkeme henüz emekleme çağında ve kusursuz değil, ama UCM’yi desteklemeli, zayıf olduğu yerde güçlendirmeye çalışmalı ve onu bu varoluşsal tehditlere karşı savunmalıyız.",
+                  "speaker": "Navi Pillay",
+                  "sourceId": "al-jazeera",
+                  "translated": true
+                },
+                {
+                  "text": "France 24’e göre Pillay perşembe günü, apartheidin yenilgisini ve Güney Afrika’nın demokrasiye geçişini görmenin ona değişimin mümkün olduğunu öğrettiğini söyledi."
+                },
+                {
+                  "quote": "Bana köklü değişimin mümkün olduğunu ve gerçekten yaşandığını hatırlatıyor.",
+                  "speaker": "Navi Pillay",
+                  "sourceId": "al-jazeera",
+                  "translated": true
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Pillay’ın yaşı",
+              "value": "85",
+              "source": "Euronews"
+            },
+            {
+              "label": "Ödül töreni",
+              "value": "10 Aralık",
+              "source": "Euronews"
+            },
+            {
+              "label": "Ödül yılı",
+              "value": "2026",
+              "source": "Euronews"
+            }
+          ],
+          "place": {
+            "name": "Oslo",
+            "lat": 59.91,
+            "lon": 10.75,
+            "region": "Norveç"
+          },
+          "terms": [
+            {
+              "term": "ad hoc",
+              "note": "Uluslararası Adalet Divanı’na tek bir dava için katılan yargıç; genellikle davanın taraflarından bir ülke seçer."
+            }
+          ]
+        }
+      },
+      "publishedAt": "2026-12-11T07:30:00+03:00",
+      "updatedAt": "2026-12-11T07:30:00+03:00",
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-10T16:05:48.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-10T17:36:26.000Z",
+          "sourceId": "euronews-en"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-10T17:36:26.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-10T22:04:32.000Z",
+          "sourceId": "al-jazeera"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/video/20261210-nobel-peace-prize-laureate-pillay-says-living-through-apartheid-taught-her-change-is-possible",
+          "confirms": true
+        },
+        {
+          "sourceId": "euronews-en",
+          "url": "https://www.euronews.com/video/2026/12/10/south-africas-navi-pillay-receives-2026-nobel-peace-prize-in-oslo",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss",
+          "confirms": true
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "storyId": "1e1626da55eafefd",
+      "answer": 1,
+      "versions": {
+        "en": {
+          "question": "By what margin did the Knesset approve Gadi Eisenkot’s government?",
+          "options": ["61–59", "58–50", "64–56"]
+        },
+        "tr": {
+          "question": "Knesset, Gadi Eisenkot hükümetini kaça karşı kaç oyla onayladı?",
+          "options": ["61’e karşı 59", "58’e karşı 50", "64’e karşı 56"]
+        }
+      }
+    },
+    {
+      "storyId": "b22d194a36b47a90",
+      "answer": 0,
+      "versions": {
+        "en": {
+          "question": "How many houses did security forces check in the search for Ali Apar in Rize?",
+          "options": ["5,182", "1,240", "12,600"]
+        },
+        "tr": {
+          "question": "Rize’de Ali Apar’ı arayan güvenlik güçleri kaç evi tek tek kontrol etti?",
+          "options": ["5 bin 182", "1.240", "12 bin 600"]
+        }
+      }
+    },
+    {
+      "storyId": "b734a0c6d28a13e4",
+      "answer": 2,
+      "versions": {
+        "en": {
+          "question": "Which Nvidia chips will regional cloud providers get only under the new ownership rules?",
+          "options": ["Blackwell", "Hopper", "Vera Rubin"]
+        },
+        "tr": {
+          "question": "Bölgesel bulut şirketleri hangi Nvidia çiplerini yalnızca yeni sahiplik kurallarıyla alabilecek?",
+          "options": ["Blackwell", "Hopper", "Vera Rubin"]
+        }
+      }
+    }
+  ]
+}
