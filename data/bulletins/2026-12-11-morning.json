@@ -166,8 +166,6 @@
           ]
         }
       },
-      "publishedAt": "2026-12-11T07:30:00+03:00",
-      "updatedAt": "2026-12-11T07:30:00+03:00",
       "timeline": [
         {
           "kind": "first-reported",
@@ -207,7 +205,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1acdbc9a08a601f67d145c.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b1acdbc9a08a601f67d145c.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/ankarada-egitime-kar-engeli-43409596"
@@ -248,7 +246,9 @@
           "url": "https://www.haberturk.com/gundem/son-dakika-baskent-te-egitime-kar-engeli-3934012",
           "confirms": true
         }
-      ]
+      ],
+      "publishedAt": "2026-12-11T07:30:00+03:00",
+      "updatedAt": "2026-12-11T07:30:00+03:00"
     },
     {
       "id": "98de34e2caa5999e",
@@ -424,8 +424,6 @@
           ]
         }
       },
-      "publishedAt": "2026-12-11T07:30:00+03:00",
-      "updatedAt": "2026-12-11T07:30:00+03:00",
       "timeline": [
         {
           "kind": "first-reported",
@@ -491,7 +489,9 @@
           "url": "https://www.ntv.com.tr/turkiye/hgsde-yeni-donem-tum-gecisler-tek-islemle-odenebilecek-1754903",
           "confirms": true
         }
-      ]
+      ],
+      "publishedAt": "2026-12-11T07:30:00+03:00",
+      "updatedAt": "2026-12-11T07:30:00+03:00"
     },
     {
       "id": "b22d194a36b47a90",
@@ -656,8 +656,6 @@
           }
         }
       },
-      "publishedAt": "2026-12-11T07:30:00+03:00",
-      "updatedAt": "2026-12-11T07:30:00+03:00",
       "timeline": [
         {
           "kind": "first-reported",
@@ -702,7 +700,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1addb39a7be0d9c9fa8ef5.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b1addb39a7be0d9c9fa8ef5.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/son-dakika-rizede-aranan-cinayet-suphelisi-yakalandi-43409668"
@@ -753,7 +751,9 @@
           "url": "https://www.ntv.com.tr/turkiye/rizede-firari-katil-yakalandi-1754901",
           "confirms": true
         }
-      ]
+      ],
+      "publishedAt": "2026-12-11T07:30:00+03:00",
+      "updatedAt": "2026-12-11T07:30:00+03:00"
     },
     {
       "id": "b734a0c6d28a13e4",
@@ -940,8 +940,6 @@
           ]
         }
       },
-      "publishedAt": "2026-12-11T07:30:00+03:00",
-      "updatedAt": "2026-12-11T07:30:00+03:00",
       "timeline": [
         {
           "kind": "first-reported",
@@ -1022,7 +1020,9 @@
           "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
           "confirms": true
         }
-      ]
+      ],
+      "publishedAt": "2026-12-11T07:30:00+03:00",
+      "updatedAt": "2026-12-11T07:30:00+03:00"
     },
     {
       "id": "071c28da033fe4c6",
@@ -1199,8 +1199,6 @@
           ]
         }
       },
-      "publishedAt": "2026-12-11T07:30:00+03:00",
-      "updatedAt": "2026-12-11T07:30:00+03:00",
       "timeline": [
         {
           "kind": "first-reported",
@@ -1230,7 +1228,9 @@
           "url": "https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/",
           "confirms": true
         }
-      ]
+      ],
+      "publishedAt": "2026-12-11T07:30:00+03:00",
+      "updatedAt": "2026-12-11T07:30:00+03:00"
     },
     {
       "id": "1e1626da55eafefd",
@@ -1241,7 +1241,6 @@
       "continues": "dc1e0e698af7456c",
       "versions": {
         "en": {
-          "news": "Gadi Eisenkot won the Knesset vote 58–50 and is now Israel’s 15th prime minister.",
           "shortTitle": "Eisenkot becomes prime minister",
           "title": "Knesset backs Eisenkot 58–50, ending Netanyahu’s time in office",
           "summary": {
@@ -1319,10 +1318,10 @@
               "value": "120",
               "source": "Euronews"
             }
-          ]
+          ],
+          "news": "Gadi Eisenkot won the Knesset vote 58–50 and is now Israel’s 15th prime minister."
         },
         "tr": {
-          "news": "Gadi Eisenkot, Knesset’teki oylamayı 58’e karşı 50 oyla kazandı ve İsrail’in 15. başbakanı oldu.",
           "shortTitle": "Eisenkot başbakan oldu",
           "title": "Knesset, Eisenkot hükümetini 58’e karşı 50 oyla onayladı; Netanyahu dönemi bitti",
           "summary": {
@@ -1400,11 +1399,10 @@
               "value": "120",
               "source": "Euronews"
             }
-          ]
+          ],
+          "news": "Gadi Eisenkot, Knesset’teki oylamayı 58’e karşı 50 oyla kazandı ve İsrail’in 15. başbakanı oldu."
         }
       },
-      "publishedAt": "2026-12-11T07:30:00+03:00",
-      "updatedAt": "2026-12-11T07:30:00+03:00",
       "timeline": [
         {
           "kind": "first-reported",
@@ -1480,7 +1478,9 @@
           "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
           "confirms": true
         }
-      ]
+      ],
+      "publishedAt": "2026-12-11T07:30:00+03:00",
+      "updatedAt": "2026-12-11T07:30:00+03:00"
     },
     {
       "id": "e3cbb0a81d1ae18c",
@@ -1656,8 +1656,6 @@
           ]
         }
       },
-      "publishedAt": "2026-12-11T07:30:00+03:00",
-      "updatedAt": "2026-12-11T07:30:00+03:00",
       "timeline": [
         {
           "kind": "first-reported",
@@ -1703,7 +1701,9 @@
           "url": "https://www.scmp.com/news/us/article/3377655/first-canada-secretly-launched-its-own-overseas-spy-service-pm-mark-carney",
           "confirms": true
         }
-      ]
+      ],
+      "publishedAt": "2026-12-11T07:30:00+03:00",
+      "updatedAt": "2026-12-11T07:30:00+03:00"
     },
     {
       "id": "12872dffb700eebe",
@@ -1892,8 +1892,6 @@
           ]
         }
       },
-      "publishedAt": "2026-12-11T07:30:00+03:00",
-      "updatedAt": "2026-12-11T07:30:00+03:00",
       "timeline": [
         {
           "kind": "first-reported",
@@ -1933,7 +1931,9 @@
           "url": "https://www.aljazeera.com/news/2026/12/10/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize?traffic_source=rss",
           "confirms": true
         }
-      ]
+      ],
+      "publishedAt": "2026-12-11T07:30:00+03:00",
+      "updatedAt": "2026-12-11T07:30:00+03:00"
     }
   ],
   "quiz": [
@@ -1977,6 +1977,124 @@
           "question": "Bölgesel bulut şirketleri hangi Nvidia çiplerini yalnızca yeni sahiplik kurallarıyla alabilecek?",
           "options": ["Blackwell", "Hopper", "Vera Rubin"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401938680",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "away": {
+        "name": "Detroit Pistons",
+        "short": "Pistons",
+        "ours": false,
+        "team": "detroit-pistons"
+      },
+      "startsAt": "2026-12-11T00:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401938680"
+      },
+      "result": {
+        "home": 93,
+        "away": 110
+      },
+      "lines": [
+        {
+          "person": "adem-bona",
+          "points": 6,
+          "minutes": 13,
+          "rebounds": 3,
+          "assists": 1
+        }
+      ]
+    },
+    {
+      "id": "espn-401937117",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "LA Clippers",
+        "short": "Clippers",
+        "ours": false,
+        "team": "la-clippers"
+      },
+      "away": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "startsAt": "2026-12-11T03:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401937117"
+      },
+      "lines": [
+        {
+          "person": "alperen-sengun",
+          "points": 2,
+          "minutes": 8,
+          "rebounds": 3,
+          "assists": 3
+        }
+      ]
+    },
+    {
+      "id": "euroleague-e2026-160",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["cedi-osman"],
+      "name": {
+        "en": "Cedi Osman",
+        "tr": "Cedi Osman"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Panathinaikos AKTOR Athens",
+        "ours": true,
+        "team": "panathinaikos-aktor-athens"
+      },
+      "away": {
+        "name": "Olympiacos Piraeus",
+        "ours": false,
+        "team": "olympiacos-piraeus"
+      },
+      "startsAt": "2026-12-11T19:15:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/160"
       }
     }
   ]
