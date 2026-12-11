@@ -1,4 +1,4 @@
-import { describe, expect, it } from 'vitest';
+import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest';
 
 import {
   changesSince,
@@ -42,6 +42,15 @@ const later: StoryNow = {
 };
 
 const at = new Date('2026-11-11T12:10:00.000Z');
+
+// isFollowed reads the clock; pin it so the 30-day expiry does not age the fixtures out.
+beforeAll(() => {
+  vi.useFakeTimers({ toFake: ['Date'] });
+  vi.setSystemTime(at);
+});
+afterAll(() => {
+  vi.useRealTimers();
+});
 
 describe('following stories', () => {
   it('follows, refreshes what was seen, and unfollows', () => {
