@@ -217,7 +217,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1b9a472e3f29d06ac172a6.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b1b9a472e3f29d06ac172a6.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/185-7-milyar-dolarlik-islem-hacmi-17-yasa-disi-bahis-platformu-icin-operasyon-18-gozalti-43409981"
@@ -1344,6 +1344,128 @@
           "question": "İran savaşını bitirme tasarısına Temsilciler Meclisi’nde kaç Cumhuriyetçi destek verdi?",
           "options": ["Hiç", "Dört", "Yedi"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401938680",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "away": {
+        "name": "Detroit Pistons",
+        "short": "Pistons",
+        "ours": false,
+        "team": "detroit-pistons"
+      },
+      "startsAt": "2026-12-11T00:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401938680"
+      },
+      "result": {
+        "home": 93,
+        "away": 110
+      },
+      "lines": [
+        {
+          "person": "adem-bona",
+          "points": 6,
+          "minutes": 13,
+          "rebounds": 3,
+          "assists": 1
+        }
+      ]
+    },
+    {
+      "id": "espn-401937117",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "LA Clippers",
+        "short": "Clippers",
+        "ours": false,
+        "team": "la-clippers"
+      },
+      "away": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "startsAt": "2026-12-11T03:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401937117"
+      },
+      "result": {
+        "home": 113,
+        "away": 127
+      },
+      "lines": [
+        {
+          "person": "alperen-sengun",
+          "points": 21,
+          "minutes": 33,
+          "rebounds": 10,
+          "assists": 11
+        }
+      ]
+    },
+    {
+      "id": "euroleague-e2026-160",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["cedi-osman"],
+      "name": {
+        "en": "Cedi Osman",
+        "tr": "Cedi Osman"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Panathinaikos AKTOR Athens",
+        "ours": true,
+        "team": "panathinaikos-aktor-athens"
+      },
+      "away": {
+        "name": "Olympiacos Piraeus",
+        "ours": false,
+        "team": "olympiacos-piraeus"
+      },
+      "startsAt": "2026-12-11T19:15:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/160"
       }
     }
   ]
