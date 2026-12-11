@@ -544,7 +544,6 @@
       "continues": "b734a0c6d28a13e4",
       "versions": {
         "en": {
-          "news": "Lawmakers from both parties said Huang’s apology and new sales model left them more worried, and Nvidia shares fell below their November low.",
           "shortTitle": "Lawmakers unconvinced by Huang’s apology",
           "title": "Huang’s apology leaves US lawmakers angrier as Nvidia shares slide",
           "summary": {
@@ -619,6 +618,7 @@
               "source": "BBC"
             }
           ],
+          "news": "Lawmakers from both parties said Huang’s apology and new sales model left them more worried, and Nvidia shares fell below their November low.",
           "terms": [
             {
               "term": "subpoena",
@@ -627,7 +627,6 @@
           ]
         },
         "tr": {
-          "news": "İki partiden kongre üyeleri Huang’ın özrünün ve yeni satış modelinin endişelerini artırdığını söyledi; Nvidia hissesi kasımdaki dibin altına indi.",
           "shortTitle": "Huang’ın özrü Kongre’yi ikna etmedi",
           "title": "Huang’ın özrü ABD’li vekilleri yatıştırmadı, Nvidia hissesi geriledi",
           "summary": {
@@ -704,6 +703,7 @@
               "source": "BBC"
             }
           ],
+          "news": "İki partiden kongre üyeleri Huang’ın özrünün ve yeni satış modelinin endişelerini artırdığını söyledi; Nvidia hissesi kasımdaki dibin altına indi.",
           "terms": [
             {
               "term": "subpoena",
@@ -914,7 +914,6 @@
       "continues": "1e1626da55eafefd",
       "versions": {
         "en": {
-          "news": "Eisenkot held his first cabinet meeting, Trump invited him to the White House, and Netanyahu called a protest for Saturday.",
           "shortTitle": "Eisenkot’s first day in office",
           "title": "Eisenkot starts work as Trump invites him and Netanyahu calls protests",
           "summary": {
@@ -991,6 +990,7 @@
               "source": "Guardian"
             }
           ],
+          "news": "Eisenkot held his first cabinet meeting, Trump invited him to the White House, and Netanyahu called a protest for Saturday.",
           "terms": [
             {
               "term": "administrative detention",
@@ -1003,7 +1003,6 @@
           ]
         },
         "tr": {
-          "news": "Eisenkot ilk kabine toplantısını yaptı, Trump onu Beyaz Saray’a davet etti, Netanyahu ise cumartesi için protesto çağrısında bulundu.",
           "shortTitle": "Eisenkot’un görevdeki ilk günü",
           "title": "Eisenkot işbaşı yaptı: Trump’tan davet, Netanyahu’dan protesto çağrısı",
           "summary": {
@@ -1080,6 +1079,7 @@
               "source": "Guardian"
             }
           ],
+          "news": "Eisenkot ilk kabine toplantısını yaptı, Trump onu Beyaz Saray’a davet etti, Netanyahu ise cumartesi için protesto çağrısında bulundu.",
           "terms": [
             {
               "term": "idari gözaltı",
@@ -1363,7 +1363,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1c31b59a08a601f67d1aeb.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b1c31b59a08a601f67d1aeb.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/dunya/trump-acikladi-putinden-yilbasi-icin-gecici-ateskes-karari-43410956"
@@ -1450,6 +1450,38 @@
           "question": "Trump’ın açıkladığı takasla toplam kaç esir evine dönecek?",
           "options": ["3.404", "1.702", "2.500"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "euroleague-e2026-160",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["cedi-osman"],
+      "name": {
+        "en": "Cedi Osman",
+        "tr": "Cedi Osman"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Panathinaikos AKTOR Athens",
+        "ours": true,
+        "team": "panathinaikos-aktor-athens"
+      },
+      "away": {
+        "name": "Olympiacos Piraeus",
+        "ours": false,
+        "team": "olympiacos-piraeus"
+      },
+      "startsAt": "2026-12-11T19:15:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/160"
       }
     }
   ]
