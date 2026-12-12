@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "readAt": "2026-12-12T13:30:45Z",
+  "readAt": "2026-12-12T14:12:11Z",
   "genres": {
     "global": [
       {
@@ -28,7 +28,7 @@
             "metric": "rank",
             "value": 24,
             "chart": "Spotify Global daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/global_daily.html"
           },
           {
@@ -36,7 +36,7 @@
             "metric": "plays",
             "value": 2752209,
             "chart": "Spotify Global daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/global_daily.html"
           },
           {
@@ -44,7 +44,7 @@
             "metric": "rankBefore",
             "value": 21,
             "chart": "Spotify Global daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://kworb.net/spotify/country/global_daily.html"
           },
@@ -53,7 +53,7 @@
             "metric": "daysOnChart",
             "value": 7,
             "chart": "Spotify Global daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/global_daily.html"
           },
           {
@@ -61,7 +61,7 @@
             "metric": "rank",
             "value": 9,
             "chart": "Spotify US daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/us_daily.html"
           },
           {
@@ -69,7 +69,7 @@
             "metric": "plays",
             "value": 1197767,
             "chart": "Spotify US daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/us_daily.html"
           },
           {
@@ -77,7 +77,7 @@
             "metric": "rankBefore",
             "value": 7,
             "chart": "Spotify US daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://kworb.net/spotify/country/us_daily.html"
           },
@@ -86,7 +86,7 @@
             "metric": "daysOnChart",
             "value": 7,
             "chart": "Spotify US daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/us_daily.html"
           },
           {
@@ -94,7 +94,7 @@
             "metric": "rank",
             "value": 4,
             "chart": "Apple Music US most played",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/songs.json"
           },
           {
@@ -102,7 +102,7 @@
             "metric": "rankBefore",
             "value": 2,
             "chart": "Apple Music US most played",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/songs.json"
           },
@@ -111,15 +111,40 @@
             "metric": "daysOnChart",
             "value": 8,
             "chart": "Apple Music US most played",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 29,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 24,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-11",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "daysOnChart",
+            "value": 6,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
           },
           {
             "source": "deezer",
             "metric": "rank",
             "value": 79,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
           {
@@ -127,7 +152,7 @@
             "metric": "rankBefore",
             "value": 60,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
@@ -136,14 +161,14 @@
             "metric": "daysOnChart",
             "value": 8,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           }
         ],
         "notes": [
           "out 9 days ago"
         ],
-        "score": 2.32,
+        "score": 2.75,
         "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/5b/56/265b567e-9913-a9ab-779d-500cc37ef82f/mzaf_54686034254126712.plus.aac.p.m4a"
       },
       {
@@ -172,7 +197,7 @@
             "metric": "rank",
             "value": 2,
             "chart": "Apple Music US Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/us/rss/topsongs/limit=100/genre=18/json"
           },
           {
@@ -180,7 +205,7 @@
             "metric": "rankBefore",
             "value": 2,
             "chart": "Apple Music US Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://itunes.apple.com/us/rss/topsongs/limit=100/genre=18/json"
           },
@@ -189,7 +214,7 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Apple Music US Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/us/rss/topsongs/limit=100/genre=18/json"
           },
           {
@@ -197,7 +222,7 @@
             "metric": "rank",
             "value": 3,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
           {
@@ -205,7 +230,7 @@
             "metric": "rankBefore",
             "value": 3,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
@@ -214,7 +239,7 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           }
         ],
@@ -247,7 +272,7 @@
             "metric": "rank",
             "value": 138,
             "chart": "Spotify Global daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/global_daily.html"
           },
           {
@@ -255,7 +280,7 @@
             "metric": "plays",
             "value": 1386908,
             "chart": "Spotify Global daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/global_daily.html"
           },
           {
@@ -263,7 +288,7 @@
             "metric": "rankBefore",
             "value": 127,
             "chart": "Spotify Global daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://kworb.net/spotify/country/global_daily.html"
           },
@@ -272,7 +297,7 @@
             "metric": "daysOnChart",
             "value": 9,
             "chart": "Spotify Global daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/global_daily.html"
           },
           {
@@ -280,7 +305,7 @@
             "metric": "usualPlays",
             "value": 1408143,
             "chart": "Spotify Global daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/global_daily.html"
           },
           {
@@ -288,7 +313,7 @@
             "metric": "surge",
             "value": 0.98,
             "chart": "Spotify Global daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/global_daily.html"
           },
           {
@@ -296,7 +321,7 @@
             "metric": "rank",
             "value": 73,
             "chart": "Spotify US daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/us_daily.html"
           },
           {
@@ -304,7 +329,7 @@
             "metric": "plays",
             "value": 507338,
             "chart": "Spotify US daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/us_daily.html"
           },
           {
@@ -312,7 +337,7 @@
             "metric": "rankBefore",
             "value": 68,
             "chart": "Spotify US daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://kworb.net/spotify/country/us_daily.html"
           },
@@ -321,7 +346,7 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Spotify US daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/us_daily.html"
           },
           {
@@ -329,7 +354,7 @@
             "metric": "usualPlays",
             "value": 460067.5,
             "chart": "Spotify US daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/us_daily.html"
           },
           {
@@ -337,7 +362,7 @@
             "metric": "surge",
             "value": 1.1,
             "chart": "Spotify US daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/us_daily.html"
           },
           {
@@ -345,7 +370,7 @@
             "metric": "rank",
             "value": 17,
             "chart": "Apple Music US most played",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/songs.json"
           },
           {
@@ -353,7 +378,7 @@
             "metric": "rankBefore",
             "value": 18,
             "chart": "Apple Music US most played",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/songs.json"
           },
@@ -362,15 +387,40 @@
             "metric": "daysOnChart",
             "value": 10,
             "chart": "Apple Music US most played",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 100,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 92,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-11",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "daysOnChart",
+            "value": 6,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
           },
           {
             "source": "deezer",
             "metric": "rank",
             "value": 5,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
           {
@@ -378,7 +428,7 @@
             "metric": "rankBefore",
             "value": 7,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
@@ -387,12 +437,12 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           }
         ],
         "notes": [],
-        "score": 1.63,
+        "score": 1.64,
         "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/d7/d1/c6d7d1ec-84e6-ef8a-e02a-70d0ebb556be/mzaf_12941739828801829931.plus.aac.p.m4a"
       },
       {
@@ -420,7 +470,7 @@
             "metric": "rank",
             "value": 5,
             "chart": "Apple Music US Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/us/rss/topsongs/limit=100/genre=18/json"
           },
           {
@@ -428,7 +478,7 @@
             "metric": "rankBefore",
             "value": 4,
             "chart": "Apple Music US Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://itunes.apple.com/us/rss/topsongs/limit=100/genre=18/json"
           },
@@ -437,7 +487,7 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Apple Music US Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/us/rss/topsongs/limit=100/genre=18/json"
           },
           {
@@ -445,7 +495,7 @@
             "metric": "rank",
             "value": 43,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
           {
@@ -453,7 +503,7 @@
             "metric": "rankBefore",
             "value": 63,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-09",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           }
@@ -486,7 +536,7 @@
             "metric": "rank",
             "value": 10,
             "chart": "Apple Music US Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/us/rss/topsongs/limit=100/genre=18/json"
           }
         ],
@@ -519,7 +569,7 @@
             "metric": "rank",
             "value": 113,
             "chart": "Spotify Global daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/global_daily.html"
           },
           {
@@ -527,7 +577,7 @@
             "metric": "plays",
             "value": 1518725,
             "chart": "Spotify Global daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/global_daily.html"
           },
           {
@@ -535,7 +585,7 @@
             "metric": "rankBefore",
             "value": 137,
             "chart": "Spotify Global daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://kworb.net/spotify/country/global_daily.html"
           },
@@ -544,7 +594,7 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Spotify Global daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/global_daily.html"
           },
           {
@@ -552,7 +602,7 @@
             "metric": "usualPlays",
             "value": 1264324,
             "chart": "Spotify Global daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/global_daily.html"
           },
           {
@@ -560,7 +610,7 @@
             "metric": "surge",
             "value": 1.2,
             "chart": "Spotify Global daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/global_daily.html"
           },
           {
@@ -568,7 +618,7 @@
             "metric": "rank",
             "value": 12,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
           {
@@ -576,7 +626,7 @@
             "metric": "rankBefore",
             "value": 14,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
@@ -585,7 +635,7 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           }
         ],
@@ -619,7 +669,7 @@
             "metric": "rank",
             "value": 14,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
           {
@@ -627,7 +677,7 @@
             "metric": "rankBefore",
             "value": 98,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
@@ -636,7 +686,7 @@
             "metric": "daysOnChart",
             "value": 4,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           }
         ],
@@ -673,7 +723,7 @@
             "metric": "rank",
             "value": 8,
             "chart": "Apple Music US Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/us/rss/topsongs/limit=100/genre=18/json"
           },
           {
@@ -681,7 +731,7 @@
             "metric": "rank",
             "value": 10,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
           {
@@ -689,7 +739,7 @@
             "metric": "rankBefore",
             "value": 6,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
@@ -698,7 +748,7 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           }
         ],
@@ -730,7 +780,7 @@
             "metric": "rank",
             "value": 19,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
           {
@@ -738,7 +788,7 @@
             "metric": "rankBefore",
             "value": 71,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
@@ -747,7 +797,7 @@
             "metric": "daysOnChart",
             "value": 7,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           }
         ],
@@ -782,7 +832,7 @@
             "metric": "rank",
             "value": 96,
             "chart": "Spotify Global daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/global_daily.html"
           },
           {
@@ -790,7 +840,7 @@
             "metric": "plays",
             "value": 1607907,
             "chart": "Spotify Global daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/global_daily.html"
           },
           {
@@ -798,7 +848,7 @@
             "metric": "rankBefore",
             "value": 83,
             "chart": "Spotify Global daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://kworb.net/spotify/country/global_daily.html"
           },
@@ -807,7 +857,7 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Spotify Global daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/global_daily.html"
           },
           {
@@ -815,7 +865,7 @@
             "metric": "usualPlays",
             "value": 1689778.5,
             "chart": "Spotify Global daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/global_daily.html"
           },
           {
@@ -823,7 +873,7 @@
             "metric": "surge",
             "value": 0.95,
             "chart": "Spotify Global daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/global_daily.html"
           },
           {
@@ -831,7 +881,7 @@
             "metric": "rank",
             "value": 86,
             "chart": "Spotify US daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/us_daily.html"
           },
           {
@@ -839,7 +889,7 @@
             "metric": "plays",
             "value": 458704,
             "chart": "Spotify US daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/us_daily.html"
           },
           {
@@ -847,7 +897,7 @@
             "metric": "rankBefore",
             "value": 85,
             "chart": "Spotify US daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://kworb.net/spotify/country/us_daily.html"
           },
@@ -856,7 +906,7 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Spotify US daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/us_daily.html"
           },
           {
@@ -864,7 +914,7 @@
             "metric": "usualPlays",
             "value": 451986.5,
             "chart": "Spotify US daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/us_daily.html"
           },
           {
@@ -872,7 +922,7 @@
             "metric": "surge",
             "value": 1.01,
             "chart": "Spotify US daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/us_daily.html"
           },
           {
@@ -880,7 +930,7 @@
             "metric": "rank",
             "value": 2,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
           {
@@ -888,7 +938,7 @@
             "metric": "rankBefore",
             "value": 9,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
@@ -897,7 +947,7 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           }
         ],
@@ -934,7 +984,7 @@
             "metric": "rank",
             "value": 17,
             "chart": "Apple Music US Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/us/rss/topsongs/limit=100/genre=18/json"
           },
           {
@@ -942,7 +992,7 @@
             "metric": "rankBefore",
             "value": 12,
             "chart": "Apple Music US Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://itunes.apple.com/us/rss/topsongs/limit=100/genre=18/json"
           },
@@ -951,7 +1001,7 @@
             "metric": "daysOnChart",
             "value": 4,
             "chart": "Apple Music US Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/us/rss/topsongs/limit=100/genre=18/json"
           },
           {
@@ -959,7 +1009,7 @@
             "metric": "rank",
             "value": 56,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
           {
@@ -967,7 +1017,7 @@
             "metric": "rankBefore",
             "value": 82,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
@@ -976,7 +1026,7 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           }
         ],
@@ -1008,7 +1058,7 @@
             "metric": "rank",
             "value": 26,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
           {
@@ -1016,7 +1066,7 @@
             "metric": "rankBefore",
             "value": 92,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-09",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           }
@@ -1051,7 +1101,7 @@
             "metric": "rank",
             "value": 32,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
           {
@@ -1059,7 +1109,7 @@
             "metric": "rankBefore",
             "value": 53,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
@@ -1068,7 +1118,7 @@
             "metric": "daysOnChart",
             "value": 15,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           }
         ],
@@ -1102,7 +1152,7 @@
             "metric": "rank",
             "value": 34,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
           {
@@ -1110,7 +1160,7 @@
             "metric": "rankBefore",
             "value": 96,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-09",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           }
@@ -1143,7 +1193,7 @@
             "metric": "rank",
             "value": 13,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
           {
@@ -1151,7 +1201,7 @@
             "metric": "rankBefore",
             "value": 24,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
@@ -1160,7 +1210,7 @@
             "metric": "daysOnChart",
             "value": 7,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           }
         ],
@@ -1191,7 +1241,7 @@
             "metric": "rank",
             "value": 36,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
           {
@@ -1199,7 +1249,7 @@
             "metric": "rankBefore",
             "value": 58,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
@@ -1208,7 +1258,7 @@
             "metric": "daysOnChart",
             "value": 2,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           }
         ],
@@ -1242,7 +1292,7 @@
             "metric": "rank",
             "value": 41,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
           {
@@ -1250,7 +1300,7 @@
             "metric": "rankBefore",
             "value": 89,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-09",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           }
@@ -1287,7 +1337,7 @@
             "metric": "rank",
             "value": 149,
             "chart": "Spotify Global daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/global_daily.html"
           },
           {
@@ -1295,7 +1345,7 @@
             "metric": "plays",
             "value": 1366439,
             "chart": "Spotify Global daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/global_daily.html"
           },
           {
@@ -1303,7 +1353,7 @@
             "metric": "rankBefore",
             "value": 189,
             "chart": "Spotify Global daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-09",
             "url": "https://kworb.net/spotify/country/global_daily.html"
           },
@@ -1312,7 +1362,7 @@
             "metric": "rank",
             "value": 12,
             "chart": "Apple Music US Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/us/rss/topsongs/limit=100/genre=18/json"
           },
           {
@@ -1320,7 +1370,7 @@
             "metric": "rankBefore",
             "value": 20,
             "chart": "Apple Music US Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-09",
             "url": "https://itunes.apple.com/us/rss/topsongs/limit=100/genre=18/json"
           }
@@ -1354,7 +1404,7 @@
             "metric": "rank",
             "value": 22,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
           {
@@ -1362,7 +1412,7 @@
             "metric": "rankBefore",
             "value": 34,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
@@ -1371,7 +1421,7 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           }
         ],
@@ -1408,7 +1458,7 @@
             "metric": "rank",
             "value": 105,
             "chart": "Spotify US daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/us_daily.html"
           },
           {
@@ -1416,7 +1466,7 @@
             "metric": "plays",
             "value": 430291,
             "chart": "Spotify US daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/us_daily.html"
           },
           {
@@ -1424,7 +1474,7 @@
             "metric": "rankBefore",
             "value": 107,
             "chart": "Spotify US daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://kworb.net/spotify/country/us_daily.html"
           },
@@ -1433,7 +1483,7 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Spotify US daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/us_daily.html"
           },
           {
@@ -1441,7 +1491,7 @@
             "metric": "usualPlays",
             "value": 360307,
             "chart": "Spotify US daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/us_daily.html"
           },
           {
@@ -1449,7 +1499,7 @@
             "metric": "surge",
             "value": 1.19,
             "chart": "Spotify US daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/us_daily.html"
           },
           {
@@ -1457,7 +1507,7 @@
             "metric": "rank",
             "value": 92,
             "chart": "Apple Music US most played",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/songs.json"
           },
           {
@@ -1465,7 +1515,7 @@
             "metric": "rankBefore",
             "value": 87,
             "chart": "Apple Music US most played",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/songs.json"
           },
@@ -1474,7 +1524,7 @@
             "metric": "daysOnChart",
             "value": 10,
             "chart": "Apple Music US most played",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/songs.json"
           },
           {
@@ -1482,7 +1532,7 @@
             "metric": "rank",
             "value": 4,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
           {
@@ -1490,7 +1540,7 @@
             "metric": "rankBefore",
             "value": 8,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
@@ -1499,7 +1549,7 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           }
         ],
@@ -1529,7 +1579,7 @@
             "metric": "rank",
             "value": 23,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
           {
@@ -1537,7 +1587,7 @@
             "metric": "rankBefore",
             "value": 32,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-09",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           }
@@ -1572,7 +1622,7 @@
             "metric": "rank",
             "value": 1,
             "chart": "Apple Music US Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/us/rss/topsongs/limit=100/genre=18/json"
           },
           {
@@ -1580,7 +1630,7 @@
             "metric": "rankBefore",
             "value": 1,
             "chart": "Apple Music US Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://itunes.apple.com/us/rss/topsongs/limit=100/genre=18/json"
           },
@@ -1589,7 +1639,7 @@
             "metric": "daysOnChart",
             "value": 10,
             "chart": "Apple Music US Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/us/rss/topsongs/limit=100/genre=18/json"
           }
         ],
@@ -1618,7 +1668,7 @@
             "metric": "rank",
             "value": 1,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
           {
@@ -1626,7 +1676,7 @@
             "metric": "rankBefore",
             "value": 2,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
@@ -1635,7 +1685,7 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           }
         ],
@@ -1667,7 +1717,7 @@
             "metric": "rank",
             "value": 51,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
           {
@@ -1675,7 +1725,7 @@
             "metric": "rankBefore",
             "value": 90,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
@@ -1684,7 +1734,7 @@
             "metric": "daysOnChart",
             "value": 14,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           }
         ],
@@ -1718,7 +1768,7 @@
             "metric": "rank",
             "value": 46,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
           {
@@ -1726,7 +1776,7 @@
             "metric": "rankBefore",
             "value": 63,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
@@ -1735,7 +1785,7 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           }
         ],
@@ -1769,7 +1819,7 @@
             "metric": "rank",
             "value": 53,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
           {
@@ -1777,7 +1827,7 @@
             "metric": "rankBefore",
             "value": 76,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
@@ -1786,7 +1836,7 @@
             "metric": "daysOnChart",
             "value": 9,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           }
         ],
@@ -1821,7 +1871,7 @@
             "metric": "rank",
             "value": 158,
             "chart": "Spotify Global daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/global_daily.html"
           },
           {
@@ -1829,7 +1879,7 @@
             "metric": "plays",
             "value": 1330216,
             "chart": "Spotify Global daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/global_daily.html"
           },
           {
@@ -1837,7 +1887,7 @@
             "metric": "rankBefore",
             "value": 157,
             "chart": "Spotify Global daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://kworb.net/spotify/country/global_daily.html"
           },
@@ -1846,7 +1896,7 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Spotify Global daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/global_daily.html"
           },
           {
@@ -1854,7 +1904,7 @@
             "metric": "usualPlays",
             "value": 1452927.5,
             "chart": "Spotify Global daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/global_daily.html"
           },
           {
@@ -1862,7 +1912,7 @@
             "metric": "surge",
             "value": 0.92,
             "chart": "Spotify Global daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/global_daily.html"
           },
           {
@@ -1870,7 +1920,7 @@
             "metric": "rank",
             "value": 6,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
           {
@@ -1878,7 +1928,7 @@
             "metric": "rankBefore",
             "value": 1,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
@@ -1887,7 +1937,7 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           }
         ],
@@ -1919,7 +1969,7 @@
             "metric": "rank",
             "value": 7,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
           {
@@ -1927,7 +1977,7 @@
             "metric": "rankBefore",
             "value": 4,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
@@ -1936,7 +1986,7 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           }
         ],
@@ -1968,7 +2018,7 @@
             "metric": "rank",
             "value": 8,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
           {
@@ -1976,7 +2026,7 @@
             "metric": "rankBefore",
             "value": 5,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
@@ -1985,7 +2035,7 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           }
         ],
@@ -2017,7 +2067,7 @@
             "metric": "rank",
             "value": 58,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           },
           {
@@ -2025,7 +2075,7 @@
             "metric": "rankBefore",
             "value": 100,
             "chart": "Deezer Rap/Hip Hop chart",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-09",
             "url": "https://api.deezer.com/chart/116/tracks?limit=100"
           }
@@ -2041,195 +2091,6 @@
     ],
     "turkey": [
       {
-        "key": "wegh-geri-ver",
-        "genre": "turkey",
-        "title": "Geri Ver",
-        "artists": [
-          "Wegh"
-        ],
-        "released": "2025-11-14",
-        "genreTags": [
-          "Turkish Hip-Hop/Rap"
-        ],
-        "links": {
-          "spotify": "https://open.spotify.com/track/0XZx9qu1r2sUXeoHCqsRiP",
-          "appleMusic": "https://music.apple.com/tr/album/geri-ver/1852026633"
-        },
-        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/12/2e/90122e51-023c-f951-e2f0-f9f00f74e3ae/mzaf_17298556457120456686.plus.aac.p.m4a",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/43/98/8f4398f2-2e6f-fea7-8686-f681a81df1d7/cover.jpg/600x600bb.png",
-        "evidence": [
-          {
-            "source": "spotify",
-            "metric": "rank",
-            "value": 22,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "plays",
-            "value": 189420,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "rankBefore",
-            "value": 28,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "before": "2026-12-11",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "daysOnChart",
-            "value": 17,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "usualPlays",
-            "value": 155265.5,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "surge",
-            "value": 1.22,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "apple",
-            "metric": "rank",
-            "value": 16,
-            "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
-          },
-          {
-            "source": "apple",
-            "metric": "rankBefore",
-            "value": 11,
-            "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
-            "before": "2026-12-09",
-            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
-          }
-        ],
-        "notes": [
-          "up 6 on Spotify Türkiye daily",
-          "a favourite artist"
-        ],
-        "score": 1.87
-      },
-      {
-        "key": "blok3-kusura-bakma",
-        "genre": "turkey",
-        "title": "KUSURA BAKMA",
-        "artists": [
-          "BLOK3"
-        ],
-        "released": "2025-11-27",
-        "genreTags": [
-          "Turkish Hip-Hop/Rap"
-        ],
-        "links": {
-          "spotify": "https://open.spotify.com/track/1mgoLJV5W6JSWanT5bgf3o",
-          "appleMusic": "https://music.apple.com/tr/album/kusura-bakma/1855504623"
-        },
-        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d7/d7/b9/d7d7b92d-4059-d4d1-d7a1-09982a7f8915/mzaf_5098768035202706834.plus.aac.p.m4a",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/22/68/34/2268349d-ab8d-2ec8-3932-b4e915d1bcb1/cover.jpg/600x600bb.png",
-        "evidence": [
-          {
-            "source": "spotify",
-            "metric": "rank",
-            "value": 12,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "plays",
-            "value": 241515,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "rankBefore",
-            "value": 17,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "before": "2026-12-11",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "daysOnChart",
-            "value": 17,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "usualPlays",
-            "value": 216100.5,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "surge",
-            "value": 1.12,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "apple",
-            "metric": "rank",
-            "value": 1,
-            "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
-          },
-          {
-            "source": "apple",
-            "metric": "rankBefore",
-            "value": 1,
-            "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
-            "before": "2026-12-11",
-            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
-          },
-          {
-            "source": "apple",
-            "metric": "daysOnChart",
-            "value": 17,
-            "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
-          }
-        ],
-        "notes": [
-          "up 5 on Spotify Türkiye daily"
-        ],
-        "score": 1.66
-      },
-      {
         "key": "blok3-kirginim",
         "genre": "turkey",
         "title": "Kırgınım",
@@ -2238,21 +2099,22 @@
         ],
         "released": "2026-06-04",
         "genreTags": [
+          "Hip-Hop/Rap",
           "Turkish Hip-Hop/Rap"
         ],
         "links": {
           "spotify": "https://open.spotify.com/track/2CTeRSttI3Jwx7gj4egqKe",
-          "appleMusic": "https://music.apple.com/tr/album/k%C4%B1rg%C4%B1n%C4%B1m/6773420726"
+          "appleMusic": "https://music.apple.com/tr/album/k%C4%B1rg%C4%B1n%C4%B1m/6773420726?i=6773421046"
         },
         "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f8/0a/af/f80aaf5f-9c6a-7646-53d4-7f7040a3d147/mzaf_2057949102116602323.plus.aac.p.m4a",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/9b/d0/a69bd0ba-76af-bedd-9857-a6e2cb3087e0/cover.jpg/600x600bb.png",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/9b/d0/a69bd0ba-76af-bedd-9857-a6e2cb3087e0/cover.jpg/600x600bb.jpg",
         "evidence": [
           {
             "source": "spotify",
             "metric": "rank",
             "value": 4,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
           },
           {
@@ -2260,7 +2122,7 @@
             "metric": "plays",
             "value": 334551,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
           },
           {
@@ -2268,7 +2130,7 @@
             "metric": "rankBefore",
             "value": 4,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
           },
@@ -2277,7 +2139,7 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
           },
           {
@@ -2285,7 +2147,7 @@
             "metric": "usualPlays",
             "value": 343610,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
           },
           {
@@ -2293,15 +2155,40 @@
             "metric": "surge",
             "value": 0.97,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 4,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 4,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-11",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "daysOnChart",
+            "value": 6,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
           },
           {
             "source": "apple",
             "metric": "rank",
             "value": 8,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           },
           {
@@ -2309,7 +2196,7 @@
             "metric": "rankBefore",
             "value": 13,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           },
@@ -2318,14 +2205,14 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           }
         ],
         "notes": [
           "up 5 on Apple Music Türkiye Hip-Hop/Rap"
         ],
-        "score": 1.64
+        "score": 2.22
       },
       {
         "key": "blok3-cok-guzel-guluyorsun",
@@ -2337,21 +2224,22 @@
         ],
         "released": "2026-06-04",
         "genreTags": [
+          "Hip-Hop/Rap",
           "Turkish Hip-Hop/Rap"
         ],
         "links": {
           "spotify": "https://open.spotify.com/track/7rsrUU3OGXQwTHWWMZwlw8",
-          "appleMusic": "https://music.apple.com/tr/album/c-ok-g%C3%BCzel-g%C3%BCl%C3%BCyorsun/6773420726"
+          "appleMusic": "https://music.apple.com/tr/album/c-ok-g%C3%BCzel-g%C3%BCl%C3%BCyorsun/6773420726?i=6773421193"
         },
         "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/65/16/c56516f9-b2e6-7956-684f-157c46104c8d/mzaf_14355362510014935681.plus.aac.p.m4a",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/9b/d0/a69bd0ba-76af-bedd-9857-a6e2cb3087e0/cover.jpg/600x600bb.png",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/9b/d0/a69bd0ba-76af-bedd-9857-a6e2cb3087e0/cover.jpg/600x600bb.jpg",
         "evidence": [
           {
             "source": "spotify",
             "metric": "rank",
             "value": 7,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
           },
           {
@@ -2359,7 +2247,7 @@
             "metric": "plays",
             "value": 302776,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
           },
           {
@@ -2367,7 +2255,7 @@
             "metric": "rankBefore",
             "value": 8,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
           },
@@ -2376,7 +2264,7 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
           },
           {
@@ -2384,7 +2272,7 @@
             "metric": "usualPlays",
             "value": 297596.5,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
           },
           {
@@ -2392,15 +2280,40 @@
             "metric": "surge",
             "value": 1.02,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 5,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 5,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-11",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "daysOnChart",
+            "value": 6,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
           },
           {
             "source": "apple",
             "metric": "rank",
             "value": 18,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           },
           {
@@ -2408,7 +2321,7 @@
             "metric": "rankBefore",
             "value": 28,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           },
@@ -2417,14 +2330,138 @@
             "metric": "daysOnChart",
             "value": 3,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           }
         ],
         "notes": [
           "up 10 on Apple Music Türkiye Hip-Hop/Rap"
         ],
-        "score": 1.64
+        "score": 2.22
+      },
+      {
+        "key": "blok3-kusura-bakma",
+        "genre": "turkey",
+        "title": "KUSURA BAKMA",
+        "artists": [
+          "BLOK3"
+        ],
+        "released": "2025-11-27",
+        "genreTags": [
+          "Hip-Hop/Rap",
+          "Turkish Hip-Hop/Rap"
+        ],
+        "links": {
+          "spotify": "https://open.spotify.com/track/1mgoLJV5W6JSWanT5bgf3o",
+          "appleMusic": "https://music.apple.com/tr/album/kusura-bakma/1855504623?i=1855504629"
+        },
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d7/d7/b9/d7d7b92d-4059-d4d1-d7a1-09982a7f8915/mzaf_5098768035202706834.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/22/68/34/2268349d-ab8d-2ec8-3932-b4e915d1bcb1/cover.jpg/600x600bb.jpg",
+        "evidence": [
+          {
+            "source": "spotify",
+            "metric": "rank",
+            "value": 12,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "plays",
+            "value": 241515,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "rankBefore",
+            "value": 17,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-11",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "daysOnChart",
+            "value": 17,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "usualPlays",
+            "value": 216100.5,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "surge",
+            "value": 1.12,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 7,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 7,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-11",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "daysOnChart",
+            "value": 6,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 1,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 1,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-11",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          },
+          {
+            "source": "apple",
+            "metric": "daysOnChart",
+            "value": 17,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          }
+        ],
+        "notes": [
+          "up 5 on Spotify Türkiye daily"
+        ],
+        "score": 2.22
       },
       {
         "key": "blok3-sebebi-yar",
@@ -2435,21 +2472,22 @@
         ],
         "released": "2026-06-04",
         "genreTags": [
+          "Hip-Hop/Rap",
           "Turkish Hip-Hop/Rap"
         ],
         "links": {
           "spotify": "https://open.spotify.com/track/1gd1TicErR4bwjR3CYxyra",
-          "appleMusic": "https://music.apple.com/tr/album/sebebi-yar/6773420726"
+          "appleMusic": "https://music.apple.com/tr/album/sebebi-yar/6773420726?i=6773421035"
         },
         "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/6f/4e/ea6f4e75-b979-a08b-a397-1bdcf4d0bb81/mzaf_1523361761601390120.plus.aac.p.m4a",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/9b/d0/a69bd0ba-76af-bedd-9857-a6e2cb3087e0/cover.jpg/600x600bb.png",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/9b/d0/a69bd0ba-76af-bedd-9857-a6e2cb3087e0/cover.jpg/600x600bb.jpg",
         "evidence": [
           {
             "source": "spotify",
             "metric": "rank",
             "value": 3,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
           },
           {
@@ -2457,7 +2495,7 @@
             "metric": "plays",
             "value": 345637,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
           },
           {
@@ -2465,7 +2503,7 @@
             "metric": "rankBefore",
             "value": 3,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
           },
@@ -2474,7 +2512,7 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
           },
           {
@@ -2482,7 +2520,7 @@
             "metric": "usualPlays",
             "value": 387616,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
           },
           {
@@ -2490,15 +2528,40 @@
             "metric": "surge",
             "value": 0.89,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 2,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 2,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-11",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "daysOnChart",
+            "value": 6,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
           },
           {
             "source": "apple",
             "metric": "rank",
             "value": 7,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           },
           {
@@ -2506,7 +2569,7 @@
             "metric": "rankBefore",
             "value": 3,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           },
@@ -2515,12 +2578,258 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           }
         ],
         "notes": [],
-        "score": 1.53
+        "score": 2.12
+      },
+      {
+        "key": "blok3-kayip-kalp",
+        "genre": "turkey",
+        "title": "Kayıp Kalp",
+        "artists": [
+          "BLOK3"
+        ],
+        "released": "2026-06-04",
+        "genreTags": [
+          "Hip-Hop/Rap",
+          "Turkish Hip-Hop/Rap"
+        ],
+        "links": {
+          "spotify": "https://open.spotify.com/track/3H4aYDeSswC31fSOWJtWdg",
+          "appleMusic": "https://music.apple.com/tr/album/kay%C4%B1p-kalp/6773420726?i=6773420730"
+        },
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/b7/d8/54b7d8ce-fc30-f488-3008-1ae6cdcfc59b/mzaf_6082438313241927667.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/9b/d0/a69bd0ba-76af-bedd-9857-a6e2cb3087e0/cover.jpg/600x600bb.jpg",
+        "evidence": [
+          {
+            "source": "spotify",
+            "metric": "rank",
+            "value": 5,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "plays",
+            "value": 329937,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "rankBefore",
+            "value": 5,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-11",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "daysOnChart",
+            "value": 17,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "usualPlays",
+            "value": 355540.5,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "surge",
+            "value": 0.93,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 1,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 1,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-11",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "daysOnChart",
+            "value": 6,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 9,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 10,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-11",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          },
+          {
+            "source": "apple",
+            "metric": "daysOnChart",
+            "value": 17,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          }
+        ],
+        "notes": [],
+        "score": 2.1
+      },
+      {
+        "key": "blok3-git",
+        "genre": "turkey",
+        "title": "git",
+        "artists": [
+          "BLOK3"
+        ],
+        "released": "2025-07-18",
+        "genreTags": [
+          "Hip-Hop/Rap",
+          "Turkish Hip-Hop/Rap"
+        ],
+        "links": {
+          "spotify": "https://open.spotify.com/track/1RwVkonL4anIGeNZo0OPp1",
+          "appleMusic": "https://music.apple.com/tr/album/git/1826044047?i=1826044054"
+        },
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/4d/ee/124deefc-f8b7-c432-6fae-6c5fbaa18ca7/mzaf_9816532343084894813.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0d/fe/34/0dfe340b-1bcc-8b81-2688-9c53ef1774dc/cover.jpg/600x600bb.jpg",
+        "evidence": [
+          {
+            "source": "spotify",
+            "metric": "rank",
+            "value": 67,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "plays",
+            "value": 122836,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "rankBefore",
+            "value": 54,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-11",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "daysOnChart",
+            "value": 17,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "usualPlays",
+            "value": 135228,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "surge",
+            "value": 0.91,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 12,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 11,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-11",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "daysOnChart",
+            "value": 6,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 23,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 43,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-11",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          },
+          {
+            "source": "apple",
+            "metric": "daysOnChart",
+            "value": 2,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          }
+        ],
+        "notes": [
+          "up 20 on Apple Music Türkiye Hip-Hop/Rap"
+        ],
+        "score": 2.02
       },
       {
         "key": "motive-yin-yang",
@@ -2535,17 +2844,17 @@
         ],
         "links": {
           "spotify": "https://open.spotify.com/track/1hvPVRogJLyumymUkWivXx",
-          "appleMusic": "https://music.apple.com/tr/album/yin-yang/1876468076"
+          "appleMusic": "https://music.apple.com/tr/album/yin-yang/1876468076?i=1876468077"
         },
         "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/75/b1/2575b177-0093-5c0e-3c9c-858f591a9a71/mzaf_10516601609944421987.plus.aac.p.m4a",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/b9/af/a3b9af1d-b176-5364-05e1-8874bbc1a2af/0.jpg/600x600bb.png",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/b9/af/a3b9af1d-b176-5364-05e1-8874bbc1a2af/0.jpg/600x600bb.jpg",
         "evidence": [
           {
             "source": "spotify",
             "metric": "rank",
             "value": 8,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
           },
           {
@@ -2553,7 +2862,7 @@
             "metric": "plays",
             "value": 294896,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
           },
           {
@@ -2561,7 +2870,7 @@
             "metric": "rankBefore",
             "value": 7,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
           },
@@ -2570,7 +2879,7 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
           },
           {
@@ -2578,7 +2887,7 @@
             "metric": "usualPlays",
             "value": 275805.5,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
           },
           {
@@ -2586,15 +2895,40 @@
             "metric": "surge",
             "value": 1.07,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 24,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 22,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-11",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "daysOnChart",
+            "value": 6,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
           },
           {
             "source": "apple",
             "metric": "rank",
             "value": 4,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           },
           {
@@ -2602,7 +2936,7 @@
             "metric": "rankBefore",
             "value": 2,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           },
@@ -2611,12 +2945,620 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           }
         ],
         "notes": [],
-        "score": 1.53
+        "score": 1.99
+      },
+      {
+        "key": "wegh-geri-ver",
+        "genre": "turkey",
+        "title": "Geri Ver",
+        "artists": [
+          "Wegh"
+        ],
+        "released": "2025-11-14",
+        "genreTags": [
+          "Hip-Hop/Rap",
+          "Turkish Hip-Hop/Rap"
+        ],
+        "links": {
+          "spotify": "https://open.spotify.com/track/0XZx9qu1r2sUXeoHCqsRiP",
+          "appleMusic": "https://music.apple.com/tr/album/geri-ver/1852026633?i=1852026637"
+        },
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/12/2e/90122e51-023c-f951-e2f0-f9f00f74e3ae/mzaf_17298556457120456686.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/43/98/8f4398f2-2e6f-fea7-8686-f681a81df1d7/cover.jpg/600x600bb.jpg",
+        "evidence": [
+          {
+            "source": "spotify",
+            "metric": "rank",
+            "value": 22,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "plays",
+            "value": 189420,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "rankBefore",
+            "value": 28,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-11",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "daysOnChart",
+            "value": 17,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "usualPlays",
+            "value": 155265.5,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "surge",
+            "value": 1.22,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 82,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 74,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-11",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "daysOnChart",
+            "value": 6,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 16,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 11,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-09",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          }
+        ],
+        "notes": [
+          "up 6 on Spotify Türkiye daily",
+          "a favourite artist"
+        ],
+        "score": 1.99
+      },
+      {
+        "key": "ati242-maraton",
+        "genre": "turkey",
+        "title": "Maraton",
+        "artists": [
+          "Ati242"
+        ],
+        "released": "2025-12-26",
+        "genreTags": [
+          "Hip-Hop/Rap",
+          "Rap"
+        ],
+        "links": {
+          "spotify": "https://open.spotify.com/track/4jK6oMDJ54J8P5y5J86Ioh",
+          "appleMusic": "https://music.apple.com/tr/album/maraton/1862488008?i=1862488024"
+        },
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/7e/89/1c7e89bb-d48a-e765-3036-6ba0664b6913/mzaf_554068672263017074.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ee/44/b4/ee44b4f7-8c8b-0b88-c184-2458532dbb93/199806829479.jpg/600x600bb.jpg",
+        "evidence": [
+          {
+            "source": "spotify",
+            "metric": "rank",
+            "value": 26,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "plays",
+            "value": 179648,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "rankBefore",
+            "value": 27,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-11",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "daysOnChart",
+            "value": 17,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "usualPlays",
+            "value": 151747,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "surge",
+            "value": 1.18,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 20,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 19,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-11",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "daysOnChart",
+            "value": 6,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 6,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 8,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-11",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          },
+          {
+            "source": "apple",
+            "metric": "daysOnChart",
+            "value": 17,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          }
+        ],
+        "notes": [],
+        "score": 1.89
+      },
+      {
+        "key": "ahiyan-kralin-kizi",
+        "genre": "turkey",
+        "title": "Kralın Kızı",
+        "artists": [
+          "Ahiyan"
+        ],
+        "released": "2026-09-25",
+        "genreTags": [
+          "Hip-Hop/Rap"
+        ],
+        "links": {
+          "spotify": "https://open.spotify.com/track/4nCjL15kmLv68gO5Cvvgnz",
+          "appleMusic": "https://music.apple.com/tr/album/kral%C4%B1n-k%C4%B1z%C4%B1/6810128989?i=6810128992"
+        },
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/67/ae/1167aebb-f3cc-3d1b-e880-9f6b1354163a/mzaf_763634291932033640.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/ea/6d/1cea6d18-15f1-5126-fbf0-64b2451696a3/0.jpg/600x600bb.jpg",
+        "evidence": [
+          {
+            "source": "spotify",
+            "metric": "rank",
+            "value": 1,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "plays",
+            "value": 449508,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "rankBefore",
+            "value": 1,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-11",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "daysOnChart",
+            "value": 17,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "usualPlays",
+            "value": 449826,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "surge",
+            "value": 1,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 13,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 12,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-11",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "daysOnChart",
+            "value": 6,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 36,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 17,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-11",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          },
+          {
+            "source": "apple",
+            "metric": "daysOnChart",
+            "value": 5,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          }
+        ],
+        "notes": [],
+        "score": 1.78
+      },
+      {
+        "key": "eypio-sana-ragmen",
+        "genre": "turkey",
+        "title": "Sana Rağmen",
+        "artists": [
+          "Eypio"
+        ],
+        "released": "2026-02-20",
+        "genreTags": [
+          "Hip-Hop/Rap",
+          "Turkish Hip-Hop/Rap"
+        ],
+        "links": {
+          "spotify": "https://open.spotify.com/track/6p17lQApoPFY2vBGccMzFH",
+          "appleMusic": "https://music.apple.com/tr/album/sana-ra%C4%9Fmen/1877889471?i=1877889606"
+        },
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/93/87/969387e2-bbc4-403a-5a08-a837627701d8/mzaf_11903067879651914097.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/81/c6/9d81c64d-4a78-e4b2-51e1-065dce90ad19/cover.jpg/600x600bb.jpg",
+        "evidence": [
+          {
+            "source": "spotify",
+            "metric": "rank",
+            "value": 40,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "plays",
+            "value": 151213,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "rankBefore",
+            "value": 26,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-11",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "daysOnChart",
+            "value": 17,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "usualPlays",
+            "value": 155365,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "surge",
+            "value": 0.97,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 80,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 76,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-11",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "daysOnChart",
+            "value": 6,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 35,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 54,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-11",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          },
+          {
+            "source": "apple",
+            "metric": "daysOnChart",
+            "value": 2,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          }
+        ],
+        "notes": [
+          "up 19 on Apple Music Türkiye Hip-Hop/Rap"
+        ],
+        "score": 1.63
+      },
+      {
+        "key": "eypio-omrum",
+        "genre": "turkey",
+        "title": "Ömrüm",
+        "artists": [
+          "Eypio"
+        ],
+        "released": "2026-03-20",
+        "genreTags": [
+          "Hip-Hop/Rap",
+          "Turkish Hip-Hop/Rap"
+        ],
+        "links": {
+          "spotify": "https://open.spotify.com/track/4e54GhjU0PAXwbGvbwAPz6",
+          "appleMusic": "https://music.apple.com/tr/album/%C3%B6mr%C3%BCm/1886171801?i=1886171807"
+        },
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/ea/2d/13ea2d92-3c3e-59c1-1c6b-455dbcc2b3c2/mzaf_11152769006357372142.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/62/51/ee62517e-5185-8e53-4180-a43cd1aa00e7/cover.jpg/600x600bb.jpg",
+        "evidence": [
+          {
+            "source": "spotify",
+            "metric": "rank",
+            "value": 35,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "plays",
+            "value": 157804,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "rankBefore",
+            "value": 44,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-11",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "daysOnChart",
+            "value": 17,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "usualPlays",
+            "value": 114671,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "surge",
+            "value": 1.38,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 46,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 42,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-11",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "daysOnChart",
+            "value": 6,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 42,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 34,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-11",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          },
+          {
+            "source": "apple",
+            "metric": "daysOnChart",
+            "value": 2,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          }
+        ],
+        "notes": [
+          "up 9 on Spotify Türkiye daily"
+        ],
+        "score": 1.54
       },
       {
         "key": "wegh-outro",
@@ -2640,7 +3582,7 @@
             "metric": "rank",
             "value": 10,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           },
           {
@@ -2648,7 +3590,7 @@
             "metric": "rankBefore",
             "value": 18,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           },
@@ -2657,7 +3599,7 @@
             "metric": "daysOnChart",
             "value": 2,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           }
         ],
@@ -2666,588 +3608,6 @@
           "a favourite artist"
         ],
         "score": 1.51
-      },
-      {
-        "key": "blok3-kayip-kalp",
-        "genre": "turkey",
-        "title": "Kayıp Kalp",
-        "artists": [
-          "BLOK3"
-        ],
-        "released": "2026-06-04",
-        "genreTags": [
-          "Turkish Hip-Hop/Rap"
-        ],
-        "links": {
-          "spotify": "https://open.spotify.com/track/3H4aYDeSswC31fSOWJtWdg",
-          "appleMusic": "https://music.apple.com/tr/album/kay%C4%B1p-kalp/6773420726"
-        },
-        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/b7/d8/54b7d8ce-fc30-f488-3008-1ae6cdcfc59b/mzaf_6082438313241927667.plus.aac.p.m4a",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/9b/d0/a69bd0ba-76af-bedd-9857-a6e2cb3087e0/cover.jpg/600x600bb.png",
-        "evidence": [
-          {
-            "source": "spotify",
-            "metric": "rank",
-            "value": 5,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "plays",
-            "value": 329937,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "rankBefore",
-            "value": 5,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "before": "2026-12-11",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "daysOnChart",
-            "value": 17,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "usualPlays",
-            "value": 355540.5,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "surge",
-            "value": 0.93,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "apple",
-            "metric": "rank",
-            "value": 9,
-            "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
-          },
-          {
-            "source": "apple",
-            "metric": "rankBefore",
-            "value": 10,
-            "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
-            "before": "2026-12-11",
-            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
-          },
-          {
-            "source": "apple",
-            "metric": "daysOnChart",
-            "value": 17,
-            "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
-          }
-        ],
-        "notes": [],
-        "score": 1.5
-      },
-      {
-        "key": "eypio-sana-ragmen",
-        "genre": "turkey",
-        "title": "Sana Rağmen",
-        "artists": [
-          "Eypio"
-        ],
-        "released": "2026-02-20",
-        "genreTags": [
-          "Turkish Hip-Hop/Rap"
-        ],
-        "links": {
-          "spotify": "https://open.spotify.com/track/6p17lQApoPFY2vBGccMzFH",
-          "appleMusic": "https://music.apple.com/tr/album/sana-ra%C4%9Fmen/1877889471"
-        },
-        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/93/87/969387e2-bbc4-403a-5a08-a837627701d8/mzaf_11903067879651914097.plus.aac.p.m4a",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/81/c6/9d81c64d-4a78-e4b2-51e1-065dce90ad19/cover.jpg/600x600bb.png",
-        "evidence": [
-          {
-            "source": "spotify",
-            "metric": "rank",
-            "value": 40,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "plays",
-            "value": 151213,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "rankBefore",
-            "value": 26,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "before": "2026-12-11",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "daysOnChart",
-            "value": 17,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "usualPlays",
-            "value": 155365,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "surge",
-            "value": 0.97,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "apple",
-            "metric": "rank",
-            "value": 35,
-            "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
-          },
-          {
-            "source": "apple",
-            "metric": "rankBefore",
-            "value": 54,
-            "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
-            "before": "2026-12-11",
-            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
-          },
-          {
-            "source": "apple",
-            "metric": "daysOnChart",
-            "value": 2,
-            "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
-          }
-        ],
-        "notes": [
-          "up 19 on Apple Music Türkiye Hip-Hop/Rap"
-        ],
-        "score": 1.5
-      },
-      {
-        "key": "blok3-git",
-        "genre": "turkey",
-        "title": "git",
-        "artists": [
-          "BLOK3"
-        ],
-        "released": "2025-07-18",
-        "genreTags": [
-          "Turkish Hip-Hop/Rap"
-        ],
-        "links": {
-          "spotify": "https://open.spotify.com/track/1RwVkonL4anIGeNZo0OPp1",
-          "appleMusic": "https://music.apple.com/tr/album/git/6773420726"
-        },
-        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/12/4d/ee/124deefc-f8b7-c432-6fae-6c5fbaa18ca7/mzaf_9816532343084894813.plus.aac.p.m4a",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/9b/d0/a69bd0ba-76af-bedd-9857-a6e2cb3087e0/cover.jpg/600x600bb.png",
-        "evidence": [
-          {
-            "source": "spotify",
-            "metric": "rank",
-            "value": 67,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "plays",
-            "value": 122836,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "rankBefore",
-            "value": 54,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "before": "2026-12-11",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "daysOnChart",
-            "value": 17,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "usualPlays",
-            "value": 135228,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "surge",
-            "value": 0.91,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "apple",
-            "metric": "rank",
-            "value": 23,
-            "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
-          },
-          {
-            "source": "apple",
-            "metric": "rankBefore",
-            "value": 43,
-            "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
-            "before": "2026-12-11",
-            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
-          },
-          {
-            "source": "apple",
-            "metric": "daysOnChart",
-            "value": 2,
-            "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
-          }
-        ],
-        "notes": [
-          "up 20 on Apple Music Türkiye Hip-Hop/Rap"
-        ],
-        "score": 1.48
-      },
-      {
-        "key": "ati242-maraton",
-        "genre": "turkey",
-        "title": "Maraton",
-        "artists": [
-          "Ati242"
-        ],
-        "released": "2025-12-26",
-        "genreTags": [
-          "Rap"
-        ],
-        "links": {
-          "spotify": "https://open.spotify.com/track/4jK6oMDJ54J8P5y5J86Ioh",
-          "appleMusic": "https://music.apple.com/tr/album/maraton/1862488008"
-        },
-        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/7e/89/1c7e89bb-d48a-e765-3036-6ba0664b6913/mzaf_554068672263017074.plus.aac.p.m4a",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ee/44/b4/ee44b4f7-8c8b-0b88-c184-2458532dbb93/199806829479.jpg/600x600bb.png",
-        "evidence": [
-          {
-            "source": "spotify",
-            "metric": "rank",
-            "value": 26,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "plays",
-            "value": 179648,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "rankBefore",
-            "value": 27,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "before": "2026-12-11",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "daysOnChart",
-            "value": 17,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "usualPlays",
-            "value": 151747,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "surge",
-            "value": 1.18,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "apple",
-            "metric": "rank",
-            "value": 6,
-            "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
-          },
-          {
-            "source": "apple",
-            "metric": "rankBefore",
-            "value": 8,
-            "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
-            "before": "2026-12-11",
-            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
-          },
-          {
-            "source": "apple",
-            "metric": "daysOnChart",
-            "value": 17,
-            "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
-          }
-        ],
-        "notes": [],
-        "score": 1.4
-      },
-      {
-        "key": "ahiyan-kralin-kizi",
-        "genre": "turkey",
-        "title": "Kralın Kızı",
-        "artists": [
-          "Ahiyan"
-        ],
-        "released": "2026-09-25",
-        "genreTags": [
-          "Hip-Hop/Rap"
-        ],
-        "links": {
-          "spotify": "https://open.spotify.com/track/4nCjL15kmLv68gO5Cvvgnz",
-          "appleMusic": "https://music.apple.com/tr/album/kral%C4%B1n-k%C4%B1z%C4%B1/6810128989"
-        },
-        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/67/ae/1167aebb-f3cc-3d1b-e880-9f6b1354163a/mzaf_763634291932033640.plus.aac.p.m4a",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/ea/6d/1cea6d18-15f1-5126-fbf0-64b2451696a3/0.jpg/600x600bb.png",
-        "evidence": [
-          {
-            "source": "spotify",
-            "metric": "rank",
-            "value": 1,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "plays",
-            "value": 449508,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "rankBefore",
-            "value": 1,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "before": "2026-12-11",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "daysOnChart",
-            "value": 17,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "usualPlays",
-            "value": 449826,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "surge",
-            "value": 1,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "apple",
-            "metric": "rank",
-            "value": 36,
-            "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
-          },
-          {
-            "source": "apple",
-            "metric": "rankBefore",
-            "value": 17,
-            "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
-            "before": "2026-12-11",
-            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
-          },
-          {
-            "source": "apple",
-            "metric": "daysOnChart",
-            "value": 5,
-            "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
-          }
-        ],
-        "notes": [],
-        "score": 1.25
-      },
-      {
-        "key": "eypio-omrum",
-        "genre": "turkey",
-        "title": "Ömrüm",
-        "artists": [
-          "Eypio"
-        ],
-        "released": "2026-03-20",
-        "genreTags": [
-          "Turkish Hip-Hop/Rap"
-        ],
-        "links": {
-          "spotify": "https://open.spotify.com/track/4e54GhjU0PAXwbGvbwAPz6",
-          "appleMusic": "https://music.apple.com/tr/album/%C3%B6mr%C3%BCm/1886171801"
-        },
-        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/ea/2d/13ea2d92-3c3e-59c1-1c6b-455dbcc2b3c2/mzaf_11152769006357372142.plus.aac.p.m4a",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/62/51/ee62517e-5185-8e53-4180-a43cd1aa00e7/cover.jpg/600x600bb.png",
-        "evidence": [
-          {
-            "source": "spotify",
-            "metric": "rank",
-            "value": 35,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "plays",
-            "value": 157804,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "rankBefore",
-            "value": 44,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "before": "2026-12-11",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "daysOnChart",
-            "value": 17,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "usualPlays",
-            "value": 114671,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "spotify",
-            "metric": "surge",
-            "value": 1.38,
-            "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://kworb.net/spotify/country/tr_daily.html"
-          },
-          {
-            "source": "apple",
-            "metric": "rank",
-            "value": 42,
-            "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
-          },
-          {
-            "source": "apple",
-            "metric": "rankBefore",
-            "value": 34,
-            "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
-            "before": "2026-12-11",
-            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
-          },
-          {
-            "source": "apple",
-            "metric": "daysOnChart",
-            "value": 2,
-            "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
-            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
-          }
-        ],
-        "notes": [
-          "up 9 on Spotify Türkiye daily"
-        ],
-        "score": 1.21
       },
       {
         "key": "miyagi-бездна",
@@ -3271,7 +3631,7 @@
             "metric": "rank",
             "value": 33,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           }
         ],
@@ -3305,7 +3665,7 @@
             "metric": "rank",
             "value": 2,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           },
           {
@@ -3313,7 +3673,7 @@
             "metric": "rankBefore",
             "value": 7,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           },
@@ -3322,7 +3682,7 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           }
         ],
@@ -3354,7 +3714,7 @@
             "metric": "rank",
             "value": 54,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
           },
           {
@@ -3362,7 +3722,7 @@
             "metric": "plays",
             "value": 135536,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
           },
           {
@@ -3370,7 +3730,7 @@
             "metric": "rankBefore",
             "value": 51,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
           },
@@ -3379,7 +3739,7 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
           },
           {
@@ -3387,7 +3747,7 @@
             "metric": "usualPlays",
             "value": 123982.5,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
           },
           {
@@ -3395,7 +3755,7 @@
             "metric": "surge",
             "value": 1.09,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
           },
           {
@@ -3403,7 +3763,7 @@
             "metric": "rank",
             "value": 21,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           }
         ],
@@ -3434,7 +3794,7 @@
             "metric": "rank",
             "value": 45,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           },
           {
@@ -3442,7 +3802,7 @@
             "metric": "rankBefore",
             "value": 36,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-09",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           }
@@ -3475,7 +3835,7 @@
             "metric": "rank",
             "value": 3,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           },
           {
@@ -3483,7 +3843,7 @@
             "metric": "rankBefore",
             "value": 4,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           },
@@ -3492,7 +3852,7 @@
             "metric": "daysOnChart",
             "value": 13,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           }
         ],
@@ -3522,7 +3882,7 @@
             "metric": "rank",
             "value": 5,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           },
           {
@@ -3530,7 +3890,7 @@
             "metric": "rankBefore",
             "value": 5,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           },
@@ -3539,7 +3899,7 @@
             "metric": "daysOnChart",
             "value": 5,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           }
         ],
@@ -3568,7 +3928,7 @@
             "metric": "rank",
             "value": 12,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           },
           {
@@ -3576,7 +3936,7 @@
             "metric": "rankBefore",
             "value": 6,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           },
@@ -3585,7 +3945,7 @@
             "metric": "daysOnChart",
             "value": 2,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           }
         ],
@@ -3615,7 +3975,7 @@
             "metric": "rank",
             "value": 13,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           },
           {
@@ -3623,7 +3983,7 @@
             "metric": "rankBefore",
             "value": 16,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           },
@@ -3632,7 +3992,7 @@
             "metric": "daysOnChart",
             "value": 2,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           }
         ],
@@ -3661,7 +4021,7 @@
             "metric": "rank",
             "value": 14,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           },
           {
@@ -3669,7 +4029,7 @@
             "metric": "rankBefore",
             "value": 59,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-09",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           }
@@ -3679,6 +4039,122 @@
           "old and only still charting: not a comeback"
         ],
         "score": 0.87
+      },
+      {
+        "key": "motive-pvg",
+        "genre": "turkey",
+        "title": "pVg",
+        "artists": [
+          "Motive"
+        ],
+        "released": "2024-01-19",
+        "genreTags": [
+          "Hip-Hop/Rap"
+        ],
+        "links": {
+          "spotify": "https://open.spotify.com/track/5h4MeMaKxsJaHpUIqikkCe",
+          "appleMusic": "https://music.apple.com/tr/album/pvg/6779962484?i=6779962485"
+        },
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/59/95/cd599549-6e8f-ee8d-a30b-9fd13fb68fa6/mzaf_13334547048060224031.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6d/fb/3b/6dfb3b17-bffe-ffc9-b8e2-829149af03f4/0.jpg/600x600bb.jpg",
+        "evidence": [
+          {
+            "source": "spotify",
+            "metric": "rank",
+            "value": 140,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "plays",
+            "value": 87123,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "rankBefore",
+            "value": 148,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-11",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "daysOnChart",
+            "value": 9,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "usualPlays",
+            "value": 82894,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "surge",
+            "value": 1.05,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 44,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 38,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-11",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "daysOnChart",
+            "value": 6,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 19,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 19,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-09",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          }
+        ],
+        "notes": [
+          "up 8 on Spotify Türkiye daily",
+          "old and only still charting: not a comeback"
+        ],
+        "score": 0.86
       },
       {
         "key": "blok3-zehirli-gul",
@@ -3702,7 +4178,7 @@
             "metric": "rank",
             "value": 26,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           },
           {
@@ -3710,7 +4186,7 @@
             "metric": "rankBefore",
             "value": 63,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           },
@@ -3719,7 +4195,7 @@
             "metric": "daysOnChart",
             "value": 2,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           }
         ],
@@ -3751,7 +4227,7 @@
             "metric": "rank",
             "value": 22,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           },
           {
@@ -3759,7 +4235,7 @@
             "metric": "rankBefore",
             "value": 40,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           },
@@ -3768,7 +4244,7 @@
             "metric": "daysOnChart",
             "value": 2,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           }
         ],
@@ -3800,7 +4276,7 @@
             "metric": "rank",
             "value": 29,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           }
         ],
@@ -3831,7 +4307,7 @@
             "metric": "rank",
             "value": 17,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           },
           {
@@ -3839,7 +4315,7 @@
             "metric": "rankBefore",
             "value": 32,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           },
@@ -3848,7 +4324,7 @@
             "metric": "daysOnChart",
             "value": 3,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           }
         ],
@@ -3882,7 +4358,7 @@
             "metric": "rank",
             "value": 97,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
           },
           {
@@ -3890,7 +4366,7 @@
             "metric": "plays",
             "value": 105391,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
           },
           {
@@ -3898,7 +4374,7 @@
             "metric": "rankBefore",
             "value": 110,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
           },
@@ -3907,7 +4383,7 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
           },
           {
@@ -3915,7 +4391,7 @@
             "metric": "usualPlays",
             "value": 104515,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
           },
           {
@@ -3923,7 +4399,7 @@
             "metric": "surge",
             "value": 1.01,
             "chart": "Spotify Türkiye daily",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://kworb.net/spotify/country/tr_daily.html"
           },
           {
@@ -3931,7 +4407,7 @@
             "metric": "rank",
             "value": 20,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           },
           {
@@ -3939,7 +4415,7 @@
             "metric": "rankBefore",
             "value": 18,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-09",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           }
@@ -3972,7 +4448,7 @@
             "metric": "rank",
             "value": 37,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           },
           {
@@ -3980,7 +4456,7 @@
             "metric": "rankBefore",
             "value": 11,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           },
@@ -3989,7 +4465,7 @@
             "metric": "daysOnChart",
             "value": 5,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           }
         ],
@@ -3997,74 +4473,71 @@
         "score": 0.64
       },
       {
-        "key": "bipolar-beats-σιωπη",
+        "key": "sefo-bilmem-mi",
         "genre": "turkey",
-        "title": "Σιωπή",
+        "title": "Bilmem Mi?",
         "artists": [
-          "Bipolar Beats"
+          "Sefo"
         ],
-        "released": "2026-04-14",
+        "released": "2021-07-09",
         "genreTags": [
-          "Hip-Hop/Rap"
+          "Hip-Hop/Rap",
+          "Rap"
         ],
         "links": {
-          "appleMusic": "https://music.apple.com/tr/album/%CF%83%CE%B9%CF%89%CF%80%CE%AE/1893557403"
+          "appleMusic": "https://music.apple.com/tr/album/bilmem-mi/1743745691?i=1743745694"
         },
-        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/1d/2f/6c1d2fd3-1e7a-d86b-ce63-f012348b7f9e/mzaf_16104471679266800931.plus.aac.p.m4a",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b2/da/e4/b2dae4e5-2725-7aae-2ec4-a785feb4a9f2/artwork.jpg/600x600bb.png",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/51/63/f2516381-8bbd-628d-bb86-74356efe0457/mzaf_8377878305247117829.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/23/48/92234840-58bc-b9fd-2b80-ba2c837c8f30/196871141802.jpg/600x600bb.jpg",
         "evidence": [
           {
             "source": "apple",
             "metric": "rank",
-            "value": 40,
+            "value": 57,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 62,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-11",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "daysOnChart",
+            "value": 6,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-12T14:12:11Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 27,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           },
           {
             "source": "apple",
             "metric": "rankBefore",
-            "value": 39,
+            "value": 26,
             "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
-            "before": "2026-12-09",
-            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
-          }
-        ],
-        "notes": [],
-        "score": 0.61
-      },
-      {
-        "key": "kavak-58",
-        "genre": "turkey",
-        "title": "58",
-        "artists": [
-          "KAVAK",
-          "BAKAN"
-        ],
-        "released": "2026-08-14",
-        "genreTags": [
-          "Hip-Hop"
-        ],
-        "links": {
-          "appleMusic": "https://music.apple.com/tr/album/58/6796714923"
-        },
-        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/6f/0a/6e6f0ad2-2ea8-2705-d5db-ad6978333777/mzaf_5468527261804647314.plus.aac.p.m4a",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/f7/9b/03f79b10-01f1-dca3-fae7-952b91f59dcb/885288181968.jpg/600x600bb.png",
-        "evidence": [
-          {
-            "source": "apple",
-            "metric": "rank",
-            "value": 41,
-            "chart": "Apple Music Türkiye Hip-Hop/Rap",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
+            "before": "2026-12-05",
             "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
           }
         ],
         "notes": [
-          "new on Apple Music Türkiye Hip-Hop/Rap today"
+          "up 5 on Apple Music Türkiye most played",
+          "old and only still charting: not a comeback"
         ],
-        "score": 0.6
+        "score": 0.63
       }
     ],
     "techno": [],
@@ -4093,7 +4566,7 @@
             "metric": "rank",
             "value": 15,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
           {
@@ -4101,7 +4574,7 @@
             "metric": "rankBefore",
             "value": 48,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
@@ -4110,7 +4583,7 @@
             "metric": "daysOnChart",
             "value": 2,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           }
         ],
@@ -4145,7 +4618,7 @@
             "metric": "rank",
             "value": 14,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
           {
@@ -4153,7 +4626,7 @@
             "metric": "rankBefore",
             "value": 54,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
@@ -4162,7 +4635,7 @@
             "metric": "daysOnChart",
             "value": 15,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           }
         ],
@@ -4196,7 +4669,7 @@
             "metric": "rank",
             "value": 40,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           }
         ],
@@ -4231,7 +4704,7 @@
             "metric": "rank",
             "value": 57,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           }
         ],
@@ -4263,7 +4736,7 @@
             "metric": "rank",
             "value": 29,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
           {
@@ -4271,7 +4744,7 @@
             "metric": "rankBefore",
             "value": 10,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
@@ -4280,7 +4753,7 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           }
         ],
@@ -4313,7 +4786,7 @@
             "metric": "rank",
             "value": 6,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
           {
@@ -4321,7 +4794,7 @@
             "metric": "rankBefore",
             "value": 57,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
@@ -4330,7 +4803,7 @@
             "metric": "daysOnChart",
             "value": 2,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           }
         ],
@@ -4368,7 +4841,7 @@
             "metric": "rank",
             "value": 46,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           }
         ],
@@ -4399,7 +4872,7 @@
             "metric": "rank",
             "value": 4,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
           {
@@ -4407,7 +4880,7 @@
             "metric": "rankBefore",
             "value": 17,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
@@ -4416,7 +4889,7 @@
             "metric": "daysOnChart",
             "value": 2,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           }
         ],
@@ -4450,7 +4923,7 @@
             "metric": "rank",
             "value": 7,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
           {
@@ -4458,7 +4931,7 @@
             "metric": "rankBefore",
             "value": 15,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
@@ -4467,7 +4940,7 @@
             "metric": "daysOnChart",
             "value": 12,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           }
         ],
@@ -4503,7 +4976,7 @@
             "metric": "rank",
             "value": 22,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
           {
@@ -4511,7 +4984,7 @@
             "metric": "rankBefore",
             "value": 33,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
@@ -4520,7 +4993,7 @@
             "metric": "daysOnChart",
             "value": 8,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           }
         ],
@@ -4553,7 +5026,7 @@
             "metric": "rank",
             "value": 13,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
           {
@@ -4561,7 +5034,7 @@
             "metric": "rankBefore",
             "value": 19,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
@@ -4570,7 +5043,7 @@
             "metric": "daysOnChart",
             "value": 9,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           }
         ],
@@ -4602,7 +5075,7 @@
             "metric": "rank",
             "value": 3,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           }
         ],
@@ -4636,7 +5109,7 @@
             "metric": "rank",
             "value": 5,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
           {
@@ -4644,7 +5117,7 @@
             "metric": "rankBefore",
             "value": 5,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
@@ -4653,7 +5126,7 @@
             "metric": "daysOnChart",
             "value": 9,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           }
         ],
@@ -4686,7 +5159,7 @@
             "metric": "rank",
             "value": 16,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           }
         ],
@@ -4720,7 +5193,7 @@
             "metric": "rank",
             "value": 9,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
           {
@@ -4728,7 +5201,7 @@
             "metric": "rankBefore",
             "value": 25,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
@@ -4737,7 +5210,7 @@
             "metric": "daysOnChart",
             "value": 3,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           }
         ],
@@ -4772,7 +5245,7 @@
             "metric": "rank",
             "value": 23,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
           {
@@ -4780,7 +5253,7 @@
             "metric": "rankBefore",
             "value": 20,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
@@ -4789,7 +5262,7 @@
             "metric": "daysOnChart",
             "value": 8,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           }
         ],
@@ -4824,7 +5297,7 @@
             "metric": "rank",
             "value": 24,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
           {
@@ -4832,7 +5305,7 @@
             "metric": "rankBefore",
             "value": 8,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
@@ -4841,7 +5314,7 @@
             "metric": "daysOnChart",
             "value": 2,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           }
         ],
@@ -4880,7 +5353,7 @@
             "metric": "rank",
             "value": 37,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
           {
@@ -4888,7 +5361,7 @@
             "metric": "rankBefore",
             "value": 42,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
@@ -4897,7 +5370,7 @@
             "metric": "daysOnChart",
             "value": 2,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           }
         ],
@@ -4931,7 +5404,7 @@
             "metric": "rank",
             "value": 10,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
           {
@@ -4939,7 +5412,7 @@
             "metric": "rankBefore",
             "value": 22,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-09",
             "url": "https://bandcamp.com/discover/indie-dance"
           }
@@ -4975,7 +5448,7 @@
             "metric": "rank",
             "value": 31,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           }
         ],
@@ -5010,7 +5483,7 @@
             "metric": "rank",
             "value": 32,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           }
         ],
@@ -5043,7 +5516,7 @@
             "metric": "rank",
             "value": 33,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           }
         ],
@@ -5078,7 +5551,7 @@
             "metric": "rank",
             "value": 38,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           }
         ],
@@ -5116,7 +5589,7 @@
             "metric": "rank",
             "value": 39,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           }
         ],
@@ -5148,7 +5621,7 @@
             "metric": "rank",
             "value": 20,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
           {
@@ -5156,7 +5629,7 @@
             "metric": "rankBefore",
             "value": 30,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-09",
             "url": "https://bandcamp.com/discover/indie-dance"
           }
@@ -5190,7 +5663,7 @@
             "metric": "rank",
             "value": 1,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
           {
@@ -5198,7 +5671,7 @@
             "metric": "rankBefore",
             "value": 2,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
@@ -5207,7 +5680,7 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           }
         ],
@@ -5239,7 +5712,7 @@
             "metric": "rank",
             "value": 2,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
           {
@@ -5247,7 +5720,7 @@
             "metric": "rankBefore",
             "value": 1,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
@@ -5256,7 +5729,7 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           }
         ],
@@ -5288,7 +5761,7 @@
             "metric": "rank",
             "value": 54,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
           {
@@ -5296,7 +5769,7 @@
             "metric": "rankBefore",
             "value": 27,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
@@ -5305,7 +5778,7 @@
             "metric": "daysOnChart",
             "value": 2,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           }
         ],
@@ -5338,7 +5811,7 @@
             "metric": "rank",
             "value": 8,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
           {
@@ -5346,7 +5819,7 @@
             "metric": "rankBefore",
             "value": 4,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
@@ -5355,7 +5828,7 @@
             "metric": "daysOnChart",
             "value": 17,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           }
         ],
@@ -5386,7 +5859,7 @@
             "metric": "rank",
             "value": 11,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
           {
@@ -5394,7 +5867,7 @@
             "metric": "rankBefore",
             "value": 7,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "before": "2026-12-11",
             "url": "https://bandcamp.com/discover/indie-dance"
           },
@@ -5403,7 +5876,7 @@
             "metric": "daysOnChart",
             "value": 3,
             "chart": "Bandcamp Indie Dance, best-selling",
-            "at": "2026-12-12T13:30:45Z",
+            "at": "2026-12-12T14:12:11Z",
             "url": "https://bandcamp.com/discover/indie-dance"
           }
         ],
@@ -7253,20 +7726,20 @@
           "Big Punisher"
         ],
         "genreTags": [
-          "Hip-Hop/Rap"
+          "Pop"
         ],
         "links": {
-          "appleMusic": "https://music.apple.com/us/album/still-not-a-player/1441805027?i=1441805036"
+          "appleMusic": "https://music.apple.com/us/album/still-not-a-player-feat-joe/330172898?i=330175716"
         },
         "evidence": [],
         "notes": [
           "all-time list (editor), first out 1998"
         ],
         "score": 0,
-        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/9c/59/609c59d9-88b5-c150-eb69-9fdfcf414af2/mzaf_6665814249353495662.plus.aac.p.m4a",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/b2/1d/90/b21d90d1-dda2-0f7d-c53f-f5721f0544e7/886447081662.jpg/600x600bb.jpg",
-        "durationSec": 238,
-        "released": "1998-04-28"
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/ab/cf/e7abcf01-defa-1500-b19e-32a6e9bd14ae/mzaf_16385133804991657880.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e9/bd/d3/e9bdd3ac-6473-5c9f-52bd-d3145e0a856f/mzi.ccxtwtcr.jpg/600x600bb.jpg",
+        "durationSec": 236,
+        "released": "1998-03-28"
       },
       {
         "key": "eminem-the-real-slim-shady",
@@ -7451,6 +7924,82 @@
           "all-time list (editor), first out 2016"
         ],
         "score": 0
+      },
+      {
+        "key": "nelly-country-grammar-hot-shit",
+        "genre": "global",
+        "title": "Country Grammar (Hot Shit)",
+        "artists": [
+          "Nelly"
+        ],
+        "genreTags": [],
+        "links": {},
+        "evidence": [],
+        "notes": [
+          "all-time list (editor), first out 2000"
+        ],
+        "score": 0
+      },
+      {
+        "key": "ludacris-southern-hospitality",
+        "genre": "global",
+        "title": "Southern Hospitality",
+        "artists": [
+          "Ludacris"
+        ],
+        "genreTags": [
+          "Hip-Hop/Rap"
+        ],
+        "links": {
+          "appleMusic": "https://music.apple.com/us/album/southern-hospitality/1444167610?i=1444167809"
+        },
+        "evidence": [],
+        "notes": [
+          "all-time list (editor), first out 2000"
+        ],
+        "score": 0,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/91/24/54912469-5b07-f065-9c67-fed715338028/mzaf_12885713278101251201.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0f/f4/9a/0ff49a5d-6879-73b6-a8f3-59ab76d7355e/00602527496092.rgb.jpg/600x600bb.jpg",
+        "durationSec": 301,
+        "released": "2000-10-17"
+      },
+      {
+        "key": "a-ap-rocky-peso",
+        "genre": "global",
+        "title": "Peso",
+        "artists": [
+          "A$AP Rocky"
+        ],
+        "genreTags": [],
+        "links": {},
+        "evidence": [],
+        "notes": [
+          "all-time list (editor), first out 2011"
+        ],
+        "score": 0
+      },
+      {
+        "key": "gang-starr-moment-of-truth",
+        "genre": "global",
+        "title": "Moment of Truth",
+        "artists": [
+          "Gang Starr"
+        ],
+        "genreTags": [
+          "Soundtrack"
+        ],
+        "links": {
+          "appleMusic": "https://music.apple.com/us/album/moment-of-truth/423369257?i=423369493"
+        },
+        "evidence": [],
+        "notes": [
+          "all-time list (editor), first out 1998"
+        ],
+        "score": 0,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/e2/61/61/e2616176-8418-7860-c66b-5f93062a9ee0/mzaf_644715526944341592.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d7/49/c9/d749c920-f98b-c39c-a7c2-f8ba6d80615e/884977918410.jpg/600x600bb.jpg",
+        "durationSec": 249,
+        "released": "2011-03-15"
       }
     ],
     "turkey": [
@@ -9207,6 +9756,45 @@
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/39/d7/d6/39d7d601-710d-118b-38a6-ec697251a96a/0.jpg/600x600bb.jpg",
         "durationSec": 178,
         "released": "2020-04-24"
+      },
+      {
+        "key": "ezhel-olay",
+        "genre": "turkey",
+        "title": "Olay",
+        "artists": [
+          "Ezhel"
+        ],
+        "genreTags": [
+          "Turkish Hip-Hop/Rap"
+        ],
+        "links": {
+          "appleMusic": "https://music.apple.com/tr/album/olay/1478549148?i=1478549189"
+        },
+        "evidence": [],
+        "notes": [
+          "all-time list (editor), first out 2018"
+        ],
+        "score": 0,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/20/b1/4d20b1fb-24fb-7fd2-9fd5-e1135bb5873d/mzaf_3559356711781557827.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/54/43/8a5443a4-b8a5-8274-b6bc-7199f8881af0/194491268343.jpg/600x600bb.jpg",
+        "durationSec": 257,
+        "released": "2019-09-06"
+      },
+      {
+        "key": "ezhel-made-in-turkey",
+        "genre": "turkey",
+        "title": "Made in Turkey",
+        "artists": [
+          "Ezhel",
+          "Murda"
+        ],
+        "genreTags": [],
+        "links": {},
+        "evidence": [],
+        "notes": [
+          "all-time list (editor), first out 2019"
+        ],
+        "score": 0
       }
     ],
     "techno": [
@@ -10207,15 +10795,15 @@
           "Techno"
         ],
         "links": {
-          "appleMusic": "https://music.apple.com/us/album/la-rock-01/1849211935?i=1849211941"
+          "appleMusic": "https://music.apple.com/us/album/la-rock-01/1849211195?i=1849211200"
         },
         "evidence": [],
         "notes": [
           "all-time list (list), first out 2001"
         ],
         "score": 0,
-        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/4d/57/4b4d5762-ecb1-d7d4-0127-7fc3d4b79a70/mzaf_828009559337305367.plus.aac.p.m4a",
-        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/07/76/6f/07766fc8-6712-af04-83ce-864f1444b0bc/14999.jpg/600x600bb.jpg",
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/78/dd/c778ddf2-7585-69bd-2c32-f2fdf31a9253/mzaf_5440474972946303838.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a2/9d/71/a29d7170-b53f-9c43-46c2-8f6e4caa2fdd/15069.jpg/600x600bb.jpg",
         "durationSec": 326,
         "released": "2005-04-02"
       },
@@ -11120,14 +11708,154 @@
         "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0f/5c/fa/0f5cfa7c-895d-9297-1eaf-3338a4b971f0/5060519685698_cover.jpg/600x600bb.jpg",
         "durationSec": 172,
         "released": "2001-01-01"
+      },
+      {
+        "key": "david-carretta-vicious-game",
+        "genre": "indiedance",
+        "title": "Vicious Game",
+        "artists": [
+          "David Carretta"
+        ],
+        "label": "International DeeJay Gigolo Records",
+        "genreTags": [
+          "Electronic"
+        ],
+        "links": {
+          "appleMusic": "https://music.apple.com/us/album/vicious-game/1257027049?i=1257027065"
+        },
+        "evidence": [],
+        "notes": [
+          "all-time list (list), first out 2002"
+        ],
+        "score": 0,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5f/2a/de/5f2adee0-bfcc-0fe7-03fe-b94dd8bca13c/mzaf_17055152197066534693.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/07/72/8b/07728b0b-330e-1704-b654-1ddc53175265/5414165086826.png/600x600bb.jpg",
+        "durationSec": 384,
+        "released": "2017-05-19"
+      },
+      {
+        "key": "terence-fixmer-body-pressure",
+        "genre": "indiedance",
+        "title": "Body Pressure",
+        "artists": [
+          "Terence Fixmer"
+        ],
+        "label": "International DeeJay Gigolo Records",
+        "genreTags": [
+          "Dance"
+        ],
+        "links": {
+          "appleMusic": "https://music.apple.com/us/album/body-pressure/1114050141?i=1114050393"
+        },
+        "evidence": [],
+        "notes": [
+          "all-time list (list), first out 2001"
+        ],
+        "score": 0,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview60/v4/cc/2b/3f/cc2b3f51-1e53-a4fc-f709-9a1890af02d9/mzaf_8384479489760102171.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/8a/39/54/8a3954fb-1d97-7274-c8fc-30a61075ee9a/8718723069861.jpg/600x600bb.jpg",
+        "durationSec": 380,
+        "released": "2001-01-06"
+      },
+      {
+        "key": "atomizer-hooked-on-radiation",
+        "genre": "indiedance",
+        "title": "Hooked On Radiation",
+        "artists": [
+          "Atomizer"
+        ],
+        "label": "International DeeJay Gigolo Records",
+        "genreTags": [
+          "Electronic"
+        ],
+        "links": {
+          "appleMusic": "https://music.apple.com/us/album/hooked-on-radiation/202367200?i=202367363"
+        },
+        "evidence": [],
+        "notes": [
+          "all-time list (list), first out 2002"
+        ],
+        "score": 0,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e6/b6/2e/e6b62e6c-588a-a3c7-c734-3ac15934fc91/mzaf_16942368466379470887.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/a6/b7/27/mzi.eebxklcq.jpg/600x600bb.jpg",
+        "durationSec": 237,
+        "released": "2006-11-06"
+      },
+      {
+        "key": "dakar-i-wanna-be-your-dog",
+        "genre": "indiedance",
+        "title": "I Wanna Be Your Dog",
+        "artists": [
+          "Dakar & Grinser"
+        ],
+        "label": "Disko B",
+        "genreTags": [
+          "Dance"
+        ],
+        "links": {
+          "appleMusic": "https://music.apple.com/us/album/i-wanna-be-your-dog/1581549839?i=1581549996"
+        },
+        "evidence": [],
+        "notes": [
+          "all-time list (list), first out 2000"
+        ],
+        "score": 0,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3c/11/3c/3c113c97-7012-c78a-6f99-253e56365440/mzaf_11231971237527949270.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2e/e6/38/2ee6384d-8da7-8bde-f5b1-0dbf0a16e1b4/artwork.jpg/600x600bb.jpg",
+        "durationSec": 308,
+        "released": "1999-08-14"
+      },
+      {
+        "key": "sumerian-fleet-on-to-you",
+        "genre": "indiedance",
+        "title": "On To You",
+        "artists": [
+          "Sumerian Fleet"
+        ],
+        "label": "Dark Entries",
+        "genreTags": [
+          "Electronic"
+        ],
+        "links": {
+          "appleMusic": "https://music.apple.com/us/album/on-to-you/1234448368?i=1234448507"
+        },
+        "evidence": [],
+        "notes": [
+          "all-time list (list), first out 2016"
+        ],
+        "score": 0,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0b/40/33/0b40334c-2f8c-9547-6de6-37276cf46f53/mzaf_13900060080959390022.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/67/ad/c2/67adc2d3-653c-d69c-73ab-aa7fcd4b77f3/191515392190_Cover.jpg/600x600bb.jpg",
+        "durationSec": 295,
+        "released": "2014-05-26"
+      },
+      {
+        "key": "charles-manier-unsubscribe",
+        "genre": "indiedance",
+        "title": "Unsubscribe",
+        "artists": [
+          "Charles Manier"
+        ],
+        "label": "Bopside",
+        "genreTags": [
+          "Techno"
+        ],
+        "links": {
+          "appleMusic": "https://music.apple.com/us/album/unsubscribe/1050890994?i=1050891008"
+        },
+        "evidence": [],
+        "notes": [
+          "all-time list (list), first out 2016"
+        ],
+        "score": 0,
+        "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d1/fe/41/d1fe4113-14dc-f7ab-e52a-25f92b071efc/mzaf_10587580163985515670.plus.aac.p.m4a",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/44/5f/c3/445fc381-635e-006a-1ebc-6ef41a8ec265/5050580640320.jpg/600x600bb.jpg",
+        "durationSec": 158,
+        "released": "2015-11-27"
       }
     ]
   },
   "failures": [
-    {
-      "source": "apple-tr-most-played",
-      "reason": "TimeoutError: The operation was aborted due to timeout"
-    },
     {
       "source": "soundcloud deflee-feel-sweet",
       "reason": "uploaded by HEADONISM, not the artist or label"
