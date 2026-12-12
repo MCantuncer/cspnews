@@ -1,0 +1,373 @@
+{
+  "date": "2026-12-09",
+  "publishAt": "2026-12-09T18:00:00+03:00",
+  "genres": {
+    "global": [
+      {
+        "id": "don-toliver-vogue",
+        "title": "VOGUE (feat. Tame Impala & FKA Twigs)",
+        "artists": ["Don Toliver"],
+        "released": "2026-12-03",
+        "kind": "new",
+        "reason": {
+          "en": "Out 6 days, up from 40 to 20 on Spotify's global daily chart with 2.8 million plays, and number 2 on Apple Music US.",
+          "tr": "6 gün önce çıktı; Spotify global günlük listesinde 40'tan 20'ye yükseldi, 2,8 milyon dinlenme aldı, Apple Music ABD'de 2 numarada."
+        },
+        "evidence": [
+          {
+            "source": "spotify",
+            "metric": "rank",
+            "value": 20,
+            "chart": "Spotify Global daily",
+            "at": "2026-12-09T14:13:05Z",
+            "url": "https://kworb.net/spotify/country/global_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "plays",
+            "value": 2809479,
+            "chart": "Spotify Global daily",
+            "at": "2026-12-09T14:13:05Z",
+            "url": "https://kworb.net/spotify/country/global_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "rankBefore",
+            "value": 40,
+            "chart": "Spotify Global daily",
+            "at": "2026-12-09T14:13:05Z",
+            "before": "2026-12-08",
+            "url": "https://kworb.net/spotify/country/global_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "rank",
+            "value": 5,
+            "chart": "Spotify US daily",
+            "at": "2026-12-09T14:13:05Z",
+            "url": "https://kworb.net/spotify/country/us_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "rankBefore",
+            "value": 16,
+            "chart": "Spotify US daily",
+            "at": "2026-12-09T14:13:05Z",
+            "before": "2026-12-08",
+            "url": "https://kworb.net/spotify/country/us_daily.html"
+          },
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 2,
+            "chart": "Apple Music US most played",
+            "at": "2026-12-09T14:13:05Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/songs.json"
+          },
+          {
+            "source": "deezer",
+            "metric": "rank",
+            "value": 57,
+            "chart": "Deezer Rap/Hip Hop chart",
+            "at": "2026-12-09T14:13:05Z",
+            "url": "https://api.deezer.com/chart/116/tracks?limit=100"
+          },
+          {
+            "source": "deezer",
+            "metric": "rankBefore",
+            "value": 64,
+            "chart": "Deezer Rap/Hip Hop chart",
+            "at": "2026-12-09T14:13:05Z",
+            "before": "2026-12-08",
+            "url": "https://api.deezer.com/chart/116/tracks?limit=100"
+          }
+        ],
+        "duration": 187,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/5b/56/265b567e-9913-a9ab-779d-500cc37ef82f/mzaf_54686034254126712.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/track/3QfpOyHrXIma6x7Im5n0MF",
+          "appleMusic": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052"
+        }
+      },
+      {
+        "id": "das-efx-they-want-efx",
+        "title": "They Want EFX",
+        "artists": ["Das EFX"],
+        "released": "1992-03-05",
+        "kind": "alltime",
+        "reason": {
+          "en": "Das EFX's 1992 debut single, the tongue-twisting 'iggity' flow over a James Brown loop that rap copied for years.",
+          "tr": "Das EFX'in 1992'deki ilk single'ı; James Brown loop'u üstünde, rapin yıllarca kopyaladığı dil sürçtüren 'iggity' flow'u."
+        },
+        "evidence": [],
+        "duration": 221,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f6/34/3e/f6343e28-d454-c6ff-a23b-de34ec9cb65a/mzi.mypdfrub.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8f/55/d6/8f55d6ae-cc63-54d7-3443-624398312402/mzaf_7951342720466562978.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Das%20EFX%20They%20Want%20EFX",
+          "appleMusic": "https://music.apple.com/us/album/they-want-efx/305123831?i=305123994"
+        }
+      },
+      {
+        "id": "camp-lo-luchini-aka-this-is-it",
+        "title": "Luchini AKA This Is It",
+        "artists": ["Camp Lo"],
+        "released": "1997-01-28",
+        "kind": "alltime",
+        "reason": {
+          "en": "Camp Lo trade old-school Bronx slang over a horn loop on this 1997 single from Uptown Saturday Night, all style and flossing.",
+          "tr": "Camp Lo, Uptown Saturday Night'tan bu 1997 single'ında korna loop'u üstünde eski usul Bronx argosuyla atışıyor; tamamen stil ve şov."
+        },
+        "evidence": [],
+        "duration": 229,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d9/b2/55/d9b25593-9ef4-23e6-26ba-dbb90f19d21a/886448650003.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/a2/27/cea227f2-f26e-9837-ba58-c96f9f35bb01/mzaf_16273428646244769746.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Camp%20Lo%20Luchini%20AKA%20This%20Is%20It",
+          "appleMusic": "https://music.apple.com/us/album/luchini-aka-this-is-it-radio-edit/1605259924?i=1605260436"
+        }
+      },
+      {
+        "id": "black-moon-who-got-da-props",
+        "title": "Who Got da Props?",
+        "artists": ["Black Moon"],
+        "released": "2007-09-25",
+        "kind": "alltime",
+        "reason": {
+          "en": "Black Moon's Brooklyn debut single, produced by Da Beatminerz: dusty jazz drums and Buckshot's raw boom-bap flow.",
+          "tr": "Black Moon'un Da Beatminerz prodüksiyonlu Brooklyn çıkış single'ı: tozlu caz davulları ve Buckshot'ın ham boom-bap flow'u."
+        },
+        "evidence": [],
+        "duration": 294,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/db/5a/08/mzi.qysgmifc.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/82/ac/4382ac3f-c786-8fc7-d9ba-e14bf33f5e03/mzaf_11945397542049230998.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Black%20Moon%20Who%20Got%20da%20Props%3F",
+          "appleMusic": "https://music.apple.com/us/album/who-got-da-props/264142218?i=264143762"
+        }
+      },
+      {
+        "id": "busta-rhymes-woo-hah-got-you-all-in-check",
+        "title": "Woo Hah!! Got You All in Check",
+        "artists": ["Busta Rhymes"],
+        "released": "2017-06-23",
+        "kind": "alltime",
+        "reason": {
+          "en": "Busta Rhymes' solo debut single from The Coming: a bouncing Galt MacDermot sample and his wild, shouted flow.",
+          "tr": "Busta Rhymes'ın The Coming'den solo çıkış single'ı: zıplayan Galt MacDermot sample'ı ve çılgın, bağıran flow'u."
+        },
+        "evidence": [],
+        "duration": 272,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/76/76/35/767635f6-b7b8-dafc-f5be-a525b57fa8f3/190295912062.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/42/5f/6f425fa2-fab9-776a-3f0a-427b06606d5e/mzaf_17819087156561651311.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Busta%20Rhymes%20Woo%20Hah%21%21%20Got%20You%20All%20in%20Check",
+          "appleMusic": "https://music.apple.com/us/album/woo-hah-got-you-all-in-check-feat-rampage-the-last-boy-scout/1246914041?i=1246914054"
+        }
+      }
+    ],
+    "turkey": [
+      {
+        "id": "lvbel-c5-ayse-fatma",
+        "title": "AYŞE FATMA",
+        "artists": ["Lvbel C5", "AKDO"],
+        "released": "2026-11-27",
+        "kind": "new",
+        "reason": {
+          "en": "Out 12 days, Lvbel C5 and AKDO's track enters Apple Music Türkiye Hip-Hop/Rap today at 48.",
+          "tr": "12 gün önce çıktı; Lvbel C5 ile AKDO'nun parçası bugün Apple Music Türkiye Hip-Hop/Rap listesine 48'den girdi."
+        },
+        "evidence": [
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 48,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-09T14:13:05Z",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          }
+        ],
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/86/29/1a8629aa-e37e-e15d-de89-63256213ec23/cover.jpg/600x600bb.png",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/06/d7/db06d702-4d9a-bfcf-9682-6b908c64599c/mzaf_12037563429899065206.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Lvbel%20C5%20AYS%CC%A7E%20FATMA",
+          "appleMusic": "https://music.apple.com/tr/album/ays-e-fatma/6839169118"
+        }
+      },
+      {
+        "id": "ceza-kemerini-bagla",
+        "title": "Kemerini Bağla",
+        "artists": ["Ceza"],
+        "released": "2006-08-26",
+        "kind": "alltime",
+        "reason": {
+          "en": "Ceza at full speed on this 2006 track, the rapid-fire flow that made him the benchmark for Turkish rap.",
+          "tr": "Ceza bu 2006 parçasında son hızda; onu Türkçe rapin ölçüsü yapan seri flow."
+        },
+        "evidence": [],
+        "duration": 212,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d8/dc/ac/d8dcaca6-7eed-0878-e895-516d4c4f5396/cover.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/78/88/2b788821-7c86-abc4-5f0e-69d5b662a06f/mzaf_12227550671184460964.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Ceza%20Kemerini%20Ba%C4%9Fla",
+          "appleMusic": "https://music.apple.com/tr/album/kemerini-ba%C4%9Fla/1189663828?i=1189663936"
+        }
+      },
+      {
+        "id": "norm-ender-bir-cift-goz",
+        "title": "Bir Çift Göz",
+        "artists": ["Norm Ender"],
+        "released": "2025-06-27",
+        "kind": "alltime",
+        "reason": {
+          "en": "Norm Ender's 2025 single, still holding a place on Spotify Türkiye and Apple Music's Türkiye rap chart.",
+          "tr": "Norm Ender'in 2025 single'ı; Spotify Türkiye'de ve Apple Music Türkiye rap listesinde yerini hâlâ koruyor."
+        },
+        "evidence": [],
+        "duration": 208,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/d1/e1/b0d1e1d9-2c37-3324-5b74-ab6b54238cba/cover.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/9a/e7/129ae760-6142-d970-43b9-e4a57f857b0d/mzaf_13979619631360786576.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Norm%20Ender%20Bir%20%C3%87ift%20G%C3%B6z",
+          "appleMusic": "https://music.apple.com/tr/album/bir-%C3%A7ift-g%C3%B6z/1821196932?i=1821197041"
+        }
+      },
+      {
+        "id": "motive-pvg",
+        "title": "PVG",
+        "artists": ["Motive"],
+        "released": "2024-01-19",
+        "kind": "alltime",
+        "reason": {
+          "en": "Motive's 2024 flex track, still on Spotify Türkiye and Apple Music Türkiye charts.",
+          "tr": "Motive'in 2024 flex parçası; Spotify Türkiye ve Apple Music Türkiye listelerinden hâlâ düşmedi."
+        },
+        "evidence": [],
+        "duration": 244,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6d/fb/3b/6dfb3b17-bffe-ffc9-b8e2-829149af03f4/0.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/59/95/cd599549-6e8f-ee8d-a30b-9fd13fb68fa6/mzaf_13334547048060224031.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Motive%20PVG",
+          "appleMusic": "https://music.apple.com/tr/album/pvg/6779962484?i=6779962485"
+        }
+      },
+      {
+        "id": "sagopa-kajmer-oldu-olanlar-sago-k-2022-remix",
+        "title": "Oldu Olanlar (Sago-K 2022 Remix)",
+        "artists": ["Sagopa Kajmer"],
+        "released": "2022-06-02",
+        "kind": "alltime",
+        "reason": {
+          "en": "Sagopa Kajmer reworks his own classic in this 2022 remix, the melancholic flow his fans know by heart.",
+          "tr": "Sagopa Kajmer bu 2022 remix'inde kendi klasiğini yeniden yorumluyor; dinleyicisinin ezbere bildiği melankolik flow."
+        },
+        "evidence": [],
+        "duration": 256,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c0/a2/54/c0a25429-4b3d-84d2-e2c4-d1044b049892/196925054683.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/eb/b0/39ebb022-972d-e809-bf10-634ff6288d2e/mzaf_12368389640143307214.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Sagopa%20Kajmer%20Oldu%20Olanlar%20%28Sago-K%202022%20Remix%29",
+          "appleMusic": "https://music.apple.com/tr/album/oldu-olanlar-sago-k-2022-remix/1625373836?i=1625374170"
+        }
+      }
+    ],
+    "indiedance": [
+      {
+        "id": "front-242-masterhit",
+        "title": "Masterhit",
+        "artists": ["Front 242"],
+        "released": "1998-01-01",
+        "kind": "alltime",
+        "reason": {
+          "en": "A Belgian EBM cut on Red Rhino Europe: hard sequenced bassline and barked vocals, on Mixmag's best early EBM and new beat list.",
+          "tr": "Red Rhino Europe'tan bir Belçika EBM parçası: sert sequence bas ve havlar gibi vokal; Mixmag'in erken dönem en iyi EBM ve new beat listesinde."
+        },
+        "evidence": [],
+        "duration": 302,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/c9/27/9b/mzi.shcnsruu.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/b6/cf/5eb6cf82-c129-6dd8-3963-3661c26fa7ab/mzaf_4202648545945309164.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Front%20242%20Masterhit",
+          "appleMusic": "https://music.apple.com/us/album/masterhit/258950479?i=258951044"
+        }
+      },
+      {
+        "id": "nitzer-ebb-join-in-the-chant",
+        "title": "Join in the Chant",
+        "artists": ["Nitzer Ebb"],
+        "released": "1987-05-11",
+        "kind": "alltime",
+        "reason": {
+          "en": "Nitzer Ebb's 1987 Mute single, a chanted, stomping EBM record DJs still pick, on DJ Mag's classic EBM list.",
+          "tr": "Nitzer Ebb'in Mute'tan 1987 single'ı; DJ'lerin hâlâ çaldığı, slogan gibi bağıran, ayak yere vuran bir EBM plağı, DJ Mag'in klasik EBM listesinde."
+        },
+        "evidence": [],
+        "duration": 366,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/17/8c/9e/178c9e6e-5d5c-1a5e-6fab-b872ed3df95c/00720642415528.rgb.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/20/0a/34200a5f-d49b-4c00-df1f-d9c1ae36d50a/mzaf_15218584705542577947.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Nitzer%20Ebb%20Join%20in%20the%20Chant",
+          "appleMusic": "https://music.apple.com/us/album/join-in-the-chant/1444129568?i=1444130121"
+        }
+      },
+      {
+        "id": "liaisons-dangereuses-etre-assis-ou-danser",
+        "title": "Etre Assis Ou Danser",
+        "artists": ["Liaisons Dangereuses"],
+        "released": "1981-10-01",
+        "kind": "alltime",
+        "reason": {
+          "en": "Liaisons Dangereuses' 1981 cold-wave sequencer track, one of the roots of EBM, on Mixmag's best early EBM and new beat list.",
+          "tr": "Liaisons Dangereuses'ın 1981 cold wave sequencer parçası, EBM'in köklerinden; Mixmag'in erken dönem en iyi EBM ve new beat listesinde."
+        },
+        "evidence": [],
+        "duration": 204,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/17/d2/a1/17d2a120-f1dd-a41e-f1f7-4dc10caa2c14/7640153361288.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/26/08/172608bd-aa77-4a33-29e5-f751ba360155/mzaf_1359455430990921562.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Liaisons%20Dangereuses%20Etre%20Assis%20Ou%20Danser",
+          "appleMusic": "https://music.apple.com/us/album/etre-assis-ou-danser/668045011?i=668045214"
+        }
+      },
+      {
+        "id": "chloe-caillet-moonwalk",
+        "title": "Moonwalk",
+        "artists": ["Chloé Caillet"],
+        "released": "2023-03-24",
+        "kind": "alltime",
+        "reason": {
+          "en": "Chloé Caillet's 2023 Innervisions cut, a dark, driving bassline with deadpan vocals, among Beatportal's best tracks of that year.",
+          "tr": "Chloé Caillet'nin Innervisions'tan 2023 parçası; karanlık, sürükleyici bas ve duygusuz vokal, Beatportal'ın o yılın en iyileri arasında."
+        },
+        "evidence": [],
+        "duration": 325,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d8/64/04/d8640432-cd84-57ae-d745-9fd32c410fca/810458018676.png/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/85/7a/7d857a9d-758e-976a-ea63-99f662e4467b/mzaf_12410177208652768034.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Chlo%C3%A9%20Caillet%20Moonwalk",
+          "appleMusic": "https://music.apple.com/us/album/moonwalk/1676091469?i=1676091471"
+        }
+      },
+      {
+        "id": "niv-ast-tutto-bene",
+        "title": "Tutto Bene",
+        "artists": ["Niv Ast"],
+        "released": "2023-07-07",
+        "kind": "alltime",
+        "reason": {
+          "en": "Niv Ast's 2023 dark-disco track on Red Axes' label Disco Halal, with Ruty Klein's vocal, back in Bandcamp's Indie Dance best-sellers.",
+          "tr": "Niv Ast'in Red Axes'in plak şirketi Disco Halal'dan 2023 dark disco parçası, vokal Ruty Klein; Bandcamp Indie Dance çok satanlarına geri döndü."
+        },
+        "evidence": [],
+        "duration": 200,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/e1/13/e0e11342-7376-b20a-2fc6-85b29783b572/197338652015.png/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/8a/80/cf8a8083-b736-360c-b471-76dd78a9241f/mzaf_3697428402699922161.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Niv%20Ast%20Tutto%20Bene",
+          "appleMusic": "https://music.apple.com/us/album/tutto-bene-feat-ruty-klein-radio-edit/1801305964?i=1801305966"
+        }
+      }
+    ]
+  }
+}
