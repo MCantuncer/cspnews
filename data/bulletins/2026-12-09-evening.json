@@ -1798,6 +1798,33 @@
       "live": {
         "source": "espn",
         "ref": "soccer/uefa.champions/401915281"
+      },
+      "scorers": [
+        {
+          "side": "away",
+          "name": "Matteo Guendouzi",
+          "minutes": ["26'"]
+        },
+        {
+          "side": "home",
+          "name": "Samuel Adeniran",
+          "minutes": ["58'"],
+          "photo": "espn-318956"
+        },
+        {
+          "side": "away",
+          "name": "Mason Greenwood",
+          "minutes": ["76'"]
+        },
+        {
+          "side": "home",
+          "name": "Christoph Lang",
+          "minutes": ["83'"]
+        }
+      ],
+      "result": {
+        "home": 2,
+        "away": 2
       }
     },
     {
@@ -1828,7 +1855,46 @@
       "live": {
         "source": "espn",
         "ref": "soccer/uefa.champions/401915367"
-      }
+      },
+      "scorers": [
+        {
+          "side": "away",
+          "name": "Kylian Mbappé",
+          "minutes": ["2'", "19'"]
+        },
+        {
+          "side": "away",
+          "name": "Yan Diomande",
+          "minutes": ["4'"]
+        },
+        {
+          "side": "home",
+          "name": "Martin Ødegaard",
+          "minutes": ["13'"]
+        },
+        {
+          "side": "home",
+          "name": "Viktor Gyökeres",
+          "minutes": ["38'"]
+        },
+        {
+          "side": "away",
+          "name": "Jude Bellingham",
+          "minutes": ["45+3'"]
+        }
+      ],
+      "result": {
+        "home": 2,
+        "away": 4
+      },
+      "lines": [
+        {
+          "person": "arda-guler",
+          "goals": 0,
+          "assists": 0,
+          "minutes": 90
+        }
+      ]
     },
     {
       "id": "espn-401915368",
@@ -1860,7 +1926,35 @@
       "live": {
         "source": "espn",
         "ref": "soccer/uefa.champions/401915368"
-      }
+      },
+      "scorers": [
+        {
+          "side": "away",
+          "name": "Federico Dimarco",
+          "minutes": ["44'"]
+        },
+        {
+          "side": "home",
+          "name": "Serhou Guirassy",
+          "minutes": ["63'"],
+          "penalty": true
+        },
+        {
+          "side": "home",
+          "name": "Maximilian Beier",
+          "minutes": ["90+5'"]
+        }
+      ],
+      "result": {
+        "home": 2,
+        "away": 1
+      },
+      "lines": [
+        {
+          "person": "hakan-calhanoglu",
+          "didNotPlay": "notInSquad"
+        }
+      ]
     }
   ]
 }
