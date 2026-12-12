@@ -149,7 +149,7 @@
           ],
           "place": {
             "name": "Beylikdüzü",
-            "lat": 41.0,
+            "lat": 41,
             "lon": 28.64,
             "region": "Istanbul, Türkiye"
           },
@@ -231,7 +231,7 @@
           ],
           "place": {
             "name": "Beylikdüzü",
-            "lat": 41.0,
+            "lat": 41,
             "lon": 28.64,
             "region": "Istanbul, Türkiye"
           },
@@ -1491,6 +1491,106 @@
           "question": "Artificial Analysis, GPT-6.3 Astra’yı Intelligence Index’te kaçıncı sıraya koydu?",
           "options": ["Birinci", "İkinci", "Dördüncü"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "euroleague-e2026-160",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["cedi-osman"],
+      "name": {
+        "en": "Cedi Osman",
+        "tr": "Cedi Osman"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Panathinaikos AKTOR Athens",
+        "ours": true,
+        "team": "panathinaikos-aktor-athens"
+      },
+      "away": {
+        "name": "Olympiacos Piraeus",
+        "ours": false,
+        "team": "olympiacos-piraeus"
+      },
+      "startsAt": "2026-12-11T19:15:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/160"
+      },
+      "result": {
+        "home": 83,
+        "away": 76
+      }
+    },
+    {
+      "id": "espn-401884705",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["can-uzun"],
+      "name": {
+        "en": "Can Uzun",
+        "tr": "Can Uzun"
+      },
+      "competition": {
+        "en": "Bundesliga",
+        "tr": "Bundesliga"
+      },
+      "home": {
+        "name": "Borussia Mönchengladbach",
+        "short": "Gladbach",
+        "ours": false,
+        "team": "borussia-monchengladbach"
+      },
+      "away": {
+        "name": "Eintracht Frankfurt",
+        "short": "Frankfurt",
+        "ours": true,
+        "team": "eintracht-frankfurt"
+      },
+      "startsAt": "2026-12-12T17:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/ger.1/401884705"
+      }
+    },
+    {
+      "id": "espn-401910092",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "away": {
+        "name": "Orlando Magic",
+        "short": "Magic",
+        "ours": false,
+        "team": "orlando-magic"
+      },
+      "startsAt": "2026-12-13T00:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910092"
       }
     }
   ]
