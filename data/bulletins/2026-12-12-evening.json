@@ -10,117 +10,6 @@
       "sourceLanguage": "tr",
       "label": "confirmed",
       "developing": true,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-12T11:09:43.000Z",
-          "sourceId": "a-haber"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-12T11:30:00.000Z",
-          "sourceId": "hurriyet"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-12T11:30:00.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-12T12:07:36.000Z",
-          "sourceId": "sozcu"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-12T12:15:00.000Z",
-          "sourceId": "cumhuriyet"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-12T13:06:04.000Z",
-          "sourceId": "haberturk"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-12T13:08:26.000Z",
-          "sourceId": "ntv"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-12T13:13:07.000Z",
-          "sourceId": "diken"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-12T13:51:38.000Z",
-          "sourceId": "medyascope"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-12T13:57:35.000Z",
-          "sourceId": "aa-tr"
-        }
-      ],
-      "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1d30f12e3f29d06ac17b37.jpg",
-        "sourceId": "hurriyet",
-        "sourceName": "Hürriyet",
-        "articleUrl": "https://www.hurriyet.com.tr/gundem/mhp-lideri-bahceli-siyaset-kendini-guncellemeli-43411595"
-      },
-      "sources": [
-        {
-          "sourceId": "a-haber",
-          "url": "https://www.ahaber.com.tr/gundem/2026/12/12/mhp-lideri-bahceliden-kayyum-cikisi-goreve-geri-donmeliler",
-          "confirms": true
-        },
-        {
-          "sourceId": "sabah",
-          "url": "https://www.sabah.com.tr/gundem/2026/12/12/mhp-lideri-devlet-bahceliden-onemli-aciklamalar",
-          "confirms": false
-        },
-        {
-          "sourceId": "hurriyet",
-          "url": "https://www.hurriyet.com.tr/gundem/mhp-lideri-bahceli-siyaset-kendini-guncellemeli-43411595",
-          "confirms": true
-        },
-        {
-          "sourceId": "sozcu",
-          "url": "https://www.sozcu.com.tr/son-dakika-mhp-lideri-bahceli-konusuyor-p389010",
-          "confirms": true
-        },
-        {
-          "sourceId": "cumhuriyet",
-          "url": "https://www.cumhuriyet.com.tr/turkiye/devlet-behceli-den-ozgur-ozel-in-dokunulmazligina-iliskin-aciklama-2564311",
-          "confirms": true
-        },
-        {
-          "sourceId": "haberturk",
-          "url": "https://www.haberturk.com/mhp-lideri-devlet-bahceli-den-aciklamalar-3934445",
-          "confirms": true
-        },
-        {
-          "sourceId": "ntv",
-          "url": "https://www.ntv.com.tr/turkiye/bahceli-bir-partinin-genel-baskaninin-dokunulmazliginin-kaldirilmasini-dogru-bulmam-1755178",
-          "confirms": true
-        },
-        {
-          "sourceId": "diken",
-          "url": "https://www.diken.com.tr/bahceli-dokunulmazlik-tartismasinin-son-bulmasini-istedi/",
-          "confirms": true
-        },
-        {
-          "sourceId": "medyascope",
-          "url": "https://medyascope.tv/2026/12/12/devlet-bahceli-kayyim-uygulamasiyla-ilgili-konustu-bir-ahmetimiz-daha-var/",
-          "confirms": true
-        },
-        {
-          "sourceId": "aa-tr",
-          "url": "https://www.aa.com.tr/tr/gundem/mhp-genel-baskani-bahceli-tbmmde-kurulan-izleme-komisyonu-artik-soz-meclisindir/4156833",
-          "confirms": true
-        }
-      ],
       "versions": {
         "en": {
           "shortTitle": "Bahçeli backs Özel on immunity",
@@ -299,6 +188,117 @@
           ]
         }
       },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-12T11:09:43.000Z",
+          "sourceId": "a-haber"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-12T11:30:00.000Z",
+          "sourceId": "hurriyet"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-12T11:30:00.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-12T12:07:36.000Z",
+          "sourceId": "sozcu"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-12T12:15:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-12T13:06:04.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-12T13:08:26.000Z",
+          "sourceId": "ntv"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-12T13:13:07.000Z",
+          "sourceId": "diken"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-12T13:51:38.000Z",
+          "sourceId": "medyascope"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-12T13:57:35.000Z",
+          "sourceId": "aa-tr"
+        }
+      ],
+      "image": {
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b1d30f12e3f29d06ac17b37.jpg",
+        "sourceId": "hurriyet",
+        "sourceName": "Hürriyet",
+        "articleUrl": "https://www.hurriyet.com.tr/gundem/mhp-lideri-bahceli-siyaset-kendini-guncellemeli-43411595"
+      },
+      "sources": [
+        {
+          "sourceId": "a-haber",
+          "url": "https://www.ahaber.com.tr/gundem/2026/12/12/mhp-lideri-bahceliden-kayyum-cikisi-goreve-geri-donmeliler",
+          "confirms": true
+        },
+        {
+          "sourceId": "sabah",
+          "url": "https://www.sabah.com.tr/gundem/2026/12/12/mhp-lideri-devlet-bahceliden-onemli-aciklamalar",
+          "confirms": false
+        },
+        {
+          "sourceId": "hurriyet",
+          "url": "https://www.hurriyet.com.tr/gundem/mhp-lideri-bahceli-siyaset-kendini-guncellemeli-43411595",
+          "confirms": true
+        },
+        {
+          "sourceId": "sozcu",
+          "url": "https://www.sozcu.com.tr/son-dakika-mhp-lideri-bahceli-konusuyor-p389010",
+          "confirms": true
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/devlet-behceli-den-ozgur-ozel-in-dokunulmazligina-iliskin-aciklama-2564311",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/mhp-lideri-devlet-bahceli-den-aciklamalar-3934445",
+          "confirms": true
+        },
+        {
+          "sourceId": "ntv",
+          "url": "https://www.ntv.com.tr/turkiye/bahceli-bir-partinin-genel-baskaninin-dokunulmazliginin-kaldirilmasini-dogru-bulmam-1755178",
+          "confirms": true
+        },
+        {
+          "sourceId": "diken",
+          "url": "https://www.diken.com.tr/bahceli-dokunulmazlik-tartismasinin-son-bulmasini-istedi/",
+          "confirms": true
+        },
+        {
+          "sourceId": "medyascope",
+          "url": "https://medyascope.tv/2026/12/12/devlet-bahceli-kayyim-uygulamasiyla-ilgili-konustu-bir-ahmetimiz-daha-var/",
+          "confirms": true
+        },
+        {
+          "sourceId": "aa-tr",
+          "url": "https://www.aa.com.tr/tr/gundem/mhp-genel-baskani-bahceli-tbmmde-kurulan-izleme-komisyonu-artik-soz-meclisindir/4156833",
+          "confirms": true
+        }
+      ],
       "publishedAt": "2026-12-12T18:30:00+03:00",
       "updatedAt": "2026-12-12T18:30:00+03:00"
     },
@@ -308,87 +308,6 @@
       "sourceLanguage": "tr",
       "label": "confirmed",
       "developing": false,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-12T09:22:00.000Z",
-          "sourceId": "cumhuriyet"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-12T10:41:18.000Z",
-          "sourceId": "sabah"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-12T10:41:18.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-12T12:43:07.000Z",
-          "sourceId": "aa-tr"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-12T12:48:06.000Z",
-          "sourceId": "haberturk"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-12T13:01:27.000Z",
-          "sourceId": "ntv"
-        }
-      ],
-      "image": {
-        "url": "https://media.cumhuriyet.com.tr/Archive/8b4d90c2-72e0-44d1-9331-ae8771a7a2b8.jpg",
-        "sourceId": "cumhuriyet",
-        "sourceName": "Cumhuriyet",
-        "articleUrl": "https://www.cumhuriyet.com.tr/turkiye/haydarpasa-ve-sirkeci-garlari-icin-tarih-verildi-bakan-ersoy-dan-aciklama-2564267"
-      },
-      "sources": [
-        {
-          "sourceId": "cumhuriyet",
-          "url": "https://www.cumhuriyet.com.tr/turkiye/haydarpasa-ve-sirkeci-garlari-icin-tarih-verildi-bakan-ersoy-dan-aciklama-2564267",
-          "confirms": true
-        },
-        {
-          "sourceId": "sabah",
-          "url": "https://www.sabah.com.tr/ekonomi/haydarpasa-garinda-13-yil-sonra-bir-ilk-tren-sesleri-yeniden-yukseldi-iste-yeni-donem-plani-7720696",
-          "confirms": true
-        },
-        {
-          "sourceId": "a-haber",
-          "url": "https://www.ahaber.com.tr/gundem/2026/12/12/haydarpasa-garinda-13-yil-sonra-tarihi-gun-yerli-ve-milli-hizli-trenle-ilk-test-surusu",
-          "confirms": false
-        },
-        {
-          "sourceId": "onedio",
-          "url": "https://onedio.com/haber/13-yil-sonra-sessizligini-bozdu-sirkeci-ve-haydarpasa-icin-tarih-verdi-1402214",
-          "confirms": false
-        },
-        {
-          "sourceId": "aa-tr",
-          "url": "https://www.aa.com.tr/tr/ekonomi/bakan-uraloglu-haydarpasa-garini-yeniden-tren-sesiyle-bulusturmanin-mutlulugunu-yasiyoruz/4156782",
-          "confirms": true
-        },
-        {
-          "sourceId": "haberturk",
-          "url": "https://www.haberturk.com/haydarpasa-gari-na-13-yil-sonra-tren-geldi-sehirlerarasi-seferler-icin-ilk-adim-atildi-3934465-ekonomi",
-          "confirms": true
-        },
-        {
-          "sourceId": "ntv",
-          "url": "https://www.ntv.com.tr/turkiye/galeri-haydarpasa-garinda-13-yil-sonra-ilk-tren-sesi-1755179",
-          "confirms": true
-        },
-        {
-          "sourceId": "ntv-yasam",
-          "url": "https://www.ntv.com.tr/yasam/bakan-ersoy-sirkeci-ve-haydarpasa-icin-tarih-verdi-1755136",
-          "confirms": false
-        }
-      ],
       "versions": {
         "en": {
           "shortTitle": "A train reaches Haydarpaşa again",
@@ -463,7 +382,7 @@
           ],
           "place": {
             "name": "Haydarpaşa Station",
-            "lat": 41.0,
+            "lat": 41,
             "lon": 29.02,
             "region": "Istanbul, Türkiye"
           },
@@ -546,7 +465,7 @@
           ],
           "place": {
             "name": "Haydarpaşa Garı",
-            "lat": 41.0,
+            "lat": 41,
             "lon": 29.02,
             "region": "İstanbul, Türkiye"
           },
@@ -558,6 +477,87 @@
           ]
         }
       },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-12T09:22:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-12T10:41:18.000Z",
+          "sourceId": "sabah"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-12T10:41:18.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-12T12:43:07.000Z",
+          "sourceId": "aa-tr"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-12T12:48:06.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-12T13:01:27.000Z",
+          "sourceId": "ntv"
+        }
+      ],
+      "image": {
+        "url": "https://media.cumhuriyet.com.tr/Archive/8b4d90c2-72e0-44d1-9331-ae8771a7a2b8.jpg",
+        "sourceId": "cumhuriyet",
+        "sourceName": "Cumhuriyet",
+        "articleUrl": "https://www.cumhuriyet.com.tr/turkiye/haydarpasa-ve-sirkeci-garlari-icin-tarih-verildi-bakan-ersoy-dan-aciklama-2564267"
+      },
+      "sources": [
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/haydarpasa-ve-sirkeci-garlari-icin-tarih-verildi-bakan-ersoy-dan-aciklama-2564267",
+          "confirms": true
+        },
+        {
+          "sourceId": "sabah",
+          "url": "https://www.sabah.com.tr/ekonomi/haydarpasa-garinda-13-yil-sonra-bir-ilk-tren-sesleri-yeniden-yukseldi-iste-yeni-donem-plani-7720696",
+          "confirms": true
+        },
+        {
+          "sourceId": "a-haber",
+          "url": "https://www.ahaber.com.tr/gundem/2026/12/12/haydarpasa-garinda-13-yil-sonra-tarihi-gun-yerli-ve-milli-hizli-trenle-ilk-test-surusu",
+          "confirms": false
+        },
+        {
+          "sourceId": "onedio",
+          "url": "https://onedio.com/haber/13-yil-sonra-sessizligini-bozdu-sirkeci-ve-haydarpasa-icin-tarih-verdi-1402214",
+          "confirms": false
+        },
+        {
+          "sourceId": "aa-tr",
+          "url": "https://www.aa.com.tr/tr/ekonomi/bakan-uraloglu-haydarpasa-garini-yeniden-tren-sesiyle-bulusturmanin-mutlulugunu-yasiyoruz/4156782",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/haydarpasa-gari-na-13-yil-sonra-tren-geldi-sehirlerarasi-seferler-icin-ilk-adim-atildi-3934465-ekonomi",
+          "confirms": true
+        },
+        {
+          "sourceId": "ntv",
+          "url": "https://www.ntv.com.tr/turkiye/galeri-haydarpasa-garinda-13-yil-sonra-ilk-tren-sesi-1755179",
+          "confirms": true
+        },
+        {
+          "sourceId": "ntv-yasam",
+          "url": "https://www.ntv.com.tr/yasam/bakan-ersoy-sirkeci-ve-haydarpasa-icin-tarih-verdi-1755136",
+          "confirms": false
+        }
+      ],
       "publishedAt": "2026-12-12T18:30:00+03:00",
       "updatedAt": "2026-12-12T18:30:00+03:00"
     },
@@ -567,52 +567,6 @@
       "sourceLanguage": "en",
       "label": "confirmed",
       "developing": false,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-12T11:14:55.000Z",
-          "sourceId": "bbc-world"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-12T11:22:22.000Z",
-          "sourceId": "guardian-ai"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-12T11:22:22.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-12T11:58:08.000Z",
-          "sourceId": "scmp-world"
-        }
-      ],
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
-        "sourceId": "bbc-world",
-        "sourceName": "BBC News World",
-        "articleUrl": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
-      },
-      "sources": [
-        {
-          "sourceId": "bbc-world",
-          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-          "confirms": true
-        },
-        {
-          "sourceId": "guardian-ai",
-          "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
-          "confirms": true
-        },
-        {
-          "sourceId": "scmp-world",
-          "url": "https://www.scmp.com/news/world/europe/article/3377840/data-breach-hits-european-airlines-including-ryanair-wizz-air",
-          "confirms": true
-        }
-      ],
       "versions": {
         "en": {
           "shortTitle": "Payment firm breach hits 575,000",
@@ -785,6 +739,52 @@
           ]
         }
       },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-12T11:14:55.000Z",
+          "sourceId": "bbc-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-12T11:22:22.000Z",
+          "sourceId": "guardian-ai"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-12T11:22:22.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-12T11:58:08.000Z",
+          "sourceId": "scmp-world"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
+        "sourceId": "bbc-world",
+        "sourceName": "BBC News World",
+        "articleUrl": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "guardian-ai",
+          "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
+          "confirms": true
+        },
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/news/world/europe/article/3377840/data-breach-hits-european-airlines-including-ryanair-wizz-air",
+          "confirms": true
+        }
+      ],
       "publishedAt": "2026-12-12T18:30:00+03:00",
       "updatedAt": "2026-12-12T18:30:00+03:00"
     },
@@ -794,92 +794,6 @@
       "sourceLanguage": "en",
       "label": "confirmed",
       "developing": false,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-12T08:11:27.000Z",
-          "sourceId": "euronews-en"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-12T08:35:15.000Z",
-          "sourceId": "al-jazeera"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-12T08:35:15.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-12T08:36:07.000Z",
-          "sourceId": "france-24"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-12T09:12:37.000Z",
-          "sourceId": "scmp-world"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-12T09:18:01.000Z",
-          "sourceId": "npr-world"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-12T11:33:13.000Z",
-          "sourceId": "bbc-world"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-12T14:17:52.000Z",
-          "sourceId": "guardian-world"
-        }
-      ],
-      "image": {
-        "url": "https://s.france24.com/media/display/03de9b9a-f630-11f1-b067-af8654021c81/w:1024/p:16x9/AFP-20261212-E2BB6G7-v1-HighRes-SerbiaExplosionFactoryWeaponry.jpg",
-        "sourceId": "france-24",
-        "sourceName": "France 24",
-        "articleUrl": "https://www.france24.com/en/europe/20261212-what-we-know-the-serbian-factory-blast-devastating-an-entire-town"
-      },
-      "sources": [
-        {
-          "sourceId": "euronews-en",
-          "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated",
-          "confirms": true
-        },
-        {
-          "sourceId": "al-jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
-          "confirms": true
-        },
-        {
-          "sourceId": "france-24",
-          "url": "https://www.france24.com/en/video/20261212-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
-          "confirms": true
-        },
-        {
-          "sourceId": "scmp-world",
-          "url": "https://www.scmp.com/news/world/europe/article/3377833/blast-serbia-explosives-factory-leaves-fatalities-hundreds-injured",
-          "confirms": true
-        },
-        {
-          "sourceId": "npr-world",
-          "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
-          "confirms": true
-        },
-        {
-          "sourceId": "bbc-world",
-          "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-          "confirms": true
-        },
-        {
-          "sourceId": "guardian-world",
-          "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
-          "confirms": true
-        }
-      ],
       "versions": {
         "en": {
           "shortTitle": "Serbian explosives factory blast kills 11",
@@ -1042,6 +956,92 @@
           }
         }
       },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-12T08:11:27.000Z",
+          "sourceId": "euronews-en"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-12T08:35:15.000Z",
+          "sourceId": "al-jazeera"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-12T08:35:15.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-12T08:36:07.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-12T09:12:37.000Z",
+          "sourceId": "scmp-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-12T09:18:01.000Z",
+          "sourceId": "npr-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-12T11:33:13.000Z",
+          "sourceId": "bbc-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-12T14:17:52.000Z",
+          "sourceId": "guardian-world"
+        }
+      ],
+      "image": {
+        "url": "https://s.france24.com/media/display/03de9b9a-f630-11f1-b067-af8654021c81/w:1024/p:16x9/AFP-20261212-E2BB6G7-v1-HighRes-SerbiaExplosionFactoryWeaponry.jpg",
+        "sourceId": "france-24",
+        "sourceName": "France 24",
+        "articleUrl": "https://www.france24.com/en/europe/20261212-what-we-know-the-serbian-factory-blast-devastating-an-entire-town"
+      },
+      "sources": [
+        {
+          "sourceId": "euronews-en",
+          "url": "https://www.euronews.com/2026/12/12/major-explosion-in-serbia-hundreds-injured-village-evacuated",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/video/20261212-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+          "confirms": true
+        },
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/news/world/europe/article/3377833/blast-serbia-explosives-factory-leaves-fatalities-hundreds-injured",
+          "confirms": true
+        },
+        {
+          "sourceId": "npr-world",
+          "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+          "confirms": true
+        }
+      ],
       "publishedAt": "2026-12-12T18:30:00+03:00",
       "updatedAt": "2026-12-12T18:30:00+03:00"
     },
@@ -1051,82 +1051,6 @@
       "sourceLanguage": "en",
       "label": "confirmed",
       "developing": false,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-12T08:31:25.000Z",
-          "sourceId": "euronews-en"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-12T09:13:00.000Z",
-          "sourceId": "dw-world"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-12T09:13:00.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-12T09:27:35.000Z",
-          "sourceId": "france-24"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-12T11:40:51.000Z",
-          "sourceId": "al-jazeera"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-12T13:56:31.000Z",
-          "sourceId": "bbc-world"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-12T14:05:15.000Z",
-          "sourceId": "npr-world"
-        }
-      ],
-      "image": {
-        "url": "https://s.france24.com/media/display/f1400536-f635-11f1-8d07-79671445f994/w:1024/p:16x9/2026-12-12T131634Z-197210246-RC2C6PAGPWE3-RTRMADP-3-SPAIN-POLITICS-CATALONIA.jpg",
-        "sourceId": "france-24",
-        "sourceName": "France 24",
-        "articleUrl": "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile"
-      },
-      "sources": [
-        {
-          "sourceId": "euronews-en",
-          "url": "https://www.euronews.com/2026/12/12/puigdemont-returns-to-barcelona-a-free-man-as-catalan-independence-movement-loses-momentum",
-          "confirms": true
-        },
-        {
-          "sourceId": "dw-world",
-          "url": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-world-4025-rdf",
-          "confirms": true
-        },
-        {
-          "sourceId": "france-24",
-          "url": "https://www.france24.com/en/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nearly-a-decade-in-exile",
-          "confirms": true
-        },
-        {
-          "sourceId": "al-jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile?traffic_source=rss",
-          "confirms": true
-        },
-        {
-          "sourceId": "bbc-world",
-          "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
-          "confirms": true
-        },
-        {
-          "sourceId": "npr-world",
-          "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
-          "confirms": true
-        }
-      ],
       "versions": {
         "en": {
           "shortTitle": "Puigdemont returns to Barcelona",
@@ -1324,6 +1248,82 @@
           ]
         }
       },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-12T08:31:25.000Z",
+          "sourceId": "euronews-en"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-12T09:13:00.000Z",
+          "sourceId": "dw-world"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-12T09:13:00.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-12T09:27:35.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-12T11:40:51.000Z",
+          "sourceId": "al-jazeera"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-12T13:56:31.000Z",
+          "sourceId": "bbc-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-12T14:05:15.000Z",
+          "sourceId": "npr-world"
+        }
+      ],
+      "image": {
+        "url": "https://s.france24.com/media/display/f1400536-f635-11f1-8d07-79671445f994/w:1024/p:16x9/2026-12-12T131634Z-197210246-RC2C6PAGPWE3-RTRMADP-3-SPAIN-POLITICS-CATALONIA.jpg",
+        "sourceId": "france-24",
+        "sourceName": "France 24",
+        "articleUrl": "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile"
+      },
+      "sources": [
+        {
+          "sourceId": "euronews-en",
+          "url": "https://www.euronews.com/2026/12/12/puigdemont-returns-to-barcelona-a-free-man-as-catalan-independence-movement-loses-momentum",
+          "confirms": true
+        },
+        {
+          "sourceId": "dw-world",
+          "url": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-world-4025-rdf",
+          "confirms": true
+        },
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nearly-a-decade-in-exile",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile?traffic_source=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "npr-world",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+          "confirms": true
+        }
+      ],
       "publishedAt": "2026-12-12T18:30:00+03:00",
       "updatedAt": "2026-12-12T18:30:00+03:00"
     },
@@ -1333,62 +1333,6 @@
       "sourceLanguage": "en",
       "label": "confirmed",
       "developing": false,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-12T02:07:26.000Z",
-          "sourceId": "france-24"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-12T02:49:09.000Z",
-          "sourceId": "scmp-world"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-12T02:49:09.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-12T03:54:14.000Z",
-          "sourceId": "bbc-world"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-12T07:47:21.000Z",
-          "sourceId": "al-jazeera"
-        }
-      ],
-      "image": {
-        "url": "https://s.france24.com/media/display/c69c2c34-f5d0-11f1-b241-f7e012e49acf/w:1024/p:16x9/ebe5fc63b5615b6af6ae8155f4781cf30bc8fdf3.jpg",
-        "sourceId": "france-24",
-        "sourceName": "France 24",
-        "articleUrl": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown"
-      },
-      "sources": [
-        {
-          "sourceId": "france-24",
-          "url": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown",
-          "confirms": true
-        },
-        {
-          "sourceId": "scmp-world",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377812/us-senate-passes-bill-keep-government-open-sends-it-trump",
-          "confirms": true
-        },
-        {
-          "sourceId": "bbc-world",
-          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-          "confirms": true
-        },
-        {
-          "sourceId": "al-jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss",
-          "confirms": true
-        }
-      ],
       "versions": {
         "en": {
           "shortTitle": "Senate averts a Christmas shutdown",
@@ -1576,6 +1520,62 @@
           ]
         }
       },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-12T02:07:26.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-12T02:49:09.000Z",
+          "sourceId": "scmp-world"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-12T02:49:09.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-12T03:54:14.000Z",
+          "sourceId": "bbc-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-12T07:47:21.000Z",
+          "sourceId": "al-jazeera"
+        }
+      ],
+      "image": {
+        "url": "https://s.france24.com/media/display/c69c2c34-f5d0-11f1-b241-f7e012e49acf/w:1024/p:16x9/ebe5fc63b5615b6af6ae8155f4781cf30bc8fdf3.jpg",
+        "sourceId": "france-24",
+        "sourceName": "France 24",
+        "articleUrl": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown"
+      },
+      "sources": [
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown",
+          "confirms": true
+        },
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377812/us-senate-passes-bill-keep-government-open-sends-it-trump",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss",
+          "confirms": true
+        }
+      ],
       "publishedAt": "2026-12-12T18:30:00+03:00",
       "updatedAt": "2026-12-12T18:30:00+03:00"
     }
@@ -1621,6 +1621,72 @@
           "question": "Ekimdeki ankete göre Katalanların yüzde kaçı bağımsızlığı destekliyor?",
           "options": ["%43", "%50", "%61"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401884705",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["can-uzun"],
+      "name": {
+        "en": "Can Uzun",
+        "tr": "Can Uzun"
+      },
+      "competition": {
+        "en": "Bundesliga",
+        "tr": "Bundesliga"
+      },
+      "home": {
+        "name": "Borussia Mönchengladbach",
+        "short": "Gladbach",
+        "ours": false,
+        "team": "borussia-monchengladbach"
+      },
+      "away": {
+        "name": "Eintracht Frankfurt",
+        "short": "Frankfurt",
+        "ours": true,
+        "team": "eintracht-frankfurt"
+      },
+      "startsAt": "2026-12-12T17:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/ger.1/401884705"
+      }
+    },
+    {
+      "id": "espn-401910092",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "away": {
+        "name": "Orlando Magic",
+        "short": "Magic",
+        "ours": false,
+        "team": "orlando-magic"
+      },
+      "startsAt": "2026-12-13T00:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910092"
       }
     }
   ]
