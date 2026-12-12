@@ -1,0 +1,1585 @@
+{
+  "version": 2,
+  "slot": "morning",
+  "publishAt": "2026-12-12T07:30:00+03:00",
+  "writtenAt": "2026-12-12T06:57:56+03:00",
+  "stories": [
+    {
+      "id": "79108796b42cd862",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": false,
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-11T14:30:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-11T20:26:37.000Z",
+          "sourceId": "hurriyet"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-11T20:26:37.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-11T20:29:17.000Z",
+          "sourceId": "diken"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-11T20:34:37.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-11T22:54:39.000Z",
+          "sourceId": "bbc-turkce"
+        }
+      ],
+      "image": {
+        "url": "https://media.cumhuriyet.com.tr/Archive/8ef4718c-17bc-4e2a-8e1f-0ea89845370a.jpg",
+        "sourceId": "cumhuriyet",
+        "sourceName": "Cumhuriyet",
+        "articleUrl": "https://www.cumhuriyet.com.tr/siyaset/savciliktaki-ifadesi-bitti-mevlut-imamoglu-na-tutuklama-istemi-2564109"
+      },
+      "sources": [
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/imamoglu-insaat-sorusturmasi-mevlut-imamoglu-tutuklandi-2564170",
+          "confirms": true
+        },
+        {
+          "sourceId": "hurriyet",
+          "url": "https://www.hurriyet.com.tr/gundem/mevlut-imamoglu-tutuklandi-43411054",
+          "confirms": true
+        },
+        {
+          "sourceId": "diken",
+          "url": "https://www.diken.com.tr/imamoglu-insaat-sorusturmasi-mevlut-imamoglu-tutuklandi/",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/gundem/son-dakika-mevlut-imamoglu-tutuklandi-3934345",
+          "confirms": true
+        },
+        {
+          "sourceId": "sozcu",
+          "url": "https://www.sozcu.com.tr/mevlut-imamoglu-ruhsata-aykirilik-sorusturmasinda-adliyeye-sevk-edildi-p388806",
+          "confirms": false
+        },
+        {
+          "sourceId": "bbc-turkce",
+          "url": "https://www.bbc.com/turkce/articles/cm9w92l0wvg9o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        }
+      ],
+      "versions": {
+        "en": {
+          "shortTitle": "Mevlüt İmamoğlu jailed pending trial",
+          "title": "Mevlüt İmamoğlu jailed in İmamoğlu İnşaat building permit probe",
+          "summary": {
+            "what": "An Istanbul court ordered the arrest of Mevlüt İmamoğlu, a cousin of jailed mayor Ekrem İmamoğlu, late on Friday in the İmamoğlu İnşaat investigation.",
+            "why": "Prosecutors allege the family firm broke permit rules on four projects in Beylikdüzü and hid it with the help of building inspection firms to make unfair gains.",
+            "next": "Prosecutors have not given the dates of the projects, Diken noted; the company has been under seizure by court order since 19 March 2025."
+          },
+          "body": [
+            {
+              "subhead": "Sent to prison after questioning",
+              "blocks": [
+                {
+                  "text": "Mevlüt İmamoğlu, a relative of jailed Istanbul Metropolitan Mayor Ekrem İmamoğlu, was arrested on Friday night and sent to prison, Hürriyet, Habertürk and Cumhuriyet reported. BBC Türkçe identified him as the mayor’s cousin. He had been detained on 10 December in an investigation into İmamoğlu İnşaat, the construction company founded by the mayor’s father, Diken reported."
+                },
+                {
+                  "text": "After his police questioning he was taken to the courthouse, where the Istanbul Chief Public Prosecutor’s Office took his statement and then referred him to a criminal judgeship of peace with a request for his arrest. The judgeship granted the request, and he was sent to prison once the formalities were complete, Habertürk said. Cumhuriyet had reported the arrest request on Friday afternoon; Diken, citing the news agency ANKA, confirmed that the judgeship ordered the arrest."
+                }
+              ]
+            },
+            {
+              "subhead": "Four projects in Beylikdüzü",
+              "blocks": [
+                {
+                  "text": "The prosecutors’ office is investigating claims that İmamoğlu İnşaat built four projects in Istanbul’s Beylikdüzü district in breach of their building permits. According to the allegations reported by Hürriyet and Habertürk, the irregularities were hidden through collusive arrangements made in advance with building inspection firms, and the company made unfair gains by increasing the usable floor area of the buildings."
+                },
+                {
+                  "text": "Mevlüt İmamoğlu was detained because investigators considered him responsible for these acts, on the basis of statements taken under effective repentance provisions and an examination of account movements, the reports said. Diken noted that the prosecutors’ statement gave no dates for the projects."
+                }
+              ]
+            },
+            {
+              "subhead": "A company already under seizure",
+              "blocks": [
+                {
+                  "text": "Ekrem İmamoğlu and İmamoğlu İnşaat’s general manager, Tuncay Yılmaz, have been in custody since 19 March 2025, Diken reported. The company, which Hasan İmamoğlu founded in 1968, was seized by court order on the same day. Ekrem İmamoğlu, who is also a partner in the firm, has lately been in the news over a university diploma he obtained in Belgium, Diken added."
+                },
+                {
+                  "text": "Sözcü, Diken and Cumhuriyet all ran the arrest late on Friday under the heading of the İmamoğlu İnşaat investigation. None of the reports carried a statement from Mevlüt İmamoğlu or his lawyers about the allegations."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Projects under investigation",
+              "value": "4",
+              "source": "Istanbul prosecutors via Hürriyet"
+            },
+            {
+              "label": "Detained on",
+              "value": "10 Dec",
+              "source": "Diken"
+            },
+            {
+              "label": "Company founded",
+              "value": "1968",
+              "source": "Diken"
+            },
+            {
+              "label": "Company seized on",
+              "value": "19 Mar 2025",
+              "source": "Diken"
+            }
+          ],
+          "place": {
+            "name": "Beylikdüzü",
+            "lat": 41,
+            "lon": 28.64,
+            "region": "Istanbul, Türkiye"
+          },
+          "terms": [
+            {
+              "term": "effective repentance",
+              "note": "A Turkish legal rule that cuts the sentence of a suspect who confesses and helps investigators."
+            },
+            {
+              "term": "criminal judgeship of peace",
+              "note": "A single-judge court that rules on arrests, searches and similar steps during a Turkish investigation, before any trial."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Mevlüt İmamoğlu cezaevine gönderildi",
+          "title": "İmamoğlu İnşaat soruşturmasında Mevlüt İmamoğlu tutuklandı",
+          "summary": {
+            "what": "Tutuklu İBB Başkanı Ekrem İmamoğlu’nun kuzeni Mevlüt İmamoğlu, İmamoğlu İnşaat soruşturmasında cuma gecesi sulh ceza hakimliğince tutuklandı.",
+            "why": "Başsavcılık, şirketin Beylikdüzü’ndeki dört projede ruhsata aykırılıkları yapı denetim firmalarıyla gizleyip haksız kazanç sağladığını iddia ediyor.",
+            "next": "Diken’e göre başsavcılık projelerin tarihini açıklamadı; şirkete 19 Mart 2025’ten bu yana mahkeme kararıyla el konulmuş durumda."
+          },
+          "body": [
+            {
+              "subhead": "İfadenin ardından cezaevine",
+              "blocks": [
+                {
+                  "text": "Tutuklu İstanbul Büyükşehir Belediye Başkanı Ekrem İmamoğlu’nun akrabası Mevlüt İmamoğlu cuma gecesi tutuklanarak cezaevine gönderildi. Haberi Hürriyet, Habertürk ve Cumhuriyet verdi; BBC Türkçe, Mevlüt İmamoğlu’nun Ekrem İmamoğlu’nun kuzeni olduğunu yazdı. Diken’e göre Mevlüt İmamoğlu, belediye başkanının babasının kurduğu İmamoğlu İnşaat’a yönelik soruşturmada 10 Aralık’ta gözaltına alınmıştı."
+                },
+                {
+                  "text": "Emniyetteki işlemleri tamamlanan İmamoğlu adliyeye sevk edildi. İstanbul Cumhuriyet Başsavcılığı ifadesini aldıktan sonra onu tutuklama talebiyle sulh ceza hakimliğine sevk etti. Habertürk’ün haberine göre hakimlik tutuklama kararı verdi ve İmamoğlu işlemlerinin ardından cezaevine gönderildi. Cumhuriyet tutuklama istemini cuma öğleden sonra duyurmuştu; Diken de ANKA’ya dayanarak kararı hakimliğin verdiğini aktardı."
+                }
+              ]
+            },
+            {
+              "subhead": "Beylikdüzü’nde dört proje",
+              "blocks": [
+                {
+                  "text": "Başsavcılık, İmamoğlu İnşaat’ın Beylikdüzü’nde yaptığı dört ayrı projede ruhsata aykırılıklar bulunduğu iddiasını soruşturuyor. Hürriyet ve Habertürk’ün aktardığı iddialara göre bu usulsüzlükler, yapı denetim firmalarıyla önceden muvazaalı biçimde organize olunarak gizlendi ve kullanılabilir emsal alanları artırılarak haksız kazanç elde edildi."
+                },
+                {
+                  "text": "Haberlere göre Mevlüt İmamoğlu, etkin pişmanlık hükümleri kapsamında alınan ifadeler ve incelenen hesap hareketleri doğrultusunda bu eylemlerde sorumluluğu bulunduğu değerlendirilerek gözaltına alındı. Diken, başsavcılığın açıklamasında projelerin tarihlerine dair bilgi verilmediğini hatırlattı."
+                }
+              ]
+            },
+            {
+              "subhead": "El konulmuş bir şirket",
+              "blocks": [
+                {
+                  "text": "Diken’in haberine göre Ekrem İmamoğlu ve İmamoğlu İnşaat Genel Müdürü Tuncay Yılmaz 19 Mart 2025’ten beri tutuklu. Hasan İmamoğlu’nun 1968’de kurduğu şirkete de aynı gün mahkeme kararıyla el konulmuştu. Şirketin ortaklarından Ekrem İmamoğlu son dönemde Belçika’dan aldığı üniversite diplomasıyla gündemdeydi."
+                },
+                {
+                  "text": "Sözcü, Diken ve Cumhuriyet tutuklama haberini cuma gecesi İmamoğlu İnşaat soruşturması başlığıyla verdi. BBC Türkçe de haberi gece saatlerinde Ekrem İmamoğlu’nun kuzeninin tutuklandığı başlığıyla duyurdu. Haberlerin hiçbirinde Mevlüt İmamoğlu’nun ya da avukatlarının iddialara ilişkin bir açıklamasına yer verilmedi."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Soruşturulan proje",
+              "value": "4",
+              "source": "İstanbul Başsavcılığı (Hürriyet)"
+            },
+            {
+              "label": "Gözaltı tarihi",
+              "value": "10 Ara",
+              "source": "Diken"
+            },
+            {
+              "label": "Şirketin kuruluşu",
+              "value": "1968",
+              "source": "Diken"
+            },
+            {
+              "label": "El konulma tarihi",
+              "value": "19 Mar 2025",
+              "source": "Diken"
+            }
+          ],
+          "place": {
+            "name": "Beylikdüzü",
+            "lat": 41,
+            "lon": 28.64,
+            "region": "Istanbul, Türkiye"
+          },
+          "terms": [
+            {
+              "term": "etkin pişmanlık",
+              "note": "Suçunu itiraf edip soruşturmaya yardım eden şüpheliye ceza indirimi sağlayan yasal düzenleme."
+            },
+            {
+              "term": "muvazaa",
+              "note": "Tarafların gerçek niyetini gizlemek için danışıklı, göstermelik anlaşma yapması."
+            },
+            {
+              "term": "emsal",
+              "note": "İmar dilinde bir parsele yapılabilecek toplam inşaat alanını belirleyen oran."
+            }
+          ]
+        }
+      },
+      "publishedAt": "2026-12-12T07:30:00+03:00",
+      "updatedAt": "2026-12-12T07:30:00+03:00"
+    },
+    {
+      "id": "4491ff612291dac8",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": false,
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-11T21:15:14.000Z",
+          "sourceId": "bloomberg-ht"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-11T23:11:11.000Z",
+          "sourceId": "aa-tr"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-11T23:11:11.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-12T02:54:06.000Z",
+          "sourceId": "a-haber"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "bloomberg-ht",
+          "url": "https://www.bloomberght.com/egitimde-guvenlik-tedbirlerini-artiran-genelge-resmi-gazete-de-3797524",
+          "confirms": true
+        },
+        {
+          "sourceId": "aa-tr",
+          "url": "https://www.aa.com.tr/tr/gundem/egitim-sureclerinin-guvenligi-konulu-genelge-resmi-gazetede/4156423",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/gundem/egitim-sureclerinin-guvenligi-konulu-genelge-resmi-gazete-de-3934359",
+          "confirms": false
+        },
+        {
+          "sourceId": "a-haber",
+          "url": "https://www.ahaber.com.tr/gundem/2026/12/12/okullarda-yeni-donem-erdogan-imzaladi-guvenlik-tedbirleri-artiriliyor",
+          "confirms": true
+        }
+      ],
+      "versions": {
+        "en": {
+          "shortTitle": "New school safety circular published",
+          "title": "Erdoğan circular tightens school security and enforces social media age limit",
+          "summary": {
+            "what": "A presidential circular on the safety of education, signed by President Recep Tayyip Erdoğan, was published in the Official Gazette on Saturday.",
+            "why": "It orders tighter school entry controls, police patrols near schools, early detection of children at risk and checks that social networks do not serve under-15s.",
+            "next": "The rules on student discipline will be reviewed in light of court rulings, and the changes needed will be prepared quickly, the circular says."
+          },
+          "body": [
+            {
+              "subhead": "What the circular orders",
+              "blocks": [
+                {
+                  "text": "The circular on the “Safety of Education Processes”, numbered 2026/15 and signed by President Recep Tayyip Erdoğan, was published in Saturday’s Official Gazette, Bloomberg HT and Anadolu Agency reported. It sets out measures to strengthen security in schools and other places of learning and to protect children from violence, abuse, addiction and digital risks."
+                },
+                {
+                  "text": "Physical and technological infrastructure in and around schools will be improved and entry and exit controls made more effective, according to Anadolu Agency. Each school will be assessed at the start of every school year with the School Status Assessment Scale, and standard emergency procedures will be prepared with the relevant institutions and backed by drills. School police officers, safe-education coordinators and patrol teams will stay on duty, and police will keep up public order and traffic checks around schools, especially at opening and closing times, including on street vendors and school buses."
+                }
+              ]
+            },
+            {
+              "subhead": "Children at risk",
+              "blocks": [
+                {
+                  "text": "Children at risk will be identified early through screening by guidance and counselling services, in professional confidentiality and without being labelled, and then followed up, the circular says. Children who miss school or may drop out will be monitored regularly, with home visits to families when needed. Institutions will coordinate more closely to keep the children of seasonal farm workers out of work and in school, and support for foreign students against discrimination and peer bullying will be stepped up."
+                },
+                {
+                  "text": "Students, parents, teachers and school staff will receive training on prevention, early recognition and intervention through standard programmes prepared by the Ministry of National Education. Accessible reporting channels will be set up, and the personal data of people who report will be kept confidential."
+                }
+              ]
+            },
+            {
+              "subhead": "Social media and discipline",
+              "blocks": [
+                {
+                  "text": "The government will monitor how social networks apply the rules that bar them from serving children under 15 and require a separate service for those aged 15 and over, set by Law No. 5651 and a regulation published on 10 October 2026, the circular says. Providers that fail to meet their obligations will face sanctions without delay, Bloomberg HT reported."
+                },
+                {
+                  "text": "The circular also calls for awareness work on cyberbullying, online threats and blackmail, and for programmes that stop children from building their sense of worth on likes, follower counts and popularity. The measures build on a cooperation protocol first put into force on 20 June 2022 and updated by seven ministries on 21 September 2026, Anadolu Agency noted."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Circular number",
+              "value": "2026/15",
+              "source": "Official Gazette via Bloomberg HT"
+            },
+            {
+              "label": "Social media age limit",
+              "value": "15",
+              "source": "Anadolu Agency"
+            },
+            {
+              "label": "Ministries in the protocol",
+              "value": "7",
+              "source": "Anadolu Agency"
+            },
+            {
+              "label": "Protocol first in force",
+              "value": "20 Jun 2022",
+              "source": "Anadolu Agency"
+            }
+          ],
+          "terms": [
+            {
+              "term": "Official Gazette",
+              "note": "Türkiye’s official journal, where laws, decrees and circulars are published; most take effect the day they appear."
+            },
+            {
+              "term": "Law No. 5651",
+              "note": "Türkiye’s 2007 internet law, which governs online publishing and underpins blocking orders and rules for social networks."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Okul güvenliği genelgesi yayımlandı",
+          "title": "Erdoğan imzalı genelge okul güvenliğini artırıyor, sosyal medya yaş sınırı izlenecek",
+          "summary": {
+            "what": "Cumhurbaşkanı Recep Tayyip Erdoğan’ın imzasını taşıyan “Eğitim Süreçlerinin Güvenliği” konulu genelge cumartesi günü Resmi Gazete’de yayımlandı.",
+            "why": "Genelge okul giriş kontrollerini, okul çevresindeki devriyeleri ve risk altındaki çocukların erken tespitini güçlendiriyor; 15 yaş altına sosyal ağ yasağı izlenecek.",
+            "next": "Öğrenci disiplin mevzuatı yargı kararları ışığında gözden geçirilecek ve gerekli düzenlemelerin hazırlığı ivedilikle tamamlanacak."
+          },
+          "body": [
+            {
+              "subhead": "Genelge neler getiriyor",
+              "blocks": [
+                {
+                  "text": "Cumhurbaşkanı Recep Tayyip Erdoğan’ın imzasını taşıyan 2026/15 sayılı “Eğitim Süreçlerinin Güvenliği” konulu genelge, Bloomberg HT ve Anadolu Ajansı’nın haberine göre cumartesi günkü Resmi Gazete’de yayımlandı. Genelge, okullarda ve diğer eğitim ortamlarında güvenliği güçlendirmeyi, çocukları şiddet, istismar, bağımlılık ve dijital risklerden korumayı amaçlıyor."
+                },
+                {
+                  "text": "AA’ya göre eğitim ortamlarında ve çevresinde fiziki ve teknolojik altyapı güçlendirilecek, giriş-çıkış kontrolleri etkinleştirilecek. Okullarda her eğitim öğretim yılı başında “Okul Durum Değerlendirme Ölçeği” ile değerlendirme yapılacak; acil durumlarda uygulanacak standart müdahale usulleri ilgili kurumlarla hazırlanıp tatbikatlarla desteklenecek. Okul kolluk görevlisi, güvenli eğitim koordinasyon görevlisi ve ekip-devriye görevlendirmeleri sürecek; başta giriş-çıkış saatleri olmak üzere okul çevresinde seyyar satıcılar ve öğrenci servislerine yönelik asayiş ve trafik denetimleri devam edecek."
+                }
+              ]
+            },
+            {
+              "subhead": "Risk altındaki çocuklar",
+              "blocks": [
+                {
+                  "text": "Genelgeye göre risk altındaki çocuklar rehberlik ve psikolojik danışma hizmetleriyle, mesleki gizlilik içinde ve etiketlenmelerine yol açmadan taranarak erken tespit edilecek ve izlenecek. Devamsızlık yapan ya da okuldan kopma riski taşıyan çocuklar düzenli takip edilecek, gerekirse ailelere hane ziyaretleri yapılacak. Mevsimlik tarım işçisi ailelerin çocuklarının çalıştırılmasının önlenmesi için kurumlar arası koordinasyon artırılacak; yabancı uyruklu öğrencileri ayrımcılık ve akran zorbalığından korumaya yönelik çalışmalar güçlendirilecek."
+                },
+                {
+                  "text": "Öğrenci, veli, öğretmen ve okul personeline yönelik önleme, erken fark etme ve müdahale eğitimleri, Milli Eğitim Bakanlığı koordinasyonunda hazırlanan standart programlarla verilecek. Erişilebilir bildirim ve başvuru mekanizmaları kurulacak, bildirimde bulunanların kişisel verilerinin gizliliği sağlanacak."
+                }
+              ]
+            },
+            {
+              "subhead": "Sosyal medya ve disiplin",
+              "blocks": [
+                {
+                  "text": "Genelgede, 5651 sayılı Kanun ve 10 Ekim 2026’da yayımlanan yönetmelik uyarınca 15 yaşını doldurmamış çocuklara sosyal ağ hizmeti sunulmaması ve 15 yaşını doldurmuş çocuklara ayrıştırılmış hizmet verilmesi kurallarının uygulanmasının izleneceği belirtildi. Bloomberg HT’ye göre yükümlülüklerini yerine getirmeyen sosyal ağ sağlayıcılarına mevzuattaki yaptırımlar gecikmeden uygulanacak."
+                },
+                {
+                  "text": "Genelge siber zorbalık, çevrim içi tehdit ve şantaja karşı farkındalık çalışmalarının yaygınlaştırılmasını, çocukların değer algısını beğeni, takipçi sayısı ve popülerlik üzerine kurmasının önlenmesini de istiyor. AA, düzenlemenin 20 Haziran 2022’de yürürlüğe giren ve yedi bakanlıkça 21 Eylül 2026’da güncellenen işbirliği protokolüne dayandığını hatırlattı."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Genelge sayısı",
+              "value": "2026/15",
+              "source": "Resmi Gazete (Bloomberg HT)"
+            },
+            {
+              "label": "Sosyal medya yaş sınırı",
+              "value": "15",
+              "source": "Anadolu Ajansı"
+            },
+            {
+              "label": "Protokoldeki bakanlık",
+              "value": "7",
+              "source": "Anadolu Ajansı"
+            },
+            {
+              "label": "Protokolün ilk yürürlüğü",
+              "value": "20 Haz 2022",
+              "source": "Anadolu Ajansı"
+            }
+          ],
+          "terms": [
+            {
+              "term": "genelge",
+              "note": "Cumhurbaşkanının kamu kurumlarına bir konuda nasıl çalışacaklarını bildiren talimatı; yasa değildir, idareyi bağlar."
+            },
+            {
+              "term": "5651 sayılı Kanun",
+              "note": "İnternet yayınlarını düzenleyen 2007 tarihli yasa; erişim engelleri ve sosyal ağ kuralları buna dayanır."
+            },
+            {
+              "term": "ayrıştırılmış hizmet",
+              "note": "Sosyal ağların 15 yaşını doldurmuş çocuklara yetişkinlerden ayrı ve kısıtlı biçimde sunması gereken hizmet."
+            }
+          ]
+        }
+      },
+      "publishedAt": "2026-12-12T07:30:00+03:00",
+      "updatedAt": "2026-12-12T07:30:00+03:00"
+    },
+    {
+      "id": "0c72b2e4a09d6fe3",
+      "section": "tech",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": false,
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-11T14:00:00.000Z",
+          "sourceId": "webrazzi"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-11T16:03:54.000Z",
+          "sourceId": "diken"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-11T16:03:54.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-11T17:31:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-11T19:45:13.000Z",
+          "sourceId": "aa-tr"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "webrazzi",
+          "url": "https://webrazzi.com/2026/12/11/anthropic-yapay-zeka-risk-degerlendirmesini-guncelledi-yeni-modelin-egitimi-ertelendi/",
+          "confirms": true
+        },
+        {
+          "sourceId": "diken",
+          "url": "https://www.diken.com.tr/anthropic-yapay-zekanin-kontrolden-cikma-riski-artti/",
+          "confirms": true
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/bilim-teknoloji/anthropic-e-gore-yapay-zeka-riski-dusuk-olmasina-ragmen-her-gecen-gun-bu-oran-artiyor-2564139",
+          "confirms": true
+        },
+        {
+          "sourceId": "aa-tr",
+          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/anthropic-ceosu-amodeiye-gore-yapay-zekanin-tehditlerine-dair-endiseler-gercege-donusuyor/4156260",
+          "confirms": true
+        }
+      ],
+      "versions": {
+        "en": {
+          "shortTitle": "Anthropic raises its AI risk estimate",
+          "title": "Anthropic raises its AI risk estimate and delays training its next model",
+          "summary": {
+            "what": "Anthropic updated its August risk report: catastrophic risk from misaligned AI has risen, and risk from automated AI research is now rated “uncertain”.",
+            "why": "The company says its internal Model 7 is far more capable than the models it assessed in August, which makes the risks harder to judge, Webrazzi reported.",
+            "next": "Pre-training of its next advanced model is delayed until January 2027 and could be pushed back further; a full risk report is due in the coming months."
+          },
+          "body": [
+            {
+              "subhead": "Two risk ratings move",
+              "blocks": [
+                {
+                  "text": "Anthropic, the AI company behind the chatbot Claude, has published two updates to the risk assessment it released in August, Webrazzi and Cumhuriyet reported. It now says catastrophic risk from misalignment, AI systems acting against human goals, has risen since August, though it still rates it “low”. In August the findings pointed to a “very low” level, but the company set it at “low” as a precaution."
+                },
+                {
+                  "text": "The second rating covers catastrophic risk from using AI models to build the next generation of AI systems. Anthropic moved it from “low” to “uncertain”: it can no longer say with confidence that the risk is low, but calling it medium or high would be an exaggeration, according to Webrazzi. Cybersecurity concerns played a large part, and the company said no developer of advanced models currently has security strong enough to stop well-resourced attackers from stealing model weights."
+                }
+              ]
+            },
+            {
+              "subhead": "Model 7 behind the change",
+              "blocks": [
+                {
+                  "text": "The company stressed that the update was not prompted by any internal incident or observed misaligned behaviour, Cumhuriyet reported. It rests instead on the abilities of an internally used model called Model 7. Diken reported that Anthropic published an 81-page report with its evidence, and warned that the evidence could be read more pessimistically because the model is good at acting without being noticed."
+                },
+                {
+                  "quote": "We have been using the model internally for several weeks and have seen no sign that it has attempted sabotage that would significantly increase catastrophic risk. But we cannot fully rule out that possibility, and this makes our risk assessments uncertain.",
+                  "speaker": "Anthropic",
+                  "sourceId": "diken",
+                  "translated": true
+                },
+                {
+                  "text": "AI research is not yet fully automated, the company said: current models cannot build their successors from scratch on their own. But it has begun to see models produce improvements ready for production from start to finish without human involvement."
+                }
+              ]
+            },
+            {
+              "subhead": "Training put on hold",
+              "blocks": [
+                {
+                  "text": "Anthropic has delayed pre-training of its next advanced model until January 2027 and may extend the pause if there is not enough progress on securing model weights and on alignment, Webrazzi reported. Smaller research, experimental pre-training and post-training of existing models continue. The company is also testing a 14-day waiting period before new models are used in research to advance AI, and has built compute clusters with tightly restricted access. Diken added that more than 100 employees are moving to alignment and safety work."
+                },
+                {
+                  "text": "Chief executive Dario Amodei told CBS’s 60 Minutes that worries he began to have about ten years ago are now taking shape, Anadolu Agency reported. Anthropic called on other AI companies to disclose the risks of their systems, including models used only internally."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Evidence report",
+              "value": "81 pages",
+              "source": "Diken"
+            },
+            {
+              "label": "Pre-training delayed until",
+              "value": "Jan 2027",
+              "source": "Webrazzi"
+            },
+            {
+              "label": "Waiting period being tested",
+              "value": "14 days",
+              "source": "Webrazzi"
+            },
+            {
+              "label": "Staff moved to safety work",
+              "value": "100+",
+              "source": "Diken"
+            }
+          ],
+          "terms": [
+            {
+              "term": "misalignment",
+              "note": "When an AI system pursues goals that differ from what its makers or users intended."
+            },
+            {
+              "term": "model weights",
+              "note": "The learned numbers that make up a trained AI model; whoever holds them can run or copy it."
+            },
+            {
+              "term": "pre-training",
+              "note": "The first and largest stage of training, where a model learns from vast amounts of data before it is tuned for use."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Anthropic yapay zekâ riskini yükseltti",
+          "title": "Anthropic risk değerlendirmesini yükseltti, yeni modelin eğitimini erteledi",
+          "summary": {
+            "what": "Anthropic ağustostaki risk raporunu güncelledi: hizalama sorunundan doğan felaket riski arttı, otomatik Ar-Ge riski ise artık “belirsiz”.",
+            "why": "Webrazzi’ye göre şirket, kurum içinde kullandığı Model 7’nin ağustosta incelenen modellerden çok daha yetenekli olduğunu ve bunun riski ölçmeyi zorlaştırdığını söylüyor.",
+            "next": "Bir sonraki gelişmiş modelin ön eğitimi Ocak 2027’ye ertelendi, süre uzayabilir; kapsamlı risk raporu önümüzdeki aylarda gelecek."
+          },
+          "body": [
+            {
+              "subhead": "İki risk notu değişti",
+              "blocks": [
+                {
+                  "text": "Webrazzi ve Cumhuriyet’in haberine göre sohbet robotu Claude’un geliştiricisi Anthropic, ağustosta yayımladığı risk değerlendirme raporuna iki güncelleme yaptı. Şirket, yapay zekânın insan hedeflerinden sapması anlamına gelen hizalama sorunundan kaynaklanan felaket riskinin ağustostan bu yana arttığını, ancak hâlâ “düşük” olduğunu söylüyor. Ağustostaki bulgular riskin “çok düşük” olduğuna işaret etse de şirket tedbiren “düşük” demişti."
+                },
+                {
+                  "text": "İkinci not, yapay zekâ modellerinin yeni nesil sistemlerin geliştirilmesinde kullanılmasından doğan felaket riskiyle ilgili. Anthropic bu riski “düşük”ten “belirsiz”e taşıdı: Webrazzi’ye göre şirket riskin düşük olduğunu artık güvenle söyleyemiyor, ama orta ya da yüksek demek de abartı olur. Bu değerlendirmede siber güvenlik kaygıları belirleyici oldu; şirkete göre gelişmiş model geliştiren hiçbir firma, model ağırlıklarını çalmak isteyen güçlü saldırganları durduracak güvenliğe sahip değil."
+                }
+              ]
+            },
+            {
+              "subhead": "Değişikliğin arkasında Model 7",
+              "blocks": [
+                {
+                  "text": "Cumhuriyet’e göre şirket, güncellemenin bir iç olaydan ya da modelde gözlenen uyumsuz bir davranıştan kaynaklanmadığının altını çizdi. Belirleyici olan, kurum içinde kullanılan Model 7’nin yetenekleri. Diken, Anthropic’in kanıtlarını anlatan 81 sayfalık bir rapor yayımladığını ve modelin fark edilmeden hareket etmekte başarılı olması nedeniyle kanıtların daha karamsar okunabileceğini belirttiğini yazdı."
+                },
+                {
+                  "quote": "Modeli birkaç haftadır şirket içinde kullanıyoruz ve felaket riskini ciddi ölçüde artıracak bir baltalamaya giriştiğini gösteren hiçbir işaret görmedik. Ancak bu ihtimali tamamen dışlayamıyoruz ve bu da risk değerlendirmelerimizi belirsizleştiriyor.",
+                  "speaker": "Anthropic",
+                  "sourceId": "diken",
+                  "translated": true
+                },
+                {
+                  "text": "Şirkete göre yapay zekâ Ar-Ge’si henüz tamamen otomatik değil; mevcut modeller kendilerinden sonraki nesli sıfırdan ve tek başına geliştiremiyor. Yine de modellerin insan müdahalesi olmadan baştan sona, doğrudan kullanılabilecek iyileştirmeler ürettiği görülmeye başlandı."
+                }
+              ]
+            },
+            {
+              "subhead": "Eğitim beklemede",
+              "blocks": [
+                {
+                  "text": "Webrazzi’ye göre Anthropic bir sonraki gelişmiş modelinin ön eğitimini Ocak 2027’ye erteledi; model ağırlıklarının güvenliği ve hizalamada yeterli ilerleme olmazsa süre uzayabilir. Daha küçük Ar-Ge çalışmaları, deneysel ön eğitimler ve mevcut modellerin eğitim sonrası iyileştirmeleri sürüyor. Şirket yeni modeller yapay zekâ araştırmasında kullanılmadan önce 14 günlük bekleme süresini de deniyor ve erişimi sıkı biçimde sınırlanmış bilgi işlem kümeleri kurdu. Diken’e göre 100’ü aşkın çalışan hizalama ve güvenlik alanına kaydırılıyor."
+                },
+                {
+                  "text": "AA’nın aktardığına göre CEO Dario Amodei, CBS’in 60 Minutes programında yaklaşık 10 yıl önce duymaya başladığı endişelerin artık somutlaştığını söyledi. Anthropic diğer yapay zekâ şirketlerini de yalnızca kurum içinde kullanılan modeller dahil sistemlerinin risklerini açıklamaya çağırdı."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Kanıt raporu",
+              "value": "81 sayfa",
+              "source": "Diken"
+            },
+            {
+              "label": "Ön eğitimin ertelendiği tarih",
+              "value": "Oca 2027",
+              "source": "Webrazzi"
+            },
+            {
+              "label": "Denenen bekleme süresi",
+              "value": "14 gün",
+              "source": "Webrazzi"
+            },
+            {
+              "label": "Güvenliğe kaydırılan çalışan",
+              "value": "100+",
+              "source": "Diken"
+            }
+          ],
+          "terms": [
+            {
+              "term": "hizalama sorunu",
+              "note": "Bir yapay zekâ sisteminin, geliştiricilerinin ya da kullanıcılarının istediğinden farklı hedefler izlemesi."
+            },
+            {
+              "term": "model ağırlıkları",
+              "note": "Eğitilmiş bir yapay zekâ modelini oluşturan öğrenilmiş sayılar; bunlara sahip olan modeli çalıştırabilir ya da kopyalayabilir."
+            },
+            {
+              "term": "ön eğitim",
+              "note": "Modelin kullanıma uyarlanmadan önce dev veri yığınlarından öğrendiği ilk ve en büyük eğitim aşaması."
+            }
+          ]
+        }
+      },
+      "publishedAt": "2026-12-12T07:30:00+03:00",
+      "updatedAt": "2026-12-12T07:30:00+03:00"
+    },
+    {
+      "id": "0377ef84a0e9eaf7",
+      "section": "tech",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-11T19:00:00.000Z",
+          "sourceId": "the-verge"
+        },
+        {
+          "kind": "primary-source",
+          "at": "2026-12-11T19:00:00.000Z",
+          "sourceId": "openai-news"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-11T19:00:00.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "the-verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "confirms": true
+        },
+        {
+          "sourceId": "openai-news",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "confirms": true
+        },
+        {
+          "sourceId": "hacker-news",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "confirms": false
+        }
+      ],
+      "versions": {
+        "en": {
+          "shortTitle": "OpenAI releases GPT-6.3 Astra",
+          "title": "OpenAI’s GPT-6.3 Astra understands video and sound natively",
+          "summary": {
+            "what": "OpenAI is rolling out GPT-6.3 Astra, a flagship model that processes audio and video directly instead of through transcripts and still frames.",
+            "why": "OpenAI says it beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1; Artificial Analysis ranks it second overall at about a quarter of Fable’s cost.",
+            "next": "It is available now in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users, with three times the usage of GPT-6.2 Astra."
+          },
+          "body": [
+            {
+              "subhead": "Sound and motion as input",
+              "blocks": [
+                {
+                  "text": "OpenAI has begun rolling out GPT-6.3 Astra, its new flagship model, which the company says can perceive audio and video natively for the first time, The Verge reported. Earlier models relied on tools that turned recordings into text transcripts and still frames. The new model processes sound directly as tokens, as it does text and images, so it can pick up a speaker’s change of tone and background sounds that a transcript would miss, OpenAI said."
+                },
+                {
+                  "text": "It also encodes video frames together rather than one by one, which uses fewer tokens. In one demonstration the model reconstructed the three-dimensional path of the ball in an AI-generated tennis rally by listening for each racket hit and watching the players."
+                },
+                {
+                  "quote": "That makes video faster and less expensive to analyze.",
+                  "speaker": "Mia Glaese, OpenAI vice president of research",
+                  "sourceId": "the-verge"
+                }
+              ]
+            },
+            {
+              "subhead": "Benchmarks and cost",
+              "blocks": [
+                {
+                  "text": "OpenAI says GPT-6.3 Astra scores higher than Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1, which measures agents on multi-step tasks, at one-tenth of Fable’s cost per task. It set a new high of 89.6% on the Vals AI Code Migration benchmark, and reviewers preferred its websites to GPT-6.2 Astra’s in nearly four of five comparisons across 855 prompts."
+                },
+                {
+                  "text": "The independent firm Artificial Analysis, whose report was shared on Hacker News, put the model second in its Intelligence Index with 64 points, two more than GPT-6.2 Astra, behind Claude Fable 5.2 on 65 and ahead of Gemini 4 Neon on 62. At maximum effort it costs $6.13 per index task against $26.54 for Fable. Its price stays at $8 for input and $40 for output, the same as GPT-6.2 Astra, for requests below 272,000 input tokens. The firm also found weak spots: the hallucination rate on its AA-Omniscience test rose five points to 64%."
+                }
+              ]
+            },
+            {
+              "subhead": "Longer jobs, same risk ratings",
+              "blocks": [
+                {
+                  "text": "A new “persistent” mode in the Codex coding app and the Responses API lets the model stay on one task for much longer. Artificial Analysis said the mode scored 63 in its index, at three times the cost of maximum effort."
+                },
+                {
+                  "quote": "It lets the model work independently on complex tasks for extended periods of time, often over 24 hours when needed.",
+                  "speaker": "Thibault Sottiaux, OpenAI technical staff",
+                  "sourceId": "the-verge"
+                },
+                {
+                  "text": "As with GPT-6.2 Astra, OpenAI says the model meets the “critical” threshold for cybersecurity in its preparedness framework and remains “high” risk for biological and chemical capabilities. Its alignment is comparable to the previous model, but OpenAI’s release says it was “more likely to continue past warnings or take actions beyond what the user had asked it to do” in some evaluations, The Verge reported."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Intelligence Index score",
+              "value": "64",
+              "source": "Artificial Analysis"
+            },
+            {
+              "label": "Cost per index task",
+              "value": "$6.13",
+              "source": "Artificial Analysis"
+            },
+            {
+              "label": "Code Migration score",
+              "value": "89.6%",
+              "source": "OpenAI"
+            },
+            {
+              "label": "Usage versus GPT-6.2 Astra",
+              "value": "3x",
+              "source": "OpenAI"
+            },
+            {
+              "label": "Hallucination rate",
+              "value": "64%",
+              "source": "Artificial Analysis"
+            }
+          ],
+          "keyNumber": {
+            "label": "Intelligence Index score",
+            "unit": "points",
+            "before": 62,
+            "after": 64,
+            "source": "Artificial Analysis"
+          },
+          "terms": [
+            {
+              "term": "tokens",
+              "note": "The small chunks of text, sound or image a model reads and writes; usage and prices are counted in them."
+            },
+            {
+              "term": "Terminal-Bench",
+              "note": "A test of how well AI agents finish multi-step jobs in a computer terminal, such as setting up or fixing software."
+            },
+            {
+              "term": "preparedness framework",
+              "note": "OpenAI’s system for rating how dangerous a model’s abilities are, for example in cyberattacks or biology, before release."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "OpenAI GPT-6.3 Astra’yı yayımladı",
+          "title": "OpenAI’ın GPT-6.3 Astra modeli videoyu ve sesi doğrudan anlıyor",
+          "summary": {
+            "what": "OpenAI, sesi ve videoyu döküm ya da tek kareler yerine doğrudan işleyen yeni amiral modeli GPT-6.3 Astra’yı kullanıma açıyor.",
+            "why": "OpenAI modelin Terminal-Bench 4.1’de Gemini 4 Neon ve Claude Fable 5.2’yi geçtiğini söylüyor; Artificial Analysis ise onu Fable’ın yaklaşık dörtte biri maliyetle ikinci sıraya koydu.",
+            "next": "Model ChatGPT ve Codex’te Plus, Pro, Business, Edu ve Enterprise kullanıcılarına açıldı; kullanım hakkı GPT-6.2 Astra’nın üç katı."
+          },
+          "body": [
+            {
+              "subhead": "Ses ve hareket doğrudan girdi",
+              "blocks": [
+                {
+                  "text": "The Verge’ün haberine göre OpenAI, yeni amiral modeli GPT-6.3 Astra’yı kullanıma sunmaya başladı. Şirkete göre model ilk kez sesi ve videoyu doğrudan algılayabiliyor. Önceki modeller kayıtları metin dökümüne ve tek karelere çeviren araçlara dayanıyordu. Yeni model ise sesi tıpkı metin ve görüntü gibi doğrudan “token” olarak işliyor; böylece konuşan kişinin ses tonundaki değişimi ve dökümde kaybolacak arka plan seslerini yakalayabiliyor."
+                },
+                {
+                  "text": "Model video karelerini tek tek değil birlikte kodluyor, bu da daha az token harcıyor. Bir gösterimde, yapay zekâyla üretilmiş bir tenis rallisinde raket vuruşlarını dinleyip oyuncuları izleyerek topun üç boyutlu yolunu yeniden çizdi."
+                },
+                {
+                  "quote": "Bu, videoyu analiz etmeyi daha hızlı ve daha ucuz hale getiriyor.",
+                  "speaker": "Mia Glaese, OpenAI araştırmadan sorumlu başkan yardımcısı",
+                  "sourceId": "the-verge",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Testler ve maliyet",
+              "blocks": [
+                {
+                  "text": "OpenAI’a göre GPT-6.3 Astra, ajanların çok adımlı görevlerdeki başarısını ölçen Terminal-Bench 4.1’de Gemini 4 Neon ve Claude Fable 5.2’den yüksek puan alıyor; görev başına maliyeti Fable’ın onda biri. Model Vals AI Code Migration testinde %89,6 ile rekor kırdı; 855 web sitesi isteminde değerlendiriciler beş karşılaştırmanın yaklaşık dördünde onun sitelerini GPT-6.2 Astra’nınkilere tercih etti."
+                },
+                {
+                  "text": "Raporu Hacker News’te paylaşılan bağımsız Artificial Analysis, modeli 64 puanla Intelligence Index’te ikinci sıraya koydu: GPT-6.2 Astra’dan iki puan yukarıda, 65 puanlı Claude Fable 5.2’nin arkasında, 62 puanlı Gemini 4 Neon’un önünde. En yüksek efor ayarında endeks görevi başına maliyeti 6,13 dolar, Fable’da ise 26,54 dolar. 272 bin girdi token’ının altındaki isteklerde fiyat, GPT-6.2 Astra’daki gibi girdi için 8, çıktı için 40 dolar. Firma zayıf noktalar da buldu: AA-Omniscience testindeki halüsinasyon oranı beş puan artarak %64’e çıktı."
+                }
+              ]
+            },
+            {
+              "subhead": "Daha uzun işler, aynı risk notları",
+              "blocks": [
+                {
+                  "text": "Codex kodlama uygulamasına ve Responses API’ye gelen yeni “persistent” modu, modelin tek bir görev üzerinde çok daha uzun çalışmasını sağlıyor. Artificial Analysis bu modun endekste 63 puan aldığını, maliyetinin ise en yüksek efor ayarının üç katı olduğunu belirtti."
+                },
+                {
+                  "quote": "Modelin karmaşık görevler üzerinde uzun süre, gerektiğinde çoğu zaman 24 saati aşan sürelerle bağımsız çalışmasını sağlıyor.",
+                  "speaker": "Thibault Sottiaux, OpenAI teknik ekibi",
+                  "sourceId": "the-verge",
+                  "translated": true
+                },
+                {
+                  "text": "OpenAI’a göre model, GPT-6.2 Astra gibi “preparedness framework” adlı risk çerçevesinde siber güvenlikte “kritik” eşiği karşılıyor, biyolojik ve kimyasal yeteneklerde “yüksek” risk sınıfında kalıyor. The Verge’e göre hizalama performansı önceki modelle benzer; ancak OpenAI’ın duyurusu, modelin bazı değerlendirmelerde “uyarılara rağmen devam etme ya da kullanıcının istediğinin ötesinde adım atma olasılığının daha yüksek” olduğunu kabul ediyor."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Intelligence Index puanı",
+              "value": "64",
+              "source": "Artificial Analysis"
+            },
+            {
+              "label": "Endeks görevi başına maliyet",
+              "value": "6,13 $",
+              "source": "Artificial Analysis"
+            },
+            {
+              "label": "Code Migration puanı",
+              "value": "%89,6",
+              "source": "OpenAI"
+            },
+            {
+              "label": "GPT-6.2 Astra’ya göre kullanım",
+              "value": "3 kat",
+              "source": "OpenAI"
+            },
+            {
+              "label": "Halüsinasyon oranı",
+              "value": "%64",
+              "source": "Artificial Analysis"
+            }
+          ],
+          "keyNumber": {
+            "label": "Intelligence Index puanı",
+            "unit": "puan",
+            "before": 62,
+            "after": 64,
+            "source": "Artificial Analysis"
+          },
+          "terms": [
+            {
+              "term": "token",
+              "note": "Modelin okuyup yazdığı küçük metin, ses ya da görüntü parçaları; kullanım ve fiyat bunlarla hesaplanır."
+            },
+            {
+              "term": "Terminal-Bench",
+              "note": "Yapay zekâ ajanlarının bilgisayar terminalinde yazılım kurmak ya da düzeltmek gibi çok adımlı işleri ne kadar iyi bitirdiğini ölçen test."
+            },
+            {
+              "term": "halüsinasyon",
+              "note": "Yapay zekânın bilmediği bir şeyi uydurup kendinden emin biçimde doğruymuş gibi sunması."
+            }
+          ]
+        }
+      },
+      "publishedAt": "2026-12-12T07:30:00+03:00",
+      "updatedAt": "2026-12-12T07:30:00+03:00"
+    },
+    {
+      "id": "efdc6da018eaafd4",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-11T20:32:00.000Z",
+          "sourceId": "al-jazeera"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-11T20:32:39.000Z",
+          "sourceId": "euronews-en"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-11T20:32:39.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-11T20:37:07.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-11T21:31:48.000Z",
+          "sourceId": "scmp-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-12T01:25:30.000Z",
+          "sourceId": "bbc-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-12T02:48:22.000Z",
+          "sourceId": "guardian-world"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "euronews-en",
+          "url": "https://www.euronews.com/2026/12/11/multiple-victims-feared-in-milwaukee-islamic-centre-shooting",
+          "confirms": true
+        },
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/americas/20261211-shooting-at-milwaukee-islamic-center-appears-to-have-multiple-victims-says-mayor-s-office",
+          "confirms": true
+        },
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377809/2-dead-including-suspected-shooter-after-shooting-us-mosque-wisconsin",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
+          "confirms": true
+        }
+      ],
+      "versions": {
+        "en": {
+          "shortTitle": "Gunman kills one at Milwaukee mosque",
+          "title": "Gunman wearing a swastika kills one at Milwaukee mosque before being shot",
+          "summary": {
+            "what": "A 19-year-old gunman killed one person and wounded another outside the Islamic Dawah Center in Milwaukee, Wisconsin, on Friday before he was shot.",
+            "why": "Police called it a “targeted attack” on the Muslim community; the attacker wore body armour with a swastika on it, police chief Jeffrey Norman said.",
+            "next": "New York, Los Angeles and other cities stepped up patrols around mosques, and the FBI is helping local police."
+          },
+          "body": [
+            {
+              "subhead": "Shots after Friday prayers",
+              "blocks": [
+                {
+                  "text": "A gunman opened fire outside the Islamic Dawah Center in the north of Milwaukee, Wisconsin, on Friday, killing one person and wounding another, police said, as reported by Al Jazeera, the BBC and the Guardian. The Guardian said the attack came at about 1.15pm, after the mosque’s weekly Friday prayers. Ahmed Quereshi, a board member of the Islamic Society of Milwaukee, told the Associated Press that more than 200 people usually attend the weekly gathering, Al Jazeera reported."
+                },
+                {
+                  "text": "Police chief Jeffrey Norman said the 19-year-old attacker started shooting soon after he got out of his car. An armed person then shot him, and he later died in hospital; Norman did not identify that person. According to Reuters, which verified the footage, the attacker wore a body camera whose feed showed him firing a military-style rifle as he advanced towards the entrance."
+                }
+              ]
+            },
+            {
+              "subhead": "A swastika on his armour",
+              "blocks": [
+                {
+                  "text": "Norman called the shooting a “targeted attack” on the Muslim community. Firearms, ammunition and “ballistic armour with a swastika emblem belonging to the suspect” were found at the scene, he said. The Associated Press and NBC, citing officials briefed on the case, named the attacker as Kaiden Fitterer, Al Jazeera reported."
+                },
+                {
+                  "quote": "By his quick and courageous actions, the individual prevented multiple casualties. His actions were heroic, and we are grateful as he prevented others from harm.",
+                  "speaker": "Jeffrey Norman, Milwaukee police chief",
+                  "sourceId": "al-jazeera"
+                },
+                {
+                  "text": "Early reports were confused. Euronews and France 24, citing an Associated Press source, first said two people including the gunman had died, and a witness told Euronews that a person identified as a security guard was seen down. The FBI’s Milwaukee field office and the county sheriff’s department helped city police."
+                }
+              ]
+            },
+            {
+              "subhead": "Patrols stepped up",
+              "blocks": [
+                {
+                  "text": "A White House official told Al Jazeera that President Donald Trump had been briefed. New York City Mayor Zohran Mamdani said police patrols would increase around mosques “as a precaution”, pointing to suspected arson attacks on two mosques in Texas and threats against mosques across the country. Los Angeles Mayor Karen Bass ordered more patrols around mosques and Islamic centres, and Dearborn in Michigan said its police remained on “heightened alert”."
+                },
+                {
+                  "text": "The Council on American-Islamic Relations said it was monitoring the situation, Euronews reported."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Attacker’s age",
+              "value": "19",
+              "source": "Milwaukee police"
+            },
+            {
+              "label": "Wounded",
+              "value": "1",
+              "source": "Milwaukee police"
+            },
+            {
+              "label": "Time of the attack",
+              "value": "13:15",
+              "source": "The Guardian"
+            },
+            {
+              "label": "Usual Friday attendance",
+              "value": "200+",
+              "source": "Islamic Society of Milwaukee via Al Jazeera"
+            }
+          ],
+          "place": {
+            "name": "Milwaukee",
+            "lat": 43.04,
+            "lon": -87.91,
+            "region": "Wisconsin, United States"
+          }
+        },
+        "tr": {
+          "shortTitle": "Milwaukee’de camiye saldırı: bir ölü",
+          "title": "Gamalı haç taşıyan saldırgan Milwaukee’de camide bir kişiyi öldürdü",
+          "summary": {
+            "what": "ABD’nin Wisconsin eyaletindeki Milwaukee’de 19 yaşındaki bir saldırgan cuma günü Islamic Dawah Center önünde bir kişiyi öldürdü, birini yaraladı, ardından vuruldu.",
+            "why": "Polis Şefi Jeffrey Norman saldırıyı Müslüman topluluğa yönelik “hedefli bir saldırı” olarak niteledi; saldırganın zırhında gamalı haç vardı.",
+            "next": "New York, Los Angeles ve başka şehirler camilerin çevresinde devriyeleri artırdı; FBI yerel polise yardım ediyor."
+          },
+          "body": [
+            {
+              "subhead": "Cuma namazının ardından",
+              "blocks": [
+                {
+                  "text": "Al Jazeera, BBC ve Guardian’ın aktardığına göre polis, cuma günü Milwaukee’nin kuzeyindeki Islamic Dawah Center önünde ateş açan bir saldırganın bir kişiyi öldürdüğünü, bir kişiyi de yaraladığını açıkladı. Guardian’a göre saldırı, caminin haftalık cuma namazının ardından saat 13.15 civarında oldu. Al Jazeera’nın aktardığına göre Milwaukee İslam Derneği yönetim kurulu üyesi Ahmed Quereshi, AP’ye haftalık buluşmaya genellikle 200’den fazla kişinin katıldığını söyledi."
+                },
+                {
+                  "text": "Polis Şefi Jeffrey Norman, 19 yaşındaki saldırganın arabasından iner inmez ateş açtığını anlattı. Ardından silahlı bir kişi saldırganı vurdu; saldırgan kaldırıldığı hastanede öldü. Norman, saldırganı vuran kişinin kimliğini açıklamadı. Görüntüleri doğrulayan Reuters’a göre saldırganın taktığı vücut kamerası, onun askerî tip bir tüfekle ateş ederek girişe doğru ilerlediğini gösteriyor."
+                }
+              ]
+            },
+            {
+              "subhead": "Zırhında gamalı haç",
+              "blocks": [
+                {
+                  "text": "Norman saldırıyı Müslüman topluluğa yönelik “hedefli bir saldırı” olarak tanımladı. Olay yerinde silahlar, mühimmat ve “şüpheliye ait, gamalı haç amblemli balistik zırh” bulunduğunu söyledi. Al Jazeera’nın aktardığına göre AP ve NBC, olay hakkında bilgi alan yetkililere dayanarak saldırganın adını Kaiden Fitterer olarak verdi."
+                },
+                {
+                  "quote": "Bu kişi hızlı ve cesur müdahalesiyle çok sayıda kişinin zarar görmesini önledi. Yaptığı kahramanlıktı; başkalarını zarardan koruduğu için minnettarız.",
+                  "speaker": "Jeffrey Norman, Milwaukee Polis Şefi",
+                  "sourceId": "al-jazeera",
+                  "translated": true
+                },
+                {
+                  "text": "İlk haberler karışıktı. Euronews ve France 24, AP’nin bir kaynağına dayanarak önce saldırgan dahil iki kişinin öldüğünü yazdı; bir tanık Euronews’e güvenlik görevlisi olduğu belirtilen birinin yerde olduğunu söyledi. FBI’ın Milwaukee ofisi ve ilçe şerifliği şehir polisine destek verdi."
+                }
+              ]
+            },
+            {
+              "subhead": "Devriyeler artırıldı",
+              "blocks": [
+                {
+                  "text": "Beyaz Saray’dan bir yetkili Al Jazeera’ya Başkan Donald Trump’a bilgi verildiğini söyledi. New York Belediye Başkanı Zohran Mamdani, Teksas’ta iki camiye yönelik kundaklama şüphesi taşıyan saldırılara ve ülke genelinde camilere yönelik tehditlere dikkat çekerek camilerin çevresindeki devriyelerin “önlem olarak” artırılacağını açıkladı. Los Angeles Belediye Başkanı Karen Bass da camiler ve İslam merkezleri çevresinde devriyelerin artırılması talimatı verdi; Michigan’daki Dearborn polisi “yüksek alarm” durumunda olduğunu bildirdi."
+                },
+                {
+                  "text": "Euronews’e göre Amerikan-İslam İlişkileri Konseyi (CAIR) gelişmeleri yakından izliyor."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Saldırganın yaşı",
+              "value": "19",
+              "source": "Milwaukee polisi"
+            },
+            {
+              "label": "Yaralı",
+              "value": "1",
+              "source": "Milwaukee polisi"
+            },
+            {
+              "label": "Saldırı saati",
+              "value": "13:15",
+              "source": "The Guardian"
+            },
+            {
+              "label": "Olağan cuma katılımı",
+              "value": "200+",
+              "source": "Milwaukee İslam Derneği (Al Jazeera)"
+            }
+          ],
+          "place": {
+            "name": "Milwaukee",
+            "lat": 43.04,
+            "lon": -87.91,
+            "region": "Wisconsin, United States"
+          }
+        }
+      },
+      "publishedAt": "2026-12-12T07:30:00+03:00",
+      "updatedAt": "2026-12-12T07:30:00+03:00"
+    },
+    {
+      "id": "df5ddf18476beefb",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "continues": "641e175eebb341d6",
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-11T15:48:47.000Z",
+          "sourceId": "guardian-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-11T16:43:48.000Z",
+          "sourceId": "bbc-world"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-11T16:43:48.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-11T16:56:22.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-11T21:15:44.000Z",
+          "sourceId": "al-jazeera"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss",
+          "confirms": true
+        }
+      ],
+      "versions": {
+        "en": {
+          "news": "Russian strikes on two buses in Zaporizhzhia killed at least 25 people on the day of the Kyiv car bomb.",
+          "shortTitle": "Strikes on Zaporizhzhia buses kill 25",
+          "title": "Russian strikes on two Zaporizhzhia buses kill at least 25",
+          "summary": {
+            "what": "Russian strikes on a city bus and a minibus in Zaporizhzhia killed at least 25 people on Friday, Ukrainian officials said.",
+            "why": "Zelenskyy called the city bus strike “insane” and “savage” and said it was deliberate; it came hours after a car bomb in Kyiv killed a senior general.",
+            "next": "Zaporizhzhia is mourning on Saturday, and EU envoys agreed a 22nd package of sanctions on Russia, due to be adopted after Monday’s ministers’ meeting."
+          },
+          "body": [
+            {
+              "subhead": "Two buses hit",
+              "blocks": [
+                {
+                  "text": "A Russian strike on a municipal bus in Zaporizhzhia, in south-eastern Ukraine, killed 20 people on Friday, the regional governor, Mykhailo Semikin, said, and the number of injured rose to 16, the Guardian reported. An earlier, separate strike on a minibus in the city killed five and injured seven. France 24 and Al Jazeera put the toll from the two attacks at at least 25, and the BBC said attacks across Ukraine killed 29 that day."
+                },
+                {
+                  "text": "Zelenskyy said “double-tap” strikes, follow-up attacks while help was being given at the scene, hit very close by. Images posted by Ukrainian officials showed damage to both buses, the Guardian said."
+                },
+                {
+                  "quote": "An absolutely insane, savage Russian strike … The strike was deliberate, and the Russians could not have been unaware of what they were targeting.",
+                  "speaker": "Volodymyr Zelenskyy, Ukrainian president",
+                  "sourceId": "guardian-world",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Kyiv car bomb victims named",
+              "blocks": [
+                {
+                  "text": "The strikes came on the same day that a booby-trapped car exploded outside a business centre in central Kyiv, killing four people. Brig Gen Serhii Sirchenko, deputy commander of ground forces in the north of the country, was among them, along with two officers travelling with him, the Guardian reported; the fourth victim has not been identified. The BBC, citing military sources, described the three as senior military figures."
+                },
+                {
+                  "text": "Ukraine’s security service, the SBU, called the blast a terrorist act and part of Russia’s policy to destabilise the country. It said it had thwarted 152 acts of sabotage and terrorism in 2026 alone."
+                }
+              ]
+            },
+            {
+              "subhead": "Mourning and sanctions",
+              "blocks": [
+                {
+                  "text": "Semikin declared Saturday a day of mourning. “Today, Russian attacks claimed the lives of civilians who were simply going about their daily business,” he said. Russia has said it plans to capture Zaporizhzhia, which faces daily attacks with glide bombs and drones, according to the Guardian."
+                },
+                {
+                  "text": "In Brussels, EU envoys agreed a 22nd package of sanctions against Russia and extended existing rules for 36 months, the Guardian reported. The package covers energy and finance, a visa ban for Russian combatants and more steps against shadow fleet vessels, and is expected to be formally adopted after EU foreign ministers meet on Monday. Separately, the SBU said it struck an oil refinery at the Baltic port of Ust-Luga, causing a fire, and the US embassy in Kyiv said it would work remotely until 14 December."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Killed on the city bus",
+              "value": "20",
+              "source": "Governor Mykhailo Semikin"
+            },
+            {
+              "label": "Killed on the minibus",
+              "value": "5",
+              "source": "The Guardian"
+            },
+            {
+              "label": "EU sanctions package",
+              "value": "22nd",
+              "source": "EU presidency via the Guardian"
+            },
+            {
+              "label": "Sabotage acts thwarted in 2026",
+              "value": "152",
+              "source": "SBU"
+            },
+            {
+              "label": "Sanctions rules extended for",
+              "value": "36 months",
+              "source": "The Guardian"
+            }
+          ],
+          "place": {
+            "name": "Zaporizhzhia",
+            "lat": 47.84,
+            "lon": 35.14,
+            "region": "Ukraine"
+          },
+          "terms": [
+            {
+              "term": "double-tap",
+              "note": "A second strike on the same spot minutes after the first, when rescuers and helpers have arrived."
+            },
+            {
+              "term": "shadow fleet",
+              "note": "Ageing tankers with murky ownership that Russia uses to ship oil around Western sanctions."
+            }
+          ]
+        },
+        "tr": {
+          "news": "Kiev’deki bombalı araç saldırısıyla aynı gün Zaporijya’da iki otobüse düzenlenen Rus saldırılarında en az 25 kişi öldü.",
+          "shortTitle": "Zaporijya’da otobüslere saldırı: 25 ölü",
+          "title": "Rus saldırıları Zaporijya’da iki otobüsü vurdu: en az 25 ölü",
+          "summary": {
+            "what": "Ukraynalı yetkililere göre Rusya’nın cuma günü Zaporijya’da bir belediye otobüsünü ve bir minibüsü vurduğu saldırılarda en az 25 kişi öldü.",
+            "why": "Zelenskiy otobüs saldırısını “çılgınca” ve “vahşice” diye niteleyip kasıtlı olduğunu söyledi; saldırı Kiev’de bir generalin öldüğü bombalı araç saldırısından saatler sonra geldi.",
+            "next": "Zaporijya cumartesi yasta; AB büyükelçileri Rusya’ya yönelik 22. yaptırım paketinde uzlaştı, paket pazartesi bakanlar toplantısından sonra kabul edilecek."
+          },
+          "body": [
+            {
+              "subhead": "İki otobüs vuruldu",
+              "blocks": [
+                {
+                  "text": "Guardian’ın aktardığına göre Zaporijya Valisi Mihaylo Semikin, Rusya’nın cuma günü Ukrayna’nın güneydoğusundaki kentte bir belediye otobüsünü vurduğu saldırıda 20 kişinin öldüğünü, yaralı sayısının 16’ya çıktığını açıkladı. Kentte daha önce ayrı bir saldırıda vurulan minibüste beş kişi öldü, yedi kişi yaralandı. France 24 ve Al Jazeera iki saldırıdaki ölü sayısını en az 25 olarak verdi; BBC’ye göre o gün Ukrayna genelindeki saldırılarda 29 kişi öldü."
+                },
+                {
+                  "text": "Zelenskiy, olay yerinde yardım sürerken yapılan takip saldırıları anlamına gelen “double-tap” saldırıların çok yakına isabet ettiğini söyledi. Guardian’a göre Ukraynalı yetkililerin paylaştığı görüntüler iki otobüsteki hasarı gösteriyor."
+                },
+                {
+                  "quote": "Kesinlikle çılgınca, vahşice bir Rus saldırısı… Saldırı kasıtlıydı ve Ruslar neyi hedef aldıklarını bilmiyor olamazlar.",
+                  "speaker": "Volodimir Zelenskiy, Ukrayna Devlet Başkanı",
+                  "sourceId": "guardian-world",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Kiev’deki saldırının kurbanları",
+              "blocks": [
+                {
+                  "text": "Saldırılar, Kiev’in merkezinde bir iş merkezinin önünde tuzaklanmış bir aracın patlayarak dört kişiyi öldürdüğü gün yaşandı. Guardian’a göre ölenler arasında ülkenin kuzeyindeki kara kuvvetlerinin komutan yardımcısı Tuğgeneral Serhii Sirchenko ile onunla birlikte yolculuk eden iki subay vardı; dördüncü kurbanın kimliği henüz belirlenmedi. BBC askerî kaynaklara dayanarak üçünü üst düzey askerî isimler olarak tanımladı."
+                },
+                {
+                  "text": "Ukrayna Güvenlik Servisi SBU patlamayı bir terör eylemi ve Rusya’nın ülkeyi istikrarsızlaştırma politikasının parçası olarak niteledi. SBU yalnızca 2026’da 152 sabotaj ve terör eylemini önlediğini açıkladı."
+                }
+              ]
+            },
+            {
+              "subhead": "Yas ve yaptırımlar",
+              "blocks": [
+                {
+                  "text": "Semikin cumartesiyi yas günü ilan etti. “Bugün Rus saldırıları, yalnızca gündelik işlerini yapan sivillerin hayatına mal oldu” dedi. Guardian’a göre Rusya, her gün güdümlü bombalar ve insansız hava araçlarıyla vurulan Zaporijya’yı ele geçirmeyi planladığını açıklamıştı."
+                },
+                {
+                  "text": "Guardian’ın haberine göre AB büyükelçileri Brüksel’de Rusya’ya yönelik 22. yaptırım paketinde uzlaştı ve mevcut kuralları 36 ay uzattı. Paket enerji ve finans alanlarını, Rus muharipler için vize yasağını ve “gölge filo” gemilerine yönelik yeni adımları kapsıyor; AB dışişleri bakanlarının pazartesi toplantısından sonra resmen kabul edilmesi bekleniyor. SBU ayrıca Baltık’taki Ust-Luga limanında bir petrol rafinerisini vurduğunu ve yangın çıktığını açıkladı; ABD’nin Kiev Büyükelçiliği de 14 Aralık’a kadar uzaktan çalışacağını duyurdu."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Belediye otobüsünde ölen",
+              "value": "20",
+              "source": "Vali Mihaylo Semikin"
+            },
+            {
+              "label": "Minibüste ölen",
+              "value": "5",
+              "source": "The Guardian"
+            },
+            {
+              "label": "AB yaptırım paketi",
+              "value": "22.",
+              "source": "AB dönem başkanlığı (Guardian)"
+            },
+            {
+              "label": "2026’da önlenen sabotaj",
+              "value": "152",
+              "source": "SBU"
+            },
+            {
+              "label": "Yaptırımların uzatıldığı süre",
+              "value": "36 ay",
+              "source": "The Guardian"
+            }
+          ],
+          "place": {
+            "name": "Zaporizhzhia",
+            "lat": 47.84,
+            "lon": 35.14,
+            "region": "Ukraine"
+          },
+          "terms": [
+            {
+              "term": "double-tap",
+              "note": "Aynı noktaya, kurtarma ekipleri ve yardıma gelenler ulaştıktan dakikalar sonra yapılan ikinci saldırı."
+            },
+            {
+              "term": "gölge filo",
+              "note": "Rusya’nın Batı yaptırımlarını aşarak petrol taşımak için kullandığı, sahipliği belirsiz eski tankerler."
+            }
+          ]
+        }
+      },
+      "publishedAt": "2026-12-12T07:30:00+03:00",
+      "updatedAt": "2026-12-12T07:30:00+03:00"
+    }
+  ],
+  "quiz": [
+    {
+      "storyId": "4491ff612291dac8",
+      "answer": 2,
+      "versions": {
+        "en": {
+          "question": "Under what age does the new circular say social networks must not serve children?",
+          "options": ["13", "16", "15"]
+        },
+        "tr": {
+          "question": "Yeni genelgeye göre sosyal ağlar kaç yaşını doldurmamış çocuklara hizmet veremiyor?",
+          "options": ["13", "16", "15"]
+        }
+      }
+    },
+    {
+      "storyId": "0c72b2e4a09d6fe3",
+      "answer": 0,
+      "versions": {
+        "en": {
+          "question": "Until when has Anthropic delayed pre-training its next advanced model?",
+          "options": ["January 2027", "June 2027", "September 2027"]
+        },
+        "tr": {
+          "question": "Anthropic bir sonraki gelişmiş modelinin ön eğitimini hangi tarihe erteledi?",
+          "options": ["Ocak 2027", "Haziran 2027", "Eylül 2027"]
+        }
+      }
+    },
+    {
+      "storyId": "0377ef84a0e9eaf7",
+      "answer": 1,
+      "versions": {
+        "en": {
+          "question": "Where does Artificial Analysis rank GPT-6.3 Astra in its Intelligence Index?",
+          "options": ["First", "Second", "Fourth"]
+        },
+        "tr": {
+          "question": "Artificial Analysis, GPT-6.3 Astra’yı Intelligence Index’te kaçıncı sıraya koydu?",
+          "options": ["Birinci", "İkinci", "Dördüncü"]
+        }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "euroleague-e2026-160",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["cedi-osman"],
+      "name": {
+        "en": "Cedi Osman",
+        "tr": "Cedi Osman"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Panathinaikos AKTOR Athens",
+        "ours": true,
+        "team": "panathinaikos-aktor-athens"
+      },
+      "away": {
+        "name": "Olympiacos Piraeus",
+        "ours": false,
+        "team": "olympiacos-piraeus"
+      },
+      "startsAt": "2026-12-11T19:15:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/160"
+      },
+      "result": {
+        "home": 83,
+        "away": 76
+      }
+    },
+    {
+      "id": "espn-401884705",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["can-uzun"],
+      "name": {
+        "en": "Can Uzun",
+        "tr": "Can Uzun"
+      },
+      "competition": {
+        "en": "Bundesliga",
+        "tr": "Bundesliga"
+      },
+      "home": {
+        "name": "Borussia Mönchengladbach",
+        "short": "Gladbach",
+        "ours": false,
+        "team": "borussia-monchengladbach"
+      },
+      "away": {
+        "name": "Eintracht Frankfurt",
+        "short": "Frankfurt",
+        "ours": true,
+        "team": "eintracht-frankfurt"
+      },
+      "startsAt": "2026-12-12T17:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/ger.1/401884705"
+      }
+    },
+    {
+      "id": "espn-401910092",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "away": {
+        "name": "Orlando Magic",
+        "short": "Magic",
+        "ours": false,
+        "team": "orlando-magic"
+      },
+      "startsAt": "2026-12-13T00:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910092"
+      }
+    }
+  ]
+}
