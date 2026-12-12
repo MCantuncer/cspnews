@@ -4,10 +4,10 @@
     "slot": "morning",
     "publishAt": "2026-12-12T04:30:00.000Z"
   },
-  "generatedAt": "2026-12-12T01:56:12.527Z",
+  "generatedAt": "2026-12-12T03:45:42.626Z",
   "window": {
-    "since": "2026-12-11T11:56:12.527Z",
-    "until": "2026-12-12T01:56:12.527Z"
+    "since": "2026-12-11T13:45:42.626Z",
+    "until": "2026-12-12T03:45:42.626Z"
   },
   "sections": {
     "turkey": [
@@ -20,7 +20,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 20.41,
+        "score": 20.26,
         "firstSeenAt": "2026-12-11T15:48:00.000Z",
         "lastUpdatedAt": "2026-12-11T18:49:58.000Z",
         "image": {
@@ -204,13 +204,13 @@
         "storyId": "24ad2befcfd7cbe4",
         "language": "tr",
         "label": "confirmed",
-        "developing": true,
+        "developing": false,
         "reasons": [
           "copies-not-counted",
           "independent-sources",
           "cross-camp"
         ],
-        "score": 16.91,
+        "score": 16.76,
         "firstSeenAt": "2026-12-11T20:16:57.000Z",
         "lastUpdatedAt": "2026-12-12T00:51:06.000Z",
         "image": {
@@ -397,142 +397,6 @@
         ]
       },
       {
-        "storyId": "d27e779c523a2a91",
-        "language": "tr",
-        "label": "confirmed",
-        "developing": false,
-        "reasons": [
-          "independent-sources",
-          "cross-camp"
-        ],
-        "score": 14.92,
-        "firstSeenAt": "2026-12-11T12:07:41.000Z",
-        "lastUpdatedAt": "2026-12-12T01:00:00.000Z",
-        "image": {
-          "url": "https://www.youtube.com/embed/retsPWX1QXI",
-          "sourceId": "medyascope",
-          "sourceName": "Medyascope",
-          "articleUrl": "https://medyascope.tv/2026/12/11/haftaya-bakis-344-deniz-yavuzyilmaz-neden-istifa-etti-gozler-manisada-kayyimlara-veda-mi/"
-        },
-        "sources": [
-          {
-            "id": "sozcu",
-            "name": "Sözcü",
-            "camp": "opposition",
-            "tier": "partisan",
-            "confirms": true
-          },
-          {
-            "id": "sabah",
-            "name": "Sabah",
-            "camp": "pro-government",
-            "tier": "partisan",
-            "confirms": true
-          },
-          {
-            "id": "medyascope",
-            "name": "Medyascope",
-            "camp": "independent",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "euronews-tr",
-            "name": "Euronews Türkçe",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "cumhuriyet",
-            "name": "Cumhuriyet",
-            "camp": "opposition",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-11T12:07:41.000Z",
-            "sourceId": "sozcu"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-11T15:05:09.000Z",
-            "sourceId": "sabah"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-11T15:05:09.000Z",
-            "from": "single-source",
-            "to": "reported"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-11T15:34:13.000Z",
-            "sourceId": "medyascope"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-11T15:34:13.000Z",
-            "from": "reported",
-            "to": "confirmed"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-11T16:55:41.000Z",
-            "sourceId": "euronews-tr"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-12T01:00:00.000Z",
-            "sourceId": "cumhuriyet"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "sozcu",
-            "url": "https://www.sozcu.com.tr/deniz-yavuzyilmaz-in-istifasi-ozgur-ozel-ile-ne-konustu-esi-ve-danismanlariyla-ilgili-iddialar-ne-p388808",
-            "title": "Deniz Yavuzyılmaz'ın istifası: Özgür Özel ile ne konuştu? Eşi ve danışmanlarıyla ilgili iddialar ne? Kim tehdit etti? YENİ Parti'den açıklama",
-            "summary": "YENİ Parti Genel Başkan Yardımcısı ve Zonguldak Milletvekili Deniz Yavuzyılmaz, ailesi üzerinden yöneltilen saldırılar n...",
-            "publishedAt": "2026-12-11T12:07:41.000Z",
-            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/denizyavuzyilmazjpeg-PrWyq7w9HE_CuPjp_aE62w.jpeg"
-          },
-          {
-            "sourceId": "sabah",
-            "url": "https://www.sabah.com.tr/yasam/eski-danismaninin-maas-karti-iddiasi-istifa-getirdi-sabah-savcilik-ifadesine-ve-sikayet-dilekcesine-ulasti-7720212",
-            "title": "Eski danışmanının maaş kartı iddiası istifa getirdi! SABAH savcılık ifadesine ve şikayet dilekçesine ulaştı",
-            "summary": "Zonguldak Milletvekili ve YENİ Parti Genel Başkan Yardımcısı Deniz Yavuzyılmaz'ın eski danışmanı Özgün Avcı'nın savcılığa verdiği ifade tutanağına SABAH ulaştı. Kadrolu danışmanlardan birinin Yavuzyılmaz'ın... Devamı için tıklayınız",
-            "publishedAt": "2026-12-11T15:05:09.000Z",
-            "imageUrl": "https://iasbh.tmgrup.com.tr/5713d9/1200/675/0/0/1200/675?u=https://isbh.tmgrup.com.tr/sbh/2026/12/11/eski-danismaninin-maas-karti-iddiasi-istifa-getirdi-sabah-savcilik-ifadesine-ve-sikayet-dilekcesine-ulasti-1797003685437.jpg"
-          },
-          {
-            "sourceId": "medyascope",
-            "url": "https://medyascope.tv/2026/12/11/haftaya-bakis-344-deniz-yavuzyilmaz-neden-istifa-etti-gozler-manisada-kayyimlara-veda-mi/",
-            "title": "Haftaya Bakış (344): Deniz Yavuzyılmaz’ın istifası | Gözler Manisa’da | Kayyımlara veda mı?",
-            "summary": "Ruşen Çakır ve Kemal Can, Deniz Yavuzyılmaz'ın YENİ Parti'den istifa etmesini ve belediyelere yönelik kayyım uygulamalarını ele aldı. Haftaya Bakış (344): Deniz Yavuzyılmaz’ın istifası | Gözler Manisa’da | Kayyımlara veda mı? Medyascope",
-            "publishedAt": "2026-12-11T15:34:13.000Z",
-            "imageUrl": "https://www.youtube.com/embed/retsPWX1QXI"
-          },
-          {
-            "sourceId": "euronews-tr",
-            "url": "https://tr.euronews.com/2026/12/11/deniz-yavuzyilmazin-yeni-partiden-istifasina-dair-bilinenler",
-            "title": "Deniz Yavuzyılmaz'ın Yeni Parti'den istifasına dair bilinenler",
-            "summary": "CHP'den ayrılarak Özgür Özel liderliğindeki Yeni Parti'ye katılan ve partinin 91 kişilik Kurucular Kurulu'nda yer alan Yavuzyılmaz'ın istifasına dair pek çok iddia gündeme geldi.",
-            "publishedAt": "2026-12-11T16:55:41.000Z"
-          },
-          {
-            "sourceId": "cumhuriyet",
-            "url": "https://www.cumhuriyet.com.tr/turkiye/yeni-partili-yavuzyilmaz-ailesine-baskilar-nedeniyle-istifasini-acikladi-siyaset-baski-altinda-2564184",
-            "title": "YENİ Partili Yavuzyılmaz, ailesine baskılar nedeniyle istifasını açıkladı: Siyaset baskı altında",
-            "summary": "YENİ Parti Genel Başkanı Özgür Özel’in kendisi hakkındaki rüşvet iddialarına tepki göstermesi ve Manisa Büyükşehir Belediye Başkanı Besim Dutlulu’nun AKP’ye katılması için tehdit edildiğini açıklamasından bir gün sonra YENİ Parti Genel Başkan Yardımcısı Deniz Yavuzyılmaz da partiden istifa ettiğini açıkladı. Yavuzyılmaz istifa gerekçesi olarak ailesine olan siyasi baskılara işaret etti. YENİ Partili kurmaylar “Belediye başkanlarına şantajlar yapılıyor. Milletvekilleri, dokunulmazlıkları var diye aileleriyle tehdit ediliyor. Artık siyaset bambaşka bir baskının altında. İktidarın isteği, insanları siyaset kurumuna, sandığa küstürmek. Ama bizim yapmamız gereken de mücadeleye devam etmek” dedi.",
-            "publishedAt": "2026-12-12T01:00:00.000Z",
-            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/a977e5d3-3000-4f63-8bf4-f3312c3ec66d.jpg"
-          }
-        ]
-      },
-      {
         "storyId": "79108796b42cd862",
         "language": "tr",
         "label": "confirmed",
@@ -542,7 +406,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 14.75,
+        "score": 14.6,
         "firstSeenAt": "2026-12-11T14:30:00.000Z",
         "lastUpdatedAt": "2026-12-11T22:54:39.000Z",
         "image": {
@@ -697,7 +561,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 14.51,
+        "score": 14.36,
         "firstSeenAt": "2026-12-11T15:18:52.000Z",
         "lastUpdatedAt": "2026-12-11T20:03:22.000Z",
         "image": {
@@ -859,7 +723,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 12.78,
+        "score": 12.63,
         "firstSeenAt": "2026-12-11T17:24:08.000Z",
         "lastUpdatedAt": "2026-12-11T23:19:48.000Z",
         "image": {
@@ -987,7 +851,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 12.66,
+        "score": 12.5,
         "firstSeenAt": "2026-12-11T16:51:40.000Z",
         "lastUpdatedAt": "2026-12-11T21:49:01.000Z",
         "image": {
@@ -1145,7 +1009,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 12.65,
+        "score": 12.49,
         "firstSeenAt": "2026-12-11T15:58:04.000Z",
         "lastUpdatedAt": "2026-12-11T21:40:50.000Z",
         "image": {
@@ -1277,7 +1141,7 @@
         ]
       },
       {
-        "storyId": "50597d2b611b0a8e",
+        "storyId": "996082f369fcc8c5",
         "language": "tr",
         "label": "confirmed",
         "developing": false,
@@ -1285,124 +1149,14 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 12.53,
-        "firstSeenAt": "2026-12-11T12:10:21.000Z",
-        "lastUpdatedAt": "2026-12-11T20:14:54.000Z",
-        "image": {
-          "url": "https://im.haberturk.com/l/2026/12/11/ver1796990930/3934251/jpg/1920x1080",
-          "sourceId": "haberturk",
-          "sourceName": "Habertürk",
-          "articleUrl": "https://www.haberturk.com/ekonomi/bill-gates-ten-korkutan-uyari-3934251"
-        },
-        "sources": [
-          {
-            "id": "haberturk",
-            "name": "Habertürk",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "bloomberg-ht",
-            "name": "Bloomberg HT",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "ntv-yasam",
-            "name": "NTV Yaşam",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "diken",
-            "name": "Diken",
-            "camp": "independent",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-11T12:10:21.000Z",
-            "sourceId": "haberturk"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-11T18:24:09.000Z",
-            "sourceId": "bloomberg-ht"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-11T18:24:09.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-11T18:59:14.000Z",
-            "sourceId": "ntv-yasam"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-11T20:14:54.000Z",
-            "sourceId": "diken"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "haberturk",
-            "url": "https://www.haberturk.com/ekonomi/bill-gates-ten-korkutan-uyari-3934251",
-            "title": "Bill Gates'ten korkutan uyarı",
-            "summary": "Microsoft'un kurucusu Bill Gates, bilgisayar korsanlarının giderek daha fazla gelişmiş yapay zeka modellerinden faydalandığını belirterek \"Önümüzdeki yıl siber saldırıların sayısı yüksek seviyelerde olacak. Her hafta bir şeyler yaşanacak\" dedi",
-            "publishedAt": "2026-12-11T12:10:21.000Z",
-            "imageUrl": "https://im.haberturk.com/l/2026/12/11/ver1796990930/3934251/jpg/1920x1080"
-          },
-          {
-            "sourceId": "bloomberg-ht",
-            "url": "https://www.bloomberght.com/bill-gates-ten-2027-icin-siber-guvenlik-uyarisi-3797513",
-            "title": "Bill Gates'ten 2027 için siber güvenlik uyarısı",
-            "summary": "Microsoft'un kurucu ortağı Bill Gates, gelişmiş yapay zeka modellerini kullanan bilgisayar korsanlarının 2027'de neredeyse her hafta siber saldırıya yol açacağını öngördü. Gates, güçlü yapay zeka modellerinde güvenlik önlemlerinin ve izleme mekanizmalarının önemini vurguladı.",
-            "publishedAt": "2026-12-11T18:24:09.000Z",
-            "imageUrl": "https://geoim.bloomberght.com/l/2026/12/11/ver1797013590/3797513/jpg/1280x720"
-          },
-          {
-            "sourceId": "ntv-yasam",
-            "url": "https://www.ntv.com.tr/yasam/bill-gatesten-yapay-zekanin-yayginlasmasiyla-2027de-her-hafta-siber-saldiri-yasanacagi-mesaji-1755070",
-            "title": "Bill Gates'ten \"yapay zekanın yaygınlaşmasıyla 2027'de her hafta siber saldırı yaşanacağı\" mesajı",
-            "summary": "Microsoft'un kurucu ortağı Bill Gates, \"yapay zekanın küresel ölçekte giderek yaygınlaşmasıyla 2027'de siber saldırıların her hafta yaşanacağını\" belirtti.",
-            "publishedAt": "2026-12-11T18:59:14.000Z",
-            "imageUrl": "https://images.ntv.com.tr/images/2026-08-26T070142Z_515142383_RC2L5JABE2HB_RTRMADP_3_GATES-AI-CHINA-378443(2).JPG"
-          },
-          {
-            "sourceId": "diken",
-            "url": "https://www.diken.com.tr/bill-gatese-gore-2027de-her-hafta-bir-siber-saldiri-olacak/",
-            "title": "Bill Gates'e göre 2027'de her hafta bir siber saldırı olacak",
-            "summary": "Bill Gates'e göre 2027'de her hafta bir siber saldırı olacak 11.12.2026 Diken Microsoft'un kurucu ortağı Bill Gates, 2027'de her hafta bir siber saldırı vakası beklediğini söyledi. The post Bill Gates'e göre 2027'de her hafta bir siber saldırı olacak appeared first on #site_linkat 11.12.2026 .",
-            "publishedAt": "2026-12-11T20:14:54.000Z"
-          }
-        ]
-      },
-      {
-        "storyId": "c0ace0632f935a7b",
-        "language": "tr",
-        "label": "confirmed",
-        "developing": false,
-        "reasons": [
-          "independent-sources",
-          "cross-camp"
-        ],
-        "score": 12.49,
-        "firstSeenAt": "2026-12-11T13:44:51.000Z",
+        "score": 12.34,
+        "firstSeenAt": "2026-12-11T19:18:39.000Z",
         "lastUpdatedAt": "2026-12-11T19:49:43.000Z",
         "image": {
-          "url": "https://im.haberturk.com/l/2026/12/11/ver1796996686/3934278/jpg/1920x1080",
+          "url": "https://im.haberturk.com/l/2026/12/11/ver1797016711/3934338/jpg/1920x1080",
           "sourceId": "haberturk",
           "sourceName": "Habertürk",
-          "articleUrl": "https://www.haberturk.com/gundem/tbmm-baskani-numan-kurtulmus-terorsuz-turkiye-suriye-ye-buyuk-bir-katki-saglayacaktir-3934278"
+          "articleUrl": "https://www.haberturk.com/gundem/tbmm-baskani-kurtulmus-sara-ile-gorustu-3934338"
         },
         "sources": [
           {
@@ -1437,7 +1191,7 @@
         "timeline": [
           {
             "kind": "first-reported",
-            "at": "2026-12-11T13:44:51.000Z",
+            "at": "2026-12-11T19:18:39.000Z",
             "sourceId": "haberturk"
           },
           {
@@ -1463,14 +1217,6 @@
           }
         ],
         "articles": [
-          {
-            "sourceId": "haberturk",
-            "url": "https://www.haberturk.com/gundem/tbmm-baskani-numan-kurtulmus-terorsuz-turkiye-suriye-ye-buyuk-bir-katki-saglayacaktir-3934278",
-            "title": "\"Terörsüz Türkiye, Suriye'ye katkı sağlayacak\"",
-            "summary": "TBMM Başkanı Numan Kurtulmuş, Suriye’nin başkenti Şam’da kıldığı cuma namazının ardından yaptığı açıklamada, “Terörsüz Türkiye” sürecinin bölgesel barışa katkı sağlayacağını söyledi. Kurtulmuş, \"Terörsüz Türkiye inşallah bölgeye de, Suriye'ye de büyük bir katkı sağlayacaktır diye ümit ediyoruz\" dedi",
-            "publishedAt": "2026-12-11T13:44:51.000Z",
-            "imageUrl": "https://im.haberturk.com/l/2026/12/11/ver1796996686/3934278/jpg/1920x1080"
-          },
           {
             "sourceId": "haberturk",
             "url": "https://www.haberturk.com/gundem/tbmm-baskani-kurtulmus-sara-ile-gorustu-3934338",
@@ -1513,7 +1259,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 12.48,
+        "score": 12.33,
         "firstSeenAt": "2026-12-11T14:00:00.000Z",
         "lastUpdatedAt": "2026-12-11T19:45:13.000Z",
         "image": {
@@ -1622,7 +1368,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 12.41,
+        "score": 12.26,
         "firstSeenAt": "2026-12-11T17:18:00.000Z",
         "lastUpdatedAt": "2026-12-11T18:51:24.000Z",
         "image": {
@@ -1724,43 +1470,37 @@
         ]
       },
       {
-        "storyId": "a09dfbfd024a3c5b",
+        "storyId": "4491ff612291dac8",
         "language": "tr",
         "label": "confirmed",
         "developing": false,
         "reasons": [
+          "copies-not-counted",
           "independent-sources",
           "cross-camp"
         ],
-        "score": 11.96,
-        "firstSeenAt": "2026-12-11T12:04:04.000Z",
-        "lastUpdatedAt": "2026-12-11T13:28:53.000Z",
+        "score": 10.93,
+        "firstSeenAt": "2026-12-11T21:15:14.000Z",
+        "lastUpdatedAt": "2026-12-12T02:54:06.000Z",
         "image": {
-          "url": "https://im.haberturk.com/l/2026/12/11/ver1796994173/3934263/jpg/1920x1080",
-          "sourceId": "haberturk",
-          "sourceName": "Habertürk",
-          "articleUrl": "https://www.haberturk.com/gundem/icisleri-bakanligi-ndan-81-ile-kis-tedbirleri-genelgesi-bakan-mustafa-ciftci-10-maddelik-tedbir-planini-tek-tek-acikladi-3934263"
+          "url": "https://geoim.bloomberght.com/l/2026/12/12/ver1797023755/3797524/jpg/1280x720",
+          "sourceId": "bloomberg-ht",
+          "sourceName": "Bloomberg HT",
+          "articleUrl": "https://www.bloomberght.com/egitimde-guvenlik-tedbirlerini-artiran-genelge-resmi-gazete-de-3797524"
         },
         "sources": [
           {
-            "id": "a-haber",
-            "name": "A Haber",
-            "camp": "pro-government",
-            "tier": "partisan",
+            "id": "bloomberg-ht",
+            "name": "Bloomberg HT",
+            "camp": "mainstream",
+            "tier": "established",
             "confirms": true
           },
           {
-            "id": "onedio",
-            "name": "Onedio",
-            "camp": "specialist",
-            "tier": "low",
-            "confirms": false
-          },
-          {
-            "id": "sozcu",
-            "name": "Sözcü",
-            "camp": "opposition",
-            "tier": "partisan",
+            "id": "aa-tr",
+            "name": "Anadolu Ajansı",
+            "camp": "state-wire",
+            "tier": "wire",
             "confirms": true
           },
           {
@@ -1768,90 +1508,79 @@
             "name": "Habertürk",
             "camp": "mainstream",
             "tier": "established",
-            "confirms": true
+            "confirms": false
           },
           {
-            "id": "ntv",
-            "name": "NTV",
-            "camp": "mainstream",
-            "tier": "established",
+            "id": "a-haber",
+            "name": "A Haber",
+            "camp": "pro-government",
+            "tier": "partisan",
             "confirms": true
           }
         ],
         "timeline": [
           {
             "kind": "first-reported",
-            "at": "2026-12-11T12:04:04.000Z",
-            "sourceId": "a-haber"
+            "at": "2026-12-11T21:15:14.000Z",
+            "sourceId": "bloomberg-ht"
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-11T12:50:59.000Z",
-            "sourceId": "sozcu"
+            "at": "2026-12-11T23:11:11.000Z",
+            "sourceId": "aa-tr"
           },
           {
             "kind": "label-changed",
-            "at": "2026-12-11T12:50:59.000Z",
+            "at": "2026-12-11T23:11:11.000Z",
             "from": "single-source",
-            "to": "reported"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-11T13:05:06.000Z",
-            "sourceId": "haberturk"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-11T13:05:06.000Z",
-            "from": "reported",
             "to": "confirmed"
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-11T13:28:53.000Z",
-            "sourceId": "ntv"
+            "at": "2026-12-12T02:54:06.000Z",
+            "sourceId": "a-haber"
           }
         ],
         "articles": [
           {
-            "sourceId": "a-haber",
-            "url": "https://www.ahaber.com.tr/gundem/2026/12/11/icisleri-bakanligindan-81-ilde-uygulanacak-10-maddelik-kis-tedbiri",
-            "title": "İçişleri Bakanlığı'ndan kış şartlarına karşı 10 maddelik tedbir: Riskli yollarda yeni önlemler devrede",
-            "summary": "İçişleri Bakanı Mustafa Çiftçi, yoğun kar yağışı, buzlanma ve çığ riskine karşı hazırlanan Kış Tedbirleri Genelgesi'nin 81 ile gönderildiğini açıkladı. Ulaşım, trafik, sağlık, enerji ve doğa... Devamı için tıklayınız",
-            "publishedAt": "2026-12-11T12:04:04.000Z",
-            "imageUrl": "https://iaahbr.tmgrup.com.tr/19e765/0/0/0/0/1600/1200?u=https://iahbr.tmgrup.com.tr/2026/12/11/icisleri-bakanligindan-81-ilde-uygulanacak-10-maddelik-kis-tedbiri-1796990425126.jpg"
+            "sourceId": "bloomberg-ht",
+            "url": "https://www.bloomberght.com/egitimde-guvenlik-tedbirlerini-artiran-genelge-resmi-gazete-de-3797524",
+            "title": "Eğitimde güvenlik tedbirlerini artıran genelge Resmi Gazete'de",
+            "summary": "Eğitim ortamlarında güvenliğin artırılması ve çocukların şiddet, istismar, bağımlılık ve dijital risklerden korunmasına yönelik Cumhurbaşkanlığı genelgesi Resmi Gazete'de yayımlandı. Genelgeyle okul giriş ve çıkış kontrolleri güçlendirilecek, risk altındaki çocuklar erken tespit edilecek ve güvenli bildirim mekanizmaları oluşturulacak.",
+            "publishedAt": "2026-12-11T21:15:14.000Z",
+            "imageUrl": "https://geoim.bloomberght.com/l/2026/12/12/ver1797023755/3797524/jpg/1280x720"
           },
           {
-            "sourceId": "onedio",
-            "url": "https://onedio.com/haber/bakan-ciftci-acikladi-81-ile-kis-genelgesi-gonderildi-10-maddelik-plan-devrede-1401961",
-            "title": "İçişleri Bakanı Mustafa Çiftçi Açıkladı: 81 İle Kış Genelgesi Gönderildi, 10 Maddelik Plan Devrede",
-            "summary": "İçişleri Bakanı Mustafa Çiftçi, yoğun yağış, kar, buzlanma ve çığ riskine karşı hazırlanan Kış Tedbirleri Genelgesi'nin 81 il valiliğine gönderildiğini duyurdu. Genelgede yol ve trafik güvenliğinden ağır tonajlı araç kısıtlamasına, karbonmonoksit uyarılarından doğa sporlarına kadar 10 başlıkta tedbir yer alıyor. Kar lastiği ve zinciri olmayan araçlar güvenli alanlarda bekletilecek, uyarı verilen illerde riskli günlerde avcılık, dağcılık ve kamp faaliyetleri ertelenecek.",
-            "publishedAt": "2026-12-11T12:10:14.000Z",
-            "imageUrl": "https://img-s1.onedio.com/id-6b1be74fe78768692838aee3/rev-0/w-1200/h-675/f-jpg/s-b95c7db0d6dff69d7e16bedbff0d119fa8a2ff24.jpg"
+            "sourceId": "bloomberg-ht",
+            "url": "https://www.bloomberght.com/resmi-gazete-de-bugun-12122026-3797525",
+            "title": "Resmi Gazete'de bugün (12.12.2026)",
+            "summary": "Resmi Gazete'de yayımlanan yönetmelikler, tebliğler ve kararlar...",
+            "publishedAt": "2026-12-11T21:23:15.000Z",
+            "imageUrl": "https://geoim.bloomberght.com/l/2026/12/12/ver1797024223/3797525/jpg/1280x720"
           },
           {
-            "sourceId": "sozcu",
-            "url": "https://www.sozcu.com.tr/icisleri-bakani-ciftci-duyurdu-kis-sartlarina-karsi-81-ilde-10-maddelik-tedbir-plani-devrede-p388805",
-            "title": "İçişleri Bakanı Çiftçi duyurdu! Kış şartlarına karşı 81 ilde 10 maddelik tedbir planı devrede",
-            "summary": "İçişleri Bakanı Mustafa Çiftçi, yoğun kar yağışı, buzlanma ve çığ riskine karşı 81 ilde uygulanacak 10 maddelik Kış Tedb...",
-            "publishedAt": "2026-12-11T12:50:59.000Z",
-            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/tedbirpng-UIJA6sutpEKN4o-CjQPmPg.png"
+            "sourceId": "aa-tr",
+            "url": "https://www.aa.com.tr/tr/gundem/egitim-sureclerinin-guvenligi-konulu-genelge-resmi-gazetede/4156423",
+            "title": "\"Eğitim Süreçlerinin Güvenliği\" konulu genelge Resmi Gazete'de",
+            "summary": "Eğitim Süreçlerinin Güvenliği ile ilgili Cumhurbaşkanlığı Genelgesi Resmi Gazete'de yayımlandı.",
+            "publishedAt": "2026-12-11T23:11:11.000Z"
           },
           {
             "sourceId": "haberturk",
-            "url": "https://www.haberturk.com/gundem/icisleri-bakanligi-ndan-81-ile-kis-tedbirleri-genelgesi-bakan-mustafa-ciftci-10-maddelik-tedbir-planini-tek-tek-acikladi-3934263",
-            "title": "81 ile Kış Tedbirleri Genelgesi",
-            "summary": "İçişleri Bakanlığı, kış şartlarına karşı alınacak tedbirleri içeren genelgeyi 81 il valiliğine gönderdi. 10 başlıkta hazırlanan tedbir planı kapsamında yoğun kar, buzlanma ve çığ riskine karşı ulaşım, trafik, sağlık ve enerji alanlarında önlemler alınacak. Riskli günlerde avcılık, dağcılık ve kamp faaliyetleri de ertelenebilecek.",
-            "publishedAt": "2026-12-11T13:05:06.000Z",
-            "imageUrl": "https://im.haberturk.com/l/2026/12/11/ver1796994173/3934263/jpg/1920x1080"
+            "url": "https://www.haberturk.com/gundem/egitim-sureclerinin-guvenligi-konulu-genelge-resmi-gazete-de-3934359",
+            "title": "'Eğitim Süreçlerinin Güvenliği' konulu genelge Resmi Gazete'de",
+            "summary": "Eğitim Süreçlerinin Güvenliği ile ilgili Cumhurbaşkanlığı Genelgesi Resmi Gazete'de yayımlandı.",
+            "publishedAt": "2026-12-12T00:45:49.000Z",
+            "copyOf": "9e974d9fa8926571",
+            "imageUrl": "https://im.haberturk.com/l/2026/12/12/ver1797036312/3934359/jpg/1920x1080"
           },
           {
-            "sourceId": "ntv",
-            "url": "https://www.ntv.com.tr/turkiye/icisleri-bakanligindan-81-ile-kis-genelgesi-plani-olanlar-dikkat-bu-etkinlikler-erteleniyor-1755049",
-            "title": "İçişleri Bakanlığı'ndan 81 ile kış genelgesi. Planı olanlar dikkat, bu etkinlikler erteleniyor",
-            "summary": "İçişleri Bakanlığı, 81 ile kış tedbirleri genelgesi gönderdi. Genelge kapsamında riskli günlerde avcılık, dağcılık, trekking ve kamp faaliyetleri ertelenecek.",
-            "publishedAt": "2026-12-11T13:28:53.000Z",
-            "imageUrl": "https://images.ntv.com.tr/images/thumbs_b_c_2cc0aa3e2bbb6691b3b98f9fcdf6f604-543511.webp"
+            "sourceId": "a-haber",
+            "url": "https://www.ahaber.com.tr/gundem/2026/12/12/okullarda-yeni-donem-erdogan-imzaladi-guvenlik-tedbirleri-artiriliyor",
+            "title": "Okullarda yeni dönem! Erdoğan imzaladı, güvenlik tedbirleri artırılıyor",
+            "summary": "Başkan Recep Tayyip Erdoğan'ın imzasıyla hazırlanan \"Eğitim Süreçlerinin Güvenliği\" konulu Cumhurbaşkanlığı Genelgesi, Resmi Gazete'de yayımlanarak yürürlüğe girdi. Okullardan gençlik merkezlerine,... Devamı için tıklayınız",
+            "publishedAt": "2026-12-12T02:54:06.000Z",
+            "imageUrl": "https://iaahbr.tmgrup.com.tr/3266ac/1200/1200/127/0/504/378?u=https://iahbr.tmgrup.com.tr/2026/12/12/okullarda-yeni-donem-erdogan-imzaladi-guvenlik-tedbirleri-artiriliyor-1797031508776.jpeg"
           }
         ]
       },
@@ -1864,7 +1593,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 10.98,
+        "score": 10.83,
         "firstSeenAt": "2026-12-11T18:31:00.000Z",
         "lastUpdatedAt": "2026-12-12T01:41:48.000Z",
         "image": {
@@ -1946,29 +1675,248 @@
         ]
       },
       {
-        "storyId": "4491ff612291dac8",
+        "storyId": "f67dfb7eb25bfd25",
         "language": "tr",
         "label": "confirmed",
-        "developing": true,
+        "developing": false,
+        "reasons": [
+          "independent-sources",
+          "cross-camp"
+        ],
+        "score": 10.77,
+        "firstSeenAt": "2026-12-11T15:34:13.000Z",
+        "lastUpdatedAt": "2026-12-12T01:00:00.000Z",
+        "image": {
+          "url": "https://www.youtube.com/embed/retsPWX1QXI",
+          "sourceId": "medyascope",
+          "sourceName": "Medyascope",
+          "articleUrl": "https://medyascope.tv/2026/12/11/haftaya-bakis-344-deniz-yavuzyilmaz-neden-istifa-etti-gozler-manisada-kayyimlara-veda-mi/"
+        },
+        "sources": [
+          {
+            "id": "medyascope",
+            "name": "Medyascope",
+            "camp": "independent",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "euronews-tr",
+            "name": "Euronews Türkçe",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "cumhuriyet",
+            "name": "Cumhuriyet",
+            "camp": "opposition",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-11T15:34:13.000Z",
+            "sourceId": "medyascope"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-11T16:55:41.000Z",
+            "sourceId": "euronews-tr"
+          },
+          {
+            "kind": "label-changed",
+            "at": "2026-12-11T16:55:41.000Z",
+            "from": "single-source",
+            "to": "confirmed"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-12T01:00:00.000Z",
+            "sourceId": "cumhuriyet"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "medyascope",
+            "url": "https://medyascope.tv/2026/12/11/haftaya-bakis-344-deniz-yavuzyilmaz-neden-istifa-etti-gozler-manisada-kayyimlara-veda-mi/",
+            "title": "Haftaya Bakış (344): Deniz Yavuzyılmaz’ın istifası | Gözler Manisa’da | Kayyımlara veda mı?",
+            "summary": "Ruşen Çakır ve Kemal Can, Deniz Yavuzyılmaz'ın YENİ Parti'den istifa etmesini ve belediyelere yönelik kayyım uygulamalarını ele aldı. Haftaya Bakış (344): Deniz Yavuzyılmaz’ın istifası | Gözler Manisa’da | Kayyımlara veda mı? Medyascope",
+            "publishedAt": "2026-12-11T15:34:13.000Z",
+            "imageUrl": "https://www.youtube.com/embed/retsPWX1QXI"
+          },
+          {
+            "sourceId": "euronews-tr",
+            "url": "https://tr.euronews.com/2026/12/11/deniz-yavuzyilmazin-yeni-partiden-istifasina-dair-bilinenler",
+            "title": "Deniz Yavuzyılmaz'ın Yeni Parti'den istifasına dair bilinenler",
+            "summary": "CHP'den ayrılarak Özgür Özel liderliğindeki Yeni Parti'ye katılan ve partinin 91 kişilik Kurucular Kurulu'nda yer alan Yavuzyılmaz'ın istifasına dair pek çok iddia gündeme geldi.",
+            "publishedAt": "2026-12-11T16:55:41.000Z"
+          },
+          {
+            "sourceId": "cumhuriyet",
+            "url": "https://www.cumhuriyet.com.tr/turkiye/yeni-partili-yavuzyilmaz-ailesine-baskilar-nedeniyle-istifasini-acikladi-siyaset-baski-altinda-2564184",
+            "title": "YENİ Partili Yavuzyılmaz, ailesine baskılar nedeniyle istifasını açıkladı: Siyaset baskı altında",
+            "summary": "YENİ Parti Genel Başkanı Özgür Özel’in kendisi hakkındaki rüşvet iddialarına tepki göstermesi ve Manisa Büyükşehir Belediye Başkanı Besim Dutlulu’nun AKP’ye katılması için tehdit edildiğini açıklamasından bir gün sonra YENİ Parti Genel Başkan Yardımcısı Deniz Yavuzyılmaz da partiden istifa ettiğini açıkladı. Yavuzyılmaz istifa gerekçesi olarak ailesine olan siyasi baskılara işaret etti. YENİ Partili kurmaylar “Belediye başkanlarına şantajlar yapılıyor. Milletvekilleri, dokunulmazlıkları var diye aileleriyle tehdit ediliyor. Artık siyaset bambaşka bir baskının altında. İktidarın isteği, insanları siyaset kurumuna, sandığa küstürmek. Ama bizim yapmamız gereken de mücadeleye devam etmek” dedi.",
+            "publishedAt": "2026-12-12T01:00:00.000Z",
+            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/a977e5d3-3000-4f63-8bf4-f3312c3ec66d.jpg"
+          }
+        ]
+      },
+      {
+        "storyId": "593f54955dd36f66",
+        "language": "tr",
+        "label": "confirmed",
+        "developing": false,
         "reasons": [
           "copies-not-counted",
           "independent-sources",
           "cross-camp"
         ],
-        "score": 10.9,
-        "firstSeenAt": "2026-12-11T21:15:14.000Z",
-        "lastUpdatedAt": "2026-12-12T00:45:49.000Z",
+        "score": 10.77,
+        "firstSeenAt": "2026-12-11T18:45:32.000Z",
+        "lastUpdatedAt": "2026-12-12T01:00:00.000Z",
         "image": {
-          "url": "https://geoim.bloomberght.com/l/2026/12/12/ver1797023755/3797524/jpg/1280x720",
-          "sourceId": "bloomberg-ht",
-          "sourceName": "Bloomberg HT",
-          "articleUrl": "https://www.bloomberght.com/egitimde-guvenlik-tedbirlerini-artiran-genelge-resmi-gazete-de-3797524"
+          "url": "https://im.haberturk.com/l/2026/12/11/ver1797020762/3934346/jpg/1920x1080",
+          "sourceId": "haberturk",
+          "sourceName": "Habertürk",
+          "articleUrl": "https://www.haberturk.com/spor/kultur-ve-turizm-bakani-mehmet-nuri-ersoy-dan-mujde-formula-1-istanbul-a-geri-donuyor-3934346"
         },
         "sources": [
           {
-            "id": "bloomberg-ht",
-            "name": "Bloomberg HT",
+            "id": "sabah",
+            "name": "Sabah",
+            "camp": "pro-government",
+            "tier": "partisan",
+            "confirms": true
+          },
+          {
+            "id": "a-haber",
+            "name": "A Haber",
+            "camp": "pro-government",
+            "tier": "partisan",
+            "confirms": false
+          },
+          {
+            "id": "haberturk",
+            "name": "Habertürk",
             "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "cumhuriyet",
+            "name": "Cumhuriyet",
+            "camp": "opposition",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-11T18:45:32.000Z",
+            "sourceId": "sabah"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-11T20:26:41.000Z",
+            "sourceId": "haberturk"
+          },
+          {
+            "kind": "label-changed",
+            "at": "2026-12-11T20:26:41.000Z",
+            "from": "single-source",
+            "to": "confirmed"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-11T21:52:00.000Z",
+            "sourceId": "cumhuriyet"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "sabah",
+            "url": "https://www.sabah.com.tr/gundem/2026/12/11/bakan-ersoy-tbmmde-2027-hedeflerini-anlatti-basarilarimizi-kalici-refaha-donusturecegiz",
+            "title": "Bakan Ersoy, TBMM'de 2027 hedeflerini anlattı: \"Başarılarımızı kalıcı refaha dönüştüreceğiz\"",
+            "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, TBMM Genel Kurulunda Bakanlığının 2027 yılı bütçe teklifini ve 2025 yılı kesin hesabını sundu. Türkiye’nin kültür ve turizm alanında 2026 yılında elde ettiği... Devamı için tıklayınız",
+            "publishedAt": "2026-12-11T18:45:32.000Z",
+            "imageUrl": "https://iasbh.tmgrup.com.tr/007a81/1200/675/0/0/1280/720?u=https://isbh.tmgrup.com.tr/sbh/2026/12/11/bakan-ersoy-tbmmde-2027-hedeflerini-anlatti-basarilarimizi-kalici-refaha-donusturecegiz-1797014461450.jpg"
+          },
+          {
+            "sourceId": "a-haber",
+            "url": "https://www.ahaber.com.tr/gundem/2026/12/11/kultur-ve-turizmde-2027nin-yol-haritasi-haydarpasa-ve-sirkeci-detayi",
+            "title": "Kültür ve turizmde 2027'nin yol haritası! Haydarpaşa ve Sirkeci detayı",
+            "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, TBMM Genel Kurulunda Bakanlığının 2027 yılı bütçe teklifini ve 2025 yılı kesin hesabını sundu. Türkiye’nin kültür ve turizm alanında 2026 yılında elde ettiği... Devamı için tıklayınız",
+            "publishedAt": "2026-12-11T18:56:01.000Z",
+            "copyOf": "593f54955dd36f66",
+            "imageUrl": "https://iaahbr.tmgrup.com.tr/922308/0/0/0/0/2048/1365?u=https://iahbr.tmgrup.com.tr/2026/12/11/kultur-ve-turizmde-2027nini-yol-haritasi-haydarpasa-ve-sirkeci-detayi-1797015212625.jpeg"
+          },
+          {
+            "sourceId": "haberturk",
+            "url": "https://www.haberturk.com/spor/kultur-ve-turizm-bakani-mehmet-nuri-ersoy-dan-mujde-formula-1-istanbul-a-geri-donuyor-3934346",
+            "title": "Formula 1 İstanbul'a geri dönüyor!",
+            "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, TBMM Genel Kurulu'nda Bakanlığının 2027 yılı bütçesine ilişkin sunum yaptı. Türkiye'nin turizmde ulaştığı rakamları ve gelecek dönem hedeflerini paylaşan Ersoy, Formula 1 yarışlarının 2027 yılında İstanbul Park'ta yeniden düzenleneceğini açıkladı. Bakan Ersoy, 2026 yılının kasım ayı sonu itibarıyla müze ve ören yerlerini 30,5 milyon kişinin ziyaret ettiğini de bildirdi.",
+            "publishedAt": "2026-12-11T20:26:41.000Z",
+            "imageUrl": "https://im.haberturk.com/l/2026/12/11/ver1797020762/3934346/jpg/1920x1080"
+          },
+          {
+            "sourceId": "cumhuriyet",
+            "url": "https://www.cumhuriyet.com.tr/siyaset/ticaret-ile-kultur-ve-turizm-bakanliklarinin-2027-butceleri-kabul-edildi-ersoy-dan-turizmi-artirma-onerisi-golf-sahalari-2564197",
+            "title": "Ticaret ile Kültür ve Turizm bakanlıklarının 2027 bütçeleri kabul edildi... Ersoy’dan turizmi artırma önerisi: Golf sahaları!",
+            "summary": "TBMM Genel Kurulu’nda Ticaret ile Kültür ve Turizm bakanlıklarının 2027 yılı bütçeleri kabul edildi. Görüşmelerde Ticaret Bakanı Ömer Bolat esnaf kredilerinin 1 trilyon liraya yaklaştığını açıklarken, Kültür ve Turizm Bakanı Mehmet Nuri Ersoy kış turizminin geliştirilmesi için golf yatırımlarına ihtiyaç olduğunu savundu",
+            "publishedAt": "2026-12-11T21:52:00.000Z",
+            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/8d29295c-9d93-4048-9956-63cf413db1c4.jpg"
+          },
+          {
+            "sourceId": "cumhuriyet",
+            "url": "https://www.cumhuriyet.com.tr/turkiye/meclis-te-ticaret-kultur-ve-turizm-ile-rtuk-butceleri-gorusuldu-mhp-den-gazetecilere-yesil-pasaport-onerisi-2564178",
+            "title": "Meclis’te Ticaret, Kültür ve Turizm ile RTÜK bütçeleri görüşüldü: MHP’den gazetecilere yeşil pasaport önerisi",
+            "summary": "TBMM Genel Kurulu’ndaki bütçe görüşmelerinde YENİ Parti İzmir Milletvekili Ahmet Tuncay Özkan, Kültür ve Turizm Bakanı Mehmet Nuri Ersoy’a fona para yatırıp yatırmadığını ve eski Bakan Yardımcısı Batuhan Mumcu’dan bilgi alıp almadığını sordu. MHP Kayseri Milletvekili İsmail Özdemir ise RTÜK bütçesi üzerine yaptığı konuşmada gazetecilere yeşil pasaport verilmesini istedi.",
+            "publishedAt": "2026-12-12T01:00:00.000Z",
+            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/376475c0-5d05-4e89-af8e-7b2f96806fdf.jpg"
+          }
+        ]
+      },
+      {
+        "storyId": "01e9be867da7b630",
+        "language": "tr",
+        "label": "confirmed",
+        "developing": false,
+        "reasons": [
+          "independent-sources",
+          "cross-camp"
+        ],
+        "score": 10.66,
+        "firstSeenAt": "2026-12-11T16:14:00.000Z",
+        "lastUpdatedAt": "2026-12-11T23:37:32.000Z",
+        "image": {
+          "url": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/193b/live/34c77f60-f559-11f1-a3b0-edb0cfb0b68a.jpg",
+          "sourceId": "bbc-turkce",
+          "sourceName": "BBC Türkçe",
+          "articleUrl": "https://www.bbc.com/turkce/articles/c6dx171p42qvo?at_medium=RSS&at_campaign=rss"
+        },
+        "sources": [
+          {
+            "id": "onedio",
+            "name": "Onedio",
+            "camp": "specialist",
+            "tier": "low",
+            "confirms": false
+          },
+          {
+            "id": "bbc-turkce",
+            "name": "BBC Türkçe",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "dw-turkce",
+            "name": "DW Türkçe",
+            "camp": "international",
             "tier": "established",
             "confirms": true
           },
@@ -1978,85 +1926,66 @@
             "camp": "state-wire",
             "tier": "wire",
             "confirms": true
-          },
-          {
-            "id": "a-haber",
-            "name": "A Haber",
-            "camp": "pro-government",
-            "tier": "partisan",
-            "confirms": true
-          },
-          {
-            "id": "haberturk",
-            "name": "Habertürk",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": false
           }
         ],
         "timeline": [
           {
             "kind": "first-reported",
-            "at": "2026-12-11T21:15:14.000Z",
-            "sourceId": "bloomberg-ht"
+            "at": "2026-12-11T16:14:00.000Z",
+            "sourceId": "onedio"
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-11T23:11:11.000Z",
-            "sourceId": "aa-tr"
+            "at": "2026-12-11T17:50:51.000Z",
+            "sourceId": "bbc-turkce"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-11T17:51:00.000Z",
+            "sourceId": "dw-turkce"
           },
           {
             "kind": "label-changed",
-            "at": "2026-12-11T23:11:11.000Z",
+            "at": "2026-12-11T17:51:00.000Z",
             "from": "single-source",
             "to": "confirmed"
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-11T23:25:19.000Z",
-            "sourceId": "a-haber"
+            "at": "2026-12-11T23:37:32.000Z",
+            "sourceId": "aa-tr"
           }
         ],
         "articles": [
           {
-            "sourceId": "bloomberg-ht",
-            "url": "https://www.bloomberght.com/egitimde-guvenlik-tedbirlerini-artiran-genelge-resmi-gazete-de-3797524",
-            "title": "Eğitimde güvenlik tedbirlerini artıran genelge Resmi Gazete'de",
-            "summary": "Eğitim ortamlarında güvenliğin artırılması ve çocukların şiddet, istismar, bağımlılık ve dijital risklerden korunmasına yönelik Cumhurbaşkanlığı genelgesi Resmi Gazete'de yayımlandı. Genelgeyle okul giriş ve çıkış kontrolleri güçlendirilecek, risk altındaki çocuklar erken tespit edilecek ve güvenli bildirim mekanizmaları oluşturulacak.",
-            "publishedAt": "2026-12-11T21:15:14.000Z",
-            "imageUrl": "https://geoim.bloomberght.com/l/2026/12/12/ver1797023755/3797524/jpg/1280x720"
+            "sourceId": "onedio",
+            "url": "https://onedio.com/haber/koltugu-kaybeden-netanyahu-nun-x-hesabinda-yaptigi-degisiklik-cok-konusuldu-1402058",
+            "title": "Koltuğu Kaybeden Netanyahu'nun X Hesabında Yaptığı Değişiklik Çok Konuşuldu",
+            "summary": "İsrail'de Gadi Eisenkot liderliğindeki yeni hükümetin güvenoyu almasıyla Binyamin Netanyahu başbakanlık koltuğunu kaybetti. Muhalefete geçen Netanyahu'nun sosyal medyada attığı ilk adımlardan biri kısa sürede gündem oldu. Likud lideri yeni hükümete karşı geri çekilmeyeceğini paylaşımlarıyla da gösterdi.",
+            "publishedAt": "2026-12-11T16:14:00.000Z",
+            "imageUrl": "https://img-s1.onedio.com/id-6b1c21318de7903ce66410c3/rev-0/w-1200/h-675/f-jpg/s-9533ab9cdad63c0c5a7bd020f6cf643838633514.jpg"
           },
           {
-            "sourceId": "bloomberg-ht",
-            "url": "https://www.bloomberght.com/resmi-gazete-de-bugun-12122026-3797525",
-            "title": "Resmi Gazete'de bugün (12.12.2026)",
-            "summary": "Resmi Gazete'de yayımlanan yönetmelikler, tebliğler ve kararlar...",
-            "publishedAt": "2026-12-11T21:23:15.000Z",
-            "imageUrl": "https://geoim.bloomberght.com/l/2026/12/12/ver1797024223/3797525/jpg/1280x720"
+            "sourceId": "bbc-turkce",
+            "url": "https://www.bbc.com/turkce/articles/c6dx171p42qvo?at_medium=RSS&at_campaign=rss",
+            "title": "Başbakanlık koltuğunu kaybeden Netanyahu bundan sonra ne yapacak?",
+            "summary": "BBC'nin baş uluslararası muhabiri Lyse Doucet yazdı: Aradan 30 yıl geçmesine rağmen, \"Pes etmeyiz, savaşırız\" sloganı hâlâ Netanyahu'nun siyasi ruhunu tanımlıyor.",
+            "publishedAt": "2026-12-11T17:50:51.000Z",
+            "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/193b/live/34c77f60-f559-11f1-a3b0-edb0cfb0b68a.jpg"
+          },
+          {
+            "sourceId": "dw-turkce",
+            "url": "https://www.dw.com/tr/trump-netanyahu-dan-eisenkot-a-h%C4%B1zl%C4%B1-u-d%C3%B6n%C3%BC%C5%9F%C3%BC-yapt%C4%B1/a-80204863?maca=tur-rss-tur-all-1495-rdf",
+            "title": "Trump, Netanyahu'dan Eisenkot'a hızlı U dönüşü yaptı",
+            "summary": "Trump, Netanyahu'nun gidişi için \"zamanı gelmişti\" dedi, İsrail'in yeni Başbakanı Eisenkot'u \"mükemmel olacak\" diye övdü. Oysa Trump, İsrail seçimleri öncesinde Netanyahu'ya destek açıklamıştı.",
+            "publishedAt": "2026-12-11T17:51:00.000Z"
           },
           {
             "sourceId": "aa-tr",
-            "url": "https://www.aa.com.tr/tr/gundem/egitim-sureclerinin-guvenligi-konulu-genelge-resmi-gazetede/4156423",
-            "title": "\"Eğitim Süreçlerinin Güvenliği\" konulu genelge Resmi Gazete'de",
-            "summary": "Eğitim Süreçlerinin Güvenliği ile ilgili Cumhurbaşkanlığı Genelgesi Resmi Gazete'de yayımlandı.",
-            "publishedAt": "2026-12-11T23:11:11.000Z"
-          },
-          {
-            "sourceId": "a-haber",
-            "url": "https://www.ahaber.com.tr/gundem/2026/12/12/okullarda-yeni-donem-erdogan-imzaladi-guvenlik-tedbirleri-artiriliyor",
-            "title": "Okullarda yeni dönem! Erdoğan imzaladı, güvenlik tedbirleri artırılıyor",
-            "summary": "Başkan Recep Tayyip Erdoğan'ın imzasıyla hazırlanan \"Eğitim Süreçlerinin Güvenliği\" konulu Cumhurbaşkanlığı Genelgesi, Resmi Gazete'de yayımlanarak yürürlüğe girdi. Okullardan gençlik merkezlerine,... Devamı için tıklayınız",
-            "publishedAt": "2026-12-11T23:25:19.000Z",
-            "imageUrl": "https://iaahbr.tmgrup.com.tr/3266ac/1200/1200/127/0/504/378?u=https://iahbr.tmgrup.com.tr/2026/12/12/okullarda-yeni-donem-erdogan-imzaladi-guvenlik-tedbirleri-artiriliyor-1797031508776.jpeg"
-          },
-          {
-            "sourceId": "haberturk",
-            "url": "https://www.haberturk.com/gundem/egitim-sureclerinin-guvenligi-konulu-genelge-resmi-gazete-de-3934359",
-            "title": "'Eğitim Süreçlerinin Güvenliği' konulu genelge Resmi Gazete'de",
-            "summary": "Eğitim Süreçlerinin Güvenliği ile ilgili Cumhurbaşkanlığı Genelgesi Resmi Gazete'de yayımlandı.",
-            "publishedAt": "2026-12-12T00:45:49.000Z",
-            "copyOf": "9e974d9fa8926571",
-            "imageUrl": "https://im.haberturk.com/l/2026/12/12/ver1797036312/3934359/jpg/1920x1080"
+            "url": "https://www.aa.com.tr/tr/dunya/netanyahudan-israilde-hukumetin-yakinda-dusecegi-kendisinin-yeniden-iktidara-gelecegi-iddiasi/4156427",
+            "title": "Netanyahu'dan İsrail'de hükümetin yakında düşeceği, kendisinin yeniden iktidara geleceği iddiası",
+            "summary": "İsrail'de eski başbakan Binyamin Netanyahu, Gadi Eisenkot liderliğindeki yeni koalisyon hükümetinin yakında düşeceğini ve kendisinin yeniden iktidara geleceğini öne sürdü.",
+            "publishedAt": "2026-12-11T23:37:32.000Z"
           }
         ]
       }
@@ -2071,7 +2000,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 12.48,
+        "score": 12.33,
         "firstSeenAt": "2026-12-11T14:00:00.000Z",
         "lastUpdatedAt": "2026-12-11T19:45:13.000Z",
         "image": {
@@ -2172,6 +2101,69 @@
         ]
       },
       {
+        "storyId": "74795f291eda55ad",
+        "language": "en",
+        "label": "confirmed",
+        "developing": true,
+        "reasons": [
+          "independent-sources"
+        ],
+        "score": 8.96,
+        "firstSeenAt": "2026-12-12T03:13:27.000Z",
+        "lastUpdatedAt": "2026-12-12T03:14:14.000Z",
+        "sources": [
+          {
+            "id": "guardian-ai",
+            "name": "The Guardian AI",
+            "camp": "specialist",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "al-jazeera",
+            "name": "Al Jazeera English",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-12T03:13:27.000Z",
+            "sourceId": "guardian-ai"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-12T03:14:14.000Z",
+            "sourceId": "al-jazeera"
+          },
+          {
+            "kind": "label-changed",
+            "at": "2026-12-12T03:14:14.000Z",
+            "from": "single-source",
+            "to": "confirmed"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "guardian-ai",
+            "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+            "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+            "summary": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites in the preceding days. Moore, a Democrat, became the first governor to issue an emergency declaration in response to the attacks, clearing the way for Maryland to rapidly implement regulatory changes and deploy state resources to confront the cybersecurity threat. Continue reading...",
+            "publishedAt": "2026-12-12T03:13:27.000Z",
+            "imageUrl": "https://i.guim.co.uk/img/media/7fa9f0d670721e0a02f94741471ea13e6cf0bad1/1733_54_5897_4718/master/5897.jpg?width=140&quality=85&auto=format&fit=max&s=d1955b0903febf713bde9fe2360d671f"
+          },
+          {
+            "sourceId": "al-jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss",
+            "title": "Maryland declares State of Emergency over cyberattacks",
+            "summary": "Maryland Governor Wes Moore declared a state of emergency after cyberattacks shut down government sites across the US.",
+            "publishedAt": "2026-12-12T03:14:14.000Z"
+          }
+        ]
+      },
+      {
         "storyId": "0377ef84a0e9eaf7",
         "language": "en",
         "label": "confirmed",
@@ -2180,7 +2172,7 @@
           "independent-sources",
           "primary-source"
         ],
-        "score": 8.61,
+        "score": 8.45,
         "firstSeenAt": "2026-12-11T19:00:00.000Z",
         "lastUpdatedAt": "2026-12-11T21:12:51.000Z",
         "sources": [
@@ -2243,212 +2235,8 @@
             "sourceId": "hacker-news",
             "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
             "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-            "summary": "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence Comments URL: https://news.ycombinator.com/item?id=50859326 Points: 232 # Comments: 90",
+            "summary": "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence Comments URL: https://news.ycombinator.com/item?id=50859326 Points: 281 # Comments: 117",
             "publishedAt": "2026-12-11T21:12:51.000Z"
-          }
-        ]
-      },
-      {
-        "storyId": "79a2aa7c02b8ec7c",
-        "language": "en",
-        "label": "confirmed",
-        "developing": false,
-        "reasons": [
-          "independent-sources"
-        ],
-        "score": 8.25,
-        "firstSeenAt": "2026-12-11T12:00:00.000Z",
-        "lastUpdatedAt": "2026-12-11T16:54:17.000Z",
-        "image": {
-          "url": "https://media.wired.com/photos/6b19cfe4b6f3bcdfc9362de7/master/pass/THC-Gummy-Ban-Culture-1508332910.jpg",
-          "sourceId": "wired",
-          "sourceName": "Wired",
-          "articleUrl": "https://www.wired.com/story/the-federal-government-just-banned-your-favorite-hemp-based-thc-drinks-and-gummies/"
-        },
-        "sources": [
-          {
-            "id": "wired",
-            "name": "Wired",
-            "camp": "specialist",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "bbc-world",
-            "name": "BBC News World",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-11T12:00:00.000Z",
-            "sourceId": "wired"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-11T16:54:17.000Z",
-            "sourceId": "bbc-world"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-11T16:54:17.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "wired",
-            "url": "https://www.wired.com/story/the-federal-government-just-banned-your-favorite-hemp-based-thc-drinks-and-gummies/",
-            "title": "The Federal Government Just Banned Your Favorite Hemp-Based THC Drinks and Gummies",
-            "summary": "The new US federal restrictions on hemp-based products that get people high amount to a death blow to the multibillion-dollar industry.",
-            "publishedAt": "2026-12-11T12:00:00.000Z",
-            "imageUrl": "https://media.wired.com/photos/6b19cfe4b6f3bcdfc9362de7/master/pass/THC-Gummy-Ban-Culture-1508332910.jpg"
-          },
-          {
-            "sourceId": "bbc-world",
-            "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss",
-            "title": "What to know about the new US ban on popular hemp products",
-            "summary": "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect.",
-            "publishedAt": "2026-12-11T16:54:17.000Z",
-            "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/094a/live/582919a0-f4e6-11f1-b049-71404b6b1b11.jpg"
-          }
-        ]
-      },
-      {
-        "storyId": "769d66f2f2d0aead",
-        "language": "tr",
-        "label": "confirmed",
-        "developing": false,
-        "reasons": [
-          "independent-sources",
-          "cross-camp"
-        ],
-        "score": 8.21,
-        "firstSeenAt": "2026-12-11T13:00:00.000Z",
-        "lastUpdatedAt": "2026-12-11T16:28:33.000Z",
-        "image": {
-          "url": "https://geoim.bloomberght.com/l/2026/12/11/ver1797006554/3797502/jpg/1280x720",
-          "sourceId": "bloomberg-ht",
-          "sourceName": "Bloomberg HT",
-          "articleUrl": "https://www.bloomberght.com/nissan-dan-abd-de-1-4-milyar-dolarlik-yatirim-plani-3797502"
-        },
-        "sources": [
-          {
-            "id": "webrazzi",
-            "name": "Webrazzi",
-            "camp": "specialist",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "bloomberg-ht",
-            "name": "Bloomberg HT",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-11T13:00:00.000Z",
-            "sourceId": "webrazzi"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-11T16:28:33.000Z",
-            "sourceId": "bloomberg-ht"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-11T16:28:33.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "webrazzi",
-            "url": "https://webrazzi.com/2026/12/11/rogo-3-75-milyar-dolar-degerleme-uzerinden-400-milyon-dolar-yatirim-aldi/",
-            "title": "Rogo, 3,75 milyar dolar değerleme üzerinden 400 milyon dolar yatırım aldı",
-            "summary": "Yapay zeka destekli fintech şirketi Rogo, 400 milyon dolar yatırım aldı. Şirketin 400 milyon dolarlık E serisi yatırım turuna Bessemer Venture Partners ve General Catalyst ortaklaşa liderlik etti. ABD...",
-            "publishedAt": "2026-12-11T13:00:00.000Z",
-            "imageUrl": "https://cdn.webrazzi.com/uploads/2026/12/rogo-kapak-893.png"
-          },
-          {
-            "sourceId": "bloomberg-ht",
-            "url": "https://www.bloomberght.com/nissan-dan-abd-de-1-4-milyar-dolarlik-yatirim-plani-3797502",
-            "title": "Nissan'dan ABD'de 1,4 milyar dolarlık yatırım planı",
-            "summary": "Nissan, ABD'nin Tennessee ve Mississippi eyaletlerindeki fabrikalarına toplam 1,4 milyar dolar yatırım yapacağını açıkladı.",
-            "publishedAt": "2026-12-11T16:28:33.000Z",
-            "imageUrl": "https://geoim.bloomberght.com/l/2026/12/11/ver1797006554/3797502/jpg/1280x720"
-          }
-        ]
-      },
-      {
-        "storyId": "1627a07cddf2359e",
-        "language": "en",
-        "label": "confirmed",
-        "developing": false,
-        "reasons": [
-          "independent-sources"
-        ],
-        "score": 7.92,
-        "firstSeenAt": "2026-12-11T12:00:06.000Z",
-        "lastUpdatedAt": "2026-12-11T13:00:00.000Z",
-        "sources": [
-          {
-            "id": "guardian-ai",
-            "name": "The Guardian AI",
-            "camp": "specialist",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "the-verge-ai",
-            "name": "The Verge AI",
-            "camp": "specialist",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-11T12:00:06.000Z",
-            "sourceId": "guardian-ai"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-11T13:00:00.000Z",
-            "sourceId": "the-verge-ai"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-11T13:00:00.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "guardian-ai",
-            "url": "https://www.theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang",
-            "title": "We can’t let billionaire tech CEOs set the rules | Elizabeth Warren",
-            "summary": "Executives who set loose AI, putting people at risk, should face serious consequences, even jail time, if someone gets hurt Last week, Americans witnessed on live television the dangers of letting AI companies regulate themselves. The testimony of the Nvidia CEO, Jensen Huang, shocked the US. Huang had proudly declared : “We don’t need any new laws. We don’t need new regulations.” But then, when called in front of Congress, he could not even explain how America’s advanced AI chips ended up in China – in violation of our export control laws. The good news is that we’ve dealt with challenges like this before Continue reading...",
-            "publishedAt": "2026-12-11T12:00:06.000Z",
-            "imageUrl": "https://i.guim.co.uk/img/media/8848b7e1676560b67d0372925eb857b135137cb7/936_0_4629_3704/master/4629.jpg?width=140&quality=85&auto=format&fit=max&s=faaec3831dd5184ef56a8020b9207c66"
-          },
-          {
-            "sourceId": "the-verge-ai",
-            "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-            "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-            "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at […]",
-            "publishedAt": "2026-12-11T13:00:00.000Z"
           }
         ]
       },
@@ -2460,7 +2248,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.85,
+        "score": 3.7,
         "firstSeenAt": "2026-12-12T00:11:21.000Z",
         "lastUpdatedAt": "2026-12-12T00:11:21.000Z",
         "sources": [
@@ -2497,7 +2285,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.77,
+        "score": 3.62,
         "firstSeenAt": "2026-12-11T23:13:05.000Z",
         "lastUpdatedAt": "2026-12-11T23:13:05.000Z",
         "sources": [
@@ -2527,44 +2315,6 @@
         ]
       },
       {
-        "storyId": "74795f291eda55ad",
-        "language": "en",
-        "label": "single-source",
-        "developing": false,
-        "reasons": [
-          "single-owner"
-        ],
-        "score": 3.74,
-        "firstSeenAt": "2026-12-11T22:48:21.000Z",
-        "lastUpdatedAt": "2026-12-11T22:48:21.000Z",
-        "sources": [
-          {
-            "id": "guardian-ai",
-            "name": "The Guardian AI",
-            "camp": "specialist",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-11T22:48:21.000Z",
-            "sourceId": "guardian-ai"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "guardian-ai",
-            "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
-            "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
-            "summary": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites in the preceding days. Moore, a Democrat, became the first governor to issue an emergency declaration in response to the attacks, clearing the way for Maryland to rapidly implement regulatory changes and deploy state resources to confront the cybersecurity threat. Continue reading...",
-            "publishedAt": "2026-12-11T22:48:21.000Z",
-            "imageUrl": "https://i.guim.co.uk/img/media/7fa9f0d670721e0a02f94741471ea13e6cf0bad1/1733_54_5897_4718/master/5897.jpg?width=140&quality=85&auto=format&fit=max&s=d1955b0903febf713bde9fe2360d671f"
-          }
-        ]
-      },
-      {
         "storyId": "ad5cfe47c0ff4229",
         "language": "en",
         "label": "single-source",
@@ -2572,7 +2322,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.73,
+        "score": 3.58,
         "firstSeenAt": "2026-12-11T22:44:19.000Z",
         "lastUpdatedAt": "2026-12-11T22:44:19.000Z",
         "image": {
@@ -2616,7 +2366,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.71,
+        "score": 3.55,
         "firstSeenAt": "2026-12-11T22:24:07.000Z",
         "lastUpdatedAt": "2026-12-11T22:24:07.000Z",
         "image": {
@@ -2660,7 +2410,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.65,
+        "score": 3.5,
         "firstSeenAt": "2026-12-11T21:44:27.000Z",
         "lastUpdatedAt": "2026-12-11T21:44:27.000Z",
         "image": {
@@ -2704,7 +2454,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.63,
+        "score": 3.48,
         "firstSeenAt": "2026-12-11T21:30:00.000Z",
         "lastUpdatedAt": "2026-12-11T21:30:00.000Z",
         "sources": [
@@ -2741,7 +2491,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.62,
+        "score": 3.47,
         "firstSeenAt": "2026-12-11T21:21:37.000Z",
         "lastUpdatedAt": "2026-12-11T21:21:37.000Z",
         "image": {
@@ -2785,7 +2535,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.58,
+        "score": 3.43,
         "firstSeenAt": "2026-12-11T20:57:05.000Z",
         "lastUpdatedAt": "2026-12-11T20:57:05.000Z",
         "sources": [
@@ -2822,7 +2572,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.57,
+        "score": 3.42,
         "firstSeenAt": "2026-12-11T20:46:00.000Z",
         "lastUpdatedAt": "2026-12-11T20:46:00.000Z",
         "sources": [
@@ -2850,6 +2600,124 @@
             "publishedAt": "2026-12-11T20:46:00.000Z"
           }
         ]
+      },
+      {
+        "storyId": "509a09f02ddfa8fe",
+        "language": "en",
+        "label": "single-source",
+        "developing": false,
+        "reasons": [
+          "single-owner"
+        ],
+        "score": 3.36,
+        "firstSeenAt": "2026-12-11T20:07:30.000Z",
+        "lastUpdatedAt": "2026-12-11T20:07:30.000Z",
+        "image": {
+          "url": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/GettyImages-1157145069-1152x648.jpg",
+          "sourceId": "ars-technica",
+          "sourceName": "Ars Technica",
+          "articleUrl": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/"
+        },
+        "sources": [
+          {
+            "id": "ars-technica",
+            "name": "Ars Technica",
+            "camp": "specialist",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-11T20:07:30.000Z",
+            "sourceId": "ars-technica"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "ars-technica",
+            "url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+            "title": "Voyager 1 stopped communicating, so NASA tried turning it off and on again",
+            "summary": "Voyager 1 is now more than one light-day from Earth.",
+            "publishedAt": "2026-12-11T20:07:30.000Z",
+            "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2023/07/GettyImages-1157145069-1152x648.jpg"
+          }
+        ]
+      },
+      {
+        "storyId": "b8bb9b15845ecf13",
+        "language": "en",
+        "label": "single-source",
+        "developing": false,
+        "reasons": [
+          "single-owner"
+        ],
+        "score": 3.35,
+        "firstSeenAt": "2026-12-11T20:00:00.000Z",
+        "lastUpdatedAt": "2026-12-11T20:00:00.000Z",
+        "sources": [
+          {
+            "id": "the-verge",
+            "name": "The Verge",
+            "camp": "specialist",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-11T20:00:00.000Z",
+            "sourceId": "the-verge"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "the-verge",
+            "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+            "title": "The Verge’s 2026 holiday gift guide",
+            "summary": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. […]",
+            "publishedAt": "2026-12-11T20:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "storyId": "c06b206ec2b35c8b",
+        "language": "en",
+        "label": "single-source",
+        "developing": false,
+        "reasons": [
+          "single-owner"
+        ],
+        "score": 3.35,
+        "firstSeenAt": "2026-12-11T20:00:00.000Z",
+        "lastUpdatedAt": "2026-12-11T20:00:00.000Z",
+        "sources": [
+          {
+            "id": "the-verge",
+            "name": "The Verge",
+            "camp": "specialist",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-11T20:00:00.000Z",
+            "sourceId": "the-verge"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "the-verge",
+            "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+            "title": "Resident Evil Requiem is half off for the first time for a few more hours",
+            "summary": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.99 on PlayStation 5, Xbox Series X, and on Nintendo Switch 2 (Game-Key Card) at Amazon — not bad for one of the […]",
+            "publishedAt": "2026-12-11T20:00:00.000Z"
+          }
+        ]
       }
     ],
     "world": [
@@ -2857,13 +2725,13 @@
         "storyId": "efdc6da018eaafd4",
         "language": "en",
         "label": "confirmed",
-        "developing": true,
+        "developing": false,
         "reasons": [
           "independent-sources"
         ],
-        "score": 16.97,
+        "score": 16.92,
         "firstSeenAt": "2026-12-11T20:32:00.000Z",
-        "lastUpdatedAt": "2026-12-12T01:35:57.000Z",
+        "lastUpdatedAt": "2026-12-12T02:48:22.000Z",
         "image": {
           "url": "https://s.france24.com/media/display/3c1693e0-f5a0-11f1-b6ae-f7e012e49acf/w:1024/p:16x9/AFP-20240716-AA-17072024-1777632-v1-HighRes-PoliceShootingNearRncPerimeterInMil.jpg",
           "sourceId": "france-24",
@@ -2900,15 +2768,15 @@
             "confirms": true
           },
           {
-            "id": "guardian-world",
-            "name": "The Guardian World",
+            "id": "bbc-world",
+            "name": "BBC News World",
             "camp": "international",
             "tier": "established",
             "confirms": true
           },
           {
-            "id": "bbc-world",
-            "name": "BBC News World",
+            "id": "guardian-world",
+            "name": "The Guardian World",
             "camp": "international",
             "tier": "established",
             "confirms": true
@@ -2943,13 +2811,13 @@
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-11T23:12:29.000Z",
-            "sourceId": "guardian-world"
+            "at": "2026-12-12T01:25:30.000Z",
+            "sourceId": "bbc-world"
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-12T01:25:30.000Z",
-            "sourceId": "bbc-world"
+            "at": "2026-12-12T02:48:22.000Z",
+            "sourceId": "guardian-world"
           }
         ],
         "articles": [
@@ -2998,22 +2866,6 @@
             "publishedAt": "2026-12-11T23:04:02.000Z"
           },
           {
-            "sourceId": "guardian-world",
-            "url": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
-            "title": "Milwaukee Islamic center shooting: one person killed and shooter also dead after ‘targeted attack on the Muslim community’ – as it happened",
-            "summary": "This live blog is now closed. Our full report on the shooting can be read here: One person dead and another injured after shooting at Milwaukee Islamic Da’wa Center The Council on American-Islamic Relations (CAIR), the nation’s largest Muslim civil rights and advocacy organization, had on Wednesday called on federal law enforcement to investigate threatening emails sent to dozens of mosques and Islamic private schools across at least 14 states. An unidentified sender claiming affiliation with a self-described “terrorist group” distributed the threats to institutions nationwide, prompting several schools to enter lockdown and forcing the precautionary cancellation of religious activities. In response, CAIR urged affected communities to report the messages to local authorities and bolster their on-site security measures. Continue reading...",
-            "publishedAt": "2026-12-11T23:12:29.000Z",
-            "imageUrl": "https://i.guim.co.uk/img/media/4eb92fa0525ec9a775168e79ed519d0a43d07587/60_0_3360_2688/master/3360.jpg?width=140&quality=85&auto=format&fit=max&s=ae47bc028dd17e4ed4f47d70a7b9a110"
-          },
-          {
-            "sourceId": "guardian-world",
-            "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
-            "title": "One person dead and another injured in ‘targeted attack’ on Milwaukee mosque",
-            "summary": "Police say 19-year-old man wearing ballistic armor with a swastika on it carried out the attack and was later shot by an armed individual One person was killed and another wounded after being shot on Friday by an attacker at the Islamic Da’wa Center in Milwaukee, Wisconsin, in what police said appears to be a “targeted attack on the Muslim community”. Police said that a 19-year-old man wearing ballistic armor with a swastika on it carried out the attack at about 1.15pm after the mosque’s weekly Friday afternoon prayers. Continue reading...",
-            "publishedAt": "2026-12-11T23:37:02.000Z",
-            "imageUrl": "https://i.guim.co.uk/img/media/2f6f8b4c006276b8713d0db13610f853f2ed3907/416_0_1965_1574/master/1965.jpg?width=140&quality=85&auto=format&fit=max&s=f56b545d2e00b62928fe5685003ec316"
-          },
-          {
             "sourceId": "al-jazeera",
             "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_moments-after-milwaukee-shooter-taken-down-_3-111226?traffic_source=rss",
             "title": "Scene inside mosque moments after Milwaukee shooter stopped",
@@ -3041,6 +2893,14 @@
             "title": "Eyewitness recounts surviving the Milwaukee mosque shooting",
             "summary": "A witness recounts the attack at the Milwaukee Islamic Dawah Center, describing how rapid gunfire interrupted his prayer",
             "publishedAt": "2026-12-12T01:35:57.000Z"
+          },
+          {
+            "sourceId": "guardian-world",
+            "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
+            "title": "One person dead and another injured in ‘targeted attack’ on Milwaukee mosque",
+            "summary": "Police say 19-year-old man wearing ballistic armor with a swastika on it carried out the attack and was later shot by an armed individual One person was killed and another wounded after being shot on Friday by an attacker at the Islamic Da’wa Center in Milwaukee, Wisconsin, in what police said appears to be a “targeted attack on the Muslim community”. Police said that a 19-year-old man wearing ballistic armor with a swastika on it carried out the attack at about 1.15pm after the mosque’s weekly Friday afternoon prayers. Continue reading...",
+            "publishedAt": "2026-12-12T02:48:22.000Z",
+            "imageUrl": "https://i.guim.co.uk/img/media/2f6f8b4c006276b8713d0db13610f853f2ed3907/416_0_1965_1574/master/1965.jpg?width=140&quality=85&auto=format&fit=max&s=f56b545d2e00b62928fe5685003ec316"
           }
         ]
       },
@@ -3052,7 +2912,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 16.73,
+        "score": 14.58,
         "firstSeenAt": "2026-12-11T17:44:45.000Z",
         "lastUpdatedAt": "2026-12-11T22:42:40.000Z",
         "image": {
@@ -3079,13 +2939,6 @@
           {
             "id": "france-24",
             "name": "France 24",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "al-jazeera",
-            "name": "Al Jazeera English",
             "camp": "international",
             "tier": "established",
             "confirms": true
@@ -3129,11 +2982,6 @@
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-11T19:34:57.000Z",
-            "sourceId": "al-jazeera"
-          },
-          {
-            "kind": "outlet-joined",
             "at": "2026-12-11T22:05:31.000Z",
             "sourceId": "npr-world"
           },
@@ -3169,26 +3017,11 @@
             "imageUrl": "https://s.france24.com/media/display/a238e0d0-f580-11f1-a810-f11af202405b/w:1024/p:16x9/AFP-20260609-HL-BPAVAN-3190375-v1-HighRes-FranceIrelandGrenobleSportFootballWom.jpg"
           },
           {
-            "sourceId": "al-jazeera",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-sv-brazil-2027-womens-world-cup-draw?traffic_source=rss",
-            "title": "Hosts Brazil draw New Zealand in 2027 FIFA Women’s World Cup opener",
-            "summary": "The 32-team tournament will be held in Brazil in June and July 2027, marking South America’s first Women’s World Cup.",
-            "publishedAt": "2026-12-11T19:34:57.000Z"
-          },
-          {
             "sourceId": "npr-world",
             "url": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
             "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
             "summary": "The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June. Here's what to know about the draw and the road ahead.",
             "publishedAt": "2026-12-11T22:05:31.000Z"
-          },
-          {
-            "sourceId": "bbc-sport-football",
-            "url": "https://www.bbc.co.uk/sounds/play/p0pstq9r?at_medium=RSS&at_campaign=rss",
-            "title": "BBC Women's Football Weekly",
-            "summary": "Ellen White and Ben Haines react to the Brazil 2027 World Cup draw!",
-            "publishedAt": "2026-12-11T22:08:00.000Z",
-            "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0pmwzp4.jpg"
           },
           {
             "sourceId": "guardian-football",
@@ -3208,9 +3041,9 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 12.84,
+        "score": 12.95,
         "firstSeenAt": "2026-12-11T18:50:00.000Z",
-        "lastUpdatedAt": "2026-12-12T00:01:12.000Z",
+        "lastUpdatedAt": "2026-12-12T03:07:50.000Z",
         "image": {
           "url": "https://e2.365dm.com/26/12/1920x1080/skysports-andy-burnham-khaldoon-al-mubarak_7430669.png?20261211185946",
           "sourceId": "sky-sports-transfers",
@@ -3271,7 +3104,7 @@
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-11T21:30:04.000Z",
+            "at": "2026-12-12T03:07:50.000Z",
             "sourceId": "bbc-sport-football"
           }
         ],
@@ -3300,14 +3133,6 @@
             "imageUrl": "https://i.guim.co.uk/img/media/fcaa6ce646c72efbd655182f0fa10630e8b8673e/844_0_4273_3419/master/4273.jpg?width=140&quality=85&auto=format&fit=max&s=13f0035d69762f0a5869be883ad7c997"
           },
           {
-            "sourceId": "bbc-sport-football",
-            "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
-            "title": "Burnham releases list of 54 events showing dealings with Manchester City",
-            "summary": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\".",
-            "publishedAt": "2026-12-11T21:30:04.000Z",
-            "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab10/live/2153d320-f487-11f1-82ed-d7a9ea026b70.jpg"
-          },
-          {
             "sourceId": "guardian-world",
             "url": "https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show",
             "title": "Andy Burnham had 54 meetings with Manchester City officials, records show",
@@ -3322,6 +3147,14 @@
             "summary": "The prime minister had more than 5o encounters, including with the club’s chair, and public interest is mounting about what was discussed Andy Burnham has released a long-awaited list of his meetings and engagements with officials at Manchester City from his time as mayor of the region. The disclosure, published on Friday night on the UK prime minister’s personal website , includes 54 engagements between 2017 and 2025. Continue reading...",
             "publishedAt": "2026-12-12T00:01:12.000Z",
             "imageUrl": "https://i.guim.co.uk/img/media/c337bf640cb67ec1c96c0a482fa7cba9c94bb4ab/45_16_2217_1774/master/2217.jpg?width=140&quality=85&auto=format&fit=max&s=066dbce0255876975bd8afedad3941e8"
+          },
+          {
+            "sourceId": "bbc-sport-football",
+            "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+            "title": "Burnham releases list of 54 events showing dealings with Manchester City",
+            "summary": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\".",
+            "publishedAt": "2026-12-12T03:07:50.000Z",
+            "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab10/live/2153d320-f487-11f1-82ed-d7a9ea026b70.jpg"
           }
         ]
       },
@@ -3333,19 +3166,26 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 12.7,
+        "score": 12.55,
         "firstSeenAt": "2026-12-11T15:48:47.000Z",
         "lastUpdatedAt": "2026-12-11T22:21:56.000Z",
         "image": {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg",
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d4c5/live/8d65c780-f581-11f1-a11e-7d1d67700488.jpg",
           "sourceId": "bbc-world",
           "sourceName": "BBC News World",
-          "articleUrl": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+          "articleUrl": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss"
         },
         "sources": [
           {
             "id": "guardian-world",
             "name": "The Guardian World",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "bbc-world",
+            "name": "BBC News World",
             "camp": "international",
             "tier": "established",
             "confirms": true
@@ -3363,13 +3203,6 @@
             "camp": "international",
             "tier": "established",
             "confirms": true
-          },
-          {
-            "id": "bbc-world",
-            "name": "BBC News World",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
           }
         ],
         "timeline": [
@@ -3380,24 +3213,24 @@
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-11T16:56:22.000Z",
-            "sourceId": "france-24"
+            "at": "2026-12-11T16:43:48.000Z",
+            "sourceId": "bbc-world"
           },
           {
             "kind": "label-changed",
-            "at": "2026-12-11T16:56:22.000Z",
+            "at": "2026-12-11T16:43:48.000Z",
             "from": "single-source",
             "to": "confirmed"
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-11T21:15:44.000Z",
-            "sourceId": "al-jazeera"
+            "at": "2026-12-11T16:56:22.000Z",
+            "sourceId": "france-24"
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-11T22:21:56.000Z",
-            "sourceId": "bbc-world"
+            "at": "2026-12-11T21:15:44.000Z",
+            "sourceId": "al-jazeera"
           }
         ],
         "articles": [
@@ -3416,6 +3249,14 @@
             "summary": "Ukraine’s president Volodymyr Zelenskyy said an attack on a bus in Zaporizhzhia was ‘absolutely insane, savage Four killed in suspected car bombing in central Kyiv Pivoting to Ukraine, the office of the country’s prosecutor general said that this morning’s explosion in central Kyiv has been provisionally classified as a terrorist act as it opened an investigation into the case. “The circumstances of the explosion are being established. The pre-trial investigation is being conducted by investigators from the Main Directorate of the Security Service of Ukraine (SBU) for the city of Kyiv and the Kyiv region,” it said. Continue reading...",
             "publishedAt": "2026-12-11T16:40:42.000Z",
             "imageUrl": "https://i.guim.co.uk/img/media/afbd84e469074f6e1cd23d4e9569a509d433fef4/347_70_910_728/master/910.jpg?width=140&quality=85&auto=format&fit=max&s=d971a55fb75f12ab557895f95eb7a8a7"
+          },
+          {
+            "sourceId": "bbc-world",
+            "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+            "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+            "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
+            "publishedAt": "2026-12-11T16:43:48.000Z",
+            "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4c5/live/8d65c780-f581-11f1-a11e-7d1d67700488.jpg"
           },
           {
             "sourceId": "france-24",
@@ -3450,7 +3291,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 12.68,
+        "score": 12.53,
         "firstSeenAt": "2026-12-11T17:44:48.000Z",
         "lastUpdatedAt": "2026-12-11T22:08:16.000Z",
         "image": {
@@ -3552,6 +3393,104 @@
         ]
       },
       {
+        "storyId": "d553e50b1b8a9ed1",
+        "language": "en",
+        "label": "confirmed",
+        "developing": true,
+        "reasons": [
+          "independent-sources"
+        ],
+        "score": 10.94,
+        "firstSeenAt": "2026-12-12T02:00:15.000Z",
+        "lastUpdatedAt": "2026-12-12T02:59:35.000Z",
+        "image": {
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
+          "sourceId": "bbc-world",
+          "sourceName": "BBC News World",
+          "articleUrl": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+        },
+        "sources": [
+          {
+            "id": "guardian-world",
+            "name": "The Guardian World",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "bbc-world",
+            "name": "BBC News World",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "scmp-world",
+            "name": "South China Morning Post",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-12T02:00:15.000Z",
+            "sourceId": "guardian-world"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-12T02:16:56.000Z",
+            "sourceId": "bbc-world"
+          },
+          {
+            "kind": "label-changed",
+            "at": "2026-12-12T02:16:56.000Z",
+            "from": "single-source",
+            "to": "confirmed"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-12T02:49:09.000Z",
+            "sourceId": "scmp-world"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "guardian-world",
+            "url": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown",
+            "title": "US Senate passes short-term measure to avoid government shutdown",
+            "summary": "Bill continuing government operations until March passed Senate by a bipartisan 82-14 vote after House approved it earlier this week The US government narrowly dodged a shutdown on Friday, after the Senate passed a short-term measure that will keep funding flowing for the next three months and hand future spending battles off to the Democrats who will soon take control of Congress. The bill continuing government operations until 19 March passed the Senate by a bipartisan 82-14 vote. The House of Representatives approved the bill on Wednesday, and Donald Trump is expected to quickly sign it. Continue reading...",
+            "publishedAt": "2026-12-12T02:00:15.000Z",
+            "imageUrl": "https://i.guim.co.uk/img/media/713666469202aed2426347c9688c34dbde8b22eb/841_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=0aa74488ebdb1937d63f3719d6066a7d"
+          },
+          {
+            "sourceId": "bbc-world",
+            "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+            "title": "Senate passes funding bill to avert US government shutdown",
+            "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+            "publishedAt": "2026-12-12T02:16:56.000Z",
+            "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg"
+          },
+          {
+            "sourceId": "scmp-world",
+            "url": "https://www.scmp.com/news/world/united-states-canada/article/3377812/us-senate-passes-bill-keep-government-open-sends-it-trump",
+            "title": "US Senate passes bill to keep government open, sends it to Trump",
+            "summary": "The Senate has passed stopgap legislation to keep the government open, averting a shutdown just hours before a midnight deadline. The bill funds most agencies through March 19, will now go to President Donald Trump’s desk. He has indicated he will sign it, saying in a post on Friday afternoon that he wanted the Senate to “keep focus” on making sure the government stays open. Senators voted on the narrower House legislation to keep the government open after trying to assemble a much broader...",
+            "publishedAt": "2026-12-12T02:49:09.000Z",
+            "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/e074bffc-4d35-4c6f-803a-a62a0815313c_8cfb0810.jpg?itok=7DAxTKvr&v=1797043745"
+          },
+          {
+            "sourceId": "guardian-world",
+            "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+            "title": "Senate passes short-term spending bill to avert government shutdown – as it happened",
+            "summary": "This live blog is now closed. US Senate passes short-term measure to avoid government shutdown Sign up for the Breaking News US email A federal appeals court has blocked Donald Trump ’s administration from punishing Democratic senator Mark Kelly over his remarks urging service members to refuse unlawful orders, finding the move probably violated constitutional free speech protections . The ⁠US court of ⁠appeals for ​the District of Columbia circuit upheld a lower court’s order that barred the US defense department from censuring and ⁠demoting the retired navy captain. Our laws are clear: You can refuse illegal orders. Continue reading...",
+            "publishedAt": "2026-12-12T02:59:35.000Z",
+            "imageUrl": "https://i.guim.co.uk/img/media/16a8413977cac8d83457d9d79af027f63c217c73/226_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=005fdcee22253f557616170452d5e41c"
+          }
+        ]
+      },
+      {
         "storyId": "ea5b666473cff500",
         "language": "en",
         "label": "confirmed",
@@ -3559,9 +3498,15 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 10.55,
+        "score": 10.4,
         "firstSeenAt": "2026-12-11T16:17:59.000Z",
         "lastUpdatedAt": "2026-12-11T20:31:19.000Z",
+        "image": {
+          "url": "https://s.france24.com/media/display/af032f90-f586-11f1-bab9-efe0e62d6892/w:1024/p:16x9/AP26344572725178.jpg",
+          "sourceId": "france-24",
+          "sourceName": "France 24",
+          "articleUrl": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office"
+        },
         "sources": [
           {
             "id": "euronews-en",
@@ -3625,6 +3570,14 @@
             "imageUrl": "https://s.france24.com/media/display/71fa9814-f580-11f1-a727-f7e012e49acf/w:1024/p:16x9/EN-20261211-141007-141743-CS.jpg"
           },
           {
+            "sourceId": "france-24",
+            "url": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office",
+            "title": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in office",
+            "summary": "Israel's new Prime ​Minister Gadi Eisenkot vowed to boost the size of the military and expand reservist ranks on his first full day in office on Friday. Eisenkot also met his predecessor Benjamin Netanyahu, now head of the opposition.",
+            "publishedAt": "2026-12-11T18:02:58.000Z",
+            "imageUrl": "https://s.france24.com/media/display/af032f90-f586-11f1-bab9-efe0e62d6892/w:1024/p:16x9/AP26344572725178.jpg"
+          },
+          {
             "sourceId": "al-jazeera",
             "url": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss",
             "title": "Can Gadi Eisenkot deliver political change in Israel?",
@@ -3634,33 +3587,89 @@
         ]
       },
       {
-        "storyId": "4cbea65798a59885",
+        "storyId": "74795f291eda55ad",
+        "language": "en",
+        "label": "confirmed",
+        "developing": true,
+        "reasons": [
+          "independent-sources"
+        ],
+        "score": 8.96,
+        "firstSeenAt": "2026-12-12T03:13:27.000Z",
+        "lastUpdatedAt": "2026-12-12T03:14:14.000Z",
+        "sources": [
+          {
+            "id": "guardian-ai",
+            "name": "The Guardian AI",
+            "camp": "specialist",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "al-jazeera",
+            "name": "Al Jazeera English",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-12T03:13:27.000Z",
+            "sourceId": "guardian-ai"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-12T03:14:14.000Z",
+            "sourceId": "al-jazeera"
+          },
+          {
+            "kind": "label-changed",
+            "at": "2026-12-12T03:14:14.000Z",
+            "from": "single-source",
+            "to": "confirmed"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "guardian-ai",
+            "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+            "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+            "summary": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that have forced multiple states across the US to shut down government websites in the preceding days. Moore, a Democrat, became the first governor to issue an emergency declaration in response to the attacks, clearing the way for Maryland to rapidly implement regulatory changes and deploy state resources to confront the cybersecurity threat. Continue reading...",
+            "publishedAt": "2026-12-12T03:13:27.000Z",
+            "imageUrl": "https://i.guim.co.uk/img/media/7fa9f0d670721e0a02f94741471ea13e6cf0bad1/1733_54_5897_4718/master/5897.jpg?width=140&quality=85&auto=format&fit=max&s=d1955b0903febf713bde9fe2360d671f"
+          },
+          {
+            "sourceId": "al-jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_maryland-declares-state-of-emergency-cyberattacks-111226?traffic_source=rss",
+            "title": "Maryland declares State of Emergency over cyberattacks",
+            "summary": "Maryland Governor Wes Moore declared a state of emergency after cyberattacks shut down government sites across the US.",
+            "publishedAt": "2026-12-12T03:14:14.000Z"
+          }
+        ]
+      },
+      {
+        "storyId": "d3d12ce9908fa365",
         "language": "en",
         "label": "confirmed",
         "developing": false,
         "reasons": [
           "independent-sources"
         ],
-        "score": 10.47,
-        "firstSeenAt": "2026-12-11T12:32:25.000Z",
-        "lastUpdatedAt": "2026-12-11T19:33:26.000Z",
+        "score": 8.86,
+        "firstSeenAt": "2026-12-12T00:28:04.000Z",
+        "lastUpdatedAt": "2026-12-12T02:05:27.000Z",
         "image": {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c147/live/8dc50080-f56b-11f1-a11e-7d1d67700488.jpg",
-          "sourceId": "bbc-world",
-          "sourceName": "BBC News World",
-          "articleUrl": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss"
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
+          "sourceId": "bbc-business",
+          "sourceName": "BBC News Business",
+          "articleUrl": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
         },
         "sources": [
           {
-            "id": "bbc-world",
-            "name": "BBC News World",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "france-24",
-            "name": "France 24",
+            "id": "bbc-business",
+            "name": "BBC News Business",
             "camp": "international",
             "tier": "established",
             "confirms": true
@@ -3676,49 +3685,36 @@
         "timeline": [
           {
             "kind": "first-reported",
-            "at": "2026-12-11T12:32:25.000Z",
-            "sourceId": "bbc-world"
+            "at": "2026-12-12T00:28:04.000Z",
+            "sourceId": "bbc-business"
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-11T16:54:32.000Z",
-            "sourceId": "france-24"
+            "at": "2026-12-12T02:05:27.000Z",
+            "sourceId": "al-jazeera"
           },
           {
             "kind": "label-changed",
-            "at": "2026-12-11T16:54:32.000Z",
+            "at": "2026-12-12T02:05:27.000Z",
             "from": "single-source",
             "to": "confirmed"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-11T19:33:26.000Z",
-            "sourceId": "al-jazeera"
           }
         ],
         "articles": [
           {
-            "sourceId": "bbc-world",
-            "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss",
-            "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
-            "summary": "The macaque went viral online after being spotted hugging a stuffed toy given to him as a substitute for his mother.",
-            "publishedAt": "2026-12-11T12:32:25.000Z",
-            "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c147/live/8dc50080-f56b-11f1-a11e-7d1d67700488.jpg"
-          },
-          {
-            "sourceId": "france-24",
-            "url": "https://www.france24.com/en/video/20261211-punch-the-adorable-monkey-has-died",
-            "title": "Punch the adorable monkey has died",
-            "summary": "The little monkey had become a real star after being spotted at Ichikawa Zoo, near Tokyo, clutching a stuffed toy to his chest. His story melted hearts worldwide, after people learned that he was abandoned by his mother and was rejected by other macaques at the zoo.",
-            "publishedAt": "2026-12-11T16:54:32.000Z",
-            "imageUrl": "https://s.france24.com/media/display/dbcaf1ce-f582-11f1-8171-f11af202405b/w:1024/p:16x9/thumbnail-punch-V2.jpg"
+            "sourceId": "bbc-business",
+            "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+            "title": "Ryanair reports data breach, affecting half a million passengers",
+            "summary": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+            "publishedAt": "2026-12-12T00:28:04.000Z",
+            "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png"
           },
           {
             "sourceId": "al-jazeera",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/punch-the-monkey-dies-in-japanese-zoo?traffic_source=rss",
-            "title": "Punch the monkey dies in Japanese zoo",
-            "summary": "Punch, the Japanese macaque who captured hearts worldwide by clinging to a stuffed orangutan toy, has died.",
-            "publishedAt": "2026-12-11T19:33:26.000Z"
+            "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss",
+            "title": "Ryanair confirms data breach affecting 500,000 customers",
+            "summary": "Irish airline claims no payment details exposed, as other businesses report similar cyberattack incidents.",
+            "publishedAt": "2026-12-12T02:05:27.000Z"
           }
         ]
       },
@@ -3726,11 +3722,11 @@
         "storyId": "e59bede90fe8c00e",
         "language": "en",
         "label": "confirmed",
-        "developing": true,
+        "developing": false,
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.98,
+        "score": 8.83,
         "firstSeenAt": "2026-12-11T20:56:01.000Z",
         "lastUpdatedAt": "2026-12-12T01:41:48.000Z",
         "image": {
@@ -3792,77 +3788,6 @@
         ]
       },
       {
-        "storyId": "313f02cacd730b9c",
-        "language": "en",
-        "label": "confirmed",
-        "developing": false,
-        "reasons": [
-          "independent-sources"
-        ],
-        "score": 8.67,
-        "firstSeenAt": "2026-12-11T13:29:00.000Z",
-        "lastUpdatedAt": "2026-12-11T22:00:15.000Z",
-        "sources": [
-          {
-            "id": "dw-world",
-            "name": "DW World",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "scmp-world",
-            "name": "South China Morning Post",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-11T13:29:00.000Z",
-            "sourceId": "dw-world"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-11T18:59:20.000Z",
-            "sourceId": "scmp-world"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-11T18:59:20.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "dw-world",
-            "url": "https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-world-4025-rdf",
-            "title": "What does China want to achieve at Trump's G20 summit?",
-            "summary": "At the G20 summit in Miami next week, China will have a prominent stage to highlight its vision of the future of the global economic order.",
-            "publishedAt": "2026-12-11T13:29:00.000Z"
-          },
-          {
-            "sourceId": "scmp-world",
-            "url": "https://www.scmp.com/news/china/diplomacy/article/3377807/us-trade-chief-accuses-china-allies-distorting-trade-ahead-g20-summit",
-            "title": "US trade chief accuses China, allies of distorting trade ahead of G20 summit",
-            "summary": "US Trade Representative Jamieson Greer on Thursday accused China and American allies of distorting global trade while defending Washington’s use of tariffs, setting a combative tone as Washington hosts leaders of the Group of 20 (G20) economies, including China, next week in Miami. “China, which pursues policies that distort domestic and global markets, is the biggest contributor to structural excess capacity and production on the planet,” Greer wrote in a Financial Times editorial. Greer added...",
-            "publishedAt": "2026-12-11T18:59:20.000Z",
-            "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/12/6e7ecc05-c7e4-4a33-99dc-e886055a018c_ec760a8d.jpg?itok=jhP0mWGW&v=1797015548"
-          },
-          {
-            "sourceId": "scmp-world",
-            "url": "https://www.scmp.com/economy/global-economy/article/3377753/why-us-led-push-against-chinas-trade-machine-unlikely-g20",
-            "title": "Why a US-led push against China’s trade machine is unlikely at the G20",
-            "summary": "G20 leaders are preparing to gather in Miami for a summit that will test how well the world’s major powers can manage their differences over trade and technology. In the first of a four-part series, Ji Siqi examines why Washington and Beijing might prioritise stability, despite their long-standing tensions. As President Xi Jinping heads to the United States for the second time this year for the annual G20 summit, the palm trees and ocean breezes of Miami, Florida await him. Talks with US...",
-            "publishedAt": "2026-12-11T22:00:15.000Z",
-            "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/aa88f9fc-a78f-4bbb-9633-d1b2d9b59866_76c8084a.jpg?itok=K_AHUZw8&v=1796981526"
-          }
-        ]
-      },
-      {
         "storyId": "7443c4a6ad10d22f",
         "language": "en",
         "label": "confirmed",
@@ -3870,7 +3795,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.62,
+        "score": 8.47,
         "firstSeenAt": "2026-12-11T20:36:31.000Z",
         "lastUpdatedAt": "2026-12-11T21:20:47.000Z",
         "image": {
@@ -3939,7 +3864,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.49,
+        "score": 8.34,
         "firstSeenAt": "2026-12-11T17:59:13.000Z",
         "lastUpdatedAt": "2026-12-11T19:49:18.000Z",
         "sources": [
@@ -3995,75 +3920,6 @@
         ]
       },
       {
-        "storyId": "a8dc240a05c14a0b",
-        "language": "en",
-        "label": "confirmed",
-        "developing": false,
-        "reasons": [
-          "independent-sources"
-        ],
-        "score": 8.48,
-        "firstSeenAt": "2026-12-11T15:49:36.000Z",
-        "lastUpdatedAt": "2026-12-11T19:43:48.000Z",
-        "image": {
-          "url": "https://s.france24.com/media/display/3ba33086-d99d-11f1-8b82-695cb59fade5/w:1024/p:16x9/20b103876c41e92f277acb0a56147bacf9180fdc.jpg",
-          "sourceId": "france-24",
-          "sourceName": "France 24",
-          "articleUrl": "https://www.france24.com/en/americas/20261211-us-senators-to-probe-trump-s-use-of-300-million-tiktok-settlement-for-vanity-projects"
-        },
-        "sources": [
-          {
-            "id": "france-24",
-            "name": "France 24",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "al-jazeera",
-            "name": "Al Jazeera English",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-11T15:49:36.000Z",
-            "sourceId": "france-24"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-11T19:43:48.000Z",
-            "sourceId": "al-jazeera"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-11T19:43:48.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "france-24",
-            "url": "https://www.france24.com/en/americas/20261211-us-senators-to-probe-trump-s-use-of-300-million-tiktok-settlement-for-vanity-projects",
-            "title": "US senators to probe Trump's use of $300 million TikTok settlement for 'vanity projects'",
-            "summary": "Four senior US senators on Friday said they ​are opening an investigation into US President Donald Trump's decision to use at ​least $300 ‌million from a legal settlement ⁠with TikTok to pay for the construction ‌of \"vanity projects\", including a proposed triumphal arch in Washington.",
-            "publishedAt": "2026-12-11T15:49:36.000Z",
-            "imageUrl": "https://s.france24.com/media/display/3ba33086-d99d-11f1-8b82-695cb59fade5/w:1024/p:16x9/20b103876c41e92f277acb0a56147bacf9180fdc.jpg"
-          },
-          {
-            "sourceId": "al-jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/11/us-lawmakers-probe-300m-tiktok-settlement-used-to-fund-trumps-dc-projects?traffic_source=rss",
-            "title": "US lawmakers probe $300m TikTok settlement used to fund Trump’s DC projects",
-            "summary": "Democrats decry 'corrupt scheme' as White House maintains use of settlement funds 'vetted' and legal.",
-            "publishedAt": "2026-12-11T19:43:48.000Z"
-          }
-        ]
-      },
-      {
         "storyId": "c81499ec7a1e386b",
         "language": "en",
         "label": "confirmed",
@@ -4071,7 +3927,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.38,
+        "score": 8.22,
         "firstSeenAt": "2026-12-11T15:55:14.000Z",
         "lastUpdatedAt": "2026-12-11T18:26:52.000Z",
         "image": {
@@ -4133,76 +3989,6 @@
         ]
       },
       {
-        "storyId": "b881f299c268bac3",
-        "language": "en",
-        "label": "confirmed",
-        "developing": false,
-        "reasons": [
-          "independent-sources"
-        ],
-        "score": 8.34,
-        "firstSeenAt": "2026-12-11T13:02:54.000Z",
-        "lastUpdatedAt": "2026-12-11T18:02:58.000Z",
-        "image": {
-          "url": "https://s.france24.com/media/display/af032f90-f586-11f1-bab9-efe0e62d6892/w:1024/p:16x9/AP26344572725178.jpg",
-          "sourceId": "france-24",
-          "sourceName": "France 24",
-          "articleUrl": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office"
-        },
-        "sources": [
-          {
-            "id": "scmp-world",
-            "name": "South China Morning Post",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "france-24",
-            "name": "France 24",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-11T13:02:54.000Z",
-            "sourceId": "scmp-world"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-11T18:02:58.000Z",
-            "sourceId": "france-24"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-11T18:02:58.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "scmp-world",
-            "url": "https://www.scmp.com/news/world/middle-east/article/3377789/new-israel-pm-eisenkot-vows-turn-page-netanyahu-urges-protests",
-            "title": "New Israel PM Eisenkot vows to turn page as Netanyahu urges protests",
-            "summary": "Israel’s new Prime Minister Gadi Eisenkot got to work on Friday with calls to ease divisions and repair strained relations with the world, but his enraged predecessor Benjamin Netanyahu immediately urged protests to oust him. Eisenkot, a former military chief who won parliament’s approval late on Thursday for a broad left-to-right coalition, promised to put an early priority on rehabilitating the standing of Israel which has hit rock-bottom over the devastating Gaza war and rampant West Bank...",
-            "publishedAt": "2026-12-11T13:02:54.000Z",
-            "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/2719b345-baae-40c0-b206-53036f76e618_04594396.jpg?itok=PXKbB_Kc&v=1796994162"
-          },
-          {
-            "sourceId": "france-24",
-            "url": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office",
-            "title": "Israel's Eisenkot vows to boost military, meets Netanyahu on first day in office",
-            "summary": "Israel's new Prime ​Minister Gadi Eisenkot vowed to boost the size of the military and expand reservist ranks on his first full day in office on Friday. Eisenkot also met his predecessor Benjamin Netanyahu, now head of the opposition.",
-            "publishedAt": "2026-12-11T18:02:58.000Z",
-            "imageUrl": "https://s.france24.com/media/display/af032f90-f586-11f1-bab9-efe0e62d6892/w:1024/p:16x9/AP26344572725178.jpg"
-          }
-        ]
-      },
-      {
         "storyId": "ee47ca2c44e1a221",
         "language": "en",
         "label": "confirmed",
@@ -4210,7 +3996,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.25,
+        "score": 8.1,
         "firstSeenAt": "2026-12-11T16:45:14.000Z",
         "lastUpdatedAt": "2026-12-11T16:56:00.000Z",
         "sources": [
@@ -4264,6 +4050,44 @@
             "publishedAt": "2026-12-11T16:56:00.000Z"
           }
         ]
+      },
+      {
+        "storyId": "8357706501342eae",
+        "language": "en",
+        "label": "single-source",
+        "developing": true,
+        "reasons": [
+          "single-owner"
+        ],
+        "score": 3.94,
+        "firstSeenAt": "2026-12-12T03:00:12.000Z",
+        "lastUpdatedAt": "2026-12-12T03:00:12.000Z",
+        "sources": [
+          {
+            "id": "scmp-world",
+            "name": "South China Morning Post",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-12T03:00:12.000Z",
+            "sourceId": "scmp-world"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "scmp-world",
+            "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3377777/drink-spiking-scams-rise-japan-foreigners-are-warned-not-drop-their-guard",
+            "title": "As drink-spiking scams rise in Japan, foreigners are warned not to drop their guard",
+            "summary": "Five men stand on a corner of a neon-lit intersection in Kabukicho, one of Tokyo’s most notorious nightlife districts. One spies someone he senses is a tourist and peels off from the pack. “Hello, my friend. Where are you from?” he asks. Without waiting for an answer, he suggests a nearby bar he knows. It is early in the evening, so the first drink is half price, he promises, and if you do not want to talk to any of the pretty girls who are working there, that is fine as well. No...",
+            "publishedAt": "2026-12-12T03:00:12.000Z",
+            "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/11/c2d14748-d2fc-4147-9550-5dcf0c0c3ab0_7353ddf0.jpg?itok=XNYGCfvi&v=1796988411"
+          }
+        ]
       }
     ]
   },
@@ -4278,7 +4102,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.56,
+        "score": 8.41,
         "firstSeenAt": "2026-12-11T18:46:39.000Z",
         "lastUpdatedAt": "2026-12-11T20:38:32.000Z",
         "image": {
@@ -4349,7 +4173,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.29,
+        "score": 8.14,
         "firstSeenAt": "2026-12-11T15:47:17.000Z",
         "lastUpdatedAt": "2026-12-11T17:27:00.000Z",
         "image": {
@@ -4427,7 +4251,7 @@
         ]
       },
       {
-        "storyId": "bca559522ffba4b1",
+        "storyId": "6548e7bb62cd010d",
         "language": "tr",
         "label": "confirmed",
         "developing": false,
@@ -4435,21 +4259,28 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.05,
-        "firstSeenAt": "2026-12-11T13:24:08.000Z",
-        "lastUpdatedAt": "2026-12-11T14:34:59.000Z",
+        "score": 7.89,
+        "firstSeenAt": "2026-12-11T13:47:19.000Z",
+        "lastUpdatedAt": "2026-12-11T14:29:58.000Z",
         "image": {
-          "url": "https://im.haberturk.com/l/2026/12/11/ver1796999638/3934296/jpg/1920x1080",
+          "url": "https://im.haberturk.com/l/2026/12/11/ver1796982745/3934200/jpg/1920x1080",
           "sourceId": "haberturk",
           "sourceName": "Habertürk",
-          "articleUrl": "https://www.haberturk.com/gundem/kahramanmaras-ta-esnafin-vali-misiniz-sorusuna-musa-isin-dan-esprili-cevap-3934296"
+          "articleUrl": "https://www.haberturk.com/yasam/pelus-oyuncaga-sarilan-maymun-punch-hayatini-kaybetti-3934200"
         },
         "sources": [
           {
-            "id": "sozcu",
-            "name": "Sözcü",
-            "camp": "opposition",
-            "tier": "partisan",
+            "id": "euronews-tr",
+            "name": "Euronews Türkçe",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "haberturk",
+            "name": "Habertürk",
+            "camp": "mainstream",
+            "tier": "established",
             "confirms": true
           },
           {
@@ -4458,57 +4289,49 @@
             "camp": "specialist",
             "tier": "low",
             "confirms": false
-          },
-          {
-            "id": "haberturk",
-            "name": "Habertürk",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
           }
         ],
         "timeline": [
           {
             "kind": "first-reported",
-            "at": "2026-12-11T13:24:08.000Z",
-            "sourceId": "sozcu"
+            "at": "2026-12-11T13:47:19.000Z",
+            "sourceId": "euronews-tr"
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-11T14:34:59.000Z",
+            "at": "2026-12-11T14:07:23.000Z",
             "sourceId": "haberturk"
           },
           {
             "kind": "label-changed",
-            "at": "2026-12-11T14:34:59.000Z",
+            "at": "2026-12-11T14:07:23.000Z",
             "from": "single-source",
             "to": "confirmed"
           }
         ],
         "articles": [
           {
-            "sourceId": "sozcu",
-            "url": "https://www.sozcu.com.tr/kahramanmaras-valisi-musa-isin-ile-esnaf-arasinda-gulumseten-diyalog-vasfiniz-nedir-p388839",
-            "title": "Kahramanmaraş Valisi Musa Işın ile esnaf arasında gülümseten diyalog: \"Vasfınız nedir?\"",
-            "summary": "Kahramanmaraş Valisi Musa Işın, tarihi Kapalı Çarşı ziyaretinde kendisini tanımayan bir esnafla yaşadığı diyalogla gülüm...",
-            "publishedAt": "2026-12-11T13:24:08.000Z",
-            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/kahramanmaras-valisi-musa-isinjpg-jJ7gr9MVhEeicnAx4sGM6g.jpg"
-          },
-          {
-            "sourceId": "onedio",
-            "url": "https://onedio.com/haber/kahramanmaras-ta-esnafin-tanimadigi-valiye-sordugu-soru-carsida-herkesi-gulumsetti-1402026",
-            "title": "Kahramanmaraş'ta Esnafın Tanımadığı Valiye Sorduğu Soru Çarşıda Herkesi Gülümsetti",
-            "summary": "Kahramanmaraş Valisi Musa Işın, kent merkezindeki tarihi Kapalı Çarşı'da esnafı ziyaret etti. Bir esnaf, karşısındaki ismi tanımayınca Işın'a görevini sordu. Vali Işın'ın verdiği esprili karşılık, çevrede bulunanları gülümsetti.",
-            "publishedAt": "2026-12-11T14:29:35.000Z",
-            "imageUrl": "https://img-s1.onedio.com/id-6b1c085e3113eedf2325787f/rev-0/w-1200/h-675/f-jpg/s-2f1cd81970e020a00664e9262796d0a45eeb4a7f.jpg"
+            "sourceId": "euronews-tr",
+            "url": "https://tr.euronews.com/2026/12/11/annesi-milyonlarin-sevgisini-kazanan-maymun-punchi-neden-terk-etmisti",
+            "title": "Annesi, milyonların sevgisini kazanan maymun Punch'ı neden terk etmişti?",
+            "summary": "Japonya'da annesi tarafından terk edilen ve pelüş bir orangutana sarıldığı görüntülerle sosyal medyada gündem olan yavru maymun Punch, hayatını kaybetti. Peki yaban hayatında yaşananların aksine, annesi yavrusunu neden terk etmişti?",
+            "publishedAt": "2026-12-11T13:47:19.000Z"
           },
           {
             "sourceId": "haberturk",
-            "url": "https://www.haberturk.com/gundem/kahramanmaras-ta-esnafin-vali-misiniz-sorusuna-musa-isin-dan-esprili-cevap-3934296",
-            "title": "Validen esnafa gülümseten yanıt",
-            "summary": "Kahramanmaraş Valisi Musa Işın'ın Tarihi Kapalı Çarşı'da gerçekleştirdiği esnaf ziyareti sırasında yaşanan diyalog gülümsetti. Bir esnafın \"Vali misiniz?\" sorusuna Işın'ın verdiği \"Öyle diyorlar\" yanıtı dikkat çekti",
-            "publishedAt": "2026-12-11T14:34:59.000Z",
-            "imageUrl": "https://im.haberturk.com/l/2026/12/11/ver1796999638/3934296/jpg/1920x1080"
+            "url": "https://www.haberturk.com/yasam/pelus-oyuncaga-sarilan-maymun-punch-hayatini-kaybetti-3934200",
+            "title": "Annesi terk etmiş, oyuncağa sarılmıştı! Punch'tan üzen haber",
+            "summary": "Japonya'da doğumundan kısa süre sonra annesi tarafından terk edilen ve pelüş orangutan oyuncağına sarıldığı görüntülerle dünya çapında tanınan yavru maymun Punch, 1 yaşında hayatını kaybetti",
+            "publishedAt": "2026-12-11T14:07:23.000Z",
+            "imageUrl": "https://im.haberturk.com/l/2026/12/11/ver1796982745/3934200/jpg/1920x1080"
+          },
+          {
+            "sourceId": "onedio",
+            "url": "https://onedio.com/haber/olen-maymun-punch-in-yalniz-oturdugu-goruntuler-yayildi-peta-subatta-uyarmisti-1402024",
+            "title": "Peluşu ile Fenomen Olan ve Hastalanarak Hayatını Kaybeden Maymun Punch'ın Son Görüntüleri Ortaya Çıktı",
+            "summary": "Japonya'daki Ichikawa Hayvanat Bahçesi'nde 11 Aralık'ta ölen yavru makak Punch'ın tek başına oturduğu bir video, ölüm haberinin ardından sosyal medyada hızla yayıldı. Görüntüler, hayvan hakları örgütü PETA'nın şubatta Punch'ın bir barınağa gönderilmesi için yaptığı çağrıyı yeniden gündeme taşıdı. Hayvanat bahçesi o dönem bu çağrıya karşı çıkmış, Punch'ı sürüye alıştırmayı seçmişti.",
+            "publishedAt": "2026-12-11T14:29:58.000Z",
+            "imageUrl": "https://img-s3.onedio.com/id-6b1c07fa7da20ae8ba15d625/rev-0/w-1200/h-675/f-jpg/s-0ff3a10cf3aad3caa937e98e5a443c82e4a0ef30.jpg"
           }
         ]
       },
@@ -4521,7 +4344,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.03,
+        "score": 7.88,
         "firstSeenAt": "2026-12-11T13:50:47.000Z",
         "lastUpdatedAt": "2026-12-11T14:17:41.000Z",
         "image": {
@@ -4602,50 +4425,6 @@
         ]
       },
       {
-        "storyId": "7c02d9affe1d9ada",
-        "language": "tr",
-        "label": "single-source",
-        "developing": true,
-        "reasons": [
-          "single-owner"
-        ],
-        "score": 3.98,
-        "firstSeenAt": "2026-12-11T21:21:17.000Z",
-        "lastUpdatedAt": "2026-12-12T01:42:33.000Z",
-        "sources": [
-          {
-            "id": "cnnturk-magazin",
-            "name": "CNN Türk Magazin",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-11T21:21:17.000Z",
-            "sourceId": "cnnturk-magazin"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "cnnturk-magazin",
-            "url": "https://www.cnnturk.com/magazin/survivor-2027-kadrosu-belli-oluyor-acun-ilicali-acikladi-iste-dominik-cumhuriyetine-gitmeye-hak-kazanan-isimler-3505831",
-            "title": "Survivor 2027 kadrosu belli oluyor! Acun Ilıcalı açıkladı! İşte Dominik Cumhuriyeti'ne gitmeye hak kazanan isimler...",
-            "summary": "Acun Ilıcalı, Survivor 2027'de Ogeday Girişken ve Turabi Çamkıran'ın takım kaptanları olacağını açıklamıştı. Yarışmanın başlamasına kısa bir süre kala kadrodaki diğer isimler de belli olmaya başladı. Acun Ilıcalı halk oylaması ile Dominik Cumhuriyeti'ne gitmeye hak kazanan 8 ismi açıkladı.",
-            "publishedAt": "2026-12-11T21:21:17.000Z"
-          },
-          {
-            "sourceId": "cnnturk-magazin",
-            "url": "https://www.cnnturk.com/magazin/survivor-2027-kadrosu-survivor-2027-yarismacilari-kimler-olacak-ilk-8-isim-belli-oldu-3505845",
-            "title": "SURVİVOR 2027 KADROSU: Survivor 2027 yarışmacıları kimler olacak? İlk 8 isim belli oldu!",
-            "summary": "Survivor 2027 yarışmacı kadrosu merakla sorgulanıyor. TV8 ekranlarının fenomen yarışma programı Survivor'un başlamasına sayılı günler kala ilk 8 yarışmacının kimler olduğu belli oldu. Acun Ilıcalı, halk oylaması sonucunda Dominik Cumhuriyeti'ne gitmeye hak kazanan isimleri tek tek açıkladı. Peki Survivor 2027 yarışmacıları kimler olacak? İşte ilk 8 isim!",
-            "publishedAt": "2026-12-12T01:42:33.000Z"
-          }
-        ]
-      },
-      {
         "storyId": "94296523e8574ece",
         "language": "tr",
         "label": "single-source",
@@ -4653,9 +4432,9 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.98,
+        "score": 3.83,
         "firstSeenAt": "2026-12-11T17:12:44.000Z",
-        "lastUpdatedAt": "2026-12-12T01:41:55.000Z",
+        "lastUpdatedAt": "2026-12-12T01:42:33.000Z",
         "image": {
           "url": "https://img-s2.onedio.com/id-6b1c2eeec2319c8da6272564/rev-0/w-1200/h-675/f-jpg/s-d18ea3f013f28c3fae9fb82ec978a19dc3db63eb.jpg",
           "sourceId": "onedio",
@@ -4693,7 +4472,7 @@
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-12T00:34:18.000Z",
+            "at": "2026-12-11T21:21:17.000Z",
             "sourceId": "cnnturk-magazin"
           }
         ],
@@ -4706,6 +4485,76 @@
             "publishedAt": "2026-12-11T17:12:44.000Z",
             "imageUrl": "https://img-s2.onedio.com/id-6b1c2eeec2319c8da6272564/rev-0/w-1200/h-675/f-jpg/s-d18ea3f013f28c3fae9fb82ec978a19dc3db63eb.jpg"
           },
+          {
+            "sourceId": "haberler-magazin",
+            "url": "https://www.haberler.com/haberler/survivor-2027de-gonulluler-takimi-sekillendi-20517324-haberi/",
+            "title": "Survivor 2027'de Gönüllüler takımı şekillendi! Dominik'e gidecek 8 isim belli oldu",
+            "summary": "TV8 ekranlarında yayınlanacak Survivor 2027'de Gönüllüler takımına katılacak ilk 8 yarışmacı açıklandı. Seçmelere katılan 40 aday arasından seyirci oylamasıyla belirlenen isimler, Dominik Cumhuriyeti'nde yarışma hakkı kazandı. Seçilen yarışmacılar arasında Avrupa şampiyonluğu ve Türkiye rekoru bulunan atletlerin yanı sıra dövüş sporlarından gelen iddialı isimler de yer alıyor.",
+            "publishedAt": "2026-12-11T19:33:53.000Z",
+            "imageUrl": "https://foto.haberler.com/haber/2026/12/11/survivor-2027de-gonulluler-takimi-sekillendi-20517324_5886_amp.jpg"
+          },
+          {
+            "sourceId": "cnnturk-magazin",
+            "url": "https://www.cnnturk.com/magazin/survivor-2027-kadrosu-belli-oluyor-acun-ilicali-acikladi-iste-dominik-cumhuriyetine-gitmeye-hak-kazanan-isimler-3505831",
+            "title": "Survivor 2027 kadrosu belli oluyor! Acun Ilıcalı açıkladı! İşte Dominik Cumhuriyeti'ne gitmeye hak kazanan isimler...",
+            "summary": "Acun Ilıcalı, Survivor 2027'de Ogeday Girişken ve Turabi Çamkıran'ın takım kaptanları olacağını açıklamıştı. Yarışmanın başlamasına kısa bir süre kala kadrodaki diğer isimler de belli olmaya başladı. Acun Ilıcalı halk oylaması ile Dominik Cumhuriyeti'ne gitmeye hak kazanan 8 ismi açıkladı.",
+            "publishedAt": "2026-12-11T21:21:17.000Z"
+          },
+          {
+            "sourceId": "cnnturk-magazin",
+            "url": "https://www.cnnturk.com/magazin/survivor-2027-kadrosu-survivor-2027-yarismacilari-kimler-olacak-ilk-8-isim-belli-oldu-3505845",
+            "title": "SURVİVOR 2027 KADROSU: Survivor 2027 yarışmacıları kimler olacak? İlk 8 isim belli oldu!",
+            "summary": "Survivor 2027 yarışmacı kadrosu merakla sorgulanıyor. TV8 ekranlarının fenomen yarışma programı Survivor'un başlamasına sayılı günler kala ilk 8 yarışmacının kimler olduğu belli oldu. Acun Ilıcalı, halk oylaması sonucunda Dominik Cumhuriyeti'ne gitmeye hak kazanan isimleri tek tek açıkladı. Peki Survivor 2027 yarışmacıları kimler olacak? İşte ilk 8 isim!",
+            "publishedAt": "2026-12-12T01:42:33.000Z"
+          }
+        ]
+      },
+      {
+        "storyId": "042dc9c28aae51c3",
+        "language": "tr",
+        "label": "single-source",
+        "developing": false,
+        "reasons": [
+          "single-owner"
+        ],
+        "score": 3.83,
+        "firstSeenAt": "2026-12-11T17:46:06.000Z",
+        "lastUpdatedAt": "2026-12-12T01:41:55.000Z",
+        "image": {
+          "url": "https://img-s3.onedio.com/id-6b1c36cee3c1a7acf2ebd9d8/rev-0/w-1200/h-675/f-jpg/s-05dabe1458bac529907d761a35d8cb563dadfadf.jpg",
+          "sourceId": "onedio",
+          "sourceName": "Onedio",
+          "articleUrl": "https://onedio.com/haber/yeliz-karatas-kimdir-kac-yasinda-survivor-2027-gonulluler-kadrosundaki-fitness-egitmenini-yakindan-taniyalim-1402072"
+        },
+        "sources": [
+          {
+            "id": "onedio",
+            "name": "Onedio",
+            "camp": "specialist",
+            "tier": "low",
+            "confirms": false
+          },
+          {
+            "id": "cnnturk-magazin",
+            "name": "CNN Türk Magazin",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-11T17:46:06.000Z",
+            "sourceId": "onedio"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-12T00:34:18.000Z",
+            "sourceId": "cnnturk-magazin"
+          }
+        ],
+        "articles": [
           {
             "sourceId": "onedio",
             "url": "https://onedio.com/haber/yeliz-karatas-kimdir-kac-yasinda-survivor-2027-gonulluler-kadrosundaki-fitness-egitmenini-yakindan-taniyalim-1402072",
@@ -4721,14 +4570,6 @@
             "summary": "Survivor 2027 gönüllüler kadrosunda yer alan isimlerden biri, profesyonel MMA dövüşçüsü Doğukan Dal. TV8'de 28 Kasım'da başlayan Survivor 2027 seçmelerinde yer alan 27 yaşındaki Dal'ın boyu 176 cm, kilosu 80. Gelin, Doğukan Dal'ı yakından tanıyalım.",
             "publishedAt": "2026-12-11T17:49:02.000Z",
             "imageUrl": "https://img-s2.onedio.com/id-6b1c3768c763ad33cbeeb7d4/rev-0/w-1200/h-675/f-jpg/s-6677af6fcf7c9c4521c30eaf957e4f7e28cb2686.jpg"
-          },
-          {
-            "sourceId": "onedio",
-            "url": "https://onedio.com/haber/omer-aslan-kimdir-kac-yasinda-survivor-2027-gonulluler-kadrosundaki-konyali-john-wick-omer-aslan-i-taniyalim-1402084",
-            "title": "Ömer Aslan Kimdir, Kaç Yaşında? Survivor 2027 Gönüllüler Kadrosundaki Konyalı John Wick Ömer Aslan'ı Tanıyalım",
-            "summary": "Survivor 2027 gönüllüler kadrosunda yer alan isimlerden biri, sosyal medyada “Konyalı John Wick” olarak tanınan spor öğretmeni Ömer Aslan. 43 yaşındaki Aslan, yıllardır Keanu Reeves'e benzetiliyor. Gelin, Ömer Aslan'ı yakından tanıyalım.",
-            "publishedAt": "2026-12-11T17:56:41.000Z",
-            "imageUrl": "https://img-s2.onedio.com/id-6b1c394b1754f7f15ef2ea31/rev-0/w-1200/h-675/f-jpg/s-828547fbc6f9b9f3e6a230d528511cfe525bc346.jpg"
           },
           {
             "sourceId": "onedio",
@@ -4753,14 +4594,6 @@
             "summary": "Survivor 2027 gönüllüler kadrosunda yer alan isimlerden biri, profesyonel kafes dövüşçüsü İlknur Kurt. TV8'de 28 Kasım'da başlayan Survivor 2027 seçmelerinde yer alan 25 yaşındaki Kurt'un lakabı “Golden Girl”. Gelin, İlknur Kurt'u yakından tanıyalım.",
             "publishedAt": "2026-12-11T18:21:52.000Z",
             "imageUrl": "https://img-s2.onedio.com/id-6b1c3dfd7c4f7f04de5b69c1/rev-0/w-1200/h-675/f-jpg/s-abb614c1c0c4d5f580fbbf553d411c5adb7bc0ac.jpg"
-          },
-          {
-            "sourceId": "haberler-magazin",
-            "url": "https://www.haberler.com/haberler/survivor-2027de-gonulluler-takimi-sekillendi-20517324-haberi/",
-            "title": "Survivor 2027'de Gönüllüler takımı şekillendi! Dominik'e gidecek 8 isim belli oldu",
-            "summary": "TV8 ekranlarında yayınlanacak Survivor 2027'de Gönüllüler takımına katılacak ilk 8 yarışmacı açıklandı. Seçmelere katılan 40 aday arasından seyirci oylamasıyla belirlenen isimler, Dominik Cumhuriyeti'nde yarışma hakkı kazandı. Seçilen yarışmacılar arasında Avrupa şampiyonluğu ve Türkiye rekoru bulunan atletlerin yanı sıra dövüş sporlarından gelen iddialı isimler de yer alıyor.",
-            "publishedAt": "2026-12-11T19:33:53.000Z",
-            "imageUrl": "https://foto.haberler.com/haber/2026/12/11/survivor-2027de-gonulluler-takimi-sekillendi-20517324_5886_amp.jpg"
           },
           {
             "sourceId": "cnnturk-magazin",
@@ -4793,7 +4626,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.96,
+        "score": 3.81,
         "firstSeenAt": "2026-12-11T17:42:07.000Z",
         "lastUpdatedAt": "2026-12-12T01:26:41.000Z",
         "image": {
@@ -4849,70 +4682,6 @@
         ]
       },
       {
-        "storyId": "6b515f6129a95b0c",
-        "language": "tr",
-        "label": "single-source",
-        "developing": false,
-        "reasons": [
-          "single-owner"
-        ],
-        "score": 3.92,
-        "firstSeenAt": "2026-12-11T12:24:28.000Z",
-        "lastUpdatedAt": "2026-12-12T01:00:00.000Z",
-        "image": {
-          "url": "https://media.cumhuriyet.com.tr/Archive/376475c0-5d05-4e89-af8e-7b2f96806fdf.jpg",
-          "sourceId": "cumhuriyet",
-          "sourceName": "Cumhuriyet",
-          "articleUrl": "https://www.cumhuriyet.com.tr/turkiye/meclis-te-ticaret-kultur-ve-turizm-ile-rtuk-butceleri-gorusuldu-mhp-den-gazetecilere-yesil-pasaport-onerisi-2564178"
-        },
-        "sources": [
-          {
-            "id": "onedio",
-            "name": "Onedio",
-            "camp": "specialist",
-            "tier": "low",
-            "confirms": false
-          },
-          {
-            "id": "cumhuriyet",
-            "name": "Cumhuriyet",
-            "camp": "opposition",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-11T12:24:28.000Z",
-            "sourceId": "onedio"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-12T01:00:00.000Z",
-            "sourceId": "cumhuriyet"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "onedio",
-            "url": "https://onedio.com/haber/mhp-li-ismail-ozdemir-den-gazetecilere-yesil-pasaport-cagrisi-milli-guvenlige-katki-saglayacak-1401963",
-            "title": "MHP'li İsmail Özdemir'den Gazetecilere Yeşil Pasaport Çağrısı: 'Millî Güvenliğe Katkı Sağlayacak'",
-            "summary": "MHP Genel Başkan Yardımcısı ve Kayseri Milletvekili İsmail Özdemir, 2027 yılı bütçe görüşmelerinde TBMM Genel Kurulu'nda yaptığı konuşmada gazetecilere yeşil pasaport verilmesi talebini yeniden gündeme getirdi. Özdemir, bu adımın yalnızca bir meslek grubuna tanınan hak olarak görülmemesi gerektiğini, Türkiye'nin medya diplomasisine ve millî güvenliğine de katkı sağlayacağını savundu. Konuşmada sokak röportajlarından RTÜK'ün dijital platformlardaki yetkisine, basın emekçilerinin maaşlarından yabancı platformlara uygulanan vergilere kadar birçok konu ele alındı.Kaynak: X",
-            "publishedAt": "2026-12-11T12:24:28.000Z",
-            "imageUrl": "https://img-s1.onedio.com/id-6b1beab338b5661358b694f3/rev-0/w-1200/h-675/f-jpg/s-587ab535efe7228271780f30dcaf598bcce131ea.jpg"
-          },
-          {
-            "sourceId": "cumhuriyet",
-            "url": "https://www.cumhuriyet.com.tr/turkiye/meclis-te-ticaret-kultur-ve-turizm-ile-rtuk-butceleri-gorusuldu-mhp-den-gazetecilere-yesil-pasaport-onerisi-2564178",
-            "title": "Meclis’te Ticaret, Kültür ve Turizm ile RTÜK bütçeleri görüşüldü: MHP’den gazetecilere yeşil pasaport önerisi",
-            "summary": "TBMM Genel Kurulu’ndaki bütçe görüşmelerinde YENİ Parti İzmir Milletvekili Ahmet Tuncay Özkan, Kültür ve Turizm Bakanı Mehmet Nuri Ersoy’a fona para yatırıp yatırmadığını ve eski Bakan Yardımcısı Batuhan Mumcu’dan bilgi alıp almadığını sordu. MHP Kayseri Milletvekili İsmail Özdemir ise RTÜK bütçesi üzerine yaptığı konuşmada gazetecilere yeşil pasaport verilmesini istedi.",
-            "publishedAt": "2026-12-12T01:00:00.000Z",
-            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/376475c0-5d05-4e89-af8e-7b2f96806fdf.jpg"
-          }
-        ]
-      },
-      {
         "storyId": "73eab50cfddc8d2b",
         "language": "tr",
         "label": "single-source",
@@ -4920,7 +4689,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.59,
+        "score": 3.44,
         "firstSeenAt": "2026-12-11T21:00:00.000Z",
         "lastUpdatedAt": "2026-12-11T21:00:00.000Z",
         "image": {
@@ -4964,7 +4733,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.45,
+        "score": 3.3,
         "firstSeenAt": "2026-12-11T19:18:39.000Z",
         "lastUpdatedAt": "2026-12-11T19:18:39.000Z",
         "sources": [
@@ -5001,7 +4770,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.44,
+        "score": 3.29,
         "firstSeenAt": "2026-12-11T14:40:00.000Z",
         "lastUpdatedAt": "2026-12-11T19:16:30.000Z",
         "image": {
@@ -5060,7 +4829,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.42,
+        "score": 3.27,
         "firstSeenAt": "2026-12-11T19:02:08.000Z",
         "lastUpdatedAt": "2026-12-11T19:02:08.000Z",
         "sources": [
@@ -5097,7 +4866,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.41,
+        "score": 3.26,
         "firstSeenAt": "2026-12-11T16:54:02.000Z",
         "lastUpdatedAt": "2026-12-11T18:53:34.000Z",
         "image": {
@@ -5155,7 +4924,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.35,
+        "score": 3.2,
         "firstSeenAt": "2026-12-11T18:08:17.000Z",
         "lastUpdatedAt": "2026-12-11T18:08:17.000Z",
         "image": {
@@ -5199,7 +4968,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.29,
+        "score": 3.13,
         "firstSeenAt": "2026-12-11T14:38:24.000Z",
         "lastUpdatedAt": "2026-12-11T17:21:42.000Z",
         "sources": [
@@ -5255,7 +5024,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.22,
+        "score": 3.07,
         "firstSeenAt": "2026-12-11T14:39:11.000Z",
         "lastUpdatedAt": "2026-12-11T16:34:53.000Z",
         "image": {
@@ -5314,7 +5083,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.15,
+        "score": 3,
         "firstSeenAt": "2026-12-11T15:44:22.000Z",
         "lastUpdatedAt": "2026-12-11T15:44:22.000Z",
         "sources": [
@@ -5352,7 +5121,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.14,
+        "score": 2.99,
         "firstSeenAt": "2026-12-11T15:39:35.000Z",
         "lastUpdatedAt": "2026-12-11T15:39:35.000Z",
         "sources": [
@@ -5389,7 +5158,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.08,
+        "score": 2.93,
         "firstSeenAt": "2026-12-11T14:54:23.000Z",
         "lastUpdatedAt": "2026-12-11T14:54:23.000Z",
         "image": {
@@ -5426,256 +5195,6 @@
         ]
       },
       {
-        "storyId": "0c8b7968d9acd6e8",
-        "language": "tr",
-        "label": "single-source",
-        "developing": false,
-        "reasons": [
-          "single-owner"
-        ],
-        "score": 3.05,
-        "firstSeenAt": "2026-12-11T13:39:43.000Z",
-        "lastUpdatedAt": "2026-12-11T14:34:43.000Z",
-        "image": {
-          "url": "https://im.haberturk.com/l/2026/12/11/ver1796995872/3934265/jpg/1920x1080",
-          "sourceId": "haberturk",
-          "sourceName": "Habertürk",
-          "articleUrl": "https://www.haberturk.com/magazin/foto/okan-bayulgen-nisanlisi-olan-bir-kizla-kactim-3934265"
-        },
-        "sources": [
-          {
-            "id": "haberturk",
-            "name": "Habertürk",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "haberler-magazin",
-            "name": "Haberler.com Magazin",
-            "camp": "specialist",
-            "tier": "low",
-            "confirms": false
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-11T13:39:43.000Z",
-            "sourceId": "haberturk"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "haberturk",
-            "url": "https://www.haberturk.com/magazin/foto/okan-bayulgen-nisanlisi-olan-bir-kizla-kactim-3934265",
-            "title": "\"Nişanlısı olan bir kızla kaçtım\"",
-            "summary": "Okan Bayülgen, 19 yaşındayken Fransa'da yaşadığı aşk hikâyesini anlattı. Nişanlı bir kadına aşık olduğunu söyleyen Bayülgen, kadının nişanlısının kendilerini arabayla takip ederek intihara teşebbüs ettiğini dile getirdi",
-            "publishedAt": "2026-12-11T13:39:43.000Z",
-            "imageUrl": "https://im.haberturk.com/l/2026/12/11/ver1796995872/3934265/jpg/1920x1080"
-          },
-          {
-            "sourceId": "haberler-magazin",
-            "url": "https://www.haberler.com/haberler/okan-bayulgenden-unlu-evliliklerine-sert-yorum-20516701-haberi/",
-            "title": "Okan Bayülgen nişanlı bir kıza aşık olduğu dönemde yaşadıklarını anlattı",
-            "summary": "Ünlü komedyen Okan Bayülgen, konuk olduğu programda gençlik yıllarına ilişkin şaşırtan bir aşk hikayesi anlattı. Henüz 19 yaşındayken Fransa'da nişanlısı olan bir kıza aşık olduğunu söyleyen Bayülgen, genç kızı sevgilisinin yanından alarak dans pistine çektiğini ve ardından birlikte kaçtıklarını açıkladı. Ünlü komedyen, magazin dünyasındaki evliliklere ilişkin de çarpıcı yorumlarda bulundu.",
-            "publishedAt": "2026-12-11T14:34:43.000Z",
-            "imageUrl": "https://foto.haberler.com/haber/2026/12/11/okan-bayulgenden-unlu-evliliklerine-sert-yorum-20516701_2498_amp.jpg"
-          }
-        ]
-      },
-      {
-        "storyId": "fad98c08f99ec099",
-        "language": "tr",
-        "label": "single-source",
-        "developing": false,
-        "reasons": [
-          "single-owner"
-        ],
-        "score": 2.98,
-        "firstSeenAt": "2026-12-11T12:56:35.000Z",
-        "lastUpdatedAt": "2026-12-11T13:44:57.000Z",
-        "image": {
-          "url": "https://im.haberturk.com/l/2026/12/11/ver1796993702/3934226/jpg/1920x1080",
-          "sourceId": "haberturk",
-          "sourceName": "Habertürk",
-          "articleUrl": "https://www.haberturk.com/spor/turk-takimlarinin-avrupa-kupalarindaki-geliri-96-milyon-euroya-ulasti-3934226"
-        },
-        "sources": [
-          {
-            "id": "haberturk",
-            "name": "Habertürk",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "onedio",
-            "name": "Onedio",
-            "camp": "specialist",
-            "tier": "low",
-            "confirms": false
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-11T12:56:35.000Z",
-            "sourceId": "haberturk"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "haberturk",
-            "url": "https://www.haberturk.com/spor/turk-takimlarinin-avrupa-kupalarindaki-geliri-96-milyon-euroya-ulasti-3934226",
-            "title": "Türk takımlarına UEFA'dan dev gelir!",
-            "summary": "Bu sezon UEFA kupalarında Türkiye'yi temsil eden takımlarımzın toplam geliri 96 milyon euroya ulaştı. UEFA yönetmeliğine göre kulüpler; lige katılım, performans, yayın havuzu değerlemesi ve katsayı kriterleri doğrultusunda gelir elde ediyor.",
-            "publishedAt": "2026-12-11T12:56:35.000Z",
-            "imageUrl": "https://im.haberturk.com/l/2026/12/11/ver1796993702/3934226/jpg/1920x1080"
-          },
-          {
-            "sourceId": "onedio",
-            "url": "https://onedio.com/haber/turk-takimlarinin-avrupa-kupalarindan-bu-sezon-kazandigi-para-belli-oldu-1402005",
-            "title": "Türk Takımlarının Avrupa Kupalarından Bu Sezon Kazandığı Para Belli Oldu",
-            "summary": "Türkiye'yi bu sezon UEFA kupalarında temsil eden takımların Avrupa geliri 96 milyon euroya ulaştı. Şampiyonlar Ligi'nde mücadele eden Galatasaray ve Fenerbahçe kazanç listesinin zirvesini paylaşıyor. Beşiktaş ile Trabzonspor da kendi organizasyonlarında kasalarını doldurmayı sürdürüyor.",
-            "publishedAt": "2026-12-11T13:44:57.000Z",
-            "imageUrl": "https://img-s1.onedio.com/id-6b1bfe3738b566e448b7601c/rev-0/w-1200/h-675/f-jpg/s-57d4acbce0ca9cb3f612adcc4f2f77d69f407cc3.jpg"
-          }
-        ]
-      },
-      {
-        "storyId": "a095704add9501f4",
-        "language": "tr",
-        "label": "single-source",
-        "developing": false,
-        "reasons": [
-          "single-owner"
-        ],
-        "score": 2.89,
-        "firstSeenAt": "2026-12-11T12:35:04.000Z",
-        "lastUpdatedAt": "2026-12-11T12:35:04.000Z",
-        "image": {
-          "url": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/masterchefgamzesonhalijpg-ghN2Ad0sOEKnR3DJTAO3-A.jpg",
-          "sourceId": "sozcu-magazin",
-          "sourceName": "Sözcü Magazin",
-          "articleUrl": "https://www.sozcu.com.tr/masterchef-gamze-nin-son-halini-gorenler-taniyamiyor-zayiflama-sirri-merak-uyandirdi-p388828"
-        },
-        "sources": [
-          {
-            "id": "sozcu-magazin",
-            "name": "Sözcü Magazin",
-            "camp": "opposition",
-            "tier": "partisan",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-11T12:35:04.000Z",
-            "sourceId": "sozcu-magazin"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "sozcu-magazin",
-            "url": "https://www.sozcu.com.tr/masterchef-gamze-nin-son-halini-gorenler-taniyamiyor-zayiflama-sirri-merak-uyandirdi-p388828",
-            "title": "MasterChef Gamze'nin son halini görenler tanıyamıyor: Zayıflama sırrı merak uyandırdı",
-            "summary": "MasterChef Türkiye'nin eski yarışmacısı Gamze Tosun, verdiği kilolarla görenleri şaşırtmıştı. “Nasıl zayıfladın?” sorula...",
-            "publishedAt": "2026-12-11T12:35:04.000Z",
-            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/masterchefgamzesonhalijpg-ghN2Ad0sOEKnR3DJTAO3-A.jpg"
-          }
-        ]
-      },
-      {
-        "storyId": "5ae79773871b1f36",
-        "language": "tr",
-        "label": "single-source",
-        "developing": false,
-        "reasons": [
-          "single-owner"
-        ],
-        "score": 2.87,
-        "firstSeenAt": "2026-12-11T12:19:02.000Z",
-        "lastUpdatedAt": "2026-12-11T12:19:02.000Z",
-        "image": {
-          "url": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/badbunysjpg-EUOLUDOfY0O1ucqpeRuIpg.jpg",
-          "sourceId": "sozcu-magazin",
-          "sourceName": "Sözcü Magazin",
-          "articleUrl": "https://www.sozcu.com.tr/sohretin-zirvesindeki-isim-huzuru-memleketinde-ariyor-bad-bunny-nin-porto-riko-yla-kopmayan-bagi-p388823"
-        },
-        "sources": [
-          {
-            "id": "sozcu-magazin",
-            "name": "Sözcü Magazin",
-            "camp": "opposition",
-            "tier": "partisan",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-11T12:19:02.000Z",
-            "sourceId": "sozcu-magazin"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "sozcu-magazin",
-            "url": "https://www.sozcu.com.tr/sohretin-zirvesindeki-isim-huzuru-memleketinde-ariyor-bad-bunny-nin-porto-riko-yla-kopmayan-bagi-p388823",
-            "title": "Şöhretin zirvesindeki isim huzuru memleketinde arıyor: Bad Bunny'nin Porto Riko'yla kopmayan bağı",
-            "summary": "Dünyanın en büyük sahnelerinde milyonlara sesleniyor, küresel müzik listelerini altüst ediyor, Hollywood'da adından söz ...",
-            "publishedAt": "2026-12-11T12:19:02.000Z",
-            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/badbunysjpg-EUOLUDOfY0O1ucqpeRuIpg.jpg"
-          }
-        ]
-      },
-      {
-        "storyId": "b9273b17cb972227",
-        "language": "tr",
-        "label": "single-source",
-        "developing": false,
-        "reasons": [
-          "single-owner"
-        ],
-        "score": 2.83,
-        "firstSeenAt": "2026-12-11T11:56:17.000Z",
-        "lastUpdatedAt": "2026-12-11T11:56:17.000Z",
-        "image": {
-          "url": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/berilpozamjpg-CV-mQ_G6QEWBrvS555x5MQ.jpg",
-          "sourceId": "sozcu-magazin",
-          "sourceName": "Sözcü Magazin",
-          "articleUrl": "https://www.sozcu.com.tr/unlu-oyuncu-saclarini-kisacik-kestirince-olay-oldu-tanimak-neredeyse-imkansiz-p388701"
-        },
-        "sources": [
-          {
-            "id": "sozcu-magazin",
-            "name": "Sözcü Magazin",
-            "camp": "opposition",
-            "tier": "partisan",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-11T11:56:17.000Z",
-            "sourceId": "sozcu-magazin"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "sozcu-magazin",
-            "url": "https://www.sozcu.com.tr/unlu-oyuncu-saclarini-kisacik-kestirince-olay-oldu-tanimak-neredeyse-imkansiz-p388701",
-            "title": "Oyuncu Beril Pozam saçlarını kısacık kestirdi: Görenler tanıyamadı",
-            "summary": "İlk bebeğini kucağına almak için gün sayan ünlü oyuncu Beril Pozam, uzun saçlarını kısacık kestirerek imajını değiştirdi...",
-            "publishedAt": "2026-12-11T11:56:17.000Z",
-            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/berilpozamjpg-CV-mQ_G6QEWBrvS555x5MQ.jpg"
-          }
-        ]
-      },
-      {
         "storyId": "8f8c8bd7fa527ebc",
         "language": "tr",
         "label": "single-source",
@@ -5683,7 +5202,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 1.77,
+        "score": 1.62,
         "firstSeenAt": "2026-12-11T23:11:24.000Z",
         "lastUpdatedAt": "2026-12-11T23:11:24.000Z",
         "image": {
@@ -5727,7 +5246,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 1.61,
+        "score": 1.45,
         "firstSeenAt": "2026-12-11T21:12:19.000Z",
         "lastUpdatedAt": "2026-12-11T21:12:19.000Z",
         "image": {
@@ -5771,7 +5290,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 1.29,
+        "score": 1.14,
         "firstSeenAt": "2026-12-11T17:25:36.000Z",
         "lastUpdatedAt": "2026-12-11T17:25:36.000Z",
         "image": {
@@ -5817,7 +5336,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 16.73,
+        "score": 14.58,
         "firstSeenAt": "2026-12-11T17:44:45.000Z",
         "lastUpdatedAt": "2026-12-11T22:42:40.000Z",
         "image": {
@@ -5844,13 +5363,6 @@
           {
             "id": "france-24",
             "name": "France 24",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "al-jazeera",
-            "name": "Al Jazeera English",
             "camp": "international",
             "tier": "established",
             "confirms": true
@@ -5894,11 +5406,6 @@
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-11T19:34:57.000Z",
-            "sourceId": "al-jazeera"
-          },
-          {
-            "kind": "outlet-joined",
             "at": "2026-12-11T22:05:31.000Z",
             "sourceId": "npr-world"
           },
@@ -5934,26 +5441,11 @@
             "imageUrl": "https://s.france24.com/media/display/a238e0d0-f580-11f1-a810-f11af202405b/w:1024/p:16x9/AFP-20260609-HL-BPAVAN-3190375-v1-HighRes-FranceIrelandGrenobleSportFootballWom.jpg"
           },
           {
-            "sourceId": "al-jazeera",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-sv-brazil-2027-womens-world-cup-draw?traffic_source=rss",
-            "title": "Hosts Brazil draw New Zealand in 2027 FIFA Women’s World Cup opener",
-            "summary": "The 32-team tournament will be held in Brazil in June and July 2027, marking South America’s first Women’s World Cup.",
-            "publishedAt": "2026-12-11T19:34:57.000Z"
-          },
-          {
             "sourceId": "npr-world",
             "url": "https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027",
             "title": "U.S. draw sets up Sweden showdown at 2027 Women's World Cup",
             "summary": "The U.S. will face familiar rival Sweden and two other opponents in Group H when the 2027 FIFA Women's World Cup kicks off in Brazil next June. Here's what to know about the draw and the road ahead.",
             "publishedAt": "2026-12-11T22:05:31.000Z"
-          },
-          {
-            "sourceId": "bbc-sport-football",
-            "url": "https://www.bbc.co.uk/sounds/play/p0pstq9r?at_medium=RSS&at_campaign=rss",
-            "title": "BBC Women's Football Weekly",
-            "summary": "Ellen White and Ben Haines react to the Brazil 2027 World Cup draw!",
-            "publishedAt": "2026-12-11T22:08:00.000Z",
-            "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0pmwzp4.jpg"
           },
           {
             "sourceId": "guardian-football",
@@ -5973,9 +5465,9 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 12.84,
+        "score": 12.95,
         "firstSeenAt": "2026-12-11T18:50:00.000Z",
-        "lastUpdatedAt": "2026-12-12T00:01:12.000Z",
+        "lastUpdatedAt": "2026-12-12T03:07:50.000Z",
         "image": {
           "url": "https://e2.365dm.com/26/12/1920x1080/skysports-andy-burnham-khaldoon-al-mubarak_7430669.png?20261211185946",
           "sourceId": "sky-sports-transfers",
@@ -6036,7 +5528,7 @@
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-11T21:30:04.000Z",
+            "at": "2026-12-12T03:07:50.000Z",
             "sourceId": "bbc-sport-football"
           }
         ],
@@ -6065,14 +5557,6 @@
             "imageUrl": "https://i.guim.co.uk/img/media/fcaa6ce646c72efbd655182f0fa10630e8b8673e/844_0_4273_3419/master/4273.jpg?width=140&quality=85&auto=format&fit=max&s=13f0035d69762f0a5869be883ad7c997"
           },
           {
-            "sourceId": "bbc-sport-football",
-            "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
-            "title": "Burnham releases list of 54 events showing dealings with Manchester City",
-            "summary": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\".",
-            "publishedAt": "2026-12-11T21:30:04.000Z",
-            "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab10/live/2153d320-f487-11f1-82ed-d7a9ea026b70.jpg"
-          },
-          {
             "sourceId": "guardian-world",
             "url": "https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show",
             "title": "Andy Burnham had 54 meetings with Manchester City officials, records show",
@@ -6087,6 +5571,14 @@
             "summary": "The prime minister had more than 5o encounters, including with the club’s chair, and public interest is mounting about what was discussed Andy Burnham has released a long-awaited list of his meetings and engagements with officials at Manchester City from his time as mayor of the region. The disclosure, published on Friday night on the UK prime minister’s personal website , includes 54 engagements between 2017 and 2025. Continue reading...",
             "publishedAt": "2026-12-12T00:01:12.000Z",
             "imageUrl": "https://i.guim.co.uk/img/media/c337bf640cb67ec1c96c0a482fa7cba9c94bb4ab/45_16_2217_1774/master/2217.jpg?width=140&quality=85&auto=format&fit=max&s=066dbce0255876975bd8afedad3941e8"
+          },
+          {
+            "sourceId": "bbc-sport-football",
+            "url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+            "title": "Burnham releases list of 54 events showing dealings with Manchester City",
+            "summary": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\".",
+            "publishedAt": "2026-12-12T03:07:50.000Z",
+            "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab10/live/2153d320-f487-11f1-82ed-d7a9ea026b70.jpg"
           }
         ]
       },
@@ -6099,7 +5591,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 10.37,
+        "score": 10.22,
         "firstSeenAt": "2026-12-11T18:14:00.000Z",
         "lastUpdatedAt": "2026-12-11T18:24:25.000Z",
         "image": {
@@ -6188,7 +5680,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.77,
+        "score": 8.61,
         "firstSeenAt": "2026-12-11T23:00:00.000Z",
         "lastUpdatedAt": "2026-12-11T23:08:22.000Z",
         "image": {
@@ -6258,7 +5750,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.65,
+        "score": 8.5,
         "firstSeenAt": "2026-12-11T21:00:00.000Z",
         "lastUpdatedAt": "2026-12-11T21:42:21.000Z",
         "image": {
@@ -6328,7 +5820,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.62,
+        "score": 8.47,
         "firstSeenAt": "2026-12-11T20:36:31.000Z",
         "lastUpdatedAt": "2026-12-11T21:20:47.000Z",
         "image": {
@@ -6397,7 +5889,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.53,
+        "score": 8.38,
         "firstSeenAt": "2026-12-11T15:34:14.000Z",
         "lastUpdatedAt": "2026-12-11T20:17:01.000Z",
         "image": {
@@ -6467,7 +5959,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.51,
+        "score": 8.35,
         "firstSeenAt": "2026-12-11T17:10:00.000Z",
         "lastUpdatedAt": "2026-12-11T20:00:14.000Z",
         "image": {
@@ -6537,7 +6029,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.49,
+        "score": 8.34,
         "firstSeenAt": "2026-12-11T17:59:13.000Z",
         "lastUpdatedAt": "2026-12-11T19:49:18.000Z",
         "sources": [
@@ -6593,21 +6085,21 @@
         ]
       },
       {
-        "storyId": "d86cdbf29baeffc9",
+        "storyId": "a05f0c14bd68c2d9",
         "language": "en",
         "label": "confirmed",
         "developing": false,
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.2,
-        "firstSeenAt": "2026-12-11T12:00:00.000Z",
+        "score": 8.05,
+        "firstSeenAt": "2026-12-11T14:00:00.000Z",
         "lastUpdatedAt": "2026-12-11T16:19:28.000Z",
         "image": {
-          "url": "https://e1.365dm.com/26/12/1920x1080/skysports-reporter-notebook_7429586.jpg?20261210122016",
+          "url": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625",
           "sourceId": "sky-sports-transfers",
           "sourceName": "Sky Sports",
-          "articleUrl": "https://www.skysports.com/football/news/11095/13622310/mauricio-pochettino-how-man-utd-boss-is-embracing-chaos-and-showing-signs-of-progress-amid-fan-unrest"
+          "articleUrl": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
         },
         "sources": [
           {
@@ -6628,7 +6120,7 @@
         "timeline": [
           {
             "kind": "first-reported",
-            "at": "2026-12-11T12:00:00.000Z",
+            "at": "2026-12-11T14:00:00.000Z",
             "sourceId": "sky-sports-transfers"
           },
           {
@@ -6646,11 +6138,11 @@
         "articles": [
           {
             "sourceId": "sky-sports-transfers",
-            "url": "https://www.skysports.com/football/news/11095/13622310/mauricio-pochettino-how-man-utd-boss-is-embracing-chaos-and-showing-signs-of-progress-amid-fan-unrest",
-            "title": "Pochettino embracing Man Utd chaos as signs of progress emerge",
-            "summary": "At Manchester United, where chaos has become routine, Mauricio Pochettino is embracing the pressure.",
-            "publishedAt": "2026-12-11T12:00:00.000Z",
-            "imageUrl": "https://e1.365dm.com/26/12/1920x1080/skysports-reporter-notebook_7429586.jpg?20261210122016"
+            "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+            "title": "Man Utd latest: Pochettino backs Rashford to shine and hails 'priceless' Bruno",
+            "summary": "",
+            "publishedAt": "2026-12-11T14:00:00.000Z",
+            "imageUrl": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg?20261111114625"
           },
           {
             "sourceId": "bbc-sport-football",
@@ -6671,7 +6163,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.12,
+        "score": 7.96,
         "firstSeenAt": "2026-12-11T15:13:36.000Z",
         "lastUpdatedAt": "2026-12-11T15:19:52.000Z",
         "image": {
@@ -6733,72 +6225,46 @@
         ]
       },
       {
-        "storyId": "b2cd9100d20d8af0",
-        "language": "tr",
-        "label": "confirmed",
+        "storyId": "6afbdd1e180ad346",
+        "language": "en",
+        "label": "single-source",
         "developing": false,
         "reasons": [
-          "independent-sources",
-          "cross-camp"
+          "single-owner"
         ],
-        "score": 7.99,
-        "firstSeenAt": "2026-12-11T13:31:26.000Z",
-        "lastUpdatedAt": "2026-12-11T13:47:15.000Z",
+        "score": 3.66,
+        "firstSeenAt": "2026-12-11T23:40:00.000Z",
+        "lastUpdatedAt": "2026-12-11T23:40:00.000Z",
         "image": {
-          "url": "https://im.haberturk.com/l/2026/12/11/ver1796991498/3934256/jpg/1920x1080",
-          "sourceId": "haberturk",
-          "sourceName": "Habertürk",
-          "articleUrl": "https://www.haberturk.com/spor/son-dakika-trabzonspor-da-salah-gelismesi-fenerbahce-macinda-oynayacak-mi-3934256"
+          "url": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
+          "sourceId": "sky-sports-transfers",
+          "sourceName": "Sky Sports",
+          "articleUrl": "https://www.skysports.com/football/news/11095/13622873/arsenal-end-pursuit-of-vinicius-jr-and-will-look-elsewhere-for-left-winger-in-january-paper-talk"
         },
         "sources": [
           {
-            "id": "haberturk",
-            "name": "Habertürk",
-            "camp": "mainstream",
+            "id": "sky-sports-transfers",
+            "name": "Sky Sports",
+            "camp": "international",
             "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "aa-spor",
-            "name": "AA Spor",
-            "camp": "state-wire",
-            "tier": "wire",
             "confirms": true
           }
         ],
         "timeline": [
           {
             "kind": "first-reported",
-            "at": "2026-12-11T13:31:26.000Z",
-            "sourceId": "haberturk"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-11T13:47:15.000Z",
-            "sourceId": "aa-spor"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-11T13:47:15.000Z",
-            "from": "single-source",
-            "to": "confirmed"
+            "at": "2026-12-11T23:40:00.000Z",
+            "sourceId": "sky-sports-transfers"
           }
         ],
         "articles": [
           {
-            "sourceId": "haberturk",
-            "url": "https://www.haberturk.com/spor/son-dakika-trabzonspor-da-salah-gelismesi-fenerbahce-macinda-oynayacak-mi-3934256",
-            "title": "Trabzonspor'da Salah gelişmesi!",
-            "summary": "UEFA Konferans Ligi'nde Jablonec karşısında tedbir amaçlı oyundan çıkan Muhammed Salah'ın yapılan kontrollerinde ödem tespit edildi. Mısırlı yıldız, İstanbul'da ekstra bir kontrole daha girecek. Kontrol sonrası durumu netlik kazanacak ve Fenerbahçe mücadelesinde oynayıp oynayamayacağı belli olacak.",
-            "publishedAt": "2026-12-11T13:31:26.000Z",
-            "imageUrl": "https://im.haberturk.com/l/2026/12/11/ver1796991498/3934256/jpg/1920x1080"
-          },
-          {
-            "sourceId": "aa-spor",
-            "url": "https://www.aa.com.tr/tr/spor/trabzonspordan-muhammed-salahin-saglik-durumuna-iliskin-aciklama/4155907",
-            "title": "Trabzonspor'dan Muhammed Salah'ın sağlık durumuna ilişkin açıklama",
-            "summary": "Trabzonspor'dan Mısırlı yıldız oyuncu Muhammed Salah'ın sağlık durumuyla ilgili açıklama yapıldı.",
-            "publishedAt": "2026-12-11T13:47:15.000Z"
+            "sourceId": "sky-sports-transfers",
+            "url": "https://www.skysports.com/football/news/11095/13622873/arsenal-end-pursuit-of-vinicius-jr-and-will-look-elsewhere-for-left-winger-in-january-paper-talk",
+            "title": "Papers: Arsenal hold further talks over Brazilian teenager",
+            "summary": "The top stories and transfer rumours from Saturday's newspapers...",
+            "publishedAt": "2026-12-11T23:40:00.000Z",
+            "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
           }
         ]
       }
@@ -6812,7 +6278,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.39,
+        "score": 3.24,
         "firstSeenAt": "2026-12-11T17:45:21.000Z",
         "lastUpdatedAt": "2026-12-11T18:38:00.000Z",
         "image": {
@@ -6879,7 +6345,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 1.77,
+        "score": 1.62,
         "firstSeenAt": "2026-12-11T23:11:24.000Z",
         "lastUpdatedAt": "2026-12-11T23:11:24.000Z",
         "image": {
@@ -6916,53 +6382,6 @@
         ],
         "people": [
           "ferzan-ozpetek"
-        ]
-      },
-      {
-        "storyId": "6c6bcf0a6c9a4f4e",
-        "language": "tr",
-        "label": "single-source",
-        "developing": false,
-        "reasons": [
-          "single-owner"
-        ],
-        "score": 0.86,
-        "firstSeenAt": "2026-12-11T12:16:00.000Z",
-        "lastUpdatedAt": "2026-12-11T12:16:00.000Z",
-        "image": {
-          "url": "https://img-s2.onedio.com/id-6b1bdf403b5010bfd27338c7/rev-0/w-1200/h-675/f-jpg/s-057162c21c63c0dce677bfe6c93cf954513a7f65.jpg",
-          "sourceId": "onedio",
-          "sourceName": "Onedio",
-          "articleUrl": "https://onedio.com/haber/saadet-partisi-nden-ilginc-arda-guler-cikisi-1401956"
-        },
-        "sources": [
-          {
-            "id": "onedio",
-            "name": "Onedio",
-            "camp": "specialist",
-            "tier": "low",
-            "confirms": false
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-11T12:16:00.000Z",
-            "sourceId": "onedio"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "onedio",
-            "url": "https://onedio.com/haber/saadet-partisi-nden-ilginc-arda-guler-cikisi-1401956",
-            "title": "Saadet Partisi'nden İlginç Arda Güler Çıkışı",
-            "summary": "Saadet Partisi Genel Başkanı Mahmut Arıkan, muhalefetten AK Parti'ye yaşanan milletvekili ve belediye başkanı geçişleri sorulduğunda futbol dünyasından dikkat çeken bir örnek verdi. Arıkan, Partisinin milletvekillerini Real Madrid'de forma giyen milli futbolcu Arda Güler'e benzeterek dikkat çeken ifadeler kullandı.",
-            "publishedAt": "2026-12-11T12:16:00.000Z",
-            "imageUrl": "https://img-s2.onedio.com/id-6b1bdf403b5010bfd27338c7/rev-0/w-1200/h-675/f-jpg/s-057162c21c63c0dce677bfe6c93cf954513a7f65.jpg"
-          }
-        ],
-        "people": [
-          "arda-guler"
         ]
       }
     ]
