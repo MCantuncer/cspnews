@@ -1,0 +1,1570 @@
+{
+  "version": 2,
+  "slot": "evening",
+  "publishAt": "2026-12-13T18:30:00+03:00",
+  "writtenAt": "2026-12-13T17:56:07+03:00",
+  "stories": [
+    {
+      "id": "b01c219f84cc1a06",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": true,
+      "versions": {
+        "en": {
+          "shortTitle": "13,100 tonnes of TMO wheat missing",
+          "title": "13,100 tonnes of state wheat vanish from Muş warehouse hidden with foam",
+          "summary": {
+            "what": "The Trade Ministry says 13,100 tonnes of grain held for the state grain board TMO are missing from a licensed warehouse in Bulanık, Muş, and company officials are under arrest.",
+            "why": "Inspectors say polystyrene foam was rigged under the wheat so measurements would not show the shortfall, raising questions about how state grain stocks are checked.",
+            "next": "The ministry is cashing the company’s guarantee letters and going after its partners’ assets; prosecutors and inspectors continue the investigation."
+          },
+          "body": [
+            {
+              "subhead": "A shortfall hidden under foam",
+              "blocks": [
+                {
+                  "text": "Officials of a private licensed warehouse company in Bulanık, a district of the eastern province of Muş, have been arrested after 13,100 tonnes of grain belonging to the state grain board TMO went missing, the Trade Ministry said on Saturday, according to Cumhuriyet, Sözcü and Bloomberg HT."
+                },
+                {
+                  "text": "The ministry said that once TMO began emptying the warehouse, it emerged that a rig made of polystyrene foam had been built under the grain so that measurements would not reveal the gap. The shortfall was confirmed when the stock was removed under the eyes of ministry inspectors and TMO officials."
+                },
+                {
+                  "quote": "Company officials have been arrested, and the investigation, run jointly by the prosecutor’s office and our ministry’s inspectors, is continuing.",
+                  "speaker": "Trade Ministry",
+                  "sourceId": "sozcu",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Months of warnings",
+              "blocks": [
+                {
+                  "text": "The warehouse, run by Şevginler Tarım Ürünleri Lisanslı Depoculuk A.Ş., has a capacity of 43,300 tonnes. A joint inspection found technical shortcomings and grain piled above the height of the partition walls, so the facility was suspended on 11 March 2026. The suspension was lifted on 26 March after the company promised repairs, but no new grain was allowed in, the ministry said."
+                },
+                {
+                  "text": "Routine measurements later found 5,200 tonnes of wheat missing, and the company’s licence was suspended on 16 July. On 7 August the ministry switched to a partial suspension so that TMO could take its grain out, Bloomberg HT reported. Measurements are still done by hand with laser meters; the ministry said a central radar level-tracking system has been developed with the commodity exchange TÜRİB and TMO and is being rolled out."
+                }
+              ]
+            },
+            {
+              "subhead": "Who pays",
+              "blocks": [
+                {
+                  "text": "TMO said it had 40,000 tonnes of produce in the warehouse, which it sold off, and that after the liquidation was completed on 24 November a shortfall of 13,065 tonnes was confirmed. It stressed that licensed warehouses do not belong to it: the system is run under the Trade Ministry’s supervision, and TMO pays storage fees as a depositor, Bloomberg HT said."
+                },
+                {
+                  "text": "The ministry said the company’s guarantee letters are being turned into cash to cover the loss, and the rest will be collected from the assets of its partners. TMO said produce in licensed warehouses is covered by the ministry’s compensation fund. Its products are stored in licensed warehouses at 359 locations across Türkiye, Cumhuriyet reported."
+                },
+                {
+                  "text": "The ministry spoke out after a news website reported on 11 December that 13,400 tonnes of TMO wheat had been stolen and replaced with straw and foam. TMO’s own statement did not address the straw and foam claims, Cumhuriyet noted."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Grain missing",
+              "value": "13,100 t",
+              "source": "Trade Ministry via Bloomberg HT"
+            },
+            {
+              "label": "Shortfall found in July",
+              "value": "5,200 t",
+              "source": "Trade Ministry via Sözcü"
+            },
+            {
+              "label": "Warehouse capacity",
+              "value": "43,300 t",
+              "source": "Trade Ministry via Cumhuriyet"
+            },
+            {
+              "label": "TMO grain stored there",
+              "value": "40,000 t",
+              "source": "TMO via Bloomberg HT"
+            },
+            {
+              "label": "TMO storage locations",
+              "value": "359",
+              "source": "TMO via Cumhuriyet"
+            }
+          ],
+          "keyNumber": {
+            "label": "Wheat found missing, July to December",
+            "unit": "tonnes",
+            "before": 5200,
+            "after": 13100,
+            "source": "Trade Ministry via Sözcü"
+          },
+          "place": {
+            "name": "Bulanık",
+            "region": "Muş, Türkiye",
+            "lat": 39.09,
+            "lon": 42.27
+          },
+          "terms": [
+            {
+              "term": "licensed warehouse",
+              "note": "A private grain store licensed and supervised by the Trade Ministry; farmers and TMO deposit crops there and get electronic receipts."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "TMO’nun 13.100 ton buğdayı kayıp",
+          "title": "Muş’ta lisanslı depoda 13 bin 100 ton buğday kayıp, eksik straforla gizlenmiş",
+          "summary": {
+            "what": "Ticaret Bakanlığı, Muş’un Bulanık ilçesindeki lisanslı depoda TMO’ya ait 13 bin 100 ton ürünün eksik çıktığını ve şirket yetkililerinin tutuklandığını açıkladı.",
+            "why": "Bakanlığa göre eksiğin ölçümlerde görünmemesi için buğdayın altına strafor köpükle düzenek kurulmuş; olay devletin hububat stoklarının nasıl denetlendiğini sorgulatıyor.",
+            "next": "Zarar için şirketin teminat mektupları nakde çevriliyor, kalanı ortakların mal varlığından tahsil edilecek. Soruşturma sürüyor."
+          },
+          "body": [
+            {
+              "subhead": "Straforla gizlenen eksik",
+              "blocks": [
+                {
+                  "text": "Cumhuriyet, Sözcü ve Bloomberg HT’nin aktardığına göre Ticaret Bakanlığı, Muş’un Bulanık ilçesindeki özel bir lisanslı depoda Toprak Mahsulleri Ofisi’ne (TMO) ait 13 bin 100 ton ürünün kaybolduğunu ve şirket yetkililerinin tutuklandığını açıkladı."
+                },
+                {
+                  "text": "Bakanlığa göre TMO depoyu boşaltmaya başlayınca, ürünün altına strafor köpükle bir düzenek kurulduğu ve bu yüzden ölçümlerde eksikliğin görünmediği ortaya çıktı. Eksik, ürün bakanlık müfettişleri ve TMO yetkililerinin gözetiminde tahliye edilirken kesinleşti."
+                },
+                {
+                  "quote": "Şirket yetkilileri tutuklanmış olup, halihazırda savcılık ve Ticaret Bakanlığımız müfettişleri tarafından koordineli olarak yürütülen soruşturma çalışmaları devam etmektedir.",
+                  "speaker": "Ticaret Bakanlığı",
+                  "sourceId": "sozcu"
+                }
+              ]
+            },
+            {
+              "subhead": "Aylardır süren uyarılar",
+              "blocks": [
+                {
+                  "text": "Depo, Şevginler Tarım Ürünleri Lisanslı Depoculuk A.Ş.’ye ait 43 bin 300 ton kapasiteli bir tesis. Ortak denetimde teknik eksikler bulundu, ürünün perde duvar seviyesini aşacak şekilde yığıldığı görüldü ve tesis 11 Mart 2026’da askıya alındı. Şirketin taahhüdü üzerine askı 26 Mart’ta kaldırıldı, ancak depoya yeni ürün girişine izin verilmedi."
+                },
+                {
+                  "text": "Sonraki ölçümlerde 5 bin 200 ton buğdayın eksik olduğu görülünce şirketin lisansı 16 Temmuz’da askıya alındı. Bloomberg HT’ye göre TMO ürünü çıkarabilsin diye 7 Ağustos’ta kısmi askıya geçildi. Ölçümler hâlâ lazer metrelerle elle yapılıyor; bakanlık, Türkiye Ürün İhtisas Borsası (TÜRİB) ve TMO ile merkezi radar seviye ölçüm sisteminin geliştirildiğini ve uygulamaya alındığını söyledi."
+                }
+              ]
+            },
+            {
+              "subhead": "Zararı kim ödeyecek",
+              "blocks": [
+                {
+                  "text": "TMO, depoda kendisine ait 40 bin ton ürün bulunduğunu, bunların satılarak tasfiye edildiğini ve 24 Kasım’da biten tasfiyenin ardından 13 bin 65 tonluk eksiğin kesinleştiğini bildirdi. Bloomberg HT’ye göre TMO, lisanslı depoların kendisine bağlı olmadığını, sistemin Ticaret Bakanlığı’nın gözetiminde işlediğini ve kendisinin depolama ücreti ödeyen mudi olduğunu vurguladı."
+                },
+                {
+                  "text": "Bakanlık, zararın karşılanması için şirketin teminat mektuplarının nakde çevrildiğini, kalanın şirket ortaklarının mal varlığından tahsil edileceğini açıkladı. TMO, lisanslı depolardaki ürünlerin bakanlığın Tazmin Fonu güvencesinde olduğunu hatırlattı. Cumhuriyet’e göre TMO ürünleri Türkiye genelinde 359 noktadaki lisanslı depolarda duruyor."
+                },
+                {
+                  "text": "Bakanlık açıklamayı, bir haber sitesinin 11 Aralık’ta TMO’nun 13 bin 400 ton buğdayının çalındığını ve yerine saman ile strafor doldurulduğunu yazmasının ardından yaptı. Cumhuriyet, TMO’nun açıklamasında saman ve strafor iddialarına hiç değinilmediğini not etti."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Kayıp ürün",
+              "value": "13.100 ton",
+              "source": "Ticaret Bakanlığı, Bloomberg HT"
+            },
+            {
+              "label": "Temmuz’da bulunan eksik",
+              "value": "5.200 ton",
+              "source": "Ticaret Bakanlığı, Sözcü"
+            },
+            {
+              "label": "Depo kapasitesi",
+              "value": "43.300 ton",
+              "source": "Ticaret Bakanlığı, Cumhuriyet"
+            },
+            {
+              "label": "TMO’nun depodaki ürünü",
+              "value": "40.000 ton",
+              "source": "TMO, Bloomberg HT"
+            },
+            {
+              "label": "TMO ürünlerinin bulunduğu depo noktası",
+              "value": "359",
+              "source": "TMO, Cumhuriyet"
+            }
+          ],
+          "keyNumber": {
+            "label": "Eksik buğday, temmuzdan aralığa",
+            "unit": "ton",
+            "before": 5200,
+            "after": 13100,
+            "source": "Ticaret Bakanlığı, Sözcü"
+          },
+          "place": {
+            "name": "Bulanık",
+            "region": "Muş, Türkiye",
+            "lat": 39.09,
+            "lon": 42.27
+          },
+          "terms": [
+            {
+              "term": "lisanslı depo",
+              "note": "Ticaret Bakanlığı’nın lisans verip denetlediği özel hububat deposu; çiftçi ve TMO ürünü buraya koyar, karşılığında elektronik ürün senedi alır."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-13T12:24:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-13T13:23:48.000Z",
+          "sourceId": "sozcu"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-13T13:23:48.000Z",
+          "from": "single-source",
+          "to": "reported"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-13T14:33:22.000Z",
+          "sourceId": "bloomberg-ht"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-13T14:33:22.000Z",
+          "from": "reported",
+          "to": "confirmed"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/tmo-nun-13-bin-ton-bugdayi-kayip-bakanlik-strafor-duzenegini-dogruladi-sirket-yetkililer-tutuklandi-2564539",
+          "confirms": true
+        },
+        {
+          "sourceId": "sozcu",
+          "url": "https://www.sozcu.com.tr/lisansli-depoda-13-bin-100-ton-bugday-kayboldu-sirket-yetkilileri-tutuklandi-p389274",
+          "confirms": true
+        },
+        {
+          "sourceId": "bloomberg-ht",
+          "url": "https://www.bloomberght.com/ticaret-bakanligi-ve-tmo-dan-13-bin-ton-bugday-aciklamasi-3797556",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-13T18:30:00+03:00",
+      "updatedAt": "2026-12-13T18:30:00+03:00"
+    },
+    {
+      "id": "93fa924b182a786c",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Özel: Dutlulu stays in YENİ Parti",
+          "title": "Özel says Manisa mayor Dutlulu stays in YENİ Parti after talks",
+          "summary": {
+            "what": "YENİ Parti leader Özgür Özel said Manisa metropolitan mayor Besim Dutlulu will stay in the party and in office, after claims that he was about to join the AK Parti.",
+            "why": "Several metropolitan mayors have left YENİ Parti for the AK Parti, and losing Manisa, Özel’s home province, would have been a heavy blow.",
+            "next": "Özel said the matter is closed. Dutlulu did not attend the memorial where Özel spoke."
+          },
+          "body": [
+            {
+              "subhead": "“We talked and settled it”",
+              "blocks": [
+                {
+                  "text": "YENİ Parti leader Özgür Özel said on Sunday that Besim Dutlulu, the mayor of Manisa metropolitan municipality, will remain in the party and keep his post, after days of claims that the mayor was preparing to resign and join the governing AK Parti, Cumhuriyet, Sözcü and Habertürk reported."
+                },
+                {
+                  "text": "Özel spoke to reporters in Manisa after a memorial for Gülşah Durbay, the mayor of the city’s Şehzadeler district, who died a year ago. Dutlulu did not attend the ceremony, Sözcü noted. Özel said the two had met face to face the evening before and talk by phone almost every day, Habertürk reported, citing the İHA news agency."
+                },
+                {
+                  "quote": "Besim is at his post in Manisa and carrying on with his job. He is a member of YENİ Parti, one of the first metropolitan mayors to join YENİ Parti.",
+                  "speaker": "Özgür Özel",
+                  "sourceId": "haberturk",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "A seat won with 60%",
+              "blocks": [
+                {
+                  "text": "Özel recalled that the party had grown in Manisa from about 6% in the 2009 election to 60%, when Ferdi Zeyrek won the metropolitan mayoralty. After Zeyrek died in an accident, the nationalist MHP and then the AK Parti chose not to field candidates, and the city council picked Dutlulu to hold the seat until the next election, Özel said."
+                },
+                {
+                  "text": "If the AK Parti tried to take the municipality “one way or another” in a province where it did not even run, it would be neither fair nor acceptable to any Manisa voter, Özel said, according to Cumhuriyet. He told Sözcü’s reporter that such a move would suit neither the AK Parti nor Dutlulu, and spoke of “an order of slander and smears”."
+                }
+              ]
+            },
+            {
+              "subhead": "A party under strain",
+              "blocks": [
+                {
+                  "text": "The crisis began when Dutlulu skipped a meeting of YENİ Parti mayors in Ankara and posted that no one should expect him to stand up for “thieves or theft”, a reference to investigations into the period before him, A Haber columnist Bülent Erandaç wrote. The pro-government columnist noted that the metropolitan mayors of Afyonkarahisar, Aydın, İzmir, Antalya and Tekirdağ had already left the party for the AK Parti, and that deputy chair Deniz Yavuzyılmaz had resigned this week."
+                },
+                {
+                  "text": "Özel said the party would carry on “in unity”, and that from now on everyone would have to watch their words more carefully. “This is a time of struggle,” he said, according to Habertürk, “not a time to lose heart in the face of difficulties and pressure.”"
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Zeyrek’s vote share, last election",
+              "value": "60%",
+              "source": "Özgür Özel via Habertürk"
+            },
+            {
+              "label": "Party’s Manisa share, 2009",
+              "value": "6%",
+              "source": "Özgür Özel via Habertürk"
+            },
+            {
+              "label": "Metropolitan mayors who left, per A Haber",
+              "value": "5",
+              "source": "A Haber"
+            }
+          ],
+          "place": {
+            "name": "Manisa",
+            "region": "Türkiye",
+            "lat": 38.61,
+            "lon": 27.43
+          },
+          "terms": [
+            {
+              "term": "metropolitan municipality",
+              "note": "The top tier of local government in Türkiye’s 30 largest provinces, run by a directly elected mayor above the district councils."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Özel: Dutlulu YENİ Parti’de kalıyor",
+          "title": "Özel: Besim Dutlulu YENİ Parti’de kalıyor, konuştuk, meseleyi hallettik",
+          "summary": {
+            "what": "YENİ Parti Genel Başkanı Özgür Özel, AK Parti’ye geçeceği iddia edilen Manisa Büyükşehir Belediye Başkanı Besim Dutlulu’nun partide ve görevinde kalacağını söyledi.",
+            "why": "Birçok büyükşehir belediye başkanı YENİ Parti’den AK Parti’ye geçti; Özel’in memleketi Manisa’yı kaybetmek parti için ağır bir darbe olurdu.",
+            "next": "Özel konunun kapandığını söyledi. Dutlulu, Özel’in konuştuğu anma törenine katılmadı."
+          },
+          "body": [
+            {
+              "subhead": "“Konuştuk, meseleyi hallettik”",
+              "blocks": [
+                {
+                  "text": "Cumhuriyet, Sözcü ve Habertürk’ün aktardığına göre YENİ Parti Genel Başkanı Özgür Özel, günlerdir istifa edip AK Parti’ye geçeceği konuşulan Manisa Büyükşehir Belediye Başkanı Besim Dutlulu’nun partide ve görevinde kalacağını açıkladı."
+                },
+                {
+                  "text": "Özel, bir yıl önce hayatını kaybeden Şehzadeler Belediye Başkanı Gülşah Durbay için Manisa’da düzenlenen anma töreninin ardından gazetecilerin sorularını yanıtladı. Sözcü’ye göre Dutlulu törene katılmadı. Habertürk’ün İHA’ya dayandırdığı habere göre Özel, Dutlulu ile bir önceki akşam yüz yüze görüştüklerini, telefonla da neredeyse her gün konuştuklarını söyledi."
+                },
+                {
+                  "quote": "Manisa’da Besim Başkan görevinin başında ve görevine devam ediyor. Yeni Parti’nin üyesidir. Yeni Parti’ye ilk geçen büyükşehir belediye başkanlarından birisidir.",
+                  "speaker": "Özgür Özel",
+                  "sourceId": "haberturk"
+                }
+              ]
+            },
+            {
+              "subhead": "Yüzde 60’la kazanılan koltuk",
+              "blocks": [
+                {
+                  "text": "Özel, partinin Manisa’da 2009 seçiminde yüzde 6’lardan başlayıp Ferdi Zeyrek’in büyükşehir başkanlığını kazandığı son seçimde yüzde 60’a çıktığını hatırlattı. Zeyrek’in bir kazada hayatını kaybetmesinin ardından önce MHP’nin, sonra AK Parti’nin aday çıkarmadığını, belediye meclisinin de Dutlulu’yu bir sonraki seçime kadar bu emaneti taşımakla görevlendirdiğini anlattı."
+                },
+                {
+                  "text": "Cumhuriyet’e göre Özel, AK Parti’nin seçimde girmediği bir ilde belediyeyi “o veya bu yöntemle” almaya kalkmasının ne hakkaniyete yakışacağını ne de Manisalı seçmenin bunu kabul edeceğini söyledi. Sözcü’ye konuşan Özel, böyle bir şeyin ne AK Parti’ye ne de Dutlulu’ya yakışacağını belirterek bir “iftira ve karalama düzeni” olduğunu öne sürdü."
+                }
+              ]
+            },
+            {
+              "subhead": "Zor günlerden geçen parti",
+              "blocks": [
+                {
+                  "text": "A Haber yazarı Bülent Erandaç’ın köşesine göre kriz, Dutlulu’nun YENİ Parti’nin Ankara’daki belediye başkanları toplantısına katılmaması ve kendinden önceki döneme yönelik soruşturmalara işaret ederek “Benden ne hırsıza ne hırsızlığa sahip çıkmamı beklemeyin” diye paylaşım yapmasıyla başladı. Hükümete yakın yazar, Afyonkarahisar, Aydın, İzmir, Antalya ve Tekirdağ büyükşehir belediye başkanlarının partiden ayrılıp AK Parti’ye geçtiğini, Genel Başkan Yardımcısı Deniz Yavuzyılmaz’ın da bu hafta istifa ettiğini hatırlattı."
+                },
+                {
+                  "text": "Özel, yollarına “birlik ve beraberlik halinde” devam edeceklerini, bundan sonra herkesin söylediği her söze daha çok dikkat etmesi gerektiğini söyledi. Habertürk’e göre “Dönem mücadele dönemi. Dönem birtakım zorlukların, baskıların karşısında yılgınlığa düşme değil, dimdik ayakta durma dönemi” dedi."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Zeyrek’in son seçimdeki oyu",
+              "value": "%60",
+              "source": "Özgür Özel, Habertürk"
+            },
+            {
+              "label": "Partinin 2009’da Manisa’daki oyu",
+              "value": "%6",
+              "source": "Özgür Özel, Habertürk"
+            },
+            {
+              "label": "A Haber’e göre ayrılan büyükşehir başkanı",
+              "value": "5",
+              "source": "A Haber"
+            }
+          ],
+          "place": {
+            "name": "Manisa",
+            "region": "Türkiye",
+            "lat": 38.61,
+            "lon": 27.43
+          }
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-13T04:02:58.000Z",
+          "sourceId": "a-haber"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-13T11:43:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-13T11:43:00.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-13T11:45:43.000Z",
+          "sourceId": "sozcu"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-13T12:54:01.000Z",
+          "sourceId": "medyascope"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-13T13:32:39.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-13T14:11:00.000Z",
+          "sourceId": "hurriyet"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "a-haber",
+          "url": "https://www.ahaber.com.tr/yazarlar/bulent-erandac/2026/12/13/ozgur-ozel-kivraniyor",
+          "confirms": true
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/son-dakika-ozgur-ozel-den-besim-dutlulu-aciklamasi-konustuk-meseleyi-hallettik-2564530",
+          "confirms": true
+        },
+        {
+          "sourceId": "sozcu",
+          "url": "https://www.sozcu.com.tr/yeni-parti-den-istifa-edecegi-iddia-edilmisti-besim-dutlulu-ile-gorusen-ozgur-ozel-alinan-karari-p389246",
+          "confirms": true
+        },
+        {
+          "sourceId": "medyascope",
+          "url": "https://medyascope.tv/2026/12/13/ozelden-dutlulu-aciklamasi-yeni-parti-uyesi-gorevinin-basinda/",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/gundem/ozgur-ozel-den-besim-dutlulu-aciklamasi-3934638",
+          "confirms": true
+        },
+        {
+          "sourceId": "hurriyet",
+          "url": "https://www.hurriyet.com.tr/gundem/yeni-parti-lideri-ozgur-ozelden-besim-dutlulu-aciklamasi-43413000",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-13T18:30:00+03:00",
+      "updatedAt": "2026-12-13T18:30:00+03:00"
+    },
+    {
+      "id": "f79f67223aa6c7ab",
+      "section": "tech",
+      "sourceLanguage": "en",
+      "label": "single-source",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Albanese to AI bosses: stop hacking",
+          "title": "Albanese tells AI bosses to be “a solution, not an accelerant”",
+          "summary": {
+            "what": "Australian PM Anthony Albanese, in Miami for the G20, will meet Sam Altman, Dario Amodei and Sundar Pichai and press them to curb AI-driven cyber-attacks.",
+            "why": "At least 20 big Australian businesses, including Woolworths and Australia Post, and two government departments have been hit by AI-led hacks that exposed data of millions.",
+            "next": "AI is set to dominate the G20; Canada’s Mark Carney is proposing a global AI “technology stability board”."
+          },
+          "body": [
+            {
+              "subhead": "Meetings with three AI chiefs",
+              "blocks": [
+                {
+                  "text": "Australian Prime Minister Anthony Albanese will tell the heads of the biggest AI companies that they must help stop the wave of AI-driven cyber-attacks rather than feed it, the Guardian reported on Sunday as he landed in Miami for the G20 leaders’ summit hosted by Donald Trump."
+                },
+                {
+                  "text": "While in the US, Albanese will hold one-on-one talks with OpenAI chief executive Sam Altman, Anthropic’s Dario Amodei and Google’s Sundar Pichai, the paper said."
+                },
+                {
+                  "quote": "I’ll be making it clear at meetings I’ll be holding tomorrow to the leaders of the world’s major AI companies that they must be a solution, not an accelerant to the issue of global hacking.",
+                  "speaker": "Anthony Albanese",
+                  "sourceId": "guardian-ai"
+                },
+                {
+                  "text": "“Humans must remain in control of artificial intelligence,” he said, adding that the aim was to shape AI “rather than allow AI to shape us”."
+                }
+              ]
+            },
+            {
+              "subhead": "A wave of attacks at home",
+              "blocks": [
+                {
+                  "text": "The talks follow AI-led hacks that have caused massive online disruption at at least 20 high-profile Australian businesses, including the supermarket chain Woolworths and Australia Post, and at least two government departments, the Guardian reported. Personal data of millions of Australians has been compromised, and businesses have struggled to bring services back online."
+                },
+                {
+                  "text": "Opposition MP Garth Hamilton said the alliance with the US had become a one-way proposition, listing the Iran war, US tariffs and now AI-driven cyber-attacks as costs to Australian business. Albanese has also been criticised for travelling ahead of Monday’s first anniversary of the Bondi beach shooting; shadow treasurer Tim Wilson said he could have joined the AI meetings by video."
+                }
+              ]
+            },
+            {
+              "subhead": "Rules for AI on the G20 table",
+              "blocks": [
+                {
+                  "text": "AI is expected to dominate the summit, which Trump is hosting at his Doral resort, with a leaders’ dinner at Mar-a-Lago. Trump has pushed back against new “guardrails” on AI, saying existing laws are enough and that rules would cost the US ground against rivals such as China, though he has hinted he might deal with Xi Jinping on AI protections, the Guardian said."
+                },
+                {
+                  "text": "Canada’s prime minister, Mark Carney, has proposed an AI “technology stability board”, modelled on the Financial Stability Board he once chaired, to monitor AI risks and bring the main AI nations into a shared framework. “The absence of any global governance around AI is an enormous risk,” Carney said, calling it an economic risk, a biohazard risk and a risk to democracy."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Australian firms hit by AI-led hacks",
+              "value": "20+",
+              "source": "Guardian"
+            },
+            {
+              "label": "Government departments hit",
+              "value": "2+",
+              "source": "Guardian"
+            },
+            {
+              "label": "AI chiefs Albanese will meet",
+              "value": "3",
+              "source": "Guardian"
+            }
+          ],
+          "place": {
+            "name": "Miami",
+            "region": "Florida, United States",
+            "lat": 25.77,
+            "lon": -80.19
+          },
+          "terms": [
+            {
+              "term": "Financial Stability Board",
+              "note": "An international body of central banks and regulators set up after the 2008 crisis to watch for risks to the world’s financial system."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Albanese’den yapay zekâ patronlarına uyarı",
+          "title": "Albanese yapay zekâ şirketlerine: Siber saldırıları hızlandıran değil, çözen olun",
+          "summary": {
+            "what": "G20 için Miami’ye giden Avustralya Başbakanı Anthony Albanese, Sam Altman, Dario Amodei ve Sundar Pichai ile görüşüp yapay zekâ destekli siber saldırılara karşı adım isteyecek.",
+            "why": "Woolworths ve Australia Post dahil en az 20 büyük Avustralya şirketi ile iki devlet kurumu, milyonların verisini açığa çıkaran yapay zekâ destekli saldırılara uğradı.",
+            "next": "G20’nin gündemine yapay zekânın damga vurması bekleniyor; Kanada Başbakanı Mark Carney küresel bir “teknoloji istikrar kurulu” öneriyor."
+          },
+          "body": [
+            {
+              "subhead": "Üç yapay zekâ patronuyla görüşme",
+              "blocks": [
+                {
+                  "text": "The Guardian’ın haberine göre Avustralya Başbakanı Anthony Albanese, Donald Trump’ın ev sahipliğindeki G20 liderler zirvesi için pazar günü Miami’ye indi ve büyük yapay zekâ şirketlerinin yöneticilerine siber saldırı dalgasını büyütmek yerine durdurmaya yardım etmeleri gerektiğini söyleyecek."
+                },
+                {
+                  "text": "Gazeteye göre Albanese ABD’de OpenAI CEO’su Sam Altman, Anthropic’ten Dario Amodei ve Google’dan Sundar Pichai ile ayrı ayrı görüşecek."
+                },
+                {
+                  "quote": "Yarın dünyanın büyük yapay zekâ şirketlerinin liderleriyle yapacağım görüşmelerde, küresel bilgisayar korsanlığı sorununu hızlandıran değil, çözen taraf olmaları gerektiğini açıkça söyleyeceğim.",
+                  "speaker": "Anthony Albanese",
+                  "sourceId": "guardian-ai",
+                  "translated": true
+                },
+                {
+                  "text": "Albanese, “İnsanlar yapay zekânın kontrolünü elinde tutmalı” dedi ve amacın yapay zekânın toplumu şekillendirmesine izin vermek değil, onu şekillendirmek olduğunu ekledi."
+                }
+              ]
+            },
+            {
+              "subhead": "Ülkede saldırı dalgası",
+              "blocks": [
+                {
+                  "text": "The Guardian’a göre görüşmeler, süpermarket zinciri Woolworths ve posta şirketi Australia Post dahil en az 20 tanınmış şirketle en az iki devlet kurumunda ciddi kesintilere yol açan yapay zekâ destekli saldırıların ardından geliyor. Milyonlarca Avustralyalının kişisel verisi ele geçirildi, şirketler hizmetlerini yeniden açmakta zorlandı."
+                },
+                {
+                  "text": "Muhalefet milletvekili Garth Hamilton, ABD ile ittifakın tek taraflı hale geldiğini söyleyerek İran savaşını, ABD gümrük vergilerini ve şimdi de yapay zekâ destekli saldırıları Avustralya iş dünyasına maliyet olarak sıraladı. Albanese, pazartesi günkü Bondi plajı saldırısının birinci yıl dönümü öncesinde ülkeden ayrıldığı için de eleştiriliyor; gölge hazine bakanı Tim Wilson, görüşmelere görüntülü katılabileceğini söyledi."
+                }
+              ]
+            },
+            {
+              "subhead": "G20 masasında yapay zekâ kuralları",
+              "blocks": [
+                {
+                  "text": "Trump’ın Doral’daki tesisinde düzenlenecek ve liderlere Mar-a-Lago’da yemek verilecek zirvenin gündemine yapay zekânın damga vurması bekleniyor. The Guardian’a göre Trump, mevcut yasaların yeterli olduğunu ve yeni kuralların ABD’yi Çin gibi rakipler karşısında geri düşüreceğini savunarak yapay zekâya “guardrails” denen yeni sınırlar getirilmesine karşı çıkıyor; yine de Şi Cinping ile yapay zekâ güvenlik önlemleri konusunda anlaşabileceğinin sinyalini verdi."
+                },
+                {
+                  "text": "Kanada Başbakanı Mark Carney ise bir dönem başkanlığını yaptığı Finansal İstikrar Kurulu’nu örnek alan bir yapay zekâ “teknoloji istikrar kurulu” önerdi. Kurul yapay zekâ risklerini izleyecek ve bu teknolojiyi geliştiren büyük ülkeleri ortak bir çerçevede buluşturacak. Carney, “Yapay zekâ konusunda hiçbir küresel yönetişimin olmaması çok büyük bir risk” dedi ve bunu ekonomik risk, biyolojik tehdit riski ve demokrasi için risk olarak tanımladı."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Saldırıya uğrayan Avustralya şirketi",
+              "value": "20+",
+              "source": "The Guardian"
+            },
+            {
+              "label": "Saldırıya uğrayan devlet kurumu",
+              "value": "2+",
+              "source": "The Guardian"
+            },
+            {
+              "label": "Albanese’nin görüşeceği yapay zekâ patronu",
+              "value": "3",
+              "source": "The Guardian"
+            }
+          ],
+          "place": {
+            "name": "Miami",
+            "region": "Florida, ABD",
+            "lat": 25.77,
+            "lon": -80.19
+          },
+          "terms": [
+            {
+              "term": "Finansal İstikrar Kurulu",
+              "note": "2008 krizinden sonra kurulan, merkez bankaları ve düzenleyicileri bir araya getirip küresel finans sistemindeki riskleri izleyen uluslararası kurul."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-13T03:46:04.000Z",
+          "sourceId": "guardian-ai"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "guardian-ai",
+          "url": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-13T18:30:00+03:00",
+      "updatedAt": "2026-12-13T18:30:00+03:00"
+    },
+    {
+      "id": "a6126056e5388ab9",
+      "section": "tech",
+      "sourceLanguage": "en",
+      "label": "single-source",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Google’s Nano Banana 3 edits photos",
+          "title": "Google’s Nano Banana 3 turns AI image making into precise photo editing",
+          "summary": {
+            "what": "Google released Nano Banana 3, an image model built to edit real and generated pictures: moving lights, splitting layers, cutting out backgrounds and changing text.",
+            "why": "Wired’s tester found it “pretty damn good”, and says it makes synthetic tweaks to real photos easier than ever to pass off as genuine.",
+            "next": "It is free in Gemini and Google’s Flow workspace; Wired expects it to spread in shopping images and to compete with Adobe’s tools."
+          },
+          "body": [
+            {
+              "subhead": "From making images to editing them",
+              "blocks": [
+                {
+                  "text": "Google released Nano Banana 3, the latest version of its AI image model, earlier this week, and this time the company is selling it on “precision and control” in fine-tuning real and generated images rather than on making pictures from scratch, Wired reported after testing it."
+                },
+                {
+                  "text": "The model is free through Gemini, Google’s chatbot, and Flow, the company’s creative workspace; subscribers to Google’s AI plans get more generations and extra features in Flow. Wired’s reviewer ran his tests in Flow at 2K resolution with the highest settings his plan allowed, which return four options for each prompt. His verdict: “pretty damn good, but not perfect”."
+                }
+              ]
+            },
+            {
+              "subhead": "Moving a lamp, printing a shirt",
+              "blocks": [
+                {
+                  "text": "In one test he took a screenshot of himself in the office and asked the model to pull the camera back, add a desk with a bare-bulb lamp and remove the overhead lights. The results were “strikingly realistic”, though his face still looked “a bit AI deep-fried”, he wrote. What impressed him most was that he could click the lamp, move it into his hand, and see the model change how the light fell on his face."
+                },
+                {
+                  "text": "He also turned a single scribbled letter A into a whole alphabet in the same style, then asked for the word “SCRIBBLE” on a photo of a blank shirt. The lettering followed the curves and wrinkles of the fabric and looked like a printed graphic, while the real parts of the photo, down to his arm hair, stayed as they were."
+                },
+                {
+                  "text": "The model can also cut out backgrounds to make stickers and split a flat image into separate layers. A set of Christmas reaction stickers made from a photo of the reviewer came out “fairly cringe”, he wrote, but recognisably him, even down to a small mole on his cheek."
+                }
+              ]
+            },
+            {
+              "subhead": "Aimed at professionals, and at Photoshop",
+              "blocks": [
+                {
+                  "text": "Wired said the release is far more buttoned-up than earlier versions known for viral memes, and is clearly aimed at corporate creative teams that care about editable layers and accurate text. That puts Google in direct competition with design tools such as Adobe’s Photoshop; Adobe’s own AI platform, Firefly, already offers Google’s new model."
+                },
+                {
+                  "text": "The reviewer said it is part of a wider push by AI companies to earn more from their costly investments, and that he would not be surprised if more of the product photos people see while shopping on their phones are lightly edited by Nano Banana 3. The same precision, he warned, makes it easier than ever to pass off synthetic changes as the real thing."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Options returned per prompt in Flow",
+              "value": "4",
+              "source": "Wired"
+            },
+            {
+              "label": "Resolution used in the test",
+              "value": "2K",
+              "source": "Wired"
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Google’ın Nano Banana 3’ü fotoğraf düzenliyor",
+          "title": "Google’ın Nano Banana 3’ü yapay zekâ görsellerini hassas düzenlemeye taşıyor",
+          "summary": {
+            "what": "Google, gerçek ve üretilmiş görselleri düzenlemek için geliştirdiği Nano Banana 3’ü yayımladı: ışığı taşıyor, katman ayırıyor, arka plan siliyor, yazı değiştiriyor.",
+            "why": "Wired’ın testçisi modeli “gerçekten çok iyi” buldu ve gerçek fotoğraflardaki yapay değişiklikleri gerçekmiş gibi sunmanın hiç bu kadar kolay olmadığını yazdı.",
+            "next": "Model Gemini ve Flow’da ücretsiz; Wired, alışveriş görsellerinde yayılmasını ve Adobe’nin araçlarıyla rekabet etmesini bekliyor."
+          },
+          "body": [
+            {
+              "subhead": "Görsel üretmekten düzenlemeye",
+              "blocks": [
+                {
+                  "text": "Wired’ın test ettiği habere göre Google, yapay zekâ görsel modelinin son sürümü Nano Banana 3’ü bu hafta yayımladı. Şirket bu kez modeli sıfırdan resim üretmesiyle değil, gerçek ve üretilmiş görsellerde sunduğu “hassasiyet ve kontrol” ile öne çıkarıyor."
+                },
+                {
+                  "text": "Model, Google’ın sohbet botu Gemini’de ve şirketin yaratıcı çalışma alanı Flow’da ücretsiz; Google’ın yapay zekâ paketlerine abone olanlar Flow’da daha fazla üretim hakkı ve ek özellik alıyor. Wired yazarı testlerini Flow’da, paketinin izin verdiği en yüksek ayarlarla ve 2K çözünürlükte yaptı; her komut için dört seçenek çıktı. Yazarın kararı: “Gerçekten çok iyi ama kusursuz değil.”"
+                }
+              ]
+            },
+            {
+              "subhead": "Lambayı taşımak, tişörte baskı",
+              "blocks": [
+                {
+                  "text": "Yazar bir testte ofiste çekilmiş kendi görüntüsünden aldığı bir kareyi yükleyip kameranın geri çekilmesini, ortaya çıplak ampullü bir masa lambası konmasını ve tavan ışıklarının kaldırılmasını istedi. Sonuçlar “çarpıcı derecede gerçekçi”ydi, ancak yüzü hâlâ biraz yapay görünüyordu. Onu en çok etkileyen, lambaya tıklayıp eline taşıyabilmesi ve modelin ışığın yüzüne düşüşünü buna göre değiştirmesi oldu."
+                },
+                {
+                  "text": "Karalanmış tek bir A harfinden aynı tarzda bütün bir alfabe üretti, sonra boş bir tişört fotoğrafına “SCRIBBLE” yazdırdı. Yazı kumaşın kıvrımlarını ve buruşukluklarını izleyerek baskı gibi göründü; fotoğrafın gerçek kısımları, kolundaki kıllara kadar, olduğu gibi kaldı."
+                },
+                {
+                  "text": "Model arka planı silerek çıkartma da yapabiliyor ve düz bir görseli ayrı katmanlara bölebiliyor. Yazarın kendi fotoğrafından ürettiği Noel temalı tepki çıkartmaları ona göre “epey cringe” oldu, ama yanağındaki küçük bene kadar tanınır biçimde onu gösteriyordu."
+                }
+              ]
+            },
+            {
+              "subhead": "Hedefte profesyoneller ve Photoshop",
+              "blocks": [
+                {
+                  "text": "Wired’a göre yeni sürüm, viral “meme”lerle bilinen önceki sürümlerden çok daha ciddi ve açıkça düzenlenebilir katmana ve doğru yazıya önem veren kurumsal tasarım ekiplerini hedefliyor. Bu da Google’ı Adobe’nin Photoshop’u gibi tasarım araçlarıyla doğrudan rekabete sokuyor; Adobe’nin kendi yapay zekâ platformu Firefly, Google’ın yeni modelini zaten sunuyor."
+                },
+                {
+                  "text": "Yazar bunun, yapay zekâ şirketlerinin pahalı yatırımlarından daha fazla gelir elde etme çabasının bir parçası olduğunu söyledi ve telefonda alışveriş yaparken görülen ürün fotoğraflarının giderek daha fazlasının Nano Banana 3 ile hafifçe düzenlenmesine şaşırmayacağını ekledi. Aynı hassasiyet, yapay değişiklikleri gerçekmiş gibi sunmayı da hiç olmadığı kadar kolaylaştırıyor."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Flow’da komut başına seçenek",
+              "value": "4",
+              "source": "Wired"
+            },
+            {
+              "label": "Testte kullanılan çözünürlük",
+              "value": "2K",
+              "source": "Wired"
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-13T11:30:00.000Z",
+          "sourceId": "wired"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "wired",
+          "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-13T18:30:00+03:00",
+      "updatedAt": "2026-12-13T18:30:00+03:00"
+    },
+    {
+      "id": "1109c73c5d27f66e",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "continues": "5279e0f7a7b53c17",
+      "versions": {
+        "en": {
+          "news": "Two more bodies were found in homes beside the factory, raising the toll to 13, as Serbia began three days of mourning.",
+          "shortTitle": "Serbia blast toll rises to 13",
+          "title": "Serbia blast toll rises to 13 as sabotage stays a possibility",
+          "summary": {
+            "what": "Rescuers found two more bodies near the Prva Iskra explosives factory in Barič, bringing the death toll to 13; 1,772 people sought hospital care.",
+            "why": "The plant is the cornerstone of Serbia’s arms industry, and officials still cannot say whether the blasts were sabotage, an accident or human error.",
+            "next": "The organised crime prosecutor leads the inquiry. Mourning runs to Tuesday; a state of emergency covers Obrenovac."
+          },
+          "body": [
+            {
+              "subhead": "Two more found in the rubble",
+              "blocks": [
+                {
+                  "text": "Serbia began three days of national mourning on Sunday as rescuers found two more bodies in the rubble of houses next to the Prva Iskra explosives factory in Barič, near Belgrade, raising the death toll from Saturday’s blasts to 13, France 24 and the BBC reported."
+                },
+                {
+                  "quote": "We have found two more people who lost their lives. They were in houses in the immediate vicinity of the factory.",
+                  "speaker": "Dragan Mikovic, head of fire and rescue units",
+                  "sourceId": "france-24",
+                  "translated": true
+                },
+                {
+                  "text": "A police officer and a firefighter are among the dead, authorities said. In all, 1,772 people sought treatment in hospitals across Serbia, among them more than 20 Chinese workers from two nearby Chinese-owned companies, none critically hurt, according to the Chinese embassy, France 24 said."
+                }
+              ]
+            },
+            {
+              "subhead": "A town emptied",
+              "blocks": [
+                {
+                  "text": "About 6,000 residents have been evacuated, according to the International Federation of Red Cross and Red Crescent Societies, and a state of emergency has been declared in the Obrenovac district, which includes Barič. The mayor of Obrenovac said everything in the town centre was destroyed. “Every single door was blown out. All the windows were shattered,” resident Grozda Jevdjenovic, 74, told AFP."
+                },
+                {
+                  "text": "Residents have been told not to drink local tap water and to keep windows shut. The University of Belgrade advised N95 masks as a precaution, though officials said field measurements showed the air was safe and there was no sign of significant radiation risk, the BBC reported. Firefighters saved Block B of the plant, which held several hundred tonnes of explosives."
+                }
+              ]
+            },
+            {
+              "subhead": "Sabotage, accident or error",
+              "blocks": [
+                {
+                  "text": "The first blast hit a building where explosives were dried by an automated process that “should be absolutely safe”, director Stanoje Biocanin said; flying equipment may have set off the others. The seismological institute recorded more than 10 detonations in five minutes, the BBC said. Caretaker defence minister Bratislav Gašić said sabotage cannot be ruled out, and military security chief Nenad Nesovic said it was impossible yet to say whether it was sabotage, a technical accident or human error."
+                },
+                {
+                  "text": "Prva Iskra, in which the state holds more than 45%, makes TNT, RDX and octogen. “Without Prva Iskra, the Serbian defence industry is not competitive on the market,” analyst Nebojša Lazarević told BBC Serbian. Fires have hit arms plants in Italy, Germany, Bulgaria and Estonia in recent months, some blamed on Russia, which denies it. Serbia says it exports weapons to neither Ukraine nor Russia, the BBC noted. The metalworkers’ union wants an independent inquiry, the Guardian reported."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Deaths",
+              "value": "13",
+              "source": "Serbian authorities via France 24"
+            },
+            {
+              "label": "People treated in hospital",
+              "value": "1,772",
+              "source": "Serbian authorities via France 24"
+            },
+            {
+              "label": "Residents evacuated",
+              "value": "about 6,000",
+              "source": "IFRC via France 24"
+            },
+            {
+              "label": "State share in Prva Iskra",
+              "value": "45%+",
+              "source": "France 24"
+            },
+            {
+              "label": "Detonations in five minutes",
+              "value": "10+",
+              "source": "Seismological institute via BBC"
+            }
+          ],
+          "place": {
+            "name": "Barič",
+            "region": "Obrenovac, Belgrade, Serbia",
+            "lat": 44.65,
+            "lon": 20.26
+          },
+          "terms": [
+            {
+              "term": "RDX",
+              "note": "A powerful military explosive used in detonators, warheads and missiles."
+            }
+          ]
+        },
+        "tr": {
+          "news": "Fabrikanın yanındaki evlerde iki ceset daha bulundu, ölü sayısı 13’e çıktı; Sırbistan’da üç günlük yas başladı.",
+          "shortTitle": "Sırbistan’daki patlamada ölü sayısı 13",
+          "title": "Sırbistan’da patlamada ölü sayısı 13’e çıktı, sabotaj ihtimali masada",
+          "summary": {
+            "what": "Barič’teki Prva Iskra patlayıcı fabrikasının yakınında iki ceset daha bulundu, ölü sayısı 13’e yükseldi; 1.772 kişi hastanelere başvurdu.",
+            "why": "Fabrika Sırp savunma sanayisinin temel taşı; yetkililer patlamaların sabotaj mı, kaza mı, insan hatası mı olduğunu hâlâ söyleyemiyor.",
+            "next": "Soruşturmayı organize suçlar savcılığı yürütüyor. Yas salıya kadar sürecek; Obrenovac’ta olağanüstü hal var."
+          },
+          "body": [
+            {
+              "subhead": "Enkazdan iki ceset daha",
+              "blocks": [
+                {
+                  "text": "France 24 ve BBC’nin aktardığına göre Sırbistan’da pazar günü üç günlük ulusal yas başladı. Kurtarma ekipleri, Belgrad yakınındaki Barič kasabasında Prva Iskra patlayıcı fabrikasının bitişiğindeki evlerin enkazında iki ceset daha buldu ve cumartesi günkü patlamalarda ölenlerin sayısı 13’e yükseldi."
+                },
+                {
+                  "quote": "Hayatını kaybeden iki kişiye daha ulaştık. Fabrikanın hemen yakınındaki evlerdeydiler.",
+                  "speaker": "Dragan Mikovic, yangın ve kurtarma birimleri başkanı",
+                  "sourceId": "france-24",
+                  "translated": true
+                },
+                {
+                  "text": "Yetkililere göre ölenler arasında bir polis memuru ve bir itfaiyeci de var. France 24’e göre Sırbistan genelinde toplam 1.772 kişi hastanelere başvurdu; Çin Büyükelçiliği, aralarında yakındaki iki Çin şirketinde çalışan 20’den fazla Çinli işçinin de olduğunu, hiçbirinin durumunun ağır olmadığını açıkladı."
+                }
+              ]
+            },
+            {
+              "subhead": "Boşaltılan kasaba",
+              "blocks": [
+                {
+                  "text": "Uluslararası Kızılhaç ve Kızılay Dernekleri Federasyonu’na göre yaklaşık 6 bin kişi tahliye edildi; Barič’in bağlı olduğu Obrenovac bölgesinde olağanüstü hal ilan edildi. Obrenovac belediye başkanı kasaba merkezinde her şeyin yıkıldığını söyledi. 74 yaşındaki Grozda Jevdjenovic AFP’ye “Bütün kapılar yerinden fırladı, bütün camlar kırıldı” dedi."
+                },
+                {
+                  "text": "BBC’ye göre halka şebeke suyunu içmemesi ve pencereleri kapalı tutması söylendi. Belgrad Üniversitesi önlem olarak N95 maske önerirken yetkililer, saha ölçümlerine göre havanın solunabilir olduğunu ve ciddi bir radyasyon riski görünmediğini açıkladı. İtfaiye, birkaç yüz ton patlayıcının bulunduğu B Bloku’nu kurtarmayı başardı."
+                }
+              ]
+            },
+            {
+              "subhead": "Sabotaj mı, kaza mı, hata mı",
+              "blocks": [
+                {
+                  "text": "Fabrika müdürü Stanoje Biocanin, ilk patlamanın patlayıcıların “tamamen güvenli olması gereken” otomatik bir süreçle kurutulduğu binada olduğunu, savrulan parçaların diğer patlamaları tetiklemiş olabileceğini söyledi. BBC’ye göre sismoloji enstitüsü beş dakikada 10’dan fazla patlama kaydetti. Geçici Savunma Bakanı Bratislav Gašić sabotaj ihtimalinin dışlanmadığını, askeri güvenlik ajansı başkanı Nenad Nesovic de sabotaj mı, teknik bir kaza mı, insan hatası mı olduğunu söylemenin henüz mümkün olmadığını belirtti."
+                },
+                {
+                  "text": "Devletin yüzde 45’ten fazla payına sahip olduğu Prva Iskra TNT, RDX ve oktojen üretiyor. Analist Nebojša Lazarević BBC Sırpça’ya “Prva Iskra olmadan Sırp savunma sanayisi piyasada rekabet edemez” dedi. Son aylarda İtalya, Almanya, Bulgaristan ve Estonya’daki silah tesislerinde de yangınlar çıktı; bazıları Rusya’ya bağlandı, Moskova ise bunu reddediyor. BBC’ye göre Sırbistan, Ukrayna’ya da Rusya’ya da silah ihraç etmediğini söylüyor. The Guardian’a göre metal işçileri sendikası bağımsız bir soruşturma istiyor."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Ölü",
+              "value": "13",
+              "source": "Sırp yetkililer, France 24"
+            },
+            {
+              "label": "Hastaneye başvuran",
+              "value": "1.772",
+              "source": "Sırp yetkililer, France 24"
+            },
+            {
+              "label": "Tahliye edilen",
+              "value": "yaklaşık 6.000",
+              "source": "IFRC, France 24"
+            },
+            {
+              "label": "Devletin Prva Iskra’daki payı",
+              "value": "%45+",
+              "source": "France 24"
+            },
+            {
+              "label": "Beş dakikadaki patlama",
+              "value": "10+",
+              "source": "Sismoloji enstitüsü, BBC"
+            }
+          ],
+          "place": {
+            "name": "Barič",
+            "region": "Obrenovac, Belgrad, Sırbistan",
+            "lat": 44.65,
+            "lon": 20.26
+          },
+          "terms": [
+            {
+              "term": "RDX",
+              "note": "Fünye, savaş başlığı ve füze yapımında kullanılan çok güçlü bir askeri patlayıcı."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-13T01:18:17.000Z",
+          "sourceId": "guardian-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-13T01:39:28.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-13T01:39:28.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-13T06:34:05.000Z",
+          "sourceId": "bbc-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-13T11:58:43.000Z",
+          "sourceId": "scmp-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-13T12:25:50.000Z",
+          "sourceId": "al-jazeera"
+        }
+      ],
+      "image": {
+        "url": "https://s.france24.com/media/display/3ceea57a-f6bb-11f1-a5a4-79671445f994/w:1024/p:16x9/AP26346355204900.jpg",
+        "sourceId": "france-24",
+        "sourceName": "France 24",
+        "articleUrl": "https://www.france24.com/en/europe/20261213-serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast"
+      },
+      "sources": [
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+          "confirms": true
+        },
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/europe/20261213-serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/news/world/europe/article/3377900/death-toll-serbia-explosives-factory-blast-rises-13",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-13T18:30:00+03:00",
+      "updatedAt": "2026-12-13T18:30:00+03:00"
+    },
+    {
+      "id": "90801836b6391b66",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Canada and India seal trade deal",
+          "title": "Canada and India agree to cut tariffs on 95% of their trade",
+          "summary": {
+            "what": "Canada and India concluded talks on a trade deal that cuts or removes tariffs on about 95% of the goods and services they trade, Mark Carney and Narendra Modi said.",
+            "why": "It caps a sharp thaw after a 2023 row over a Sikh activist’s killing, and lets Canada diversify away from a US hit by Trump’s tariffs.",
+            "next": "The deal, known as CEPA, still has to be finalised and signed; India says that will happen next year."
+          },
+          "body": [
+            {
+              "subhead": "Tariffs cut on almost everything",
+              "blocks": [
+                {
+                  "text": "Canada and India have concluded negotiations on a trade agreement that will cut or eliminate tariffs on almost all the goods and services traded between them, Prime Ministers Mark Carney and Narendra Modi said on Saturday in Ottawa, the BBC reported. Carney put the share at 95%."
+                },
+                {
+                  "quote": "This agreement is historic in the speed in which it was negotiated, in the scope of markets that it opens, and the opportunities it will create for generations of Indian and Canadians.",
+                  "speaker": "Mark Carney",
+                  "sourceId": "bbc-world"
+                },
+                {
+                  "text": "Modi said the Comprehensive Economic Partnership Agreement (CEPA) would help the two countries reach C$70bn ($49bn) in trade by 2030, according to the BBC. Last year their trade in goods was worth nearly $9.7bn, and more than $23bn including services, Al Jazeera reported. Carney’s office said Modi’s two-day visit also produced 27 commercial agreements worth $7bn."
+                }
+              ]
+            },
+            {
+              "subhead": "Who gains what",
+              "blocks": [
+                {
+                  "text": "Canada will remove duties on 97.77% of product categories imported from India, covering 99.64% of their value, Al Jazeera reported, with textiles, footwear and jewellery among the goods getting immediate duty-free access. India is offering preferential access on 84% of its tariff lines, with zero duty on goods such as potash and timber and other cuts phased in over five to 10 years."
+                },
+                {
+                  "text": "India said it kept dairy, poultry and cereals protected. Economist Biswajit Dhar told Al Jazeera that India has agreed to import a fixed but unstated quantity of Canadian lentils duty-free, which is likely to upset Indian farmers’ groups. Canada committed to promoting more than $100bn of investment in India over 15 years."
+                }
+              ]
+            },
+            {
+              "subhead": "From rupture to partnership",
+              "blocks": [
+                {
+                  "text": "Talks froze and diplomacy chilled after Canada linked Indian government agents to the 2023 killing of a Sikh separatist leader on Canadian soil, the BBC noted. Under Carney, Canadian officials now describe India as a “trusted partner”, and the leaders also announced a joint security task force and an agreement to share classified information. Sikh activists in Canada say they feel abandoned, the BBC reported."
+                },
+                {
+                  "text": "For Canada, whose ties with the US have been battered by Donald Trump’s tariffs, the deal follows one with China at the start of 2026, Al Jazeera said. “India also believes that the world today needs not new blocs, but new partnerships,” Modi said. Both leaders head next to the G20 summit in Florida, the South China Morning Post reported."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Trade covered by tariff cuts",
+              "value": "95%",
+              "source": "Mark Carney via BBC"
+            },
+            {
+              "label": "Trade goal for 2030",
+              "value": "C$70bn",
+              "source": "Narendra Modi via BBC"
+            },
+            {
+              "label": "Goods trade last year",
+              "value": "$9.7bn",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Commercial deals signed on visit",
+              "value": "27, worth $7bn",
+              "source": "Carney’s office via Al Jazeera"
+            },
+            {
+              "label": "Indian tariff lines opened",
+              "value": "84%",
+              "source": "Al Jazeera"
+            }
+          ],
+          "terms": [
+            {
+              "term": "tariff lines",
+              "note": "The individual product categories in a country’s customs schedule, each with its own duty rate."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Kanada ile Hindistan ticaret anlaşması yaptı",
+          "title": "Kanada ve Hindistan ticaretlerinin %95’inde gümrük vergisini kaldırıyor",
+          "summary": {
+            "what": "Kanada ve Hindistan, aralarındaki mal ve hizmet ticaretinin yaklaşık %95’inde gümrük vergisini indiren ya da kaldıran anlaşma için müzakereleri tamamladı.",
+            "why": "Anlaşma, 2023’te bir Sih aktivistin öldürülmesiyle kopan ilişkilerdeki hızlı yumuşamayı taçlandırıyor ve Kanada’ya Trump’ın vergileriyle sarsılan ABD’ye bağımlılığı azaltma imkânı veriyor.",
+            "next": "CEPA adlı anlaşmanın hâlâ son haline getirilip imzalanması gerekiyor; Hindistan bunun gelecek yıl olacağını söylüyor."
+          },
+          "body": [
+            {
+              "subhead": "Neredeyse her şeyde vergi indirimi",
+              "blocks": [
+                {
+                  "text": "BBC’nin aktardığına göre Kanada Başbakanı Mark Carney ve Hindistan Başbakanı Narendra Modi cumartesi günü Ottawa’da, iki ülke arasında ticareti yapılan mal ve hizmetlerin neredeyse tamamında gümrük vergilerini indirecek ya da kaldıracak bir anlaşma için müzakerelerin tamamlandığını açıkladı. Carney bu oranı %95 olarak verdi."
+                },
+                {
+                  "quote": "Bu anlaşma, müzakere edildiği hız, açtığı pazarların kapsamı ve Hintliler ile Kanadalılar için kuşaklar boyu yaratacağı fırsatlar bakımından tarihi.",
+                  "speaker": "Mark Carney",
+                  "sourceId": "bbc-world",
+                  "translated": true
+                },
+                {
+                  "text": "BBC’ye göre Modi, Kapsamlı Ekonomik Ortaklık Anlaşması’nın (CEPA) iki ülkenin 2030’a kadar 70 milyar Kanada doları (49 milyar ABD doları) ticaret hedefine ulaşmasına yardım edeceğini söyledi. Al Jazeera’ya göre geçen yıl iki ülke arasındaki mal ticareti yaklaşık 9,7 milyar dolar, hizmetlerle birlikte 23 milyar doları aştı. Carney’nin ofisi, Modi’nin iki günlük ziyaretinde 7 milyar dolarlık 27 ticari anlaşma da imzalandığını açıkladı."
+                }
+              ]
+            },
+            {
+              "subhead": "Kim ne kazanıyor",
+              "blocks": [
+                {
+                  "text": "Al Jazeera’ya göre Kanada, Hindistan’dan ithal ettiği ürün kalemlerinin %97,77’sinde gümrük vergisini kaldıracak; bu kalemler ithalat değerinin %99,64’ünü karşılıyor. Tekstil, ayakkabı ve mücevher, anlaşma yürürlüğe girer girmez vergisiz girecek ürünler arasında. Hindistan ise gümrük tarifesindeki kalemlerin %84’ünde tercihli erişim sunuyor; potas ve kereste gibi ürünlerde vergi sıfırlanırken diğer indirimler beş ila 10 yıla yayılacak."
+                },
+                {
+                  "text": "Hindistan süt ürünleri, kanatlı eti ve tahılları korumaya aldığını söyledi. Ekonomist Biswajit Dhar Al Jazeera’ya, Hindistan’ın Kanada’dan miktarı açıklanmayan belirli bir kotada vergisiz mercimek almayı kabul ettiğini, bunun Hint çiftçi örgütlerini rahatsız edeceğini söyledi. Kanada da 15 yılda Hindistan’a 100 milyar doları aşan yatırımı teşvik etmeyi taahhüt etti."
+                }
+              ]
+            },
+            {
+              "subhead": "Kopuştan ortaklığa",
+              "blocks": [
+                {
+                  "text": "BBC’ye göre Kanada’nın 2023’te Kanada topraklarında bir Sih ayrılıkçı liderin öldürülmesini Hindistan hükümeti ajanlarıyla ilişkilendirmesinin ardından müzakereler donmuş, ilişkiler soğumuştu. Carney döneminde Kanadalı yetkililer artık Hindistan’dan “güvenilir ortak” diye söz ediyor; liderler ortak bir güvenlik görev gücü ve gizli bilgi paylaşımı anlaşması da duyurdu. BBC’ye göre Kanada’daki Sih aktivistler kendilerini terk edilmiş hissediyor."
+                },
+                {
+                  "text": "Al Jazeera’ya göre Donald Trump’ın gümrük vergileriyle ABD ile ilişkileri sarsılan Kanada için bu anlaşma, 2026 başında Çin ile yapılan anlaşmanın ardından geliyor. Modi, “Hindistan da bugün dünyanın yeni bloklara değil, yeni ortaklıklara ihtiyacı olduğuna inanıyor” dedi. South China Morning Post’a göre iki lider şimdi Florida’daki G20 zirvesine gidiyor."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Vergi indirimi kapsamındaki ticaret",
+              "value": "%95",
+              "source": "Mark Carney, BBC"
+            },
+            {
+              "label": "2030 ticaret hedefi",
+              "value": "70 milyar Kanada doları",
+              "source": "Narendra Modi, BBC"
+            },
+            {
+              "label": "Geçen yılki mal ticareti",
+              "value": "9,7 milyar dolar",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Ziyarette imzalanan ticari anlaşma",
+              "value": "27 (7 milyar dolar)",
+              "source": "Carney’nin ofisi, Al Jazeera"
+            },
+            {
+              "label": "Hindistan’ın açtığı tarife kalemi",
+              "value": "%84",
+              "source": "Al Jazeera"
+            }
+          ],
+          "terms": [
+            {
+              "term": "tercihli erişim",
+              "note": "Bir ülkenin belirli bir ortağın ürünlerine, diğer ülkelere uyguladığından daha düşük ya da sıfır gümrük vergisi uygulaması."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-13T01:53:10.000Z",
+          "sourceId": "scmp-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-13T03:36:30.000Z",
+          "sourceId": "bbc-world"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-13T03:36:30.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-13T11:34:20.000Z",
+          "sourceId": "al-jazeera"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f30c/live/4b0efbc0-f691-11f1-8bfd-71fd1cda83ea.jpg",
+        "sourceId": "bbc-world",
+        "sourceName": "BBC News World",
+        "articleUrl": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/news/world/article/3377858/canada-seals-india-trade-deal-after-china-outreach-trump-tariff-threat-looms",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-13T18:30:00+03:00",
+      "updatedAt": "2026-12-13T18:30:00+03:00"
+    }
+  ],
+  "quiz": [
+    {
+      "storyId": "b01c219f84cc1a06",
+      "answer": 1,
+      "versions": {
+        "en": {
+          "question": "How much state grain went missing from the Bulanık warehouse?",
+          "options": ["5,200 tonnes", "13,100 tonnes", "43,300 tonnes"]
+        },
+        "tr": {
+          "question": "Bulanık’taki lisanslı depoda ne kadar ürün kayıp çıktı?",
+          "options": ["5 bin 200 ton", "13 bin 100 ton", "43 bin 300 ton"]
+        }
+      }
+    },
+    {
+      "storyId": "a6126056e5388ab9",
+      "answer": 2,
+      "versions": {
+        "en": {
+          "question": "Where can people use Google’s Nano Banana 3 for free?",
+          "options": ["Only in Photoshop", "Only for paying subscribers", "In Gemini and Flow"]
+        },
+        "tr": {
+          "question": "Google’ın Nano Banana 3’ü nerede ücretsiz kullanılabiliyor?",
+          "options": ["Yalnızca Photoshop’ta", "Yalnızca ücretli abonelikte", "Gemini ve Flow’da"]
+        }
+      }
+    },
+    {
+      "storyId": "90801836b6391b66",
+      "answer": 0,
+      "versions": {
+        "en": {
+          "question": "What share of Canada–India trade will see tariffs cut or removed?",
+          "options": ["About 95%", "About 60%", "About 30%"]
+        },
+        "tr": {
+          "question": "Kanada–Hindistan ticaretinin yüzde kaçında gümrük vergisi indirilecek ya da kaldırılacak?",
+          "options": ["Yaklaşık %95", "Yaklaşık %60", "Yaklaşık %30"]
+        }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401874766",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["hakan-calhanoglu"],
+      "name": {
+        "en": "Hakan Çalhanoğlu",
+        "tr": "Hakan Çalhanoğlu"
+      },
+      "competition": {
+        "en": "Serie A",
+        "tr": "Serie A"
+      },
+      "home": {
+        "name": "Internazionale",
+        "short": "Inter Milan",
+        "ours": true,
+        "team": "internazionale"
+      },
+      "away": {
+        "name": "Torino",
+        "ours": false,
+        "team": "torino"
+      },
+      "startsAt": "2026-12-13T14:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/ita.1/401874766"
+      },
+      "scorers": [
+        {
+          "side": "away",
+          "name": "Ché Adams",
+          "minutes": ["8'"]
+        },
+        {
+          "side": "home",
+          "name": "Nicolò Barella",
+          "minutes": ["14'"]
+        },
+        {
+          "side": "away",
+          "name": "Rolando Mandragora",
+          "minutes": ["29'"]
+        }
+      ]
+    },
+    {
+      "id": "espn-401878745",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["ferdi-kadioglu"],
+      "name": {
+        "en": "Ferdi Kadıoğlu",
+        "tr": "Ferdi Kadıoğlu"
+      },
+      "competition": {
+        "en": "Premier League",
+        "tr": "Premier Lig"
+      },
+      "home": {
+        "name": "Brighton & Hove Albion",
+        "short": "Brighton",
+        "ours": true,
+        "team": "brighton-hove-albion"
+      },
+      "away": {
+        "name": "Everton",
+        "ours": false,
+        "team": "everton"
+      },
+      "startsAt": "2026-12-13T14:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/eng.1/401878745"
+      },
+      "scorers": [
+        {
+          "side": "home",
+          "name": "Pascal Gross",
+          "minutes": ["21'"]
+        }
+      ],
+      "lines": [
+        {
+          "person": "ferdi-kadioglu",
+          "goals": 0,
+          "assists": 0
+        }
+      ]
+    },
+    {
+      "id": "espn-401884707",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["ozan-kabak"],
+      "name": {
+        "en": "Ozan Kabak",
+        "tr": "Ozan Kabak"
+      },
+      "competition": {
+        "en": "Bundesliga",
+        "tr": "Bundesliga"
+      },
+      "home": {
+        "name": "TSG Hoffenheim",
+        "short": "Hoffenheim",
+        "ours": true,
+        "team": "tsg-hoffenheim"
+      },
+      "away": {
+        "name": "Bayern Munich",
+        "short": "Bayern",
+        "ours": false,
+        "team": "bayern-munich"
+      },
+      "startsAt": "2026-12-13T16:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/ger.1/401884707"
+      }
+    },
+    {
+      "id": "espn-401879207",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["altay-bayindir"],
+      "name": {
+        "en": "Altay Bayındır",
+        "tr": "Altay Bayındır"
+      },
+      "competition": {
+        "en": "Premier League",
+        "tr": "Premier Lig"
+      },
+      "home": {
+        "name": "Crystal Palace",
+        "short": "C Palace",
+        "ours": false,
+        "team": "crystal-palace"
+      },
+      "away": {
+        "name": "Manchester United",
+        "short": "Man Utd",
+        "ours": true,
+        "team": "manchester-united"
+      },
+      "startsAt": "2026-12-13T19:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/eng.1/401879207"
+      }
+    },
+    {
+      "id": "espn-401882769",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["arda-guler"],
+      "name": {
+        "en": "Arda Güler",
+        "tr": "Arda Güler"
+      },
+      "competition": {
+        "en": "LaLiga",
+        "tr": "LaLiga"
+      },
+      "home": {
+        "name": "Real Madrid",
+        "ours": true,
+        "team": "real-madrid"
+      },
+      "away": {
+        "name": "Osasuna",
+        "ours": false,
+        "team": "osasuna"
+      },
+      "startsAt": "2026-12-13T20:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/esp.1/401882769"
+      }
+    },
+    {
+      "id": "espn-401910101",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Chicago Bulls",
+        "short": "Bulls",
+        "ours": false,
+        "team": "chicago-bulls"
+      },
+      "away": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "startsAt": "2026-12-13T23:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910101"
+      }
+    }
+  ]
+}
