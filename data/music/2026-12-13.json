@@ -1,0 +1,328 @@
+{
+  "date": "2026-12-13",
+  "publishAt": "2026-12-13T18:00:00+03:00",
+  "genres": {
+    "global": [
+      {
+        "id": "yung-miami-spend-dat",
+        "title": "Spend Dat",
+        "artists": ["Yung Miami"],
+        "released": "2026-10-02",
+        "kind": "climbing",
+        "reason": {
+          "en": "Up from 85 to 35 on the Deezer Rap/Hip Hop chart in a day, Yung Miami's big-spending club flex from 2026.",
+          "tr": "Deezer Rap/Hip Hop listesinde bir günde 85'ten 35'e çıktı; Yung Miami'nin 2026'dan, para saçmayı anlatan kulüp flex'i."
+        },
+        "evidence": [
+          {
+            "source": "deezer",
+            "metric": "rank",
+            "value": 35,
+            "chart": "Deezer Rap/Hip Hop chart",
+            "at": "2026-12-13T14:13:52Z",
+            "url": "https://api.deezer.com/chart/116/tracks?limit=100"
+          },
+          {
+            "source": "deezer",
+            "metric": "rankBefore",
+            "value": 85,
+            "chart": "Deezer Rap/Hip Hop chart",
+            "at": "2026-12-13T14:13:52Z",
+            "before": "2026-12-12",
+            "url": "https://api.deezer.com/chart/116/tracks?limit=100"
+          },
+          {
+            "source": "deezer",
+            "metric": "daysOnChart",
+            "value": 18,
+            "chart": "Deezer Rap/Hip Hop chart",
+            "at": "2026-12-13T14:13:52Z",
+            "url": "https://api.deezer.com/chart/116/tracks?limit=100"
+          }
+        ],
+        "duration": 181,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b1/a5/ef/b1a5efe5-9be8-285f-4d08-b676b4be4e08/26UMGIM41444.rgb.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/a1/5c/f8a15c97-06f3-a20f-274f-6e04fdfb1bf1/mzaf_13159333694738563712.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Yung%20Miami%20Spend%20Dat",
+          "appleMusic": "https://music.apple.com/us/album/spend-dat/1892189881?i=1892189894"
+        }
+      },
+      {
+        "id": "a-tribe-called-quest-check-the-rhime",
+        "title": "Check the Rhime",
+        "artists": ["A Tribe Called Quest"],
+        "released": "1991-09-09",
+        "kind": "alltime",
+        "reason": {
+          "en": "Q-Tip and Phife passing the mic back and forth over a jazzy loop, from The Low End Theory in 1991.",
+          "tr": "Q-Tip ile Phife caz kokan bir loop üstünde mikrofonu birbirine paslıyor; 1991 tarihli The Low End Theory'den."
+        },
+        "evidence": [],
+        "duration": 217,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e0/14/c8/e014c80a-425b-e01a-1124-cee985bcb5e6/dj.qafpkddz.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b6/d9/ff/b6d9ff32-4a23-b512-326c-859dd0d36731/mzaf_5796514024984352966.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/A%20Tribe%20Called%20Quest%20Check%20the%20Rhime",
+          "appleMusic": "https://music.apple.com/us/album/check-the-rhime/278911460?i=278911473"
+        }
+      },
+      {
+        "id": "wu-tang-clan-triumph",
+        "title": "Triumph",
+        "artists": ["Wu-Tang Clan", "Cappadonna"],
+        "released": "1997-06-03",
+        "kind": "alltime",
+        "reason": {
+          "en": "Nine Wu-Tang verses back to back and no hook, the lead single of Wu-Tang Forever from 1997.",
+          "tr": "Nakarat yok, peş peşe dokuz Wu-Tang verse'ü; 1997'de çıkan Wu-Tang Forever'ın ilk single'ı."
+        },
+        "evidence": [],
+        "duration": 338,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c1/51/d9/c151d9c7-d298-e107-97dc-620360a7e443/886447435670.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c6/4d/06/c64d06b9-280d-c92f-f2c8-b9efaffe6ed6/mzaf_408509680633240742.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Wu-Tang%20Clan%20Triumph",
+          "appleMusic": "https://music.apple.com/us/album/triumph-feat-ol-dirty-bastard-inspectah-deck-method/1442993269?i=1442993417"
+        }
+      },
+      {
+        "id": "eric-b-i-know-you-got-soul",
+        "title": "I Know You Got Soul",
+        "artists": ["Eric B. & Rakim"],
+        "released": "1987-07-07",
+        "kind": "alltime",
+        "reason": {
+          "en": "Rakim's calm, dense rhymes over a Bobby Byrd loop, one of the cornerstones of Paid in Full from 1987.",
+          "tr": "Rakim, Bobby Byrd loop'u üstünde sakin ama yoğun kafiyeler diziyor; 1987 tarihli Paid in Full'un temel taşlarından."
+        },
+        "evidence": [],
+        "duration": 284,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/13/11/10/13111001-0c28-9fd7-9d50-194e72e23f53/00602547742254.rgb.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/d8/2e/e2d82ef2-7f4d-788c-9439-457a602e0dea/mzaf_9729202924309332272.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Eric%20B.%20%26%20Rakim%20I%20Know%20You%20Got%20Soul",
+          "appleMusic": "https://music.apple.com/us/album/i-know-you-got-soul/1440841577?i=1440841586"
+        }
+      },
+      {
+        "id": "cam-ron-oh-boy",
+        "title": "Oh Boy",
+        "artists": ["Cam'ron", "Juelz Santana"],
+        "released": "2002-04-02",
+        "kind": "alltime",
+        "reason": {
+          "en": "Cam'ron and Juelz Santana flexing over Just Blaze's sped-up soul sample, the Dipset sound of 2002.",
+          "tr": "Cam'ron ve Juelz Santana, Just Blaze'in hızlandırılmış soul sample'ı üstünde flex yapıyor; 2002'nin Dipset sesi."
+        },
+        "evidence": [],
+        "duration": 207,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7a/ed/29/7aed2911-e489-8efd-df78-1b768af3bb44/06UMGIM16415.rgb.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/e1/6b/00e16b59-8796-77b0-7b60-67db066c9164/mzaf_3624890654958264826.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Cam%27ron%20Oh%20Boy",
+          "appleMusic": "https://music.apple.com/us/album/oh-boy-feat-juelz-santana/1443849805?i=1443850159"
+        }
+      }
+    ],
+    "turkey": [
+      {
+        "id": "ezhel-olay",
+        "title": "Olay",
+        "artists": ["Ezhel"],
+        "released": "2019-09-06",
+        "kind": "alltime",
+        "reason": {
+          "en": "Ezhel riding a laid-back beat with easy, catchy rhymes, from 2019.",
+          "tr": "Ezhel rahat bir beat üstünde akıcı, akılda kalan kafiyelerle kayıyor; 2019'dan."
+        },
+        "evidence": [],
+        "duration": 257,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/54/43/8a5443a4-b8a5-8274-b6bc-7199f8881af0/194491268343.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/20/b1/4d20b1fb-24fb-7fd2-9fd5-e1135bb5873d/mzaf_3559356711781557827.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Ezhel%20Olay",
+          "appleMusic": "https://music.apple.com/tr/album/olay/1478549148?i=1478549189"
+        }
+      },
+      {
+        "id": "ceza-turk-marsi",
+        "title": "Türk Marşı",
+        "artists": ["Ceza"],
+        "released": "2012-11-01",
+        "kind": "alltime",
+        "reason": {
+          "en": "Ceza showing off his rapid-fire flow in under two minutes, the speed he is known for.",
+          "tr": "Ceza, bilinen hızlı flow'unu iki dakikadan kısa bir sürede sergiliyor."
+        },
+        "evidence": [],
+        "duration": 108,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/56/65/cf/5665cf2f-5133-9319-6144-23602228c87a/cover.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/a4/a7/aca4a79f-573e-03e9-3558-d37b816c601c/mzaf_1759129838993846937.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Ceza%20T%C3%BCrk%20Mar%C5%9F%C4%B1",
+          "appleMusic": "https://music.apple.com/tr/album/t%C3%BCrk-mar%C5%9F%C4%B1/1215786628?i=1215787114"
+        }
+      },
+      {
+        "id": "massaka-katliam-4",
+        "title": "Katliam 4",
+        "artists": ["Massaka"],
+        "released": "2020-07-15",
+        "kind": "alltime",
+        "reason": {
+          "en": "Massaka's posse cut with Anıl Piyancı, Hidra, Tankurt Manas and more trading verses, part four of the Katliam series from 2020.",
+          "tr": "Massaka'nın Anıl Piyancı, Hidra, Tankurt Manas ve diğerleriyle verse paylaştığı posse cut; 2020'de çıkan Katliam serisinin dördüncüsü."
+        },
+        "evidence": [],
+        "duration": 345,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/be/1f/a1/be1fa15a-169b-6342-2db9-0db33ba14ba4/cover_4062851899185.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/e7/b7/fee7b776-8912-3e02-bf6d-cfb6117b9ec1/mzaf_17899186625497379679.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Massaka%20Katliam%204",
+          "appleMusic": "https://music.apple.com/tr/album/katliam-4-feat-an%C4%B1l-piyanc%C4%B1-yener-%C3%A7evik-hidra-tankurt/1522705128?i=1522705129"
+        }
+      },
+      {
+        "id": "hidra-olume-inat",
+        "title": "Ölüme İnat",
+        "artists": ["Hidra"],
+        "released": "2013-01-14",
+        "kind": "alltime",
+        "reason": {
+          "en": "Hidra's dark, wordy underground storytelling, from 2013.",
+          "tr": "Hidra'nın karanlık, kelime yüklü underground anlatımı; 2013'ten."
+        },
+        "evidence": [],
+        "duration": 198,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b1/9b/63/b19b6309-9b09-a3cc-4d5b-18c91b0ad138/197188729608.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/68/76/5d687637-71d1-a305-369b-d76e3e005013/mzaf_18010437186754136215.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Hidra%20%C3%96l%C3%BCme%20%C4%B0nat",
+          "appleMusic": "https://music.apple.com/tr/album/%C3%B6l%C3%BCme-i-nat/1686381400?i=1686381926"
+        }
+      },
+      {
+        "id": "anil-piyanci-goklerde-suzulurken",
+        "title": "Göklerde Süzülürken",
+        "artists": ["Anıl Piyancı"],
+        "released": "2021-12-10",
+        "kind": "alltime",
+        "reason": {
+          "en": "Anıl Piyancı's punchy, confident verses over a hard beat, from 2021.",
+          "tr": "Anıl Piyancı sert bir beat üstünde kendinden emin, vurucu verse'ler yazıyor; 2021'den."
+        },
+        "evidence": [],
+        "duration": 191,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f3/18/91/f31891f3-33b8-cd1b-5978-a868942cacad/886449780518.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/76/11/af/7611af65-5c2d-7458-8496-776e6cdaeccf/mzaf_16452859514079081777.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/An%C4%B1l%20Piyanc%C4%B1%20G%C3%B6klerde%20S%C3%BCz%C3%BCl%C3%BCrken",
+          "appleMusic": "https://music.apple.com/tr/album/g%C3%B6klerde-s%C3%BCz%C3%BCl%C3%BCrken/1597747799?i=1597747962"
+        }
+      }
+    ],
+    "indiedance": [
+      {
+        "id": "atomizer-hooked-on-radiation",
+        "title": "Hooked On Radiation",
+        "artists": ["Atomizer"],
+        "released": "2006-11-06",
+        "kind": "alltime",
+        "reason": {
+          "en": "A cold, robotic electroclash cut on Gigolo that DJ Mag names in its history of the sound.",
+          "tr": "Gigolo'dan soğuk, robotik bir electroclash parçası; DJ Mag electroclash tarihinde adını anıyor."
+        },
+        "evidence": [],
+        "label": "International DeeJay Gigolo Records",
+        "duration": 237,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/a6/b7/27/mzi.eebxklcq.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e6/b6/2e/e6b62e6c-588a-a3c7-c734-3ac15934fc91/mzaf_16942368466379470887.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Atomizer%20Hooked%20On%20Radiation",
+          "appleMusic": "https://music.apple.com/us/album/hooked-on-radiation/202367200?i=202367363"
+        }
+      },
+      {
+        "id": "dakar-i-wanna-be-your-dog",
+        "title": "I Wanna Be Your Dog",
+        "artists": ["Dakar & Grinser"],
+        "released": "1999-08-14",
+        "kind": "alltime",
+        "reason": {
+          "en": "Dakar & Grinser's deadpan electro take on the Stooges line on Munich's Disko B, from 1999.",
+          "tr": "Dakar & Grinser'ın Münih'in Disko B plak şirketinden, Stooges dizesini soğukkanlı bir electro'ya çeviren parçası; 1999'dan."
+        },
+        "evidence": [],
+        "label": "Disko B",
+        "duration": 308,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2e/e6/38/2ee6384d-8da7-8bde-f5b1-0dbf0a16e1b4/artwork.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3c/11/3c/3c113c97-7012-c78a-6f99-253e56365440/mzaf_11231971237527949270.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Dakar%20%26%20Grinser%20I%20Wanna%20Be%20Your%20Dog",
+          "appleMusic": "https://music.apple.com/us/album/i-wanna-be-your-dog/1581549839?i=1581549996"
+        }
+      },
+      {
+        "id": "the-other-people-place-let-me-be-me",
+        "title": "Let Me Be Me",
+        "artists": ["The Other People Place"],
+        "released": "2001-09-03",
+        "kind": "alltime",
+        "reason": {
+          "en": "James Stinson of Drexciya at his most tender, slow electro with a soft bassline on Warp from 2001.",
+          "tr": "Drexciya'dan James Stinson'ın en yumuşak hâli; Warp'tan 2001 tarihli, sakin bas hatlı yavaş bir electro."
+        },
+        "evidence": [],
+        "label": "Warp Records",
+        "duration": 466,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/56/19/cd/5619cd17-a7f7-a99c-ad2d-4d0f3a43293c/mzi.iatjwvrm.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3a/5d/6c/3a5d6c76-259b-3aca-f674-7ab6babb7e85/mzaf_12822447422137499172.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/The%20Other%20People%20Place%20Let%20Me%20Be%20Me",
+          "appleMusic": "https://music.apple.com/us/album/let-me-be-me/277470267?i=277470379"
+        }
+      },
+      {
+        "id": "optic-nerve-at-twilight",
+        "title": "At Twilight",
+        "artists": ["Optic Nerve"],
+        "released": "2005-01-01",
+        "kind": "alltime",
+        "reason": {
+          "en": "Dark, driving Detroit-style electro on Puzzlebox, from 2005.",
+          "tr": "Puzzlebox'tan karanlık, sürükleyen Detroit tarzı electro; 2005'ten."
+        },
+        "evidence": [],
+        "label": "Puzzlebox Records",
+        "duration": 254,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/62/c9/8b/mzi.kjpdvxpn.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/e5/35/26/e53526f4-e006-bbd4-f1cb-2f564676cc9b/mzaf_6895942928547033601.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Optic%20Nerve%20At%20Twilight",
+          "appleMusic": "https://music.apple.com/us/album/at-twilight/272518132?i=272518135"
+        }
+      },
+      {
+        "id": "randomer-smokin",
+        "title": "Smokin'",
+        "artists": ["Randomer"],
+        "released": "2017-08-18",
+        "kind": "alltime",
+        "reason": {
+          "en": "Randomer's rough, bouncing electro tool on L.I.E.S., with a raw drum machine up front, from 2017.",
+          "tr": "Randomer'ın L.I.E.S.'ten ham davul makinesini öne çıkaran, zıplayan sert electro parçası; 2017'den."
+        },
+        "evidence": [],
+        "label": "L.I.E.S.",
+        "duration": 340,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/e0/00/0be000af-fe9f-f240-37f6-5e4bec7a5c1c/529416.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/28/09/d62809f2-fc6f-64b4-30ae-fd27cf0b720c/mzaf_3791407188019495132.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Randomer%20Smokin%27",
+          "appleMusic": "https://music.apple.com/us/album/smokin/1784168186?i=1784168187"
+        }
+      }
+    ]
+  }
+}
