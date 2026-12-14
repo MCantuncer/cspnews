@@ -10,86 +10,6 @@
       "sourceLanguage": "tr",
       "label": "confirmed",
       "developing": false,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-13T21:58:00.000Z",
-          "sourceId": "hurriyet"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-13T22:49:15.000Z",
-          "sourceId": "sozcu"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-13T22:49:15.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-13T23:44:41.000Z",
-          "sourceId": "a-haber"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-14T00:01:14.000Z",
-          "sourceId": "bbc-turkce"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-14T01:15:31.000Z",
-          "sourceId": "aa-tr"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-14T01:21:06.000Z",
-          "sourceId": "ntv"
-        }
-      ],
-      "sources": [
-        {
-          "sourceId": "hurriyet",
-          "url": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-g20-zirvesi-icin-abdde-43413312",
-          "confirms": true
-        },
-        {
-          "sourceId": "aa-tr",
-          "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-g20-liderler-zirvesine-katilmak-uzere-abdye-geldi/4157724",
-          "confirms": true
-        },
-        {
-          "sourceId": "sozcu",
-          "url": "https://www.sozcu.com.tr/erdogan-g20-zirvesi-icin-miamiye-geldi-p389355",
-          "confirms": true
-        },
-        {
-          "sourceId": "a-haber",
-          "url": "https://www.ahaber.com.tr/gundem/2026/12/14/baskan-erdogandan-miamide-surpriz-gorusme-s-400ler-endonezyaya-mi-gidiyor",
-          "confirms": true
-        },
-        {
-          "sourceId": "haberturk",
-          "url": "https://www.haberturk.com/cumhurbaskani-erdogan-abd-ye-ulasti-3934718",
-          "confirms": false
-        },
-        {
-          "sourceId": "bbc-turkce",
-          "url": "https://www.bbc.com/turkce/articles/c623jxmmd13mo?at_medium=RSS&at_campaign=rss",
-          "confirms": true
-        },
-        {
-          "sourceId": "sabah",
-          "url": "https://www.sabah.com.tr/dunya/baskan-erdogana-miamide-coskulu-karsilama-7721746",
-          "confirms": false
-        },
-        {
-          "sourceId": "ntv",
-          "url": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-abdde-gozler-trump-gorusmesinde-1755298",
-          "confirms": true
-        }
-      ],
       "versions": {
         "en": {
           "shortTitle": "Erdoğan meets Trump in Miami",
@@ -172,9 +92,9 @@
           ],
           "place": {
             "name": "Miami",
-            "region": "Florida, United States",
             "lat": 25.76,
-            "lon": -80.19
+            "lon": -80.19,
+            "region": "Florida, United States"
           },
           "terms": [
             {
@@ -267,9 +187,9 @@
           ],
           "place": {
             "name": "Miami",
-            "region": "Florida, ABD",
             "lat": 25.76,
-            "lon": -80.19
+            "lon": -80.19,
+            "region": "Florida, ABD"
           },
           "terms": [
             {
@@ -283,12 +203,92 @@
           ]
         }
       },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-13T21:58:00.000Z",
+          "sourceId": "hurriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-13T22:49:15.000Z",
+          "sourceId": "sozcu"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-13T22:49:15.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-13T23:44:41.000Z",
+          "sourceId": "a-haber"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-14T00:01:14.000Z",
+          "sourceId": "bbc-turkce"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-14T01:15:31.000Z",
+          "sourceId": "aa-tr"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-14T01:21:06.000Z",
+          "sourceId": "ntv"
+        }
+      ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1f21379a7be0d9c9faa092.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b1f21379a7be0d9c9faa092.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-g20-zirvesi-icin-abdde-43413312"
       },
+      "sources": [
+        {
+          "sourceId": "hurriyet",
+          "url": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-g20-zirvesi-icin-abdde-43413312",
+          "confirms": true
+        },
+        {
+          "sourceId": "aa-tr",
+          "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-g20-liderler-zirvesine-katilmak-uzere-abdye-geldi/4157724",
+          "confirms": true
+        },
+        {
+          "sourceId": "sozcu",
+          "url": "https://www.sozcu.com.tr/erdogan-g20-zirvesi-icin-miamiye-geldi-p389355",
+          "confirms": true
+        },
+        {
+          "sourceId": "a-haber",
+          "url": "https://www.ahaber.com.tr/gundem/2026/12/14/baskan-erdogandan-miamide-surpriz-gorusme-s-400ler-endonezyaya-mi-gidiyor",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/cumhurbaskani-erdogan-abd-ye-ulasti-3934718",
+          "confirms": false
+        },
+        {
+          "sourceId": "bbc-turkce",
+          "url": "https://www.bbc.com/turkce/articles/c623jxmmd13mo?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "sabah",
+          "url": "https://www.sabah.com.tr/dunya/baskan-erdogana-miamide-coskulu-karsilama-7721746",
+          "confirms": false
+        },
+        {
+          "sourceId": "ntv",
+          "url": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-abdde-gozler-trump-gorusmesinde-1755298",
+          "confirms": true
+        }
+      ],
       "publishedAt": "2026-12-14T07:30:00+03:00",
       "updatedAt": "2026-12-14T07:30:00+03:00"
     },
@@ -298,66 +298,6 @@
       "sourceLanguage": "tr",
       "label": "confirmed",
       "developing": false,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-13T15:33:44.000Z",
-          "sourceId": "sozcu"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-13T15:45:52.000Z",
-          "sourceId": "haberturk"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-13T15:45:52.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-13T15:52:37.000Z",
-          "sourceId": "a-haber"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-13T15:53:00.000Z",
-          "sourceId": "cumhuriyet"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-13T19:16:12.000Z",
-          "sourceId": "ntv"
-        }
-      ],
-      "sources": [
-        {
-          "sourceId": "sozcu",
-          "url": "https://www.sozcu.com.tr/faili-mechul-4-cinayet-daha-aydinlatildi-p389295",
-          "confirms": true
-        },
-        {
-          "sourceId": "haberturk",
-          "url": "https://www.haberturk.com/gundem/bakan-gurlek-duyurdu-4-faili-mechul-cinayet-daha-aydinlatildi-3934655",
-          "confirms": true
-        },
-        {
-          "sourceId": "a-haber",
-          "url": "https://www.ahaber.com.tr/gundem/2026/12/13/4-ilde-4-faili-mechul-cinayet-yillar-sonra-aydinlatildi",
-          "confirms": true
-        },
-        {
-          "sourceId": "cumhuriyet",
-          "url": "https://www.cumhuriyet.com.tr/siyaset/bakan-gurlek-ayrintilari-paylasti-faili-mechul-kalan-dort-cinayet-daha-aydinlatildi-2564606",
-          "confirms": true
-        },
-        {
-          "sourceId": "ntv",
-          "url": "https://www.ntv.com.tr/turkiye/4-faili-mechul-cinayet-aydinlatildi-1755358",
-          "confirms": true
-        }
-      ],
       "versions": {
         "en": {
           "shortTitle": "Four cold murder cases solved",
@@ -531,12 +471,72 @@
           ]
         }
       },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-13T15:33:44.000Z",
+          "sourceId": "sozcu"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-13T15:45:52.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-13T15:45:52.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-13T15:52:37.000Z",
+          "sourceId": "a-haber"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-13T15:53:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-13T19:16:12.000Z",
+          "sourceId": "ntv"
+        }
+      ],
       "image": {
         "url": "https://im.haberturk.com/l/2026/12/13/ver1797176652/3934655/jpg/1920x1080",
         "sourceId": "haberturk",
         "sourceName": "Habertürk",
         "articleUrl": "https://www.haberturk.com/gundem/bakan-gurlek-duyurdu-4-faili-mechul-cinayet-daha-aydinlatildi-3934655"
       },
+      "sources": [
+        {
+          "sourceId": "sozcu",
+          "url": "https://www.sozcu.com.tr/faili-mechul-4-cinayet-daha-aydinlatildi-p389295",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/gundem/bakan-gurlek-duyurdu-4-faili-mechul-cinayet-daha-aydinlatildi-3934655",
+          "confirms": true
+        },
+        {
+          "sourceId": "a-haber",
+          "url": "https://www.ahaber.com.tr/gundem/2026/12/13/4-ilde-4-faili-mechul-cinayet-yillar-sonra-aydinlatildi",
+          "confirms": true
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/siyaset/bakan-gurlek-ayrintilari-paylasti-faili-mechul-kalan-dort-cinayet-daha-aydinlatildi-2564606",
+          "confirms": true
+        },
+        {
+          "sourceId": "ntv",
+          "url": "https://www.ntv.com.tr/turkiye/4-faili-mechul-cinayet-aydinlatildi-1755358",
+          "confirms": true
+        }
+      ],
       "publishedAt": "2026-12-14T07:30:00+03:00",
       "updatedAt": "2026-12-14T07:30:00+03:00"
     },
@@ -546,66 +546,6 @@
       "sourceLanguage": "tr",
       "label": "confirmed",
       "developing": false,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-13T17:08:11.000Z",
-          "sourceId": "sabah"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-13T17:09:38.000Z",
-          "sourceId": "aa-tr"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-13T17:09:38.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-13T17:24:28.000Z",
-          "sourceId": "haberturk"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-13T19:44:48.000Z",
-          "sourceId": "sozcu"
-        }
-      ],
-      "sources": [
-        {
-          "sourceId": "sabah",
-          "url": "https://www.sabah.com.tr/gundem/2026/12/13/turkiye-dahil-8-ulkeden-israile-kinama",
-          "confirms": true
-        },
-        {
-          "sourceId": "aa-tr",
-          "url": "https://www.aa.com.tr/tr/gundem/turkiye-ve-7-ulke-israilin-gazzedeki-son-hava-saldirisini-en-guclu-sekilde-kinadi-/4157601",
-          "confirms": true
-        },
-        {
-          "sourceId": "a-haber",
-          "url": "https://www.ahaber.com.tr/gundem/2026/12/13/turkiye-dahil-8-ulkeden-israilin-gazzedeki-hava-saldirilarina-kinama",
-          "confirms": false
-        },
-        {
-          "sourceId": "haberturk",
-          "url": "https://www.haberturk.com/gundem/son-dakika-turkiye-dahil-8-ulkeden-israil-e-kinama-3934669",
-          "confirms": true
-        },
-        {
-          "sourceId": "cumhuriyet",
-          "url": "https://www.cumhuriyet.com.tr/turkiye/turkiye-ve-7-ulke-israil-in-gazze-deki-son-hava-saldirisini-kinadi-2564631",
-          "confirms": false
-        },
-        {
-          "sourceId": "sozcu",
-          "url": "https://www.sozcu.com.tr/turkiye-ve-7-ulkeden-israil-e-sert-kinama-p389312",
-          "confirms": true
-        }
-      ],
       "versions": {
         "en": {
           "shortTitle": "Eight nations condemn Gaza strike",
@@ -680,9 +620,9 @@
           ],
           "place": {
             "name": "Deir al-Balah",
-            "region": "Gaza Strip",
             "lat": 31.42,
-            "lon": 34.35
+            "lon": 34.35,
+            "region": "Gaza Strip"
           },
           "terms": [
             {
@@ -767,9 +707,9 @@
           ],
           "place": {
             "name": "Deyr el-Belah",
-            "region": "Gazze Şeridi",
             "lat": 31.42,
-            "lon": 34.35
+            "lon": 34.35,
+            "region": "Gazze Şeridi"
           },
           "terms": [
             {
@@ -783,12 +723,72 @@
           ]
         }
       },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-13T17:08:11.000Z",
+          "sourceId": "sabah"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-13T17:09:38.000Z",
+          "sourceId": "aa-tr"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-13T17:09:38.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-13T17:24:28.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-13T19:44:48.000Z",
+          "sourceId": "sozcu"
+        }
+      ],
       "image": {
         "url": "https://im.haberturk.com/l/2026/12/13/ver1797182641/3934669/jpg/1920x1080",
         "sourceId": "haberturk",
         "sourceName": "Habertürk",
         "articleUrl": "https://www.haberturk.com/gundem/son-dakika-turkiye-dahil-8-ulkeden-israil-e-kinama-3934669"
       },
+      "sources": [
+        {
+          "sourceId": "sabah",
+          "url": "https://www.sabah.com.tr/gundem/2026/12/13/turkiye-dahil-8-ulkeden-israile-kinama",
+          "confirms": true
+        },
+        {
+          "sourceId": "aa-tr",
+          "url": "https://www.aa.com.tr/tr/gundem/turkiye-ve-7-ulke-israilin-gazzedeki-son-hava-saldirisini-en-guclu-sekilde-kinadi-/4157601",
+          "confirms": true
+        },
+        {
+          "sourceId": "a-haber",
+          "url": "https://www.ahaber.com.tr/gundem/2026/12/13/turkiye-dahil-8-ulkeden-israilin-gazzedeki-hava-saldirilarina-kinama",
+          "confirms": false
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/gundem/son-dakika-turkiye-dahil-8-ulkeden-israil-e-kinama-3934669",
+          "confirms": true
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/turkiye-ve-7-ulke-israil-in-gazze-deki-son-hava-saldirisini-kinadi-2564631",
+          "confirms": false
+        },
+        {
+          "sourceId": "sozcu",
+          "url": "https://www.sozcu.com.tr/turkiye-ve-7-ulkeden-israil-e-sert-kinama-p389312",
+          "confirms": true
+        }
+      ],
       "publishedAt": "2026-12-14T07:30:00+03:00",
       "updatedAt": "2026-12-14T07:30:00+03:00"
     },
@@ -798,20 +798,6 @@
       "sourceLanguage": "en",
       "label": "single-source",
       "developing": false,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-13T19:33:17.000Z",
-          "sourceId": "techcrunch"
-        }
-      ],
-      "sources": [
-        {
-          "sourceId": "techcrunch",
-          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-          "confirms": true
-        }
-      ],
       "versions": {
         "en": {
           "shortTitle": "Users ask Anthropic for safer AI",
@@ -999,6 +985,20 @@
           ]
         }
       },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-13T19:33:17.000Z",
+          "sourceId": "techcrunch"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+          "confirms": true
+        }
+      ],
       "publishedAt": "2026-12-14T07:30:00+03:00",
       "updatedAt": "2026-12-14T07:30:00+03:00"
     },
@@ -1008,20 +1008,6 @@
       "sourceLanguage": "en",
       "label": "single-source",
       "developing": false,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-13T15:00:07.000Z",
-          "sourceId": "guardian-ai"
-        }
-      ],
-      "sources": [
-        {
-          "sourceId": "guardian-ai",
-          "url": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers",
-          "confirms": true
-        }
-      ],
       "versions": {
         "en": {
           "shortTitle": "AI route plans strand hikers",
@@ -1112,9 +1098,9 @@
           },
           "place": {
             "name": "Mount Shasta",
-            "region": "California, United States",
             "lat": 41.41,
-            "lon": -122.19
+            "lon": -122.19,
+            "region": "California, United States"
           },
           "terms": [
             {
@@ -1214,9 +1200,9 @@
           },
           "place": {
             "name": "Mount Shasta",
-            "region": "Kaliforniya, ABD",
             "lat": 41.41,
-            "lon": -122.19
+            "lon": -122.19,
+            "region": "Kaliforniya, ABD"
           },
           "terms": [
             {
@@ -1226,6 +1212,20 @@
           ]
         }
       },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-13T15:00:07.000Z",
+          "sourceId": "guardian-ai"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "guardian-ai",
+          "url": "https://www.theguardian.com/technology/2026/dec/13/ai-chatbots-hiking-dangers",
+          "confirms": true
+        }
+      ],
       "publishedAt": "2026-12-14T07:30:00+03:00",
       "updatedAt": "2026-12-14T07:30:00+03:00"
     },
@@ -1235,56 +1235,6 @@
       "sourceLanguage": "en",
       "label": "confirmed",
       "developing": false,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-13T22:28:21.000Z",
-          "sourceId": "scmp-world"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-14T01:08:02.000Z",
-          "sourceId": "bbc-world"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-14T01:08:02.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-14T01:24:02.000Z",
-          "sourceId": "guardian-world"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-14T01:27:34.000Z",
-          "sourceId": "al-jazeera"
-        }
-      ],
-      "sources": [
-        {
-          "sourceId": "scmp-world",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377921/former-canadian-prime-minister-paul-martin-dies-88",
-          "confirms": true
-        },
-        {
-          "sourceId": "bbc-world",
-          "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
-          "confirms": true
-        },
-        {
-          "sourceId": "guardian-world",
-          "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
-          "confirms": true
-        },
-        {
-          "sourceId": "al-jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss",
-          "confirms": true
-        }
-      ],
       "versions": {
         "en": {
           "shortTitle": "Ex-Canadian PM Paul Martin dies",
@@ -1463,12 +1413,62 @@
           ]
         }
       },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-13T22:28:21.000Z",
+          "sourceId": "scmp-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-14T01:08:02.000Z",
+          "sourceId": "bbc-world"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-14T01:08:02.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-14T01:24:02.000Z",
+          "sourceId": "guardian-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-14T01:27:34.000Z",
+          "sourceId": "al-jazeera"
+        }
+      ],
       "image": {
         "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0443/live/49752f90-f75a-11f1-b627-5d0a472f14c5.jpg",
         "sourceId": "bbc-world",
         "sourceName": "BBC News World",
         "articleUrl": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss"
       },
+      "sources": [
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3377921/former-canadian-prime-minister-paul-martin-dies-88",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss",
+          "confirms": true
+        }
+      ],
       "publishedAt": "2026-12-14T07:30:00+03:00",
       "updatedAt": "2026-12-14T07:30:00+03:00"
     },
@@ -1478,46 +1478,6 @@
       "sourceLanguage": "en",
       "label": "confirmed",
       "developing": true,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-14T01:21:59.000Z",
-          "sourceId": "scmp-world"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-14T03:02:15.000Z",
-          "sourceId": "al-jazeera"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-14T03:02:15.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-14T03:08:33.000Z",
-          "sourceId": "france-24"
-        }
-      ],
-      "sources": [
-        {
-          "sourceId": "scmp-world",
-          "url": "https://www.scmp.com/news/china/politics/article/3377928/14-dead-rescuers-mobilised-after-58-magnitude-earthquake-northwest-china",
-          "confirms": true
-        },
-        {
-          "sourceId": "al-jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
-          "confirms": true
-        },
-        {
-          "sourceId": "france-24",
-          "url": "https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china",
-          "confirms": true
-        }
-      ],
       "versions": {
         "en": {
           "shortTitle": "Gansu earthquake kills at least 39",
@@ -1603,9 +1563,9 @@
           ],
           "place": {
             "name": "Huining",
-            "region": "Gansu, China",
             "lat": 35.69,
-            "lon": 105.05
+            "lon": 105.05,
+            "region": "Gansu, China"
           },
           "terms": [
             {
@@ -1698,9 +1658,9 @@
           ],
           "place": {
             "name": "Huining",
-            "region": "Gansu, Çin",
             "lat": 35.69,
-            "lon": 105.05
+            "lon": 105.05,
+            "region": "Gansu, Çin"
           },
           "terms": [
             {
@@ -1710,12 +1670,52 @@
           ]
         }
       },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-14T01:21:59.000Z",
+          "sourceId": "scmp-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-14T03:02:15.000Z",
+          "sourceId": "al-jazeera"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-14T03:02:15.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-14T03:08:33.000Z",
+          "sourceId": "france-24"
+        }
+      ],
       "image": {
         "url": "https://s.france24.com/media/display/5139ca40-f76b-11f1-bfdd-af8654021c81/w:1024/p:16x9/AP26348098880608.jpg",
         "sourceId": "france-24",
         "sourceName": "France 24",
         "articleUrl": "https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china"
       },
+      "sources": [
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/news/china/politics/article/3377928/14-dead-rescuers-mobilised-after-58-magnitude-earthquake-northwest-china",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china",
+          "confirms": true
+        }
+      ],
       "publishedAt": "2026-12-14T07:30:00+03:00",
       "updatedAt": "2026-12-14T07:30:00+03:00"
     },
@@ -1725,36 +1725,6 @@
       "sourceLanguage": "en",
       "label": "confirmed",
       "developing": false,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-13T16:22:06.000Z",
-          "sourceId": "scmp-world"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-14T01:14:10.000Z",
-          "sourceId": "france-24"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-14T01:14:10.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        }
-      ],
-      "sources": [
-        {
-          "sourceId": "scmp-world",
-          "url": "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage",
-          "confirms": true
-        },
-        {
-          "sourceId": "france-24",
-          "url": "https://www.france24.com/en/americas/20261214-eu-xi-trade-g20-summit",
-          "confirms": true
-        }
-      ],
       "versions": {
         "en": {
           "shortTitle": "EU presses Xi on trade",
@@ -1833,9 +1803,9 @@
           ],
           "place": {
             "name": "Miami",
-            "region": "Florida, United States",
             "lat": 25.76,
-            "lon": -80.19
+            "lon": -80.19,
+            "region": "Florida, United States"
           },
           "terms": [
             {
@@ -1923,9 +1893,9 @@
           ],
           "place": {
             "name": "Miami",
-            "region": "Florida, ABD",
             "lat": 25.76,
-            "lon": -80.19
+            "lon": -80.19,
+            "region": "Florida, ABD"
           },
           "terms": [
             {
@@ -1935,12 +1905,42 @@
           ]
         }
       },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-13T16:22:06.000Z",
+          "sourceId": "scmp-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-14T01:14:10.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-14T01:14:10.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        }
+      ],
       "image": {
         "url": "https://s.france24.com/media/display/fe7f8e1a-f4be-11f1-a0fb-af8654021c81/w:1024/p:16x9/b4129855fee454e0fa419f8f8ae48661ced7c627.jpg",
         "sourceId": "france-24",
         "sourceName": "France 24",
         "articleUrl": "https://www.france24.com/en/americas/20261214-eu-xi-trade-g20-summit"
       },
+      "sources": [
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage",
+          "confirms": true
+        },
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/americas/20261214-eu-xi-trade-g20-summit",
+          "confirms": true
+        }
+      ],
       "publishedAt": "2026-12-14T07:30:00+03:00",
       "updatedAt": "2026-12-14T07:30:00+03:00"
     }
@@ -1986,6 +1986,271 @@
           "question": "Paul Martin hangi uluslararası forumun ilk başkanıydı?",
           "options": ["G20", "G7", "OECD"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401879207",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["altay-bayindir"],
+      "name": {
+        "en": "Altay Bayındır",
+        "tr": "Altay Bayındır"
+      },
+      "competition": {
+        "en": "Premier League",
+        "tr": "Premier Lig"
+      },
+      "home": {
+        "name": "Crystal Palace",
+        "short": "C Palace",
+        "ours": false,
+        "team": "crystal-palace"
+      },
+      "away": {
+        "name": "Manchester United",
+        "short": "Man Utd",
+        "ours": true,
+        "team": "manchester-united"
+      },
+      "startsAt": "2026-12-13T19:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/eng.1/401879207"
+      },
+      "scorers": [
+        {
+          "side": "home",
+          "name": "Jean-Philippe Mateta",
+          "minutes": ["35'", "59'"]
+        },
+        {
+          "side": "away",
+          "name": "Bryan Mbeumo",
+          "minutes": ["81'"]
+        }
+      ],
+      "result": {
+        "home": 2,
+        "away": 1
+      },
+      "lines": [
+        {
+          "person": "altay-bayindir",
+          "didNotPlay": "notInSquad"
+        }
+      ]
+    },
+    {
+      "id": "espn-401882769",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["arda-guler"],
+      "name": {
+        "en": "Arda Güler",
+        "tr": "Arda Güler"
+      },
+      "competition": {
+        "en": "LaLiga",
+        "tr": "LaLiga"
+      },
+      "home": {
+        "name": "Real Madrid",
+        "ours": true,
+        "team": "real-madrid"
+      },
+      "away": {
+        "name": "Osasuna",
+        "ours": false,
+        "team": "osasuna"
+      },
+      "startsAt": "2026-12-13T20:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/esp.1/401882769"
+      },
+      "scorers": [
+        {
+          "side": "home",
+          "name": "Kylian Mbappé",
+          "minutes": ["23'"],
+          "penalty": true
+        },
+        {
+          "side": "home",
+          "name": "Bernardo Silva",
+          "minutes": ["51'"]
+        },
+        {
+          "side": "home",
+          "name": "Arda Güler",
+          "minutes": ["69'"]
+        },
+        {
+          "side": "home",
+          "name": "Vinícius Júnior",
+          "minutes": ["77'"]
+        },
+        {
+          "side": "home",
+          "name": "Carlos Espí",
+          "minutes": ["87'"]
+        }
+      ],
+      "result": {
+        "home": 5,
+        "away": 0
+      },
+      "lines": [
+        {
+          "person": "arda-guler",
+          "goals": 1,
+          "assists": 1,
+          "minutes": 79
+        }
+      ]
+    },
+    {
+      "id": "espn-401910101",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Chicago Bulls",
+        "short": "Bulls",
+        "ours": false,
+        "team": "chicago-bulls"
+      },
+      "away": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "startsAt": "2026-12-13T23:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910101"
+      },
+      "result": {
+        "home": 115,
+        "away": 107
+      },
+      "lines": [
+        {
+          "person": "alperen-sengun",
+          "points": 18,
+          "minutes": 33,
+          "rebounds": 8,
+          "assists": 11
+        }
+      ]
+    },
+    {
+      "id": "espn-401874783",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["kenan-yildiz"],
+      "name": {
+        "en": "Kenan Yıldız",
+        "tr": "Kenan Yıldız"
+      },
+      "competition": {
+        "en": "Serie A",
+        "tr": "Serie A"
+      },
+      "home": {
+        "name": "Juventus",
+        "ours": true,
+        "team": "juventus"
+      },
+      "away": {
+        "name": "Monza",
+        "ours": false,
+        "team": "monza"
+      },
+      "startsAt": "2026-12-14T19:45:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/ita.1/401874783"
+      }
+    },
+    {
+      "id": "espn-401910106",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Orlando Magic",
+        "short": "Magic",
+        "ours": false,
+        "team": "orlando-magic"
+      },
+      "away": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "startsAt": "2026-12-15T00:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910106"
+      }
+    },
+    {
+      "id": "espn-401910111",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "away": {
+        "name": "New York Knicks",
+        "short": "Knicks",
+        "ours": false,
+        "team": "new-york-knicks"
+      },
+      "startsAt": "2026-12-15T01:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910111"
       }
     }
   ]
