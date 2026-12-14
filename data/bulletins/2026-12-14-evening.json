@@ -234,7 +234,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b1f94db9a7be0d9c9faa31e.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b2002e09a7be0d9c9faa8c1.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/is-insani-abdullah-kigili-hayatini-kaybetti-43413468"
@@ -508,7 +508,7 @@
         }
       ],
       "image": {
-        "url": "https://images.ntv.com.tr/images/rasimarda-891810.jpg",
+        "url": "https://images.ntv.com.tr/images/rasimarda-891810.jpg?format=webp&width=1200&height=630",
         "sourceId": "ntv",
         "sourceName": "NTV",
         "articleUrl": "https://www.ntv.com.tr/turkiye/cep-herkulu-naim-suleymanoglunu-turkiyeye-getiren-rasim-arda-yasamini-yitirdi-1755501"
@@ -2059,6 +2059,102 @@
           "question": "İsrail’in 7 Ekim komisyonu ara raporunu ne kadar sürede sunacak?",
           "options": ["Bir yıl içinde", "Altı ay içinde", "Üç yıl içinde"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401874783",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["kenan-yildiz"],
+      "name": {
+        "en": "Kenan Yıldız",
+        "tr": "Kenan Yıldız"
+      },
+      "competition": {
+        "en": "Serie A",
+        "tr": "Serie A"
+      },
+      "home": {
+        "name": "Juventus",
+        "ours": true,
+        "team": "juventus"
+      },
+      "away": {
+        "name": "Monza",
+        "ours": false,
+        "team": "monza"
+      },
+      "startsAt": "2026-12-14T19:45:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/ita.1/401874783"
+      }
+    },
+    {
+      "id": "espn-401910106",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Orlando Magic",
+        "short": "Magic",
+        "ours": false,
+        "team": "orlando-magic"
+      },
+      "away": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "startsAt": "2026-12-15T00:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910106"
+      }
+    },
+    {
+      "id": "espn-401910111",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "away": {
+        "name": "New York Knicks",
+        "short": "Knicks",
+        "ours": false,
+        "team": "new-york-knicks"
+      },
+      "startsAt": "2026-12-15T01:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910111"
       }
     }
   ]
