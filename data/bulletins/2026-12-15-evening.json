@@ -205,7 +205,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2104510b0ee21195c6b4ab.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b2104510b0ee21195c6b4ab.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/66-ilde-yasa-disi-bahis-operasyonu-bin-12-supheli-yakalandi-bakan-ciftci-ile-bakan-gurlekten-aciklama-43414799"
@@ -317,6 +317,12 @@
               "source": "Diken"
             }
           ],
+          "place": {
+            "name": "Istanbul",
+            "lat": 41.01,
+            "lon": 28.98,
+            "region": "Türkiye"
+          },
           "terms": [
             {
               "term": "sham transactions",
@@ -326,13 +332,7 @@
               "term": "MASAK",
               "note": "Türkiye’s Financial Crimes Investigation Board, the treasury unit that tracks suspicious money flows."
             }
-          ],
-          "place": {
-            "name": "Istanbul",
-            "lat": 41.01,
-            "lon": 28.98,
-            "region": "Türkiye"
-          }
+          ]
         },
         "tr": {
           "shortTitle": "1.268 kişinin vatandaşlığı iptal ediliyor",
@@ -404,6 +404,12 @@
               "source": "Diken"
             }
           ],
+          "place": {
+            "name": "İstanbul",
+            "lat": 41.01,
+            "lon": 28.98,
+            "region": "Türkiye"
+          },
           "terms": [
             {
               "term": "muvazaalı",
@@ -413,13 +419,7 @@
               "term": "MASAK",
               "note": "Mali Suçları Araştırma Kurulu; şüpheli para hareketlerini izleyen Hazine birimi."
             }
-          ],
-          "place": {
-            "name": "İstanbul",
-            "lat": 41.01,
-            "lon": 28.98,
-            "region": "Türkiye"
-          }
+          ]
         }
       },
       "timeline": [
@@ -536,13 +536,6 @@
               ]
             }
           ],
-          "keyNumber": {
-            "label": "Jan–Nov budget deficit",
-            "unit": "₺bn",
-            "before": 1271,
-            "after": 2177.7,
-            "source": "Cumhuriyet"
-          },
           "facts": [
             {
               "label": "November surplus",
@@ -565,6 +558,13 @@
               "source": "Cumhuriyet"
             }
           ],
+          "keyNumber": {
+            "label": "Jan–Nov budget deficit",
+            "unit": "₺bn",
+            "before": 1271,
+            "after": 2177.7,
+            "source": "Cumhuriyet"
+          },
           "terms": [
             {
               "term": "primary balance",
@@ -615,13 +615,6 @@
               ]
             }
           ],
-          "keyNumber": {
-            "label": "Ocak-kasım bütçe açığı",
-            "unit": "milyar TL",
-            "before": 1271,
-            "after": 2177.7,
-            "source": "Cumhuriyet"
-          },
           "facts": [
             {
               "label": "Kasım bütçe fazlası",
@@ -644,6 +637,13 @@
               "source": "Cumhuriyet"
             }
           ],
+          "keyNumber": {
+            "label": "Ocak-kasım bütçe açığı",
+            "unit": "milyar TL",
+            "before": 1271,
+            "after": 2177.7,
+            "source": "Cumhuriyet"
+          },
           "terms": [
             {
               "term": "faiz dışı denge",
@@ -788,6 +788,12 @@
               "source": "DW"
             }
           ],
+          "place": {
+            "name": "Beijing",
+            "lat": 39.9,
+            "lon": 116.41,
+            "region": "China"
+          },
           "terms": [
             {
               "term": "inference",
@@ -797,13 +803,7 @@
               "term": "supernode",
               "note": "Many processors wired together to work as one big machine; China uses them to offset weaker individual chips."
             }
-          ],
-          "place": {
-            "name": "Beijing",
-            "lat": 39.9,
-            "lon": 116.41,
-            "region": "China"
-          }
+          ]
         },
         "tr": {
           "shortTitle": "Nvidia Çin’e dört çipi durdurdu",
@@ -876,6 +876,12 @@
               "source": "DW"
             }
           ],
+          "place": {
+            "name": "Pekin",
+            "lat": 39.9,
+            "lon": 116.41,
+            "region": "Çin"
+          },
           "terms": [
             {
               "term": "inference",
@@ -885,13 +891,7 @@
               "term": "supernode",
               "note": "Çok sayıda işlemcinin tek büyük makine gibi çalışacak şekilde bağlanması; Çin bununla zayıf çipleri telafi ediyor."
             }
-          ],
-          "place": {
-            "name": "Pekin",
-            "lat": 39.9,
-            "lon": 116.41,
-            "region": "Çin"
-          }
+          ]
         }
       },
       "timeline": [
@@ -1221,18 +1221,18 @@
               "source": "The Guardian"
             }
           ],
-          "terms": [
-            {
-              "term": "Foro Penal",
-              "note": "A Venezuelan human rights group that tracks and publishes the names of political prisoners."
-            }
-          ],
           "place": {
             "name": "Caracas",
             "lat": 10.49,
             "lon": -66.88,
             "region": "Venezuela"
-          }
+          },
+          "terms": [
+            {
+              "term": "Foro Penal",
+              "note": "A Venezuelan human rights group that tracks and publishes the names of political prisoners."
+            }
+          ]
         },
         "tr": {
           "shortTitle": "Venezuela 1.200 kişiyi affetti",
@@ -1305,18 +1305,18 @@
               "source": "The Guardian"
             }
           ],
-          "terms": [
-            {
-              "term": "Foro Penal",
-              "note": "Siyasi tutukluları takip edip isimlerini yayımlayan Venezuelalı insan hakları örgütü."
-            }
-          ],
           "place": {
             "name": "Karakas",
             "lat": 10.49,
             "lon": -66.88,
             "region": "Venezuela"
-          }
+          },
+          "terms": [
+            {
+              "term": "Foro Penal",
+              "note": "Siyasi tutukluları takip edip isimlerini yayımlayan Venezuelalı insan hakları örgütü."
+            }
+          ]
         }
       },
       "timeline": [
@@ -1456,18 +1456,18 @@
               "source": "The Guardian"
             }
           ],
-          "terms": [
-            {
-              "term": "ombudsman",
-              "note": "An official who handles citizens’ rights complaints; on both sides they oversee prisoner-of-war exchanges."
-            }
-          ],
           "place": {
             "name": "Gomel",
             "lat": 52.44,
             "lon": 30.98,
             "region": "Belarus"
-          }
+          },
+          "terms": [
+            {
+              "term": "ombudsman",
+              "note": "An official who handles citizens’ rights complaints; on both sides they oversee prisoner-of-war exchanges."
+            }
+          ]
         },
         "tr": {
           "shortTitle": "Savaşın en büyük esir takası",
@@ -1540,18 +1540,18 @@
               "source": "The Guardian"
             }
           ],
-          "terms": [
-            {
-              "term": "ombudsman",
-              "note": "Vatandaşların hak şikâyetlerine bakan kamu denetçisi; iki ülkede de esir takaslarını yürütüyor."
-            }
-          ],
           "place": {
             "name": "Gomel",
             "lat": 52.44,
             "lon": 30.98,
             "region": "Belarus"
-          }
+          },
+          "terms": [
+            {
+              "term": "ombudsman",
+              "note": "Vatandaşların hak şikâyetlerine bakan kamu denetçisi; iki ülkede de esir takaslarını yürütüyor."
+            }
+          ]
         }
       },
       "timeline": [
@@ -1677,18 +1677,18 @@
               "source": "Eastern Coalfields"
             }
           ],
-          "terms": [
-            {
-              "term": "methane",
-              "note": "A flammable gas that collects in coal seams; if ventilation fails it can ignite and explode."
-            }
-          ],
           "place": {
             "name": "Kulti",
             "lat": 23.73,
             "lon": 86.85,
             "region": "West Bengal, India"
-          }
+          },
+          "terms": [
+            {
+              "term": "methane",
+              "note": "A flammable gas that collects in coal seams; if ventilation fails it can ignite and explode."
+            }
+          ]
         },
         "tr": {
           "shortTitle": "Madende kurtarma yarışı sürüyor",
@@ -1758,18 +1758,18 @@
               "source": "Eastern Coalfields"
             }
           ],
-          "terms": [
-            {
-              "term": "metan",
-              "note": "Kömür damarlarında biriken yanıcı gaz; havalandırma bozulursa tutuşup patlayabilir."
-            }
-          ],
           "place": {
             "name": "Kulti",
             "lat": 23.73,
             "lon": 86.85,
             "region": "Batı Bengal, Hindistan"
-          }
+          },
+          "terms": [
+            {
+              "term": "metan",
+              "note": "Kömür damarlarında biriken yanıcı gaz; havalandırma bozulursa tutuşup patlayabilir."
+            }
+          ]
         }
       },
       "timeline": [
@@ -1863,6 +1863,66 @@
           "question": "Venezuela’da Delcy Rodríguez yaklaşık kaç kişiyi affetti?",
           "options": ["300", "1.200", "9.000"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "euroleague-e2026-169",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "club",
+      "name": {
+        "en": "Anadolu Efes Istanbul",
+        "tr": "Anadolu Efes Istanbul"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Anadolu Efes Istanbul",
+        "ours": true,
+        "team": "anadolu-efes-istanbul"
+      },
+      "away": {
+        "name": "Partizan Mozzart Bet Belgrade",
+        "ours": false,
+        "team": "partizan-mozzart-bet-belgrade"
+      },
+      "startsAt": "2026-12-15T17:15:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/169"
+      }
+    },
+    {
+      "id": "euroleague-e2026-164",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "club",
+      "name": {
+        "en": "Fenerbahce Tarfin Istanbul",
+        "tr": "Fenerbahce Tarfin Istanbul"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Fenerbahce Tarfin Istanbul",
+        "ours": true,
+        "team": "fenerbahce-tarfin-istanbul"
+      },
+      "away": {
+        "name": "Hapoel IBI Tel Aviv",
+        "ours": false,
+        "team": "hapoel-ibi-tel-aviv"
+      },
+      "startsAt": "2026-12-15T19:15:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/164"
       }
     }
   ]
