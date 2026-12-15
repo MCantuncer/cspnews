@@ -1479,5 +1479,65 @@
         }
       }
     }
+  ],
+  "tonight": [
+    {
+      "id": "euroleague-e2026-169",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "club",
+      "name": {
+        "en": "Anadolu Efes Istanbul",
+        "tr": "Anadolu Efes Istanbul"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Anadolu Efes Istanbul",
+        "ours": true,
+        "team": "anadolu-efes-istanbul"
+      },
+      "away": {
+        "name": "Partizan Mozzart Bet Belgrade",
+        "ours": false,
+        "team": "partizan-mozzart-bet-belgrade"
+      },
+      "startsAt": "2026-12-15T17:15:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/169"
+      }
+    },
+    {
+      "id": "euroleague-e2026-164",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "club",
+      "name": {
+        "en": "Fenerbahce Tarfin Istanbul",
+        "tr": "Fenerbahce Tarfin Istanbul"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Fenerbahce Tarfin Istanbul",
+        "ours": true,
+        "team": "fenerbahce-tarfin-istanbul"
+      },
+      "away": {
+        "name": "Hapoel IBI Tel Aviv",
+        "ours": false,
+        "team": "hapoel-ibi-tel-aviv"
+      },
+      "startsAt": "2026-12-15T19:15:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/164"
+      }
+    }
   ]
 }
