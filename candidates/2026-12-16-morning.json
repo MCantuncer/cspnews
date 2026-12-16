@@ -4,13 +4,373 @@
     "slot": "morning",
     "publishAt": "2026-12-16T04:30:00.000Z"
   },
-  "generatedAt": "2026-12-16T03:45:49.967Z",
+  "generatedAt": "2026-12-16T03:58:12.133Z",
   "window": {
-    "since": "2026-12-15T13:45:49.967Z",
-    "until": "2026-12-16T03:45:49.967Z"
+    "since": "2026-12-15T13:58:12.133Z",
+    "until": "2026-12-16T03:58:12.133Z"
   },
   "sections": {
     "turkey": [
+      {
+        "storyId": "f98512fc2985e2d1",
+        "language": "tr",
+        "label": "confirmed",
+        "developing": false,
+        "reasons": [
+          "independent-sources",
+          "cross-camp"
+        ],
+        "score": 18.64,
+        "firstSeenAt": "2026-12-15T21:08:03.000Z",
+        "lastUpdatedAt": "2026-12-15T23:38:23.000Z",
+        "image": {
+          "url": "https://geoim.bloomberght.com/l/2026/12/16/ver1797369087/3797821/jpg/1280x720",
+          "sourceId": "bloomberg-ht",
+          "sourceName": "Bloomberg HT",
+          "articleUrl": "https://www.bloomberght.com/akaryakitta-otv-tutarlari-yeniden-belirlendi-3797821"
+        },
+        "sources": [
+          {
+            "id": "bloomberg-ht",
+            "name": "Bloomberg HT",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "aa-tr",
+            "name": "Anadolu Ajansı",
+            "camp": "state-wire",
+            "tier": "wire",
+            "confirms": true
+          },
+          {
+            "id": "ntv",
+            "name": "NTV",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "onedio",
+            "name": "Onedio",
+            "camp": "specialist",
+            "tier": "low",
+            "confirms": false
+          },
+          {
+            "id": "diken",
+            "name": "Diken",
+            "camp": "independent",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "cumhuriyet",
+            "name": "Cumhuriyet",
+            "camp": "opposition",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "haberturk",
+            "name": "Habertürk",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "a-haber",
+            "name": "A Haber",
+            "camp": "pro-government",
+            "tier": "partisan",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-15T21:08:03.000Z",
+            "sourceId": "bloomberg-ht"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-15T21:09:24.000Z",
+            "sourceId": "aa-tr"
+          },
+          {
+            "kind": "label-changed",
+            "at": "2026-12-15T21:09:24.000Z",
+            "from": "single-source",
+            "to": "confirmed"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-15T21:16:55.000Z",
+            "sourceId": "ntv"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-15T21:42:57.000Z",
+            "sourceId": "diken"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-15T21:46:00.000Z",
+            "sourceId": "cumhuriyet"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-15T21:48:28.000Z",
+            "sourceId": "haberturk"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-15T23:38:23.000Z",
+            "sourceId": "a-haber"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "bloomberg-ht",
+            "url": "https://www.bloomberght.com/akaryakitta-otv-tutarlari-yeniden-belirlendi-3797821",
+            "title": "Akaryakıtta ÖTV tutarları yeniden belirlendi",
+            "summary": "Resmi Gazete'de yayımlanan kararla motorinde ÖTV 16,0166 lira, 95 oktan benzinde 16,2777 lira, 98 oktan benzinde ise 16,9937 lira oldu.",
+            "publishedAt": "2026-12-15T21:08:03.000Z",
+            "imageUrl": "https://geoim.bloomberght.com/l/2026/12/16/ver1797369087/3797821/jpg/1280x720"
+          },
+          {
+            "sourceId": "aa-tr",
+            "url": "https://www.aa.com.tr/tr/ekonomi/bazi-akaryakit-urunlerinin-otvsi-pompa-fiyati-degismeyecek-sekilde-yeniden-belirlendi/4160561",
+            "title": "Bazı akaryakıt ürünlerinin ÖTV'si pompa fiyatı değişmeyecek şekilde yeniden belirlendi",
+            "summary": "Motorin ve benzinden alınan özel tüketim vergisi (ÖTV) tutarları, pompa fiyatlarında artış oluşturmayacak şekilde yeniden tespit edildi.",
+            "publishedAt": "2026-12-15T21:09:24.000Z"
+          },
+          {
+            "sourceId": "ntv",
+            "url": "https://www.ntv.com.tr/turkiye/benzin-ve-motorinde-otv-yeniden-belirlendi-1755710",
+            "title": "Benzin ve motorinde ÖTV yeniden belirlendi",
+            "summary": "Benzin ve motorinde özel tüketim vergisi (ÖTV) tutarları yeniden belirlendi.",
+            "publishedAt": "2026-12-15T21:16:55.000Z",
+            "imageUrl": "https://images.ntv.com.tr/images/thumbs_b_c_32a4b1b806b02815f25653ca5d9ce29c-413668.jpg"
+          },
+          {
+            "sourceId": "onedio",
+            "url": "https://onedio.com/haber/benzin-ve-motorinde-litre-basina-otv-tutarlari-yeniden-belirlendi-1403002",
+            "title": "Akaryakıtta ÖTV Artırıldı ve Beklenen İndirim Pompaya Yansımayacak",
+            "summary": "16 Aralık'ta pompaya yansıması beklenen akaryakıt indirimleri, Resmî Gazete'de yayımlanan bir Cumhurbaşkanı Kararı'yla artırılan ÖTV tutarlarıyla karşılandı. Karar hem motorini hem de benzin türlerini kapsıyor ve yayımlandığı gün yürürlüğe girdi. Kararın ayrıntıları, motorin için ocak ayında yapılması planlanan vergi artışının da öne çekildiğini gösteriyor.",
+            "publishedAt": "2026-12-15T21:23:41.000Z",
+            "imageUrl": "https://img-s1.onedio.com/id-6b21af9ea0be1e2a0eda3390/rev-0/w-1200/h-675/f-jpg/s-82b0be833e11d3ba6ed0a4d6c6d2c32e86fc579d.jpg"
+          },
+          {
+            "sourceId": "diken",
+            "url": "https://www.diken.com.tr/motorin-ve-benzine-indirim-yok-otv-zammi-var/",
+            "title": "Motorin ve benzine indirim yok, ÖTV zammı var",
+            "summary": "Motorin ve benzine indirim yok, ÖTV zammı var 16.12.2026 Diken Motorin ve benzinden alınan özel tüketim vergisine (ÖTV) zam geldi. Anadolu Ajansı'na göre bu 'yeniden belirleme' pompa fiyatlarına yansımayacak şekilde belirlendi. The post Motorin ve benzine indirim yok, ÖTV zammı var appeared first on #site_linkat 16.12.2026 .",
+            "publishedAt": "2026-12-15T21:42:57.000Z"
+          },
+          {
+            "sourceId": "cumhuriyet",
+            "url": "https://www.cumhuriyet.com.tr/ekonomi/resmi-gazete-de-yayimlandi-akaryakitta-otv-artirildi-2565309",
+            "title": "Resmi Gazete'de yayımlandı: Akaryakıtta ÖTV artırıldı!",
+            "summary": "Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı ile akaryakıtta ÖTV tutarları artırıldı. Yeni düzenlemeyle ÖTV tutarı 95 oktan benzinde 16,2777 TL, 98 oktan benzinde ise 16,9937 TL olarak belirlendi. Motorinde litre başına uygulanan ÖTV tutarı 16,0166 TL'ye, 95 oktan benzinde 16,2777 TL'ye, 98 oktan benzinde ise 16,9937 TL'ye yükseltildi.",
+            "publishedAt": "2026-12-15T21:46:00.000Z",
+            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/007a3828-0f4e-4619-a2fe-8e7430ab99f6.jpg"
+          },
+          {
+            "sourceId": "haberturk",
+            "url": "https://www.haberturk.com/ekonomi/son-dakika-benzin-ve-motorinin-otv-tutarlarina-guncelleme-3935262",
+            "title": "Benzin ve motorinin ÖTV tutarlarına güncelleme",
+            "summary": "Cumhurbaşkanı Kararı ile benzin ve motorinin litre başına alınan Özel Tüketim Vergisi (ÖTV) tutarları yeniden belirlendi",
+            "publishedAt": "2026-12-15T21:48:28.000Z",
+            "imageUrl": "https://im.haberturk.com/l/2026/12/16/ver1797371282/3935262/jpg/1920x1080"
+          },
+          {
+            "sourceId": "a-haber",
+            "url": "https://www.ahaber.com.tr/gundem/2026/12/16/akaryakitta-otv-duzenlemesi-resmi-gazetede",
+            "title": "Akaryakıtta ÖTV düzenlemesi Resmi Gazete'de",
+            "summary": "Motorin ve benzinden alınan Özel Tüketim Vergisi (ÖTV) tutarları, Cumhurbaşkanı Kararı ile yeniden belirlendi. Resmi Gazete'de yayımlanarak yürürlüğe giren düzenlemeyle motorinde ÖTV 16,0166 liraya,... Devamı için tıklayınız",
+            "publishedAt": "2026-12-15T23:38:23.000Z",
+            "imageUrl": "https://iaahbr.tmgrup.com.tr/c885cf/1200/1200/138/0/623/486?u=https://iahbr.tmgrup.com.tr/2026/12/16/akaryakitta-otv-duzenlemesi-resmi-gazetede-1797375233792.jpeg"
+          }
+        ]
+      },
+      {
+        "storyId": "202d5a0d54007d57",
+        "language": "tr",
+        "label": "confirmed",
+        "developing": false,
+        "reasons": [
+          "independent-sources",
+          "cross-camp"
+        ],
+        "score": 18.64,
+        "firstSeenAt": "2026-12-15T14:46:13.000Z",
+        "lastUpdatedAt": "2026-12-15T23:35:33.000Z",
+        "image": {
+          "url": "https://geoim.bloomberght.com/l/2026/12/15/ver1797348371/3797783/jpg/1280x720",
+          "sourceId": "bloomberg-ht",
+          "sourceName": "Bloomberg HT",
+          "articleUrl": "https://www.bloomberght.com/trump-f-35-ler-turkiye-ye-gonderilmeye-hazir-3797783"
+        },
+        "sources": [
+          {
+            "id": "a-haber",
+            "name": "A Haber",
+            "camp": "pro-government",
+            "tier": "partisan",
+            "confirms": true
+          },
+          {
+            "id": "bloomberg-ht",
+            "name": "Bloomberg HT",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "euronews-tr",
+            "name": "Euronews Türkçe",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "diken",
+            "name": "Diken",
+            "camp": "independent",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "haberturk",
+            "name": "Habertürk",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "bbc-turkce",
+            "name": "BBC Türkçe",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "dw-turkce",
+            "name": "DW Türkçe",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-15T14:46:13.000Z",
+            "sourceId": "a-haber"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-15T15:25:36.000Z",
+            "sourceId": "bloomberg-ht"
+          },
+          {
+            "kind": "label-changed",
+            "at": "2026-12-15T15:25:36.000Z",
+            "from": "single-source",
+            "to": "confirmed"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-15T15:41:41.000Z",
+            "sourceId": "euronews-tr"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-15T15:52:15.000Z",
+            "sourceId": "diken"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-15T16:15:28.000Z",
+            "sourceId": "haberturk"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-15T16:27:49.000Z",
+            "sourceId": "bbc-turkce"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-15T17:44:00.000Z",
+            "sourceId": "dw-turkce"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "a-haber",
+            "url": "https://www.ahaber.com.tr/gundem/2026/12/15/trumptan-turkiyeye-f-16-ve-f-35-mesaji-en-kisa-surede-teslim-edecegiz",
+            "title": "Trump'tan Türkiye'ye F-16 ve F-35 mesajı! \"En kısa sürede teslim edeceğiz\"",
+            "summary": "ABD'nin Miami kentinde düzenlenen G20 Liderler Zirvesi kapsamındaki programda konuşan ABD Başkanı Donald Trump, Türkiye'nin F-16 ve F-35 savaş uçaklarına ilişkin dikkat çeken açıklamalarda bulundu.... Devamı için tıklayınız",
+            "publishedAt": "2026-12-15T14:46:13.000Z",
+            "imageUrl": "https://iaahbr.tmgrup.com.tr/2b1323/0/0/0/0/2048/1395?u=https://iahbr.tmgrup.com.tr/2026/12/15/trumptan-turkiyeye-f-16-ve-f-35-mesaji-en-kisa-surede-teslim-edecegiz-1797348516425.jpeg"
+          },
+          {
+            "sourceId": "bloomberg-ht",
+            "url": "https://www.bloomberght.com/trump-f-35-ler-turkiye-ye-gonderilmeye-hazir-3797783",
+            "title": "Trump: F-35'ler Türkiye'ye gönderilmeye hazır",
+            "summary": "ABD Başkanı Donald Trump, G20'de düzenlenen \"Trump Yolu Anlaşmaları Bildirgesi\"nin imzalandığı törende Türkiye'nin F-35 ve F-16 savaş uçaklarını çok kısa sürede alacağını söyledi. Erdoğan ise Trump Yolu'na ilişkin gelişmelere katkı sunmaya hazır olduklarını belirtti.",
+            "publishedAt": "2026-12-15T15:25:36.000Z",
+            "imageUrl": "https://geoim.bloomberght.com/l/2026/12/15/ver1797348371/3797783/jpg/1280x720"
+          },
+          {
+            "sourceId": "euronews-tr",
+            "url": "https://tr.euronews.com/2026/12/15/zengezur-koridorunun-imza-toreninde-konusan-trumptan-turkiyeye-f-35-ve-f-16lariniz-hazir",
+            "title": "Zengezur Koridoru'nun imza töreninde konuşan Trump'tan Türkiye'ye: 'F-35 ve F-16'larınız hazır'",
+            "summary": "Trump, Erdoğan için, \"Çok saygı duyulan çok güçlü bir adam. Çok güçlü bir ordusu olan, çok güçlü bir lider. Tüm dünyada saygı görüyorsunuz, bunu söylemeliyim,\" ifadelerini kullandı.",
+            "publishedAt": "2026-12-15T15:41:41.000Z"
+          },
+          {
+            "sourceId": "diken",
+            "url": "https://www.diken.com.tr/trump-erdogan-s-400-meselesini-cozdu-f-35ler-hazir/",
+            "title": "Trump: Erdoğan S-400 meselesini çözdü, F-35'ler hazır",
+            "summary": "Trump: Erdoğan S-400 meselesini çözdü, F-35'ler hazır 15.12.2026 Diken ABD Başkanı Donald Trump, Cumhurbaşkanı Tayyip Erdoğan'a hitaben \"F-35'leriniz hazır. F-16'larınız da hazır. Çok çabuk alacaksınız bu uçakları\" dedi. The post Trump: Erdoğan S-400 meselesini çözdü, F-35'ler hazır appeared first on #site_linkat 15.12.2026 .",
+            "publishedAt": "2026-12-15T15:52:15.000Z"
+          },
+          {
+            "sourceId": "haberturk",
+            "url": "https://www.haberturk.com/dunya/son-dakika-trump-tan-erdogan-a-f-35f-16-lar-hazir-3935213",
+            "title": "Trump'tan Erdoğan'a: F-35/F-16'lar hazır",
+            "summary": "Son dakika... ABD Başkanı Trump, \"F-35/F-16'lar hazır. Uçakları Türkiye'ye en kısa sürede teslim edeceğiz\" dedi. Trump, \"S-400 sorunu çözüldü mü?\" sorusuna \"Evet, Cumhurbaşkanı Erdoğan bu sorunu çözdü. Türkiye, bir NATO üyesi, tipik bir üye değil, NATO'nun iyi bir üyesi. Türkiye’nin ordusu dünyanın en güçlü ordularından biri\" yanıtını verdi.",
+            "publishedAt": "2026-12-15T16:15:28.000Z",
+            "imageUrl": "https://im.haberturk.com/l/2026/12/15/ver1797351137/3935213/jpg/1920x1080"
+          },
+          {
+            "sourceId": "bbc-turkce",
+            "url": "https://www.bbc.com/turkce/articles/cq98x661lyn6o?at_medium=RSS&at_campaign=rss",
+            "title": "Trump: Türkiye çok sayıda F-35 istiyor, S-400 meselesini çözmeyi kabul ettiler",
+            "summary": "ABD Başkanı Donald Trump, Cumhurbaşkanı Recep Tayyip Erdoğan ile yaptığı ikili görüşmenin ardından, Türkiye'nin çok sayıda F-35 savaş uçağı istediğini söyledi ve \"Bu yüzden onlarla müzakere ediyoruz\" dedi.",
+            "publishedAt": "2026-12-15T16:27:49.000Z",
+            "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0c1d/live/b95d03c0-f857-11f1-8532-635291c868b6.jpg"
+          },
+          {
+            "sourceId": "dw-turkce",
+            "url": "https://www.dw.com/tr/trump-tan-erdo%C4%9Fan-a-f-35-ve-f-16-lar-haz%C4%B1r/a-80234093?maca=tur-rss-tur-all-1495-rdf",
+            "title": "Trump’tan Erdoğan’a: F-35 ve F-16'lar hazır",
+            "summary": "ABD Başkanı Trump, F-35 ve F-16'ların hazır olduğunu ve kısa sürede Türkiye'ye teslim edileceğini söyledi. Trump Erdoğan'a övgülerini de sürdürdü, \"Çoğunlukla NATO bir işi beceremediği zaman biz kendisini ararız\" dedi.",
+            "publishedAt": "2026-12-15T17:44:00.000Z"
+          },
+          {
+            "sourceId": "bbc-turkce",
+            "url": "https://www.bbc.com/turkce/articles/c62e89w8xwz2o?at_medium=RSS&at_campaign=rss",
+            "title": "Zengezur Koridoru imza töreninde Trump'tan 'F-35'ler teslime hazır' mesajı",
+            "summary": "ABD, Türkiye, Azerbaycan, Ermenistan, Kazakistan ve Özbekistan, \"Uluslararası Barış ve Refah için Trump Yolu\" (TRIPP) transit koridorunu destekleyen bir bildiri imzaladı. Törende konuşan Donald Trump, Azerbaycan-Ermenistan anlaşması için Cumhurbaşkanı Erdoğan'a da teşekkür etti ve F-35'lerin de \"teslime hazır\" olduğunu söyledi.",
+            "publishedAt": "2026-12-15T23:35:33.000Z",
+            "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4ed9/live/cc884ce0-f89b-11f1-bf9a-b5a2f62eb40e.png"
+          }
+        ]
+      },
       {
         "storyId": "9939cbb4a6e92359",
         "language": "tr",
@@ -20,7 +380,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 18.41,
+        "score": 18.39,
         "firstSeenAt": "2026-12-15T14:24:01.000Z",
         "lastUpdatedAt": "2026-12-15T20:39:35.000Z",
         "image": {
@@ -190,7 +550,7 @@
         ]
       },
       {
-        "storyId": "f98512fc2985e2d1",
+        "storyId": "6d7882bc53ef1870",
         "language": "tr",
         "label": "confirmed",
         "developing": false,
@@ -198,28 +558,49 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 16.66,
-        "firstSeenAt": "2026-12-15T21:08:03.000Z",
-        "lastUpdatedAt": "2026-12-15T23:38:23.000Z",
+        "score": 18.34,
+        "firstSeenAt": "2026-12-15T15:00:19.000Z",
+        "lastUpdatedAt": "2026-12-15T20:02:56.000Z",
         "image": {
-          "url": "https://geoim.bloomberght.com/l/2026/12/16/ver1797369087/3797821/jpg/1280x720",
-          "sourceId": "bloomberg-ht",
-          "sourceName": "Bloomberg HT",
-          "articleUrl": "https://www.bloomberght.com/akaryakitta-otv-tutarlari-yeniden-belirlendi-3797821"
+          "url": "https://im.haberturk.com/l/2026/12/15/ver1797351803/3935210/jpg/1920x1080",
+          "sourceId": "haberturk",
+          "sourceName": "Habertürk",
+          "articleUrl": "https://www.haberturk.com/gundem/son-dakika-rojin-sorusturmasinda-9-gorevliye-iddianame-3935210"
         },
         "sources": [
           {
-            "id": "bloomberg-ht",
-            "name": "Bloomberg HT",
+            "id": "sabah",
+            "name": "Sabah",
+            "camp": "pro-government",
+            "tier": "partisan",
+            "confirms": true
+          },
+          {
+            "id": "haberturk",
+            "name": "Habertürk",
             "camp": "mainstream",
             "tier": "established",
             "confirms": true
           },
           {
-            "id": "aa-tr",
-            "name": "Anadolu Ajansı",
-            "camp": "state-wire",
-            "tier": "wire",
+            "id": "diken",
+            "name": "Diken",
+            "camp": "independent",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "a-haber",
+            "name": "A Haber",
+            "camp": "pro-government",
+            "tier": "partisan",
+            "confirms": false
+          },
+          {
+            "id": "sozcu",
+            "name": "Sözcü",
+            "camp": "opposition",
+            "tier": "partisan",
             "confirms": true
           },
           {
@@ -230,174 +611,9 @@
             "confirms": true
           },
           {
-            "id": "onedio",
-            "name": "Onedio",
-            "camp": "specialist",
-            "tier": "low",
-            "confirms": false
-          },
-          {
-            "id": "cumhuriyet",
-            "name": "Cumhuriyet",
-            "camp": "opposition",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "haberturk",
-            "name": "Habertürk",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "a-haber",
-            "name": "A Haber",
-            "camp": "pro-government",
-            "tier": "partisan",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-15T21:08:03.000Z",
-            "sourceId": "bloomberg-ht"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-15T21:09:24.000Z",
-            "sourceId": "aa-tr"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-15T21:09:24.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-15T21:16:55.000Z",
-            "sourceId": "ntv"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-15T21:46:00.000Z",
-            "sourceId": "cumhuriyet"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-15T21:48:28.000Z",
-            "sourceId": "haberturk"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-15T23:38:23.000Z",
-            "sourceId": "a-haber"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "bloomberg-ht",
-            "url": "https://www.bloomberght.com/akaryakitta-otv-tutarlari-yeniden-belirlendi-3797821",
-            "title": "Akaryakıtta ÖTV tutarları yeniden belirlendi",
-            "summary": "Resmi Gazete'de yayımlanan kararla motorinde ÖTV 16,0166 lira, 95 oktan benzinde 16,2777 lira, 98 oktan benzinde ise 16,9937 lira oldu.",
-            "publishedAt": "2026-12-15T21:08:03.000Z",
-            "imageUrl": "https://geoim.bloomberght.com/l/2026/12/16/ver1797369087/3797821/jpg/1280x720"
-          },
-          {
-            "sourceId": "aa-tr",
-            "url": "https://www.aa.com.tr/tr/ekonomi/bazi-akaryakit-urunlerinin-otvsi-pompa-fiyati-degismeyecek-sekilde-yeniden-belirlendi/4160561",
-            "title": "Bazı akaryakıt ürünlerinin ÖTV'si pompa fiyatı değişmeyecek şekilde yeniden belirlendi",
-            "summary": "Motorin ve benzinden alınan özel tüketim vergisi (ÖTV) tutarları, pompa fiyatlarında artış oluşturmayacak şekilde yeniden tespit edildi.",
-            "publishedAt": "2026-12-15T21:09:24.000Z"
-          },
-          {
-            "sourceId": "ntv",
-            "url": "https://www.ntv.com.tr/turkiye/benzin-ve-motorinde-otv-yeniden-belirlendi-1755710",
-            "title": "Benzin ve motorinde ÖTV yeniden belirlendi",
-            "summary": "Benzin ve motorinde özel tüketim vergisi (ÖTV) tutarları yeniden belirlendi.",
-            "publishedAt": "2026-12-15T21:16:55.000Z",
-            "imageUrl": "https://images.ntv.com.tr/images/thumbs_b_c_32a4b1b806b02815f25653ca5d9ce29c-413668.jpg"
-          },
-          {
-            "sourceId": "onedio",
-            "url": "https://onedio.com/haber/benzin-ve-motorinde-litre-basina-otv-tutarlari-yeniden-belirlendi-1403002",
-            "title": "Akaryakıtta ÖTV Artırıldı ve Beklenen İndirim Pompaya Yansımayacak",
-            "summary": "16 Aralık'ta pompaya yansıması beklenen akaryakıt indirimleri, Resmî Gazete'de yayımlanan bir Cumhurbaşkanı Kararı'yla artırılan ÖTV tutarlarıyla karşılandı. Karar hem motorini hem de benzin türlerini kapsıyor ve yayımlandığı gün yürürlüğe girdi. Kararın ayrıntıları, motorin için ocak ayında yapılması planlanan vergi artışının da öne çekildiğini gösteriyor.",
-            "publishedAt": "2026-12-15T21:23:41.000Z",
-            "imageUrl": "https://img-s1.onedio.com/id-6b21af9ea0be1e2a0eda3390/rev-0/w-1200/h-675/f-jpg/s-82b0be833e11d3ba6ed0a4d6c6d2c32e86fc579d.jpg"
-          },
-          {
-            "sourceId": "cumhuriyet",
-            "url": "https://www.cumhuriyet.com.tr/ekonomi/resmi-gazete-de-yayimlandi-akaryakitta-otv-artirildi-2565309",
-            "title": "Resmi Gazete'de yayımlandı: Akaryakıtta ÖTV artırıldı!",
-            "summary": "Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı ile akaryakıtta ÖTV tutarları artırıldı. Yeni düzenlemeyle ÖTV tutarı 95 oktan benzinde 16,2777 TL, 98 oktan benzinde ise 16,9937 TL olarak belirlendi. Motorinde litre başına uygulanan ÖTV tutarı 16,0166 TL'ye, 95 oktan benzinde 16,2777 TL'ye, 98 oktan benzinde ise 16,9937 TL'ye yükseltildi.",
-            "publishedAt": "2026-12-15T21:46:00.000Z",
-            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/007a3828-0f4e-4619-a2fe-8e7430ab99f6.jpg"
-          },
-          {
-            "sourceId": "haberturk",
-            "url": "https://www.haberturk.com/ekonomi/son-dakika-benzin-ve-motorinin-otv-tutarlarina-guncelleme-3935262",
-            "title": "Benzin ve motorinin ÖTV tutarlarına güncelleme",
-            "summary": "Cumhurbaşkanı Kararı ile benzin ve motorinin litre başına alınan Özel Tüketim Vergisi (ÖTV) tutarları yeniden belirlendi",
-            "publishedAt": "2026-12-15T21:48:28.000Z",
-            "imageUrl": "https://im.haberturk.com/l/2026/12/16/ver1797371282/3935262/jpg/1920x1080"
-          },
-          {
-            "sourceId": "a-haber",
-            "url": "https://www.ahaber.com.tr/gundem/2026/12/16/akaryakitta-otv-duzenlemesi-resmi-gazetede",
-            "title": "Akaryakıtta ÖTV düzenlemesi Resmi Gazete'de",
-            "summary": "Motorin ve benzinden alınan Özel Tüketim Vergisi (ÖTV) tutarları, Cumhurbaşkanı Kararı ile yeniden belirlendi. Resmi Gazete'de yayımlanarak yürürlüğe giren düzenlemeyle motorinde ÖTV 16,0166 liraya,... Devamı için tıklayınız",
-            "publishedAt": "2026-12-15T23:38:23.000Z",
-            "imageUrl": "https://iaahbr.tmgrup.com.tr/c885cf/1200/1200/138/0/623/486?u=https://iahbr.tmgrup.com.tr/2026/12/16/akaryakitta-otv-duzenlemesi-resmi-gazetede-1797375233792.jpeg"
-          }
-        ]
-      },
-      {
-        "storyId": "202d5a0d54007d57",
-        "language": "tr",
-        "label": "confirmed",
-        "developing": false,
-        "reasons": [
-          "independent-sources",
-          "cross-camp"
-        ],
-        "score": 16.65,
-        "firstSeenAt": "2026-12-15T14:46:13.000Z",
-        "lastUpdatedAt": "2026-12-15T23:35:33.000Z",
-        "image": {
-          "url": "https://geoim.bloomberght.com/l/2026/12/15/ver1797348371/3797783/jpg/1280x720",
-          "sourceId": "bloomberg-ht",
-          "sourceName": "Bloomberg HT",
-          "articleUrl": "https://www.bloomberght.com/trump-f-35-ler-turkiye-ye-gonderilmeye-hazir-3797783"
-        },
-        "sources": [
-          {
-            "id": "a-haber",
-            "name": "A Haber",
-            "camp": "pro-government",
-            "tier": "partisan",
-            "confirms": true
-          },
-          {
-            "id": "bloomberg-ht",
-            "name": "Bloomberg HT",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "euronews-tr",
-            "name": "Euronews Türkçe",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "haberturk",
-            "name": "Habertürk",
-            "camp": "mainstream",
+            "id": "medyascope",
+            "name": "Medyascope",
+            "camp": "independent",
             "tier": "established",
             "confirms": true
           },
@@ -407,107 +623,113 @@
             "camp": "international",
             "tier": "established",
             "confirms": true
-          },
-          {
-            "id": "dw-turkce",
-            "name": "DW Türkçe",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
           }
         ],
         "timeline": [
           {
             "kind": "first-reported",
-            "at": "2026-12-15T14:46:13.000Z",
-            "sourceId": "a-haber"
+            "at": "2026-12-15T15:00:19.000Z",
+            "sourceId": "sabah"
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-15T15:25:36.000Z",
-            "sourceId": "bloomberg-ht"
+            "at": "2026-12-15T16:24:05.000Z",
+            "sourceId": "haberturk"
           },
           {
             "kind": "label-changed",
-            "at": "2026-12-15T15:25:36.000Z",
+            "at": "2026-12-15T16:24:05.000Z",
             "from": "single-source",
             "to": "confirmed"
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-15T15:41:41.000Z",
-            "sourceId": "euronews-tr"
+            "at": "2026-12-15T16:36:38.000Z",
+            "sourceId": "diken"
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-15T16:15:28.000Z",
-            "sourceId": "haberturk"
+            "at": "2026-12-15T17:15:05.000Z",
+            "sourceId": "sozcu"
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-15T16:27:49.000Z",
+            "at": "2026-12-15T18:45:23.000Z",
+            "sourceId": "ntv"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-15T19:50:09.000Z",
+            "sourceId": "medyascope"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-15T20:02:56.000Z",
             "sourceId": "bbc-turkce"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-15T17:44:00.000Z",
-            "sourceId": "dw-turkce"
           }
         ],
         "articles": [
           {
-            "sourceId": "a-haber",
-            "url": "https://www.ahaber.com.tr/gundem/2026/12/15/trumptan-turkiyeye-f-16-ve-f-35-mesaji-en-kisa-surede-teslim-edecegiz",
-            "title": "Trump'tan Türkiye'ye F-16 ve F-35 mesajı! \"En kısa sürede teslim edeceğiz\"",
-            "summary": "ABD'nin Miami kentinde düzenlenen G20 Liderler Zirvesi kapsamındaki programda konuşan ABD Başkanı Donald Trump, Türkiye'nin F-16 ve F-35 savaş uçaklarına ilişkin dikkat çeken açıklamalarda bulundu.... Devamı için tıklayınız",
-            "publishedAt": "2026-12-15T14:46:13.000Z",
-            "imageUrl": "https://iaahbr.tmgrup.com.tr/2b1323/0/0/0/0/2048/1395?u=https://iahbr.tmgrup.com.tr/2026/12/15/trumptan-turkiyeye-f-16-ve-f-35-mesaji-en-kisa-surede-teslim-edecegiz-1797348516425.jpeg"
-          },
-          {
-            "sourceId": "bloomberg-ht",
-            "url": "https://www.bloomberght.com/trump-f-35-ler-turkiye-ye-gonderilmeye-hazir-3797783",
-            "title": "Trump: F-35'ler Türkiye'ye gönderilmeye hazır",
-            "summary": "ABD Başkanı Donald Trump, G20'de düzenlenen \"Trump Yolu Anlaşmaları Bildirgesi\"nin imzalandığı törende Türkiye'nin F-35 ve F-16 savaş uçaklarını çok kısa sürede alacağını söyledi. Erdoğan ise Trump Yolu'na ilişkin gelişmelere katkı sunmaya hazır olduklarını belirtti.",
-            "publishedAt": "2026-12-15T15:25:36.000Z",
-            "imageUrl": "https://geoim.bloomberght.com/l/2026/12/15/ver1797348371/3797783/jpg/1280x720"
-          },
-          {
-            "sourceId": "euronews-tr",
-            "url": "https://tr.euronews.com/2026/12/15/zengezur-koridorunun-imza-toreninde-konusan-trumptan-turkiyeye-f-35-ve-f-16lariniz-hazir",
-            "title": "Zengezur Koridoru'nun imza töreninde konuşan Trump'tan Türkiye'ye: 'F-35 ve F-16'larınız hazır'",
-            "summary": "Trump, Erdoğan için, \"Çok saygı duyulan çok güçlü bir adam. Çok güçlü bir ordusu olan, çok güçlü bir lider. Tüm dünyada saygı görüyorsunuz, bunu söylemeliyim,\" ifadelerini kullandı.",
-            "publishedAt": "2026-12-15T15:41:41.000Z"
+            "sourceId": "sabah",
+            "url": "https://www.sabah.com.tr/yasam/rojin-kabais-sorusturmasinda-yurt-gorevlisi-9-kisi-hakkinda-dava-7722704",
+            "title": "Rojin Kabaiş soruşturmasında yeni gelişme: 9 kişi hakkında dava!",
+            "summary": "27 Eylül 2024’te kaldığı yurttan ayrıldıktan sonra kaybolan 21 yaşındaki Rojin Kabaiş’in cansız bedeni bulunmuştu. Olayla ilgili soruşturmada yeni bir gelişme yaşanırken, aralarında yurt görevlilerinin... Devamı için tıklayınız",
+            "publishedAt": "2026-12-15T15:00:19.000Z",
+            "imageUrl": "https://iasbh.tmgrup.com.tr/b3c9dc/1200/675/16/0/718/395?u=https://isbh.tmgrup.com.tr/sbh/2026/12/15/rojin-kabais-sorusturmasinda-yeni-gelisme-yurt-gorevlisi-9-kisi-hakkinda-dava-1797348000079.jpeg"
           },
           {
             "sourceId": "haberturk",
-            "url": "https://www.haberturk.com/dunya/son-dakika-trump-tan-erdogan-a-f-35f-16-lar-hazir-3935213",
-            "title": "Trump'tan Erdoğan'a: F-35/F-16'lar hazır",
-            "summary": "Son dakika... ABD Başkanı Trump, \"F-35/F-16'lar hazır. Uçakları Türkiye'ye en kısa sürede teslim edeceğiz\" dedi. Trump, \"S-400 sorunu çözüldü mü?\" sorusuna \"Evet, Cumhurbaşkanı Erdoğan bu sorunu çözdü. Türkiye, bir NATO üyesi, tipik bir üye değil, NATO'nun iyi bir üyesi. Türkiye’nin ordusu dünyanın en güçlü ordularından biri\" yanıtını verdi.",
-            "publishedAt": "2026-12-15T16:15:28.000Z",
-            "imageUrl": "https://im.haberturk.com/l/2026/12/15/ver1797351137/3935213/jpg/1920x1080"
+            "url": "https://www.haberturk.com/gundem/son-dakika-rojin-sorusturmasinda-9-gorevliye-iddianame-3935210",
+            "title": "Rojin soruşturmasında 9 görevliye iddianame",
+            "summary": "Van'da iki yıl önce cansız bedeni göl kıyısında bulunan üniversite öğrencisi Rojin Kabaiş'in ölümüne ilişkin soruşturmada 9 yurt ve güvenlik görevlisi hakkında iddianame hazırlandı. Şüphelilerin 3 aydan 1 yıla kadar hapisle cezalandırılmaları talep edildi",
+            "publishedAt": "2026-12-15T16:24:05.000Z",
+            "imageUrl": "https://im.haberturk.com/l/2026/12/15/ver1797351803/3935210/jpg/1920x1080"
+          },
+          {
+            "sourceId": "diken",
+            "url": "https://www.diken.com.tr/rojin-kabais-sorusturmasi-dokuz-yurt-gorevlisi-hakkinda-iddianame/",
+            "title": "Rojin Kabaiş soruşturması: Dokuz yurt görevlisi hakkında iddianame",
+            "summary": "Rojin Kabaiş soruşturması: Dokuz yurt görevlisi hakkında iddianame 15.12.2026 Diken 21 yaşındaki üniversite öğrencisi Rojin Kabaiş'in ölümüne ilişkin soruşturma kapsamında dokuz yurt ve güvenlik görevlisi hakkında iddianame hazırlandı. The post Rojin Kabaiş soruşturması: Dokuz yurt görevlisi hakkında iddianame appeared first on #site_linkat 15.12.2026 .",
+            "publishedAt": "2026-12-15T16:36:38.000Z"
+          },
+          {
+            "sourceId": "a-haber",
+            "url": "https://www.ahaber.com.tr/gundem/2026/12/15/rojin-kabais-sorusturmasinda-yeni-gelisme-9-gorevli-hakkinda-iddianame-hazir",
+            "title": "Rojin Kabaiş soruşturmasında yeni gelişme! 9 görevli hakkında iddianame hazır",
+            "summary": "Van'da iki yıl önce Van Gölü kıyısında cansız bedeni bulunan 21 yaşındaki üniversite öğrencisi Rojin Kabaiş'in ölümüne ilişkin soruşturmada yeni bir gelişme yaşandı. Van Cumhuriyet Başsavcılığı... Devamı için tıklayınız",
+            "publishedAt": "2026-12-15T16:38:42.000Z",
+            "imageUrl": "https://iaahbr.tmgrup.com.tr/bf7243/0/0/0/0/1204/1600?u=https://iahbr.tmgrup.com.tr/2026/12/15/rojin-kabais-sorusturmasinda-yeni-gelisme-9-gorevli-hakkinda-iddianame-hazir-1797352692463.jpg"
+          },
+          {
+            "sourceId": "sozcu",
+            "url": "https://www.sozcu.com.tr/rojin-kabais-dosyasinda-iddianame-duzenlendi-p389907",
+            "title": "Rojin Kabaiş soruşturmasında yeni gelişme: 9 kişi için hapis talebi",
+            "summary": "Van'da iki yıl önce göl kıyısında cansız bedeni bulunan üniversite öğrencisi Rojin Kabaiş'in ölümüne ilişkin soruşturma ...",
+            "publishedAt": "2026-12-15T17:15:05.000Z",
+            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2025/12/rojin-kabais-spot-1jfif-bncTahzwj0KxBVWk8RyrjQ.jfif"
+          },
+          {
+            "sourceId": "ntv",
+            "url": "https://www.ntv.com.tr/turkiye/rojin-kabais-sorusturmasi-9-yurt-ve-guvenlik-personeli-hakkinda-iddianame-hazirlandi-1755697",
+            "title": "Rojin Kabaiş soruşturması. 9 yurt ve güvenlik personeli hakkında iddianame hazırlandı",
+            "summary": "Rojin Kabaiş'in ölümüne ilişkin soruşturmada, yurt ve güvenlik görevlisi 9 kişi hakkında iddianame hazırlandı.",
+            "publishedAt": "2026-12-15T18:45:23.000Z",
+            "imageUrl": "https://images.ntv.com.tr/images/rojinkabai_C5_9F-485812-743003.png"
+          },
+          {
+            "sourceId": "medyascope",
+            "url": "https://medyascope.tv/2026/12/15/rojin-kabais-sorusturmasi-9-yurt-ve-guvenlik-gorevlisi-hakkinda-iddianame-hazirlandi/",
+            "title": "Rojin Kabaiş soruşturması: 9 yurt ve güvenlik görevlisi hakkında iddianame hazırlandı",
+            "summary": "Rojin Kabaiş’e yönelik yürütülen soruşturma kapsamında dokuz yurt ve güvenlik görevlisi hakkında iddianame hazırlandı. Rojin Kabaiş soruşturması: 9 yurt ve güvenlik görevlisi hakkında iddianame hazırlandı Medyascope",
+            "publishedAt": "2026-12-15T19:50:09.000Z"
           },
           {
             "sourceId": "bbc-turkce",
-            "url": "https://www.bbc.com/turkce/articles/cq98x661lyn6o?at_medium=RSS&at_campaign=rss",
-            "title": "Trump: Türkiye çok sayıda F-35 istiyor, S-400 meselesini çözmeyi kabul ettiler",
-            "summary": "ABD Başkanı Donald Trump, Cumhurbaşkanı Recep Tayyip Erdoğan ile yaptığı ikili görüşmenin ardından, Türkiye'nin çok sayıda F-35 savaş uçağı istediğini söyledi ve \"Bu yüzden onlarla müzakere ediyoruz\" dedi.",
-            "publishedAt": "2026-12-15T16:27:49.000Z",
-            "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0c1d/live/b95d03c0-f857-11f1-8532-635291c868b6.jpg"
-          },
-          {
-            "sourceId": "dw-turkce",
-            "url": "https://www.dw.com/tr/trump-tan-erdo%C4%9Fan-a-f-35-ve-f-16-lar-haz%C4%B1r/a-80234093?maca=tur-rss-tur-all-1495-rdf",
-            "title": "Trump’tan Erdoğan’a: F-35 ve F-16'lar hazır",
-            "summary": "ABD Başkanı Trump, F-35 ve F-16'ların hazır olduğunu ve kısa sürede Türkiye'ye teslim edileceğini söyledi. Trump Erdoğan'a övgülerini de sürdürdü, \"Çoğunlukla NATO bir işi beceremediği zaman biz kendisini ararız\" dedi.",
-            "publishedAt": "2026-12-15T17:44:00.000Z"
-          },
-          {
-            "sourceId": "bbc-turkce",
-            "url": "https://www.bbc.com/turkce/articles/c62e89w8xwz2o?at_medium=RSS&at_campaign=rss",
-            "title": "Zengezur Koridoru imza töreninde Trump'tan 'F-35'ler teslime hazır' mesajı",
-            "summary": "ABD, Türkiye, Azerbaycan, Ermenistan, Kazakistan ve Özbekistan, \"Uluslararası Barış ve Refah için Trump Yolu\" (TRIPP) transit koridorunu destekleyen bir bildiri imzaladı. Törende konuşan Donald Trump, Azerbaycan-Ermenistan anlaşması için Cumhurbaşkanı Erdoğan'a da teşekkür etti ve F-35'lerin de \"teslime hazır\" olduğunu söyledi.",
-            "publishedAt": "2026-12-15T23:35:33.000Z",
-            "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4ed9/live/cc884ce0-f89b-11f1-bf9a-b5a2f62eb40e.png"
+            "url": "https://www.bbc.com/turkce/articles/cvp86g5d64dyo?at_medium=RSS&at_campaign=rss",
+            "title": "Rojin Kabaiş iddianamesi: Dokuz yurt çalışanına suçlama",
+            "summary": "Van Cumhuriyet Başsavcılığı, Van Yüzüncü Yıl Üniversitesi öğrencisi Rojin Kabaiş'in ölümüyle ilgili iddianameyi tamamladı. Dokuz yurt görevlisi ve güvenlik görevlisinin \"görevi kötüye kullanmak\" suçundan üç aydan bir yıla kadar hapisle cezalandırılmalarını talep etti.",
+            "publishedAt": "2026-12-15T20:02:56.000Z",
+            "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/088a/live/8a678e80-f8a9-11f1-8195-9b194497d3ab.jpg"
           }
         ]
       },
@@ -521,9 +743,9 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 14.85,
+        "score": 14.99,
         "firstSeenAt": "2026-12-15T20:29:00.000Z",
-        "lastUpdatedAt": "2026-12-16T01:59:15.000Z",
+        "lastUpdatedAt": "2026-12-16T03:51:39.000Z",
         "image": {
           "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b21a32a9a7be0d9c9fab59e.jpg",
           "sourceId": "hurriyet",
@@ -693,6 +915,14 @@
             "summary": "ABD'nin ev sahipliğinde Miami'de gerçekleştirilen G20 Liderler Zirvesi sona erdi. Zirvenin ardından yayımlanan 'Doral Deklarasyonu'nda, güçlü ve kalıcı ekonomik büyümenin sağlanması, enerji güvenliğinin artırılması ve yapay zekanın güvenli kullanılması vurgulandı.",
             "publishedAt": "2026-12-16T01:59:15.000Z",
             "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b21f0729a08a601f67d2d7e.jpg"
+          },
+          {
+            "sourceId": "sozcu",
+            "url": "https://www.sozcu.com.tr/erdogan-g20-kapanisinda-turkiye-tabelasini-korumasina-verdi-p389976",
+            "title": "G20 Zirvesi’nde dikkat çeken detay: Cumhurbaşkanı Erdoğan ‘Türkiye’ tabelasını korumasına verdi",
+            "summary": "ABD'nin Miami kentindeki 21. G20 Liderler Zirvesi'nin kapanışında Cumhurbaşkanı Erdoğan, önündeki “Türkiye” yazılı isiml...",
+            "publishedAt": "2026-12-16T03:51:39.000Z",
+            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/638jpg-Bkmdfer2IEW2vJ7VoGz-cw.jpg"
           }
         ]
       },
@@ -706,7 +936,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 14.63,
+        "score": 14.61,
         "firstSeenAt": "2026-12-15T17:04:00.000Z",
         "lastUpdatedAt": "2026-12-15T23:17:42.000Z",
         "image": {
@@ -845,152 +1075,6 @@
         ]
       },
       {
-        "storyId": "6d7882bc53ef1870",
-        "language": "tr",
-        "label": "confirmed",
-        "developing": false,
-        "reasons": [
-          "independent-sources",
-          "cross-camp"
-        ],
-        "score": 14.36,
-        "firstSeenAt": "2026-12-15T15:00:19.000Z",
-        "lastUpdatedAt": "2026-12-15T20:02:56.000Z",
-        "image": {
-          "url": "https://im.haberturk.com/l/2026/12/15/ver1797351803/3935210/jpg/1920x1080",
-          "sourceId": "haberturk",
-          "sourceName": "Habertürk",
-          "articleUrl": "https://www.haberturk.com/gundem/son-dakika-rojin-sorusturmasinda-9-gorevliye-iddianame-3935210"
-        },
-        "sources": [
-          {
-            "id": "sabah",
-            "name": "Sabah",
-            "camp": "pro-government",
-            "tier": "partisan",
-            "confirms": true
-          },
-          {
-            "id": "haberturk",
-            "name": "Habertürk",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "a-haber",
-            "name": "A Haber",
-            "camp": "pro-government",
-            "tier": "partisan",
-            "confirms": false
-          },
-          {
-            "id": "sozcu",
-            "name": "Sözcü",
-            "camp": "opposition",
-            "tier": "partisan",
-            "confirms": true
-          },
-          {
-            "id": "ntv",
-            "name": "NTV",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "bbc-turkce",
-            "name": "BBC Türkçe",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-15T15:00:19.000Z",
-            "sourceId": "sabah"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-15T16:24:05.000Z",
-            "sourceId": "haberturk"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-15T16:24:05.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-15T17:15:05.000Z",
-            "sourceId": "sozcu"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-15T18:45:23.000Z",
-            "sourceId": "ntv"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-15T20:02:56.000Z",
-            "sourceId": "bbc-turkce"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "sabah",
-            "url": "https://www.sabah.com.tr/yasam/rojin-kabais-sorusturmasinda-yurt-gorevlisi-9-kisi-hakkinda-dava-7722704",
-            "title": "Rojin Kabaiş soruşturmasında yeni gelişme: 9 kişi hakkında dava!",
-            "summary": "27 Eylül 2024’te kaldığı yurttan ayrıldıktan sonra kaybolan 21 yaşındaki Rojin Kabaiş’in cansız bedeni bulunmuştu. Olayla ilgili soruşturmada yeni bir gelişme yaşanırken, aralarında yurt görevlilerinin... Devamı için tıklayınız",
-            "publishedAt": "2026-12-15T15:00:19.000Z",
-            "imageUrl": "https://iasbh.tmgrup.com.tr/b3c9dc/1200/675/16/0/718/395?u=https://isbh.tmgrup.com.tr/sbh/2026/12/15/rojin-kabais-sorusturmasinda-yeni-gelisme-yurt-gorevlisi-9-kisi-hakkinda-dava-1797348000079.jpeg"
-          },
-          {
-            "sourceId": "haberturk",
-            "url": "https://www.haberturk.com/gundem/son-dakika-rojin-sorusturmasinda-9-gorevliye-iddianame-3935210",
-            "title": "Rojin soruşturmasında 9 görevliye iddianame",
-            "summary": "Van'da iki yıl önce cansız bedeni göl kıyısında bulunan üniversite öğrencisi Rojin Kabaiş'in ölümüne ilişkin soruşturmada 9 yurt ve güvenlik görevlisi hakkında iddianame hazırlandı. Şüphelilerin 3 aydan 1 yıla kadar hapisle cezalandırılmaları talep edildi",
-            "publishedAt": "2026-12-15T16:24:05.000Z",
-            "imageUrl": "https://im.haberturk.com/l/2026/12/15/ver1797351803/3935210/jpg/1920x1080"
-          },
-          {
-            "sourceId": "a-haber",
-            "url": "https://www.ahaber.com.tr/gundem/2026/12/15/rojin-kabais-sorusturmasinda-yeni-gelisme-9-gorevli-hakkinda-iddianame-hazir",
-            "title": "Rojin Kabaiş soruşturmasında yeni gelişme! 9 görevli hakkında iddianame hazır",
-            "summary": "Van'da iki yıl önce Van Gölü kıyısında cansız bedeni bulunan 21 yaşındaki üniversite öğrencisi Rojin Kabaiş'in ölümüne ilişkin soruşturmada yeni bir gelişme yaşandı. Van Cumhuriyet Başsavcılığı... Devamı için tıklayınız",
-            "publishedAt": "2026-12-15T16:38:42.000Z",
-            "imageUrl": "https://iaahbr.tmgrup.com.tr/bf7243/0/0/0/0/1204/1600?u=https://iahbr.tmgrup.com.tr/2026/12/15/rojin-kabais-sorusturmasinda-yeni-gelisme-9-gorevli-hakkinda-iddianame-hazir-1797352692463.jpg"
-          },
-          {
-            "sourceId": "sozcu",
-            "url": "https://www.sozcu.com.tr/rojin-kabais-dosyasinda-iddianame-duzenlendi-p389907",
-            "title": "Rojin Kabaiş soruşturmasında yeni gelişme: 9 kişi için hapis talebi",
-            "summary": "Van'da iki yıl önce göl kıyısında cansız bedeni bulunan üniversite öğrencisi Rojin Kabaiş'in ölümüne ilişkin soruşturma ...",
-            "publishedAt": "2026-12-15T17:15:05.000Z",
-            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2025/12/rojin-kabais-spot-1jfif-bncTahzwj0KxBVWk8RyrjQ.jfif"
-          },
-          {
-            "sourceId": "ntv",
-            "url": "https://www.ntv.com.tr/turkiye/rojin-kabais-sorusturmasi-9-yurt-ve-guvenlik-personeli-hakkinda-iddianame-hazirlandi-1755697",
-            "title": "Rojin Kabaiş soruşturması. 9 yurt ve güvenlik personeli hakkında iddianame hazırlandı",
-            "summary": "Rojin Kabaiş'in ölümüne ilişkin soruşturmada, yurt ve güvenlik görevlisi 9 kişi hakkında iddianame hazırlandı.",
-            "publishedAt": "2026-12-15T18:45:23.000Z",
-            "imageUrl": "https://images.ntv.com.tr/images/rojinkabai_C5_9F-485812-743003.png"
-          },
-          {
-            "sourceId": "bbc-turkce",
-            "url": "https://www.bbc.com/turkce/articles/cvp86g5d64dyo?at_medium=RSS&at_campaign=rss",
-            "title": "Rojin Kabaiş iddianamesi: Dokuz yurt çalışanına suçlama",
-            "summary": "Van Cumhuriyet Başsavcılığı, Van Yüzüncü Yıl Üniversitesi öğrencisi Rojin Kabaiş'in ölümüyle ilgili iddianameyi tamamladı. Dokuz yurt görevlisi ve güvenlik görevlisinin \"görevi kötüye kullanmak\" suçundan üç aydan bir yıla kadar hapisle cezalandırılmalarını talep etti.",
-            "publishedAt": "2026-12-15T20:02:56.000Z",
-            "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/088a/live/8a678e80-f8a9-11f1-8195-9b194497d3ab.jpg"
-          }
-        ]
-      },
-      {
         "storyId": "ab783f2b079da452",
         "language": "tr",
         "label": "confirmed",
@@ -999,7 +1083,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 12.77,
+        "score": 12.75,
         "firstSeenAt": "2026-12-15T14:14:25.000Z",
         "lastUpdatedAt": "2026-12-16T01:00:00.000Z",
         "image": {
@@ -1110,7 +1194,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 12.71,
+        "score": 12.69,
         "firstSeenAt": "2026-12-15T19:58:14.000Z",
         "lastUpdatedAt": "2026-12-16T00:15:00.000Z",
         "image": {
@@ -1253,6 +1337,120 @@
         ]
       },
       {
+        "storyId": "f250dc0c8990de99",
+        "language": "tr",
+        "label": "confirmed",
+        "developing": false,
+        "reasons": [
+          "copies-not-counted",
+          "independent-sources",
+          "cross-camp"
+        ],
+        "score": 10.99,
+        "firstSeenAt": "2026-12-15T21:20:00.000Z",
+        "lastUpdatedAt": "2026-12-16T03:50:42.000Z",
+        "image": {
+          "url": "https://media.cumhuriyet.com.tr/Archive/acff1759-51e9-4bc2-be2f-27d4e763ddf7.jpg",
+          "sourceId": "cumhuriyet",
+          "sourceName": "Cumhuriyet",
+          "articleUrl": "https://www.cumhuriyet.com.tr/turkiye/tartistigi-esini-bicaklayarak-oldurdu-polise-teslim-oldu-2565303"
+        },
+        "sources": [
+          {
+            "id": "cumhuriyet",
+            "name": "Cumhuriyet",
+            "camp": "opposition",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "sozcu",
+            "name": "Sözcü",
+            "camp": "opposition",
+            "tier": "partisan",
+            "confirms": true
+          },
+          {
+            "id": "ntv",
+            "name": "NTV",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": false
+          },
+          {
+            "id": "haberturk",
+            "name": "Habertürk",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-15T21:20:00.000Z",
+            "sourceId": "cumhuriyet"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-15T22:40:14.000Z",
+            "sourceId": "sozcu"
+          },
+          {
+            "kind": "label-changed",
+            "at": "2026-12-15T22:40:14.000Z",
+            "from": "single-source",
+            "to": "reported"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-16T03:50:42.000Z",
+            "sourceId": "haberturk"
+          },
+          {
+            "kind": "label-changed",
+            "at": "2026-12-16T03:50:42.000Z",
+            "from": "reported",
+            "to": "confirmed"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "cumhuriyet",
+            "url": "https://www.cumhuriyet.com.tr/turkiye/tartistigi-esini-bicaklayarak-oldurdu-polise-teslim-oldu-2565303",
+            "title": "Tartıştığı eşini bıçaklayarak öldürdü: Polise teslim oldu",
+            "summary": "Muğla’nın Fethiye ilçesinde bir kadın, henüz bilinmeyen bir nedenle tartıştığı eşini bıçaklayarak öldürdükten sonra polise teslim oldu. Olayla ilgili soruşturma devam ediyor.",
+            "publishedAt": "2026-12-15T21:20:00.000Z",
+            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/acff1759-51e9-4bc2-be2f-27d4e763ddf7.jpg"
+          },
+          {
+            "sourceId": "sozcu",
+            "url": "https://www.sozcu.com.tr/kadin-ogretmen-esini-oldurup-polise-teslim-oldu-p389959",
+            "title": "Kadın öğretmen, eşini öldürüp polise teslim oldu",
+            "summary": "Muğla'nın Fethiye ilçesinde öğretmen Yasemin E.'nin bıçakladığı eşi Emre Engin hayatını kaybetti. Yasemin E.'nin olayın ...",
+            "publishedAt": "2026-12-15T22:40:14.000Z",
+            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/kadinogretmenesiniolduruppoliseteslimoldukapaka3b5fff1850429b2jpg-t1FjTZH_I0Cf_slxyyYVkw.jpg"
+          },
+          {
+            "sourceId": "ntv",
+            "url": "https://www.ntv.com.tr/turkiye/tartistigi-kocasini-bicaklayarak-oldurdu-polise-teslim-oldu-1755712",
+            "title": "Tartıştığı kocasını bıçaklayarak öldürdü, polise teslim oldu",
+            "summary": "Muğla’nın Fethiye ilçesinde bir kadın, henüz bilinmeyen bir nedenle tartıştığı eşini bıçaklayarak öldürdükten sonra, polise teslim oldu.",
+            "publishedAt": "2026-12-15T23:01:53.000Z",
+            "copyOf": "f250dc0c8990de99",
+            "imageUrl": "https://images.ntv.com.tr/images/cinayet-761309.jpg"
+          },
+          {
+            "sourceId": "haberturk",
+            "url": "https://www.haberturk.com/gundem/fethiye-de-kadin-ogretmen-esini-bicaklayarak-oldurdu-3935273",
+            "title": "Kadın öğretmen, eşini bıçaklayarak öldürdü!",
+            "summary": "Muğla’nın Fethiye ilçesinde yaşanan olayda öğretmen Yasemin E.’nin bıçakladığı eşi Emre Engin hayatını kaybetti.",
+            "publishedAt": "2026-12-16T03:50:42.000Z",
+            "imageUrl": "https://im.haberturk.com/l/2026/12/16/ver1797392934/3935273/jpg/1920x1080"
+          }
+        ]
+      },
+      {
         "storyId": "c115dd2dffd8270b",
         "language": "tr",
         "label": "confirmed",
@@ -1261,7 +1459,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 10.71,
+        "score": 10.69,
         "firstSeenAt": "2026-12-15T20:18:29.000Z",
         "lastUpdatedAt": "2026-12-16T00:15:27.000Z",
         "image": {
@@ -1344,6 +1542,96 @@
         ]
       },
       {
+        "storyId": "7cc8f117ed5ed8e0",
+        "language": "tr",
+        "label": "confirmed",
+        "developing": false,
+        "reasons": [
+          "independent-sources",
+          "cross-camp"
+        ],
+        "score": 10.64,
+        "firstSeenAt": "2026-12-15T17:57:57.000Z",
+        "lastUpdatedAt": "2026-12-15T23:37:32.000Z",
+        "image": {
+          "url": "https://media.cumhuriyet.com.tr/Archive/45a48b84-cf22-47e3-b71f-db44c621fac1.jpg",
+          "sourceId": "cumhuriyet",
+          "sourceName": "Cumhuriyet",
+          "articleUrl": "https://www.cumhuriyet.com.tr/siyaset/bir-sigara-grubuna-daha-zam-geldi-gecerli-olacagi-tarih-belli-oldu-2565259"
+        },
+        "sources": [
+          {
+            "id": "diken",
+            "name": "Diken",
+            "camp": "independent",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "cumhuriyet",
+            "name": "Cumhuriyet",
+            "camp": "opposition",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "sozcu",
+            "name": "Sözcü",
+            "camp": "opposition",
+            "tier": "partisan",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-15T17:57:57.000Z",
+            "sourceId": "diken"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-15T19:13:00.000Z",
+            "sourceId": "cumhuriyet"
+          },
+          {
+            "kind": "label-changed",
+            "at": "2026-12-15T19:13:00.000Z",
+            "from": "single-source",
+            "to": "confirmed"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-15T23:37:32.000Z",
+            "sourceId": "sozcu"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "diken",
+            "url": "https://www.diken.com.tr/bir-sigara-grubuna-daha-zam-20/",
+            "title": "Bir sigara grubuna daha zam",
+            "summary": "Bir sigara grubuna daha zam 15.12.2026 Diken BAT sigara grubuna beş lira zam geldi. The post Bir sigara grubuna daha zam appeared first on #site_linkat 15.12.2026 .",
+            "publishedAt": "2026-12-15T17:57:57.000Z"
+          },
+          {
+            "sourceId": "cumhuriyet",
+            "url": "https://www.cumhuriyet.com.tr/siyaset/bir-sigara-grubuna-daha-zam-geldi-gecerli-olacagi-tarih-belli-oldu-2565259",
+            "title": "Bir sigara grubuna daha zam geldi: Geçerli olacağı tarih belli oldu",
+            "summary": "Tekel Bayileri Yardımlaşma Derneği Başkanı Erol Dündar, BAT sigara grubuna zam geldiğini duyurdu. Söz konusu zammın 16 Aralık 2026 tarihinde yürürlüğe gireceği bildirildi.",
+            "publishedAt": "2026-12-15T19:13:00.000Z",
+            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/45a48b84-cf22-47e3-b71f-db44c621fac1.jpg"
+          },
+          {
+            "sourceId": "sozcu",
+            "url": "https://www.sozcu.com.tr/sinopta-kacak-sigara-operasyonu-3-gozalti-p389965",
+            "title": "Sinop'ta kaçak sigara operasyonu: 3 gözaltı",
+            "summary": "Sinop'un Gerze ilçesinde durdurulan araçta 30 elektronik sigara ile 366 paket bandrolsüz sigara ele geçirildi. Araçta bu...",
+            "publishedAt": "2026-12-15T23:37:32.000Z",
+            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/812jpg-AMKe7qjUXkGi3hkctMQgxA.jpg"
+          }
+        ]
+      },
+      {
         "storyId": "a75ec00899f4bf98",
         "language": "tr",
         "label": "confirmed",
@@ -1352,7 +1640,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 10.49,
+        "score": 10.48,
         "firstSeenAt": "2026-12-15T21:33:00.000Z",
         "lastUpdatedAt": "2026-12-15T21:41:31.000Z",
         "image": {
@@ -1434,7 +1722,7 @@
         ]
       },
       {
-        "storyId": "abfe4d819fb16464",
+        "storyId": "2d8695e1f506b10d",
         "language": "tr",
         "label": "confirmed",
         "developing": false,
@@ -1443,6 +1731,124 @@
           "cross-camp"
         ],
         "score": 10.36,
+        "firstSeenAt": "2026-12-15T15:15:43.000Z",
+        "lastUpdatedAt": "2026-12-15T20:18:01.000Z",
+        "image": {
+          "url": "https://media.cumhuriyet.com.tr/Archive/1aa4a5af-f52e-4108-b4d9-c89d5e329b61.jpg",
+          "sourceId": "cumhuriyet",
+          "sourceName": "Cumhuriyet",
+          "articleUrl": "https://www.cumhuriyet.com.tr/spor/fenerbahce-den-buyu-iddialarina-yanit-sari-lacivertli-taraftarlara-cagri-2565240"
+        },
+        "sources": [
+          {
+            "id": "onedio",
+            "name": "Onedio",
+            "camp": "specialist",
+            "tier": "low",
+            "confirms": false
+          },
+          {
+            "id": "diken",
+            "name": "Diken",
+            "camp": "independent",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "cumhuriyet",
+            "name": "Cumhuriyet",
+            "camp": "opposition",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "haberturk",
+            "name": "Habertürk",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-15T15:15:43.000Z",
+            "sourceId": "onedio"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-15T17:33:07.000Z",
+            "sourceId": "diken"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-15T17:40:00.000Z",
+            "sourceId": "cumhuriyet"
+          },
+          {
+            "kind": "label-changed",
+            "at": "2026-12-15T17:40:00.000Z",
+            "from": "single-source",
+            "to": "confirmed"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-15T18:01:37.000Z",
+            "sourceId": "haberturk"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "onedio",
+            "url": "https://onedio.com/haber/serdar-ali-celikler-acikladi-fenerbahce-stadi-nda-buyu-bulundu-1402950",
+            "title": "Serdar Ali Çelikler Açıkladı: \"Fenerbahçe Stadı'nda Büyü Bulundu\"",
+            "summary": "Spor yorumcusu Serdar Ali Çelikler, Fenerbahçe'nin stadında büyü bulunduğunu açıkladı. Çelikler'in anlattığına göre kulüp, başkanın onayıyla stada bir hoca çağırdı ve hocanın gösterdiği noktada birtakım materyaller çıktı. Bulunanlar imha edildi, ardından kurban kesildi.Kaynak: X",
+            "publishedAt": "2026-12-15T15:15:43.000Z",
+            "imageUrl": "https://img-s3.onedio.com/id-6b215920d671ad0352918458/rev-0/w-1200/h-675/f-jpg/s-d503f39b8ead6a5eb6e231497407551fb96145cb.jpg"
+          },
+          {
+            "sourceId": "diken",
+            "url": "https://www.diken.com.tr/fenerbahce-statta-buyu-yok/",
+            "title": "Fenerbahçe: Statta büyü yok",
+            "summary": "Fenerbahçe: Statta büyü yok 15.12.2026 Diken Fenerbahçe, futbol yorumcusu Serdar Ali Çelikler'in 'statta büyü olduğu' iddiasını \"Asılsız ve gerçek dışı\" diyerek yalanladı. The post Fenerbahçe: Statta büyü yok appeared first on #site_linkat 15.12.2026 .",
+            "publishedAt": "2026-12-15T17:33:07.000Z"
+          },
+          {
+            "sourceId": "cumhuriyet",
+            "url": "https://www.cumhuriyet.com.tr/spor/fenerbahce-den-buyu-iddialarina-yanit-sari-lacivertli-taraftarlara-cagri-2565240",
+            "title": "Fenerbahçe'den 'büyü' iddialarına yanıt! Sarı-lacivertli taraftarlara çağrı...",
+            "summary": "Fenerbahçe Kulübü, bir yorumcunun ortaya attığı Chobani Stadı'nda büyü bulunduğu iddiası üzerine bir açıklama yayımladı.",
+            "publishedAt": "2026-12-15T17:40:00.000Z",
+            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/1aa4a5af-f52e-4108-b4d9-c89d5e329b61.jpg"
+          },
+          {
+            "sourceId": "haberturk",
+            "url": "https://www.haberturk.com/spor/fenerbahce-den-buyu-iddialarina-yanit-3935243",
+            "title": "Fenerbahçe'den büyü iddialarına yanıt!",
+            "summary": "Fenerbahçe Spor Kulübü, stadyumda büyü bulunduğu iddiaları ile ilgili açıklama yaptı. Sarı-lacivertli kulüp bu iddiaları yalanladı.",
+            "publishedAt": "2026-12-15T18:01:37.000Z",
+            "imageUrl": "https://im.haberturk.com/l/2026/12/15/ver1797357680/3935243/jpg/1920x1080"
+          },
+          {
+            "sourceId": "onedio",
+            "url": "https://onedio.com/haber/fenerbahce-serdar-ali-celikler-in-stadyumda-buyu-bulundugu-iddiasina-yanit-verdi-1402996",
+            "title": "Fenerbahçe Serdar Ali Çelikler'in Stadyumda Büyü Bulunduğu İddiasına Yanıt Verdi",
+            "summary": "Spor yorumcusu Serdar Ali Çelikler'in Fenerbahçe'nin stadyumunda büyü bulunduğuna dair iddiaları sosyal medyada ve spor kamuoyunda gündem olmuştu. Sarı-lacivertli kulüp, bu iddialara yazılı bir açıklamayla yanıt verdi. Açıklamada iddiaların gerçeği yansıtmadığı vurgulanırken taraftarlara da bir çağrı yapıldı.",
+            "publishedAt": "2026-12-15T20:18:01.000Z",
+            "imageUrl": "https://img-s3.onedio.com/id-6b21a0638172c146a3f41338/rev-0/w-1200/h-675/f-jpg/s-74085296e170eb7ba971a4fc4e99e00d26ddcb6f.jpg"
+          }
+        ]
+      },
+      {
+        "storyId": "abfe4d819fb16464",
+        "language": "tr",
+        "label": "confirmed",
+        "developing": false,
+        "reasons": [
+          "independent-sources",
+          "cross-camp"
+        ],
+        "score": 10.34,
         "firstSeenAt": "2026-12-15T19:46:00.000Z",
         "lastUpdatedAt": "2026-12-15T20:04:57.000Z",
         "image": {
@@ -1533,7 +1939,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 10.35,
+        "score": 10.33,
         "firstSeenAt": "2026-12-15T17:49:29.000Z",
         "lastUpdatedAt": "2026-12-15T19:56:16.000Z",
         "image": {
@@ -1630,293 +2036,6 @@
             "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/siper-urun-2webp-Gty_vmONoke_brjrkvFnBg.webp"
           }
         ]
-      },
-      {
-        "storyId": "3639de7139f95662",
-        "language": "tr",
-        "label": "confirmed",
-        "developing": false,
-        "reasons": [
-          "independent-sources",
-          "cross-camp"
-        ],
-        "score": 10.31,
-        "firstSeenAt": "2026-12-15T18:09:06.000Z",
-        "lastUpdatedAt": "2026-12-15T19:29:52.000Z",
-        "image": {
-          "url": "https://im.haberturk.com/l/2026/12/15/ver1797360057/3935246/jpg/1920x1080",
-          "sourceId": "haberturk",
-          "sourceName": "Habertürk",
-          "articleUrl": "https://www.haberturk.com/spor/nba-all-star-oylamasi-basladi-alperen-sengun-kadroda-olmayi-bekliyor-3935246"
-        },
-        "sources": [
-          {
-            "id": "aa-spor",
-            "name": "AA Spor",
-            "camp": "state-wire",
-            "tier": "wire",
-            "confirms": true
-          },
-          {
-            "id": "haberturk",
-            "name": "Habertürk",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "cumhuriyet",
-            "name": "Cumhuriyet",
-            "camp": "opposition",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "onedio",
-            "name": "Onedio",
-            "camp": "specialist",
-            "tier": "low",
-            "confirms": false
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-15T18:09:06.000Z",
-            "sourceId": "aa-spor"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-15T18:43:01.000Z",
-            "sourceId": "haberturk"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-15T18:43:01.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-15T18:44:00.000Z",
-            "sourceId": "cumhuriyet"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "aa-spor",
-            "url": "https://www.aa.com.tr/tr/spor/alperen-sengun-ucuncu-kez-nba-all-star-secilmeyi-hedefliyor/4160371",
-            "title": "Alperen Şengün üçüncü kez NBA All-Star seçilmeyi hedefliyor",
-            "summary": "Batı Konferansı'nda yer alan Houston Rockets forması giyen milli basketbolcu Alperen Şengün, üçüncü kez NBA All-Star seçilmeyi hedefliyor.",
-            "publishedAt": "2026-12-15T18:09:06.000Z"
-          },
-          {
-            "sourceId": "haberturk",
-            "url": "https://www.haberturk.com/spor/nba-all-star-oylamasi-basladi-alperen-sengun-kadroda-olmayi-bekliyor-3935246",
-            "title": "NBA All-Star oylaması başladı!",
-            "summary": "NBA All-Star maçı için oylama başladı. Phoenix kentindeki Mortgage Matchup Center'ın 21 Şubat 2027 tarihinde düzenlenecek organizasyonun oylaması 19 Ocak tarihine kadar sürecek. Milli basketbolcumuz Alperen Şengün, üçüncü kez All-Star kadrosuna dahil olmayı bekliyor.",
-            "publishedAt": "2026-12-15T18:43:01.000Z",
-            "imageUrl": "https://im.haberturk.com/l/2026/12/15/ver1797360057/3935246/jpg/1920x1080"
-          },
-          {
-            "sourceId": "cumhuriyet",
-            "url": "https://www.cumhuriyet.com.tr/spor/nba-all-star-oylamasi-basladi-alperen-sengun-un-hedefi-3-kez-secilmek-2565251",
-            "title": "NBA All-Star oylaması başladı! Alperen Şengün'ün hedefi 3. kez seçilmek...",
-            "summary": "Amerikan Basketbol Ligi'nde (NBA) All-Star maçı için oylama başladı. Houston Rockets forması giyen milli basketbolcu Alperen Şengün, üçüncü kez All-Star seçilmeyi hedefliyor.",
-            "publishedAt": "2026-12-15T18:44:00.000Z",
-            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/a57da811-dddf-4e7f-812a-df337687adb5.jpg"
-          },
-          {
-            "sourceId": "onedio",
-            "url": "https://onedio.com/haber/alperen-sengun-ust-uste-ucuncu-all-star-yolunda-ve-taraftar-oylamasi-basladi-1402986",
-            "title": "Alperen Şengün Üst Üste Üçüncü All-Star Yolunda: Taraftar Oylaması Başladı",
-            "summary": "NBA'de 2027 All-Star organizasyonu için taraftar oylaması başladı ve Houston Rockets'ın milli basketbolcusu Alperen Şengün adaylar arasında yer alıyor. Şengün bu sezon kariyerinin en yüksek sayı ve asist ortalamalarını yakalarken NBA'in resmi sitesindeki MVP sıralamasında da adı geçiyor. Türk basketbol tarihinde All-Star'a üst üste iki kez seçilen ilk isim olan Şengün, bu kez üçüncü seçilişini hedefliyor.",
-            "publishedAt": "2026-12-15T19:29:52.000Z",
-            "imageUrl": "https://img-s1.onedio.com/id-6b2194def6f60b2307b2aa19/rev-0/w-1200/h-675/f-jpg/s-211f7c95577b790f1ded29e90e0514c87f127846.jpg"
-          }
-        ]
-      },
-      {
-        "storyId": "e56a18d32ad74f8d",
-        "language": "tr",
-        "label": "confirmed",
-        "developing": false,
-        "reasons": [
-          "independent-sources",
-          "cross-camp"
-        ],
-        "score": 10.21,
-        "firstSeenAt": "2026-12-15T17:53:01.000Z",
-        "lastUpdatedAt": "2026-12-15T18:16:58.000Z",
-        "image": {
-          "url": "https://im.haberturk.com/l/2026/12/15/ver1797356235/3935230/jpg/1920x1080",
-          "sourceId": "haberturk",
-          "sourceName": "Habertürk",
-          "articleUrl": "https://www.haberturk.com/gundem/odada-mahsur-kaldilar-2-kardesten-aci-haber-3935230"
-        },
-        "sources": [
-          {
-            "id": "haberturk",
-            "name": "Habertürk",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "sozcu",
-            "name": "Sözcü",
-            "camp": "opposition",
-            "tier": "partisan",
-            "confirms": true
-          },
-          {
-            "id": "ntv",
-            "name": "NTV",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-15T17:53:01.000Z",
-            "sourceId": "haberturk"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-15T17:54:33.000Z",
-            "sourceId": "sozcu"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-15T17:54:33.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-15T18:16:58.000Z",
-            "sourceId": "ntv"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "haberturk",
-            "url": "https://www.haberturk.com/gundem/odada-mahsur-kaldilar-2-kardesten-aci-haber-3935230",
-            "title": "Odada mahsur kaldılar!",
-            "summary": "Antalya’nın Serik ilçesinde bir evde elektrikli sobanın devrilmesi sonucu çıkan yangında, odada mahsur kalan 6 ve 2 yaşındaki Suriyeli Bera ve Aye Steyf kardeşler hayatını kaybetti. Yangınla ilgili soruşturma başlatıldı.",
-            "publishedAt": "2026-12-15T17:53:01.000Z",
-            "imageUrl": "https://im.haberturk.com/l/2026/12/15/ver1797356235/3935230/jpg/1920x1080"
-          },
-          {
-            "sourceId": "sozcu",
-            "url": "https://www.sozcu.com.tr/antalya-evde-yangin-2-kardes-oldu-p389914",
-            "title": "Antalya'da elektrikli soba faciası: 2 kardeş hayatını kaybetti",
-            "summary": "Antalya Serik'te tarım işçisi Suriyeli ailenin yaşadığı evde çıkan yangında, odada mahsur kalan 6 ve 2 yaşlarındaki iki ...",
-            "publishedAt": "2026-12-15T17:54:33.000Z",
-            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/antalyadaevyangininda2kardesoldu1661377494080jpg-wGhO9slgWU6yBiSmezhlPA.jpg"
-          },
-          {
-            "sourceId": "ntv",
-            "url": "https://www.ntv.com.tr/turkiye/antalyada-yangin-faciasi-iki-cocuk-hayatini-kaybetti-1755695",
-            "title": "Antalya'da yangın faciası. İki çocuk hayatını kaybetti",
-            "summary": "Antalya'da bir evde çıkan yangında 2 ve 6 yaşlarındaki iki kardeş hayatını kaybetti.",
-            "publishedAt": "2026-12-15T18:16:58.000Z",
-            "imageUrl": "https://images.ntv.com.tr/images/ANTALYADA-EV-YANGININDA-2-KARDES-OLDU_1661343_494073-453068.jpg"
-          }
-        ]
-      },
-      {
-        "storyId": "089c6f6fe31ea8cd",
-        "language": "tr",
-        "label": "confirmed",
-        "developing": false,
-        "reasons": [
-          "independent-sources",
-          "cross-camp"
-        ],
-        "score": 10.18,
-        "firstSeenAt": "2026-12-15T17:22:00.000Z",
-        "lastUpdatedAt": "2026-12-15T17:52:03.000Z",
-        "image": {
-          "url": "https://media.cumhuriyet.com.tr/Archive/ad30ce78-90b9-4035-b258-8eabe65206a3.jpg",
-          "sourceId": "cumhuriyet",
-          "sourceName": "Cumhuriyet",
-          "articleUrl": "https://www.cumhuriyet.com.tr/spor/fenerbahce-trabzonspor-macinin-var-kayitlari-yayimlandi-2565239"
-        },
-        "sources": [
-          {
-            "id": "cumhuriyet",
-            "name": "Cumhuriyet",
-            "camp": "opposition",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "haberturk",
-            "name": "Habertürk",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "hurriyet",
-            "name": "Hürriyet",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-15T17:22:00.000Z",
-            "sourceId": "cumhuriyet"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-15T17:22:36.000Z",
-            "sourceId": "haberturk"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-15T17:22:36.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-15T17:52:03.000Z",
-            "sourceId": "hurriyet"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "cumhuriyet",
-            "url": "https://www.cumhuriyet.com.tr/spor/fenerbahce-trabzonspor-macinin-var-kayitlari-yayimlandi-2565239",
-            "title": "Fenerbahçe - Trabzonspor maçının VAR kayıtları yayımlandı!",
-            "summary": "Türkiye Futbol Federasyonu (TFF), Süper Lig'in 15. haftasında oynanan karşılaşmalardaki VAR kayıtlarını açıkladı.",
-            "publishedAt": "2026-12-15T17:22:00.000Z",
-            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/ad30ce78-90b9-4035-b258-8eabe65206a3.jpg"
-          },
-          {
-            "sourceId": "haberturk",
-            "url": "https://www.haberturk.com/spor/tff-fenerbahce-trabzonspor-macinin-var-kayitlarini-acikladi-3935232",
-            "title": "15. haftanın VAR kayıtları açıklandı!",
-            "summary": "TFF, Trendyol Süper Lig'in 15. haftasında oynanan mücadelelerde hakemlerin incelemeye gittiği pozisyonların VAR kayıtlarını açıkladı. Paylaşılan görüntülerde Fenerbahçe-Trabzonspor maçında Mason Greenwood'un yerde kaldığı pozisyonda verilen penaltı kararı da yayınlandı.",
-            "publishedAt": "2026-12-15T17:22:36.000Z",
-            "imageUrl": "https://im.haberturk.com/l/2026/12/15/ver1797355342/3935232/jpg/1920x1080"
-          },
-          {
-            "sourceId": "hurriyet",
-            "url": "https://www.hurriyet.com.tr/sporarena/fenerbahce-trabzonspor-macinin-var-kayitlari-aciklandi-kontrolsuz-mudahale-43415463",
-            "title": "Fenerbahçe-Trabzonspor maçının VAR kayıtları açıklandı: 'Kontrolsüz müdahale!'",
-            "summary": "Trendyol Süper Lig'de 15. haftanın VAR kayıtları yayınlandı. Türkiye Futbol Federasyonu Merkez Hakem Kurulu, kayıtları YouTube üzerinden yayına verdi.",
-            "publishedAt": "2026-12-15T17:52:03.000Z",
-            "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b217d80052c311acfb5dc9a.jpg"
-          }
-        ]
       }
     ],
     "tech": [
@@ -1928,7 +2047,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 14.93,
+        "score": 14.91,
         "firstSeenAt": "2026-12-15T20:01:22.000Z",
         "lastUpdatedAt": "2026-12-16T02:56:01.000Z",
         "image": {
@@ -2063,7 +2182,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 12.55,
+        "score": 12.53,
         "firstSeenAt": "2026-12-15T14:06:38.000Z",
         "lastUpdatedAt": "2026-12-15T22:18:38.000Z",
         "image": {
@@ -2181,7 +2300,7 @@
           "independent-sources",
           "primary-source"
         ],
-        "score": 10.24,
+        "score": 10.22,
         "firstSeenAt": "2026-12-15T18:00:31.000Z",
         "lastUpdatedAt": "2026-12-15T18:36:08.000Z",
         "image": {
@@ -2283,7 +2402,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.99,
+        "score": 8.98,
         "firstSeenAt": "2026-12-15T18:46:25.000Z",
         "lastUpdatedAt": "2026-12-16T03:42:00.000Z",
         "sources": [
@@ -2346,7 +2465,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.95,
+        "score": 8.94,
         "firstSeenAt": "2026-12-15T16:29:00.000Z",
         "lastUpdatedAt": "2026-12-16T03:11:40.000Z",
         "image": {
@@ -2430,7 +2549,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.65,
+        "score": 8.63,
         "firstSeenAt": "2026-12-15T23:03:14.000Z",
         "lastUpdatedAt": "2026-12-15T23:33:33.000Z",
         "image": {
@@ -2501,7 +2620,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.33,
+        "score": 8.31,
         "firstSeenAt": "2026-12-15T14:00:00.000Z",
         "lastUpdatedAt": "2026-12-15T19:41:39.000Z",
         "image": {
@@ -2587,7 +2706,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.25,
+        "score": 8.24,
         "firstSeenAt": "2026-12-15T16:46:04.000Z",
         "lastUpdatedAt": "2026-12-15T18:49:20.000Z",
         "image": {
@@ -2649,6 +2768,44 @@
         ]
       },
       {
+        "storyId": "787847cf139f86b9",
+        "language": "en",
+        "label": "single-source",
+        "developing": true,
+        "reasons": [
+          "single-owner"
+        ],
+        "score": 3.99,
+        "firstSeenAt": "2026-12-16T03:54:28.000Z",
+        "lastUpdatedAt": "2026-12-16T03:54:28.000Z",
+        "sources": [
+          {
+            "id": "guardian-ai",
+            "name": "The Guardian AI",
+            "camp": "specialist",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-16T03:54:28.000Z",
+            "sourceId": "guardian-ai"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "guardian-ai",
+            "url": "https://www.theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman",
+            "title": "‘Another tone-deaf decision’: Temper Trap says Albanese used hit song without permission to promote AI agenda",
+            "summary": "In a video that has since been deleted, the Australian prime minister used a cover of Sweet Disposition, the original version of which is soundtracking the anti-AI campaign No AI’s to Take Get our weekend culture and lifestyle email Australian rock band the Temper Trap have criticised prime minister Anthony Albanese after a cover of their song ‘Sweet Disposition’ was used on footage of his meeting with OpenAI CEO Sam Altman, saying it was being used “to promote an AI agenda that potentially undermines the rights of the very people who create it.” In a statement shared on their Instagram on Wednesday, the band said they were “deeply disappointed and frustrated” that a cover of Sweet Disposition by US instrumental guitarist Feeling Blew, which was not credicted on Albanese’s social media post, had been used to soundtrack footage of his meeting with Altmanduring the G20 meeting in Miami earlier this week. Continue reading...",
+            "publishedAt": "2026-12-16T03:54:28.000Z",
+            "imageUrl": "https://i.guim.co.uk/img/media/d386d7b30dd979061d64f8c3dbc1a456b62131cf/528_0_8171_6537/master/8171.jpg?width=140&quality=85&auto=format&fit=max&s=3c44449e201d4fb839d0c19a529735b0"
+          }
+        ]
+      },
+      {
         "storyId": "6995595f29ccc9da",
         "language": "en",
         "label": "single-source",
@@ -2656,7 +2813,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.94,
+        "score": 3.92,
         "firstSeenAt": "2026-12-16T03:00:26.000Z",
         "lastUpdatedAt": "2026-12-16T03:00:26.000Z",
         "sources": [
@@ -2694,7 +2851,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.77,
+        "score": 3.75,
         "firstSeenAt": "2026-12-16T01:00:00.000Z",
         "lastUpdatedAt": "2026-12-16T01:00:00.000Z",
         "sources": [
@@ -2731,7 +2888,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.73,
+        "score": 3.71,
         "firstSeenAt": "2026-12-16T00:30:00.000Z",
         "lastUpdatedAt": "2026-12-16T00:30:00.000Z",
         "sources": [
@@ -2768,7 +2925,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.73,
+        "score": 3.71,
         "firstSeenAt": "2026-12-16T00:28:40.000Z",
         "lastUpdatedAt": "2026-12-16T00:28:40.000Z",
         "sources": [
@@ -2805,7 +2962,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.67,
+        "score": 3.65,
         "firstSeenAt": "2026-12-15T23:48:41.000Z",
         "lastUpdatedAt": "2026-12-15T23:48:41.000Z",
         "sources": [
@@ -2842,7 +2999,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.65,
+        "score": 3.63,
         "firstSeenAt": "2026-12-15T23:35:00.000Z",
         "lastUpdatedAt": "2026-12-15T23:35:00.000Z",
         "sources": [
@@ -2870,189 +3027,9 @@
             "publishedAt": "2026-12-15T23:35:00.000Z"
           }
         ]
-      },
-      {
-        "storyId": "cb54ba7291cbad39",
-        "language": "en",
-        "label": "single-source",
-        "developing": false,
-        "reasons": [
-          "single-owner"
-        ],
-        "score": 3.5,
-        "firstSeenAt": "2026-12-15T21:45:14.000Z",
-        "lastUpdatedAt": "2026-12-15T21:45:14.000Z",
-        "sources": [
-          {
-            "id": "the-verge",
-            "name": "The Verge",
-            "camp": "specialist",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-15T21:45:14.000Z",
-            "sourceId": "the-verge"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "the-verge",
-            "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-            "title": "Gemini’s computer use is now free on Mac",
-            "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
-            "publishedAt": "2026-12-15T21:45:14.000Z"
-          }
-        ]
       }
     ],
     "world": [
-      {
-        "storyId": "e261b0e5a52f9bde",
-        "language": "en",
-        "label": "confirmed",
-        "developing": false,
-        "reasons": [
-          "independent-sources"
-        ],
-        "score": 14.94,
-        "firstSeenAt": "2026-12-15T18:57:08.000Z",
-        "lastUpdatedAt": "2026-12-16T02:59:30.000Z",
-        "image": {
-          "url": "https://s.france24.com/media/display/eaa95fce-f8c9-11f1-9b43-c96e65c7c051/w:1024/p:16x9/2026-12-15T191711Z-416147303-RC2G8PADOJCP-RTRMADP-3-UKRAINE-CRISIS-ZELENSKIY.jpg",
-          "sourceId": "france-24",
-          "sourceName": "France 24",
-          "articleUrl": "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war"
-        },
-        "sources": [
-          {
-            "id": "euronews-en",
-            "name": "Euronews",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "al-jazeera",
-            "name": "Al Jazeera English",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "france-24",
-            "name": "France 24",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "bbc-world",
-            "name": "BBC News World",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "guardian-world",
-            "name": "The Guardian World",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-15T18:57:08.000Z",
-            "sourceId": "euronews-en"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-15T20:04:26.000Z",
-            "sourceId": "al-jazeera"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-15T20:04:26.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-15T21:25:25.000Z",
-            "sourceId": "france-24"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T02:34:59.000Z",
-            "sourceId": "bbc-world"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T02:59:30.000Z",
-            "sourceId": "guardian-world"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "euronews-en",
-            "url": "https://www.euronews.com/2026/12/15/trump-says-zelenskyy-and-putin-should-meet-for-talks-on-ending-ukraine-war",
-            "title": "Trump says Zelenskyy and Putin should meet for talks on ending Ukraine war",
-            "summary": "Trump’s comments came a day after Putin delivered a remote speech at the G20 summit in which he hit out at \"endless\" western sanctions and denied that Russia had carried out an \"invasion\" of Ukraine.",
-            "publishedAt": "2026-12-15T18:57:08.000Z"
-          },
-          {
-            "sourceId": "al-jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20?traffic_source=rss",
-            "title": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?",
-            "summary": "Putin’s G20 address highlights Washington’s renewed engagement with Moscow, despite continued European opposition.",
-            "publishedAt": "2026-12-15T20:04:26.000Z"
-          },
-          {
-            "sourceId": "france-24",
-            "url": "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war",
-            "title": "Zelensky says he is ready to step down if Russia ends the war",
-            "summary": "Ukraine's President Volodymyr ​Zelensky in an exclusive interview with Reuters on Tuesday said that ​he would be willing to step aside and forgo future ​elections ‌if Russia ⁠agrees to stop its war. Zelensky also ⁠rejected Russian President Vladimir Putin's claims that the ​Ukrainian government is illegitimate, describing them as a pretext for Moscow to prolong the conflict.",
-            "publishedAt": "2026-12-15T21:25:25.000Z",
-            "imageUrl": "https://s.france24.com/media/display/eaa95fce-f8c9-11f1-9b43-c96e65c7c051/w:1024/p:16x9/2026-12-15T191711Z-416147303-RC2G8PADOJCP-RTRMADP-3-UKRAINE-CRISIS-ZELENSKIY.jpg"
-          },
-          {
-            "sourceId": "france-24",
-            "url": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
-            "title": "Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensky to step down",
-            "summary": "Russian ​forces struck the Ukrainian capital Kyiv with missiles on Tuesday evening, killing at least 7 people and injuring 10. On the sidelines of the G20 summit in Florida, US President Donald Trump encouraged Ukraine's leader, Volodymyr Zelensky, to step aside if it would help end the war with Russia. Follow our liveblog for the latest updates.",
-            "publishedAt": "2026-12-15T23:02:39.000Z",
-            "imageUrl": "https://s.france24.com/media/display/eceb67ec-f8d7-11f1-b36a-dda51d11c6f2/w:1024/p:16x9/AP26349762943749.jpg"
-          },
-          {
-            "sourceId": "al-jazeera",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss",
-            "title": "Trump criticises Zelenskyy, talks China AI in final G20 address",
-            "summary": "US President Donald Trump has wrapped up the G20 Summit by accusing Ukraine of holding up peace efforts with Russia.",
-            "publishedAt": "2026-12-16T01:35:40.000Z"
-          },
-          {
-            "sourceId": "bbc-world",
-            "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-            "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-            "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
-            "publishedAt": "2026-12-16T02:34:59.000Z",
-            "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg"
-          },
-          {
-            "sourceId": "guardian-world",
-            "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-            "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – as it happened",
-            "summary": "US president says AI talks with Chinese president will include ‘whether or not we want to do mutual guardrails, whether we want to do no guardrails’ Sign up to the Breaking News US email At the G20 last night, Donald Trump made it clear that he believes Ukraine is in part to blame for the continuation of its war with Russia . Asked to respond to what British prime minister Andy Burnham said at the summit about how only Vladimir Putin could end the war , Trump replied: It takes two to tango. You know, you have to get President Zelenskyy also. It takes two people to end that war, not one. There are two sides to every war. But I would point out that there is only one aggressor in this situation … It is very clear that there’s only one aggressor and we call on Russia to withdraw its forces. Continue reading...",
-            "publishedAt": "2026-12-16T02:59:30.000Z",
-            "imageUrl": "https://i.guim.co.uk/img/media/08dbcbf5f531554f78293d1eb1cb6610804eeb96/855_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=b71ca3af6a701be1ac0421a9e8f9e1ea"
-          }
-        ]
-      },
       {
         "storyId": "1f89c3b79d735368",
         "language": "en",
@@ -3061,7 +3038,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 14.93,
+        "score": 14.91,
         "firstSeenAt": "2026-12-15T20:01:22.000Z",
         "lastUpdatedAt": "2026-12-16T02:56:01.000Z",
         "image": {
@@ -3196,7 +3173,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 12.55,
+        "score": 12.53,
         "firstSeenAt": "2026-12-15T14:06:38.000Z",
         "lastUpdatedAt": "2026-12-15T22:18:38.000Z",
         "image": {
@@ -3313,7 +3290,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 12.48,
+        "score": 12.46,
         "firstSeenAt": "2026-12-15T14:38:06.000Z",
         "lastUpdatedAt": "2026-12-15T21:32:38.000Z",
         "image": {
@@ -3430,7 +3407,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 10.96,
+        "score": 10.94,
         "firstSeenAt": "2026-12-15T13:59:12.000Z",
         "lastUpdatedAt": "2026-12-16T03:18:17.000Z",
         "image": {
@@ -3521,6 +3498,95 @@
         ]
       },
       {
+        "storyId": "e261b0e5a52f9bde",
+        "language": "en",
+        "label": "confirmed",
+        "developing": false,
+        "reasons": [
+          "independent-sources"
+        ],
+        "score": 10.92,
+        "firstSeenAt": "2026-12-15T18:57:08.000Z",
+        "lastUpdatedAt": "2026-12-16T02:59:30.000Z",
+        "image": {
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg",
+          "sourceId": "bbc-world",
+          "sourceName": "BBC News World",
+          "articleUrl": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+        },
+        "sources": [
+          {
+            "id": "euronews-en",
+            "name": "Euronews",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "bbc-world",
+            "name": "BBC News World",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "guardian-world",
+            "name": "The Guardian World",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-15T18:57:08.000Z",
+            "sourceId": "euronews-en"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-16T02:34:59.000Z",
+            "sourceId": "bbc-world"
+          },
+          {
+            "kind": "label-changed",
+            "at": "2026-12-16T02:34:59.000Z",
+            "from": "single-source",
+            "to": "confirmed"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-16T02:59:30.000Z",
+            "sourceId": "guardian-world"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "euronews-en",
+            "url": "https://www.euronews.com/2026/12/15/trump-says-zelenskyy-and-putin-should-meet-for-talks-on-ending-ukraine-war",
+            "title": "Trump says Zelenskyy and Putin should meet for talks on ending Ukraine war",
+            "summary": "Trump’s comments came a day after Putin delivered a remote speech at the G20 summit in which he hit out at \"endless\" western sanctions and denied that Russia had carried out an \"invasion\" of Ukraine.",
+            "publishedAt": "2026-12-15T18:57:08.000Z"
+          },
+          {
+            "sourceId": "bbc-world",
+            "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+            "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+            "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
+            "publishedAt": "2026-12-16T02:34:59.000Z",
+            "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg"
+          },
+          {
+            "sourceId": "guardian-world",
+            "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+            "title": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – as it happened",
+            "summary": "US president says AI talks with Chinese president will include ‘whether or not we want to do mutual guardrails, whether we want to do no guardrails’ Sign up to the Breaking News US email At the G20 last night, Donald Trump made it clear that he believes Ukraine is in part to blame for the continuation of its war with Russia . Asked to respond to what British prime minister Andy Burnham said at the summit about how only Vladimir Putin could end the war , Trump replied: It takes two to tango. You know, you have to get President Zelenskyy also. It takes two people to end that war, not one. There are two sides to every war. But I would point out that there is only one aggressor in this situation … It is very clear that there’s only one aggressor and we call on Russia to withdraw its forces. Continue reading...",
+            "publishedAt": "2026-12-16T02:59:30.000Z",
+            "imageUrl": "https://i.guim.co.uk/img/media/08dbcbf5f531554f78293d1eb1cb6610804eeb96/855_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=b71ca3af6a701be1ac0421a9e8f9e1ea"
+          }
+        ]
+      },
+      {
         "storyId": "55069ff24b617857",
         "language": "en",
         "label": "confirmed",
@@ -3528,7 +3594,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 10.63,
+        "score": 10.62,
         "firstSeenAt": "2026-12-15T14:46:47.000Z",
         "lastUpdatedAt": "2026-12-15T23:22:31.000Z",
         "image": {
@@ -3617,7 +3683,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 10.23,
+        "score": 10.21,
         "firstSeenAt": "2026-12-15T17:36:26.000Z",
         "lastUpdatedAt": "2026-12-15T18:28:47.000Z",
         "image": {
@@ -3707,7 +3773,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.9,
+        "score": 8.89,
         "firstSeenAt": "2026-12-15T23:32:39.000Z",
         "lastUpdatedAt": "2026-12-16T02:37:15.000Z",
         "sources": [
@@ -3770,7 +3836,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.65,
+        "score": 8.63,
         "firstSeenAt": "2026-12-15T23:03:14.000Z",
         "lastUpdatedAt": "2026-12-15T23:33:33.000Z",
         "image": {
@@ -3840,7 +3906,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.52,
+        "score": 8.5,
         "firstSeenAt": "2026-12-15T17:01:00.000Z",
         "lastUpdatedAt": "2026-12-15T21:59:02.000Z",
         "sources": [
@@ -3902,7 +3968,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.43,
+        "score": 8.41,
         "firstSeenAt": "2026-12-15T16:11:57.000Z",
         "lastUpdatedAt": "2026-12-15T20:53:54.000Z",
         "sources": [
@@ -3964,7 +4030,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.22,
+        "score": 8.2,
         "firstSeenAt": "2026-12-15T16:49:01.000Z",
         "lastUpdatedAt": "2026-12-15T18:24:28.000Z",
         "image": {
@@ -4027,69 +4093,6 @@
         ]
       },
       {
-        "storyId": "ade5a72fe413ace0",
-        "language": "en",
-        "label": "confirmed",
-        "developing": false,
-        "reasons": [
-          "independent-sources"
-        ],
-        "score": 8.18,
-        "firstSeenAt": "2026-12-15T13:55:23.000Z",
-        "lastUpdatedAt": "2026-12-15T17:53:02.000Z",
-        "sources": [
-          {
-            "id": "guardian-business",
-            "name": "The Guardian Business",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "euronews-en",
-            "name": "Euronews",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-15T13:55:23.000Z",
-            "sourceId": "guardian-business"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-15T17:53:02.000Z",
-            "sourceId": "euronews-en"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-15T17:53:02.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "guardian-business",
-            "url": "https://www.theguardian.com/us-news/2026/dec/15/plane-collision-jfk-airport",
-            "title": "Three people injured in plane collision on the ground at New York’s JFK airport",
-            "summary": "Authorities say two planes, carrying a total of 310 passengers, clipped tails amid conditions of heavy fog Three people were injured in a collision between two planes on the ground at New York ’s JFK international airport early on Tuesday, the latest in a series of recent safety-related aviation incidents across the US. Authorities said the two planes, carrying a total of 310 passengers, clipped tails shortly after midnight on a terminal ramp amid conditions of heavy fog. Continue reading...",
-            "publishedAt": "2026-12-15T13:55:23.000Z",
-            "imageUrl": "https://i.guim.co.uk/img/media/a3c163ce83a38b347e77f47952bd3534831ab17d/327_0_3265_2612/master/3265.jpg?width=140&quality=85&auto=format&fit=max&s=24bab3f9898a0b669499bc18f1233419"
-          },
-          {
-            "sourceId": "euronews-en",
-            "url": "https://www.euronews.com/2026/12/15/three-injured-after-two-planes-collide-at-jfk-international-airport",
-            "title": "Three injured after two planes collide at JFK International Airport",
-            "summary": "JFK said the airport was \"operating normally following an incident overnight in which two aircraft tails made contact on the ramp outside a terminal.\"",
-            "publishedAt": "2026-12-15T17:53:02.000Z"
-          }
-        ]
-      },
-      {
         "storyId": "439cc46fed71a004",
         "language": "en",
         "label": "confirmed",
@@ -4097,7 +4100,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.11,
+        "score": 8.09,
         "firstSeenAt": "2026-12-15T16:13:42.000Z",
         "lastUpdatedAt": "2026-12-15T17:02:38.000Z",
         "image": {
@@ -4167,7 +4170,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 7.89,
+        "score": 7.88,
         "firstSeenAt": "2026-12-15T13:58:16.000Z",
         "lastUpdatedAt": "2026-12-15T14:29:54.000Z",
         "sources": [
@@ -4221,6 +4224,44 @@
             "imageUrl": "https://i.guim.co.uk/img/media/0c587e6f2a0cc02058a2cee9ee4bec4ff4da36f1/20_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=a19c7bea13549055a85b73ec52851b1d"
           }
         ]
+      },
+      {
+        "storyId": "9226c4ccd9552b4b",
+        "language": "en",
+        "label": "single-source",
+        "developing": true,
+        "reasons": [
+          "single-owner"
+        ],
+        "score": 3.98,
+        "firstSeenAt": "2026-12-16T03:45:03.000Z",
+        "lastUpdatedAt": "2026-12-16T03:45:03.000Z",
+        "sources": [
+          {
+            "id": "scmp-world",
+            "name": "South China Morning Post",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-16T03:45:03.000Z",
+            "sourceId": "scmp-world"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "scmp-world",
+            "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378246/hong-kong-test-15-minute-emergency-mobile-alerts-sai-kung",
+            "title": "Hong Kong to test 15-minute emergency mobile alerts in Sai Kung",
+            "summary": "Hong Kong authorities will test emergency mobile alerts next month in Sai Kung district, after the system’s response time was slashed to just 15 minutes in the wake of the Tai Po fire. The Security Bureau said on Wednesday that a test would be carried out in Lai Chi Chong, Sai Kung at 1pm on January 6. The emergency alert system, established in 2020 and managed by the Office of the Communications Authority, has only been used once – to announce that Queen Elizabeth Hospital had been turned into...",
+            "publishedAt": "2026-12-16T03:45:03.000Z",
+            "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/66fe2ea3-efe3-4681-81af-d614317b97b3_5d93b414.jpg?itok=0zVKcYZg&v=1797392694"
+          }
+        ]
       }
     ]
   },
@@ -4235,7 +4276,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 10.31,
+        "score": 10.29,
         "firstSeenAt": "2026-12-15T18:09:06.000Z",
         "lastUpdatedAt": "2026-12-15T19:29:52.000Z",
         "image": {
@@ -4340,7 +4381,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.76,
+        "score": 8.74,
         "firstSeenAt": "2026-12-15T21:26:00.000Z",
         "lastUpdatedAt": "2026-12-16T00:49:53.000Z",
         "image": {
@@ -4402,205 +4443,6 @@
         ]
       },
       {
-        "storyId": "8e3fb627e687e23f",
-        "language": "tr",
-        "label": "confirmed",
-        "developing": false,
-        "reasons": [
-          "independent-sources",
-          "cross-camp"
-        ],
-        "score": 8.39,
-        "firstSeenAt": "2026-12-15T13:57:09.000Z",
-        "lastUpdatedAt": "2026-12-15T20:26:00.000Z",
-        "image": {
-          "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b21a27b0b0ee21195c6b738.jpg",
-          "sourceId": "hurriyet",
-          "sourceName": "Hürriyet",
-          "articleUrl": "https://www.hurriyet.com.tr/kelebek/televizyon/susuz-yazda-buyuk-sok-osman-yillar-sonra-dondu-43415573"
-        },
-        "sources": [
-          {
-            "id": "sozcu-magazin",
-            "name": "Sözcü Magazin",
-            "camp": "opposition",
-            "tier": "partisan",
-            "confirms": true
-          },
-          {
-            "id": "onedio",
-            "name": "Onedio",
-            "camp": "specialist",
-            "tier": "low",
-            "confirms": false
-          },
-          {
-            "id": "haberler-magazin",
-            "name": "Haberler.com Magazin",
-            "camp": "specialist",
-            "tier": "low",
-            "confirms": false
-          },
-          {
-            "id": "hurriyet",
-            "name": "Hürriyet",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-15T13:57:09.000Z",
-            "sourceId": "sozcu-magazin"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-15T20:26:00.000Z",
-            "sourceId": "hurriyet"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-15T20:26:00.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "sozcu-magazin",
-            "url": "https://www.sozcu.com.tr/susuz-yaz-dizisine-yeni-oyuncu-katildi-hemsire-filiz-i-canlandiracak-p389880",
-            "title": "Susuz Yaz dizisine yeni oyuncu katıldı: Hemşire Filiz'i canlandıracak",
-            "summary": "Salı akşamları ekrana gelen Susuz Yaz dizisinde izleyicileri yeni bir karakter bekliyor. Kadroya dahil olan genç oyuncun...",
-            "publishedAt": "2026-12-15T13:57:09.000Z",
-            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/susuz-yaz-dizisine-yeni-oyuncu-katildi-hemsire-filizi-canlandiracakpng-yMbciMJiNky4ovQzyGPb3A.png"
-          },
-          {
-            "sourceId": "onedio",
-            "url": "https://onedio.com/haber/susuz-yaz-in-kadrosuna-bir-isim-daha-hemsire-filiz-karakteri-geliyor-1402937",
-            "title": "Susuz Yaz'ın Kadrosuna Bir İsim Daha! Hemşire Filiz Karakteri Geliyor",
-            "summary": "Kanal D'nin salı günlerine damga vuran dizisi Susuz Yaz'ın üçüncü bölümü bu akşam yayınlanacak. Mert Ramazan Demir, Lizge Cömert ve Batuhan Bozkurt Yüzgüleç'in başrollerini paylaştığı dizinin kadrosuna Alıkara'dan tanınan Esra Ünnü katıldı. Ünnü, Necati Cumalı'nın aynı adlı romanından uyarlanan yapımda Hemşire Filiz'e hayat verecek. KAYNAK: Birsen Altuntaş",
-            "publishedAt": "2026-12-15T14:29:20.000Z",
-            "imageUrl": "https://img-s3.onedio.com/id-6b214cfdd671adc5a6910e98/rev-0/w-1200/h-675/f-jpg/s-7531bc91da0614eb62777eb0d955b1213a379a20.jpg"
-          },
-          {
-            "sourceId": "haberler-magazin",
-            "url": "https://www.haberler.com/haberler/susuz-yaz-kadrosuna-alikaradan-takviye-esra-20529229-haberi/",
-            "title": "Susuz Yaz kadrosuna Alıkara'dan takviye! Esra Ünnü'nün rolü belli oldu",
-            "summary": "Kanal D'nin Susuz Yaz dizisinin kadrosuna Alıkara'dan tanınan oyuncu Esra Ünnü katıldı. Ünnü, dizide Hemşire Filiz karakterine hayat verecek.",
-            "publishedAt": "2026-12-15T19:36:17.000Z"
-          },
-          {
-            "sourceId": "hurriyet",
-            "url": "https://www.hurriyet.com.tr/kelebek/televizyon/susuz-yazda-buyuk-sok-osman-yillar-sonra-dondu-43415573",
-            "title": "Susuz Yaz'da büyük şok... Osman yıllar sonra döndü!",
-            "summary": "Kanal D'nin sevilen dizisi Susuz Yaz, üçüncü bölümüyle ekrana geldi. Bahar'ın Hasan'la evlenmek zorunda kalması, Osman'ın cezaevinde ölümden dönmesi ve Hasan'ın kardeşini ortadan kaldırmak için kiralık katil tutması bölümün dikkat çeken gelişmeleri arasında yer aldı. Aylardır öldü bilinen Osman'ın düğün gecesi çiftlik evine gelmesi ise herkesi şaşkına çevirdi.",
-            "publishedAt": "2026-12-15T20:26:00.000Z",
-            "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b21a27b0b0ee21195c6b738.jpg"
-          }
-        ]
-      },
-      {
-        "storyId": "2d8695e1f506b10d",
-        "language": "tr",
-        "label": "confirmed",
-        "developing": false,
-        "reasons": [
-          "independent-sources",
-          "cross-camp"
-        ],
-        "score": 8.38,
-        "firstSeenAt": "2026-12-15T15:15:43.000Z",
-        "lastUpdatedAt": "2026-12-15T20:18:01.000Z",
-        "image": {
-          "url": "https://media.cumhuriyet.com.tr/Archive/1aa4a5af-f52e-4108-b4d9-c89d5e329b61.jpg",
-          "sourceId": "cumhuriyet",
-          "sourceName": "Cumhuriyet",
-          "articleUrl": "https://www.cumhuriyet.com.tr/spor/fenerbahce-den-buyu-iddialarina-yanit-sari-lacivertli-taraftarlara-cagri-2565240"
-        },
-        "sources": [
-          {
-            "id": "onedio",
-            "name": "Onedio",
-            "camp": "specialist",
-            "tier": "low",
-            "confirms": false
-          },
-          {
-            "id": "cumhuriyet",
-            "name": "Cumhuriyet",
-            "camp": "opposition",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "haberturk",
-            "name": "Habertürk",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-15T15:15:43.000Z",
-            "sourceId": "onedio"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-15T17:40:00.000Z",
-            "sourceId": "cumhuriyet"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-15T18:01:37.000Z",
-            "sourceId": "haberturk"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-15T18:01:37.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "onedio",
-            "url": "https://onedio.com/haber/serdar-ali-celikler-acikladi-fenerbahce-stadi-nda-buyu-bulundu-1402950",
-            "title": "Serdar Ali Çelikler Açıkladı: \"Fenerbahçe Stadı'nda Büyü Bulundu\"",
-            "summary": "Spor yorumcusu Serdar Ali Çelikler, Fenerbahçe'nin stadında büyü bulunduğunu açıkladı. Çelikler'in anlattığına göre kulüp, başkanın onayıyla stada bir hoca çağırdı ve hocanın gösterdiği noktada birtakım materyaller çıktı. Bulunanlar imha edildi, ardından kurban kesildi.Kaynak: X",
-            "publishedAt": "2026-12-15T15:15:43.000Z",
-            "imageUrl": "https://img-s3.onedio.com/id-6b215920d671ad0352918458/rev-0/w-1200/h-675/f-jpg/s-d503f39b8ead6a5eb6e231497407551fb96145cb.jpg"
-          },
-          {
-            "sourceId": "cumhuriyet",
-            "url": "https://www.cumhuriyet.com.tr/spor/fenerbahce-den-buyu-iddialarina-yanit-sari-lacivertli-taraftarlara-cagri-2565240",
-            "title": "Fenerbahçe'den 'büyü' iddialarına yanıt! Sarı-lacivertli taraftarlara çağrı...",
-            "summary": "Fenerbahçe Kulübü, bir yorumcunun ortaya attığı Chobani Stadı'nda büyü bulunduğu iddiası üzerine bir açıklama yayımladı.",
-            "publishedAt": "2026-12-15T17:40:00.000Z",
-            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/1aa4a5af-f52e-4108-b4d9-c89d5e329b61.jpg"
-          },
-          {
-            "sourceId": "haberturk",
-            "url": "https://www.haberturk.com/spor/fenerbahce-den-buyu-iddialarina-yanit-3935243",
-            "title": "Fenerbahçe'den büyü iddialarına yanıt!",
-            "summary": "Fenerbahçe Spor Kulübü, stadyumda büyü bulunduğu iddiaları ile ilgili açıklama yaptı. Sarı-lacivertli kulüp bu iddiaları yalanladı.",
-            "publishedAt": "2026-12-15T18:01:37.000Z",
-            "imageUrl": "https://im.haberturk.com/l/2026/12/15/ver1797357680/3935243/jpg/1920x1080"
-          },
-          {
-            "sourceId": "onedio",
-            "url": "https://onedio.com/haber/fenerbahce-serdar-ali-celikler-in-stadyumda-buyu-bulundugu-iddiasina-yanit-verdi-1402996",
-            "title": "Fenerbahçe Serdar Ali Çelikler'in Stadyumda Büyü Bulunduğu İddiasına Yanıt Verdi",
-            "summary": "Spor yorumcusu Serdar Ali Çelikler'in Fenerbahçe'nin stadyumunda büyü bulunduğuna dair iddiaları sosyal medyada ve spor kamuoyunda gündem olmuştu. Sarı-lacivertli kulüp, bu iddialara yazılı bir açıklamayla yanıt verdi. Açıklamada iddiaların gerçeği yansıtmadığı vurgulanırken taraftarlara da bir çağrı yapıldı.",
-            "publishedAt": "2026-12-15T20:18:01.000Z",
-            "imageUrl": "https://img-s3.onedio.com/id-6b21a0638172c146a3f41338/rev-0/w-1200/h-675/f-jpg/s-74085296e170eb7ba971a4fc4e99e00d26ddcb6f.jpg"
-          }
-        ]
-      },
-      {
         "storyId": "c15a7a899cba3f04",
         "language": "tr",
         "label": "confirmed",
@@ -4609,7 +4451,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.33,
+        "score": 8.31,
         "firstSeenAt": "2026-12-15T14:51:59.000Z",
         "lastUpdatedAt": "2026-12-15T19:42:16.000Z",
         "image": {
@@ -4693,7 +4535,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.81,
+        "score": 3.79,
         "firstSeenAt": "2026-12-16T01:29:35.000Z",
         "lastUpdatedAt": "2026-12-16T01:29:35.000Z",
         "sources": [
@@ -4730,7 +4572,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.8,
+        "score": 3.79,
         "firstSeenAt": "2026-12-15T16:36:32.000Z",
         "lastUpdatedAt": "2026-12-16T01:24:38.000Z",
         "image": {
@@ -4800,7 +4642,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.71,
+        "score": 3.69,
         "firstSeenAt": "2026-12-16T00:16:21.000Z",
         "lastUpdatedAt": "2026-12-16T00:16:21.000Z",
         "sources": [
@@ -4837,7 +4679,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.66,
+        "score": 3.65,
         "firstSeenAt": "2026-12-15T23:43:46.000Z",
         "lastUpdatedAt": "2026-12-15T23:43:46.000Z",
         "sources": [
@@ -4874,7 +4716,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.65,
+        "score": 3.64,
         "firstSeenAt": "2026-12-15T23:35:37.000Z",
         "lastUpdatedAt": "2026-12-15T23:35:37.000Z",
         "sources": [
@@ -4911,7 +4753,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.39,
+        "score": 3.37,
         "firstSeenAt": "2026-12-15T16:19:22.000Z",
         "lastUpdatedAt": "2026-12-15T20:25:56.000Z",
         "image": {
@@ -4970,7 +4812,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.26,
+        "score": 3.24,
         "firstSeenAt": "2026-12-15T18:51:50.000Z",
         "lastUpdatedAt": "2026-12-15T18:51:50.000Z",
         "image": {
@@ -5014,7 +4856,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.24,
+        "score": 3.22,
         "firstSeenAt": "2026-12-15T16:17:28.000Z",
         "lastUpdatedAt": "2026-12-15T18:37:07.000Z",
         "image": {
@@ -5077,7 +4919,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.19,
+        "score": 3.17,
         "firstSeenAt": "2026-12-15T18:00:45.000Z",
         "lastUpdatedAt": "2026-12-15T18:00:45.000Z",
         "image": {
@@ -5121,7 +4963,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.09,
+        "score": 3.07,
         "firstSeenAt": "2026-12-15T15:35:54.000Z",
         "lastUpdatedAt": "2026-12-15T16:48:00.000Z",
         "image": {
@@ -5185,7 +5027,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.02,
+        "score": 3.01,
         "firstSeenAt": "2026-12-15T16:03:06.000Z",
         "lastUpdatedAt": "2026-12-15T16:03:06.000Z",
         "sources": [
@@ -5223,7 +5065,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3,
+        "score": 2.98,
         "firstSeenAt": "2026-12-15T15:47:07.000Z",
         "lastUpdatedAt": "2026-12-15T15:47:07.000Z",
         "image": {
@@ -5267,7 +5109,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 2.97,
+        "score": 2.95,
         "firstSeenAt": "2026-12-15T14:15:02.000Z",
         "lastUpdatedAt": "2026-12-15T15:21:48.000Z",
         "image": {
@@ -5319,50 +5161,6 @@
         ]
       },
       {
-        "storyId": "54ccfb9c22e42811",
-        "language": "tr",
-        "label": "single-source",
-        "developing": false,
-        "reasons": [
-          "single-owner"
-        ],
-        "score": 2.83,
-        "firstSeenAt": "2026-12-15T13:46:52.000Z",
-        "lastUpdatedAt": "2026-12-15T13:46:52.000Z",
-        "image": {
-          "url": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/dionnewarwickjpg-Y7PwmswnQU6QlBSXCwOiDw.jpg",
-          "sourceId": "sozcu-magazin",
-          "sourceName": "Sözcü Magazin",
-          "articleUrl": "https://www.sozcu.com.tr/66-yil-sahnelerdeydi-emekli-oldu-milyonluk-yildiz-simdi-aylik-harclikla-yasiyor-p389876"
-        },
-        "sources": [
-          {
-            "id": "sozcu-magazin",
-            "name": "Sözcü Magazin",
-            "camp": "opposition",
-            "tier": "partisan",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-15T13:46:52.000Z",
-            "sourceId": "sozcu-magazin"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "sozcu-magazin",
-            "url": "https://www.sozcu.com.tr/66-yil-sahnelerdeydi-emekli-oldu-milyonluk-yildiz-simdi-aylik-harclikla-yasiyor-p389876",
-            "title": "66 yıl sahnelerdeydi, emekli oldu: Milyonluk yıldız şimdi aylık harçlıkla yaşıyor",
-            "summary": "86 yaşındaki efsanevi şarkıcı Dionne Warwick, 66 yıllık sahne kariyerine nokta koydu. Sağlık sorunlarının ardından konse...",
-            "publishedAt": "2026-12-15T13:46:52.000Z",
-            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/dionnewarwickjpg-Y7PwmswnQU6QlBSXCwOiDw.jpg"
-          }
-        ]
-      },
-      {
         "storyId": "6fa54108a32981c6",
         "language": "tr",
         "label": "single-source",
@@ -5370,7 +5168,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 1.57,
+        "score": 1.55,
         "firstSeenAt": "2026-12-15T22:35:01.000Z",
         "lastUpdatedAt": "2026-12-15T22:35:01.000Z",
         "image": {
@@ -5414,7 +5212,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 1.54,
+        "score": 1.52,
         "firstSeenAt": "2026-12-15T22:12:06.000Z",
         "lastUpdatedAt": "2026-12-15T22:12:06.000Z",
         "image": {
@@ -5458,7 +5256,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 1.52,
+        "score": 1.5,
         "firstSeenAt": "2026-12-15T21:56:45.000Z",
         "lastUpdatedAt": "2026-12-15T21:56:45.000Z",
         "image": {
@@ -5495,6 +5293,50 @@
         ]
       },
       {
+        "storyId": "9a58e2131f8721af",
+        "language": "tr",
+        "label": "single-source",
+        "developing": false,
+        "reasons": [
+          "single-owner"
+        ],
+        "score": 1.48,
+        "firstSeenAt": "2026-12-15T21:46:04.000Z",
+        "lastUpdatedAt": "2026-12-15T21:46:04.000Z",
+        "image": {
+          "url": "https://img-s1.onedio.com/id-6b21b4fca0be1e9af3da4700/rev-0/w-1200/h-675/f-jpg/s-e487e1155b23038875b326a85b3adc099badbe1a.jpg",
+          "sourceId": "onedio",
+          "sourceName": "Onedio",
+          "articleUrl": "https://onedio.com/haber/olcme-degerlendirme-ustaligi-not-veren-terazi-yol-gosteren-el-1403004"
+        },
+        "sources": [
+          {
+            "id": "onedio",
+            "name": "Onedio",
+            "camp": "specialist",
+            "tier": "low",
+            "confirms": false
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-15T21:46:04.000Z",
+            "sourceId": "onedio"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "onedio",
+            "url": "https://onedio.com/haber/olcme-degerlendirme-ustaligi-not-veren-terazi-yol-gosteren-el-1403004",
+            "title": "Ölçme-Değerlendirme Ustalığı: Not Veren Terazi, Yol Gösteren El",
+            "summary": "Okulda sınav kâğıdınız size geri verildiğinde önce nereye bakardınız? Köşedeki yuvarlak içine alınmış nota mı, yoksa kenara iliştirilmiş küçük cümleye mi? Çoğumuz önce nota bakarız. Oysa “Buraya kadar çok iyi gitmişsin, şu adımı bir daha düşün” diyen o cümle, bazen yıllarca aklımızda kalır. Montaigne, çok dolu bir kafadan çok iyi işleyen bir kafayı önemser. Bana göre ölçme-değerlendirmede ustalık da burada başlar: Öğrencinin ne kadar biriktirdiğini saymakla yetinmeyip nasıl düşündüğünü görebilmekte. Kanımca en önemli konulardan biridir, yapay zeka destekli ölçme değerlendirme. Özellikle ülkemiz gibi sınav çokluğundaki eğitim sistemlerinde veri analizi, test yorumlama ve planlama süreçlerini hızlandırarak özellikle eğitsel ve mesleki rehberlikte uzmanlara ve öğrencilere yol gösteren, ancak duygusal ve kişisel-sosyal destek alanında psikolojik danışmanın yerini almayan önemli bir değerdir. Bu yazıda teknolojinin bu konudaki rehberliğini irdeleyeceğim. İnceleyeceğim ilk program CatchUppe…",
+            "publishedAt": "2026-12-15T21:46:04.000Z",
+            "imageUrl": "https://img-s1.onedio.com/id-6b21b4fca0be1e9af3da4700/rev-0/w-1200/h-675/f-jpg/s-e487e1155b23038875b326a85b3adc099badbe1a.jpg"
+          }
+        ]
+      },
+      {
         "storyId": "c71c8b2cdef594d2",
         "language": "tr",
         "label": "single-source",
@@ -5502,7 +5344,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 1.42,
+        "score": 1.4,
         "firstSeenAt": "2026-12-15T18:58:12.000Z",
         "lastUpdatedAt": "2026-12-15T20:45:45.000Z",
         "image": {
@@ -5557,7 +5399,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 12.77,
+        "score": 12.75,
         "firstSeenAt": "2026-12-15T14:14:25.000Z",
         "lastUpdatedAt": "2026-12-16T01:00:00.000Z",
         "image": {
@@ -5667,7 +5509,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 10.31,
+        "score": 10.29,
         "firstSeenAt": "2026-12-15T18:09:06.000Z",
         "lastUpdatedAt": "2026-12-15T19:29:52.000Z",
         "image": {
@@ -5771,7 +5613,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.9,
+        "score": 8.89,
         "firstSeenAt": "2026-12-15T23:32:39.000Z",
         "lastUpdatedAt": "2026-12-16T02:37:15.000Z",
         "sources": [
@@ -5834,7 +5676,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.57,
+        "score": 8.55,
         "firstSeenAt": "2026-12-15T20:35:36.000Z",
         "lastUpdatedAt": "2026-12-15T22:37:01.000Z",
         "image": {
@@ -5904,7 +5746,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.52,
+        "score": 8.5,
         "firstSeenAt": "2026-12-15T21:30:00.000Z",
         "lastUpdatedAt": "2026-12-15T22:01:00.000Z",
         "image": {
@@ -5975,76 +5817,6 @@
         ]
       },
       {
-        "storyId": "93fbf26c957e84b0",
-        "language": "tr",
-        "label": "confirmed",
-        "developing": false,
-        "reasons": [
-          "independent-sources",
-          "cross-camp"
-        ],
-        "score": 8.42,
-        "firstSeenAt": "2026-12-15T13:53:10.000Z",
-        "lastUpdatedAt": "2026-12-15T20:47:00.000Z",
-        "image": {
-          "url": "https://media.cumhuriyet.com.tr/Archive/56ac4bd5-550a-4398-910d-2cf48c970305.jpg",
-          "sourceId": "cumhuriyet",
-          "sourceName": "Cumhuriyet",
-          "articleUrl": "https://www.cumhuriyet.com.tr/siyaset/bakan-bak-in-hizli-butce-sunumu-gundem-oldu-olimpiyatlarda-hizli-okuma-yarismasi-olsaydi-siz-madalya-getirirdiniz-2565291"
-        },
-        "sources": [
-          {
-            "id": "aa-spor",
-            "name": "AA Spor",
-            "camp": "state-wire",
-            "tier": "wire",
-            "confirms": true
-          },
-          {
-            "id": "cumhuriyet",
-            "name": "Cumhuriyet",
-            "camp": "opposition",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-15T13:53:10.000Z",
-            "sourceId": "aa-spor"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-15T20:47:00.000Z",
-            "sourceId": "cumhuriyet"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-15T20:47:00.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "aa-spor",
-            "url": "https://www.aa.com.tr/tr/spor/genclik-ve-spor-bakani-bak-sayin-cumhurbaskanimizin-liderliginde-turkiye-sporda-cok-buyuk-yatirimlar-yapiyor/4159959",
-            "title": "Gençlik ve Spor Bakanı Bak: Sayın Cumhurbaşkanımızın liderliğinde Türkiye, sporda çok büyük yatırımlar yapıyor",
-            "summary": "Gençlik ve Spor Bakanı Osman Aşkın Bak, Türkiye'nin spora büyük yatırımlar yaptığını söyledi.",
-            "publishedAt": "2026-12-15T13:53:10.000Z"
-          },
-          {
-            "sourceId": "cumhuriyet",
-            "url": "https://www.cumhuriyet.com.tr/siyaset/bakan-bak-in-hizli-butce-sunumu-gundem-oldu-olimpiyatlarda-hizli-okuma-yarismasi-olsaydi-siz-madalya-getirirdiniz-2565291",
-            "title": "Bakan Bak'ın hızlı bütçe sunumu gündem oldu: 'Olimpiyatlarda hızlı okuma yarışması olsaydı siz madalya getirirdiniz'",
-            "summary": "Gençlik ve Spor Bakanı Osman Aşkın Bak’ın 2027 yılı bütçe sunuş konuşmasını hızlı okuması TBMM Genel Kurulu’nda gündem oldu. TBMM Başkanvekili Celal Adan, Bak'ın bir saatlik konuşmayı 27 dakikada tamamladığını belirterek, \"Sayın Bakanım, tebrik ediyorum, tam bir saatlik konuşmayı yirmi yedi dakikaya sığdırdı, haberiniz olsun\" dedi. YENİ Parti Grup Başkanvekili Ali Mahir Başarır, \"Olimpiyatlarda hızlı okuma yarışması olsaydı siz madalyayı getirirdiniz\" derken, İYİ Parti Antalya Milletvekili Uğur Poyraz da Bakan Bak'ın hızlı konuşmasını eleştirdi.",
-            "publishedAt": "2026-12-15T20:47:00.000Z",
-            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/56ac4bd5-550a-4398-910d-2cf48c970305.jpg"
-          }
-        ]
-      },
-      {
         "storyId": "c15a7a899cba3f04",
         "language": "tr",
         "label": "confirmed",
@@ -6053,7 +5825,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.33,
+        "score": 8.31,
         "firstSeenAt": "2026-12-15T14:51:59.000Z",
         "lastUpdatedAt": "2026-12-15T19:42:16.000Z",
         "image": {
@@ -6130,76 +5902,6 @@
         ]
       },
       {
-        "storyId": "06b0d11b08b5a18e",
-        "language": "en",
-        "label": "confirmed",
-        "developing": false,
-        "reasons": [
-          "independent-sources"
-        ],
-        "score": 7.94,
-        "firstSeenAt": "2026-12-15T13:50:00.000Z",
-        "lastUpdatedAt": "2026-12-15T15:03:39.000Z",
-        "image": {
-          "url": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421",
-          "sourceId": "sky-sports-transfers",
-          "sourceName": "Sky Sports",
-          "articleUrl": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
-        },
-        "sources": [
-          {
-            "id": "sky-sports-transfers",
-            "name": "Sky Sports",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "guardian-football",
-            "name": "The Guardian Football",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-15T13:50:00.000Z",
-            "sourceId": "sky-sports-transfers"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-15T15:03:39.000Z",
-            "sourceId": "guardian-football"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-15T15:03:39.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "sky-sports-transfers",
-            "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-            "title": "Liverpool latest: Van Dijk and Gravenberch not ready to return vs Bournemouth",
-            "summary": "",
-            "publishedAt": "2026-12-15T13:50:00.000Z",
-            "imageUrl": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg?20260820165421"
-          },
-          {
-            "sourceId": "guardian-football",
-            "url": "https://www.theguardian.com/football/2026/dec/15/hugo-ekitike-achilles-injury-rehab-liverpool-andoni-iraola",
-            "title": "Ekitiké’s Liverpool return delayed as Iraola rules out January stopgap signing",
-            "summary": "Forward has been out since April after rupturing tendon Van Dijk and Gravenberch to miss Bournemouth tie Andoni Iraola has said Hugo Ekitiké is taking longer than expected to recover from a serious achilles injury, but Liverpool will not seek short-term solutions in the January transfer market. The forward has been sidelined since rupturing an achilles tendon in April’s Champions League quarter-final second leg defeat by Paris Saint-Germain. Ekitiké missed the World Cup after having surgery on the injury and was pencilled in for a return to Liverpool training in January. Continue reading...",
-            "publishedAt": "2026-12-15T15:03:39.000Z",
-            "imageUrl": "https://i.guim.co.uk/img/media/3a25ceadcf542b8cedb19986d296ad70fa907974/480_0_4598_3678/master/4598.jpg?width=140&quality=85&auto=format&fit=max&s=cc6fb18dc4a0793ea74711217d5fdedc"
-          }
-        ]
-      },
-      {
         "storyId": "c4932892e69b4b0c",
         "language": "tr",
         "label": "confirmed",
@@ -6208,7 +5910,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 7.9,
+        "score": 7.88,
         "firstSeenAt": "2026-12-15T14:01:20.000Z",
         "lastUpdatedAt": "2026-12-15T14:34:39.000Z",
         "image": {
@@ -6270,76 +5972,6 @@
         ]
       },
       {
-        "storyId": "63e473bb66c9dd57",
-        "language": "tr",
-        "label": "confirmed",
-        "developing": false,
-        "reasons": [
-          "independent-sources",
-          "cross-camp"
-        ],
-        "score": 7.88,
-        "firstSeenAt": "2026-12-15T13:51:10.000Z",
-        "lastUpdatedAt": "2026-12-15T14:15:56.000Z",
-        "image": {
-          "url": "https://im.haberturk.com/l/2026/12/15/ver1797344115/3935198/jpg/1920x1080",
-          "sourceId": "haberturk",
-          "sourceName": "Habertürk",
-          "articleUrl": "https://www.haberturk.com/spor/tff-baskani-ibrahim-haciosmanoglu-hedefimiz-daha-rekabetci-bir-turk-futbolu-3935198"
-        },
-        "sources": [
-          {
-            "id": "aa-spor",
-            "name": "AA Spor",
-            "camp": "state-wire",
-            "tier": "wire",
-            "confirms": true
-          },
-          {
-            "id": "haberturk",
-            "name": "Habertürk",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-15T13:51:10.000Z",
-            "sourceId": "aa-spor"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-15T14:15:56.000Z",
-            "sourceId": "haberturk"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-15T14:15:56.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "aa-spor",
-            "url": "https://www.aa.com.tr/tr/spor/tff-baskani-haciosmanoglu-turk-futbolunun-ekonomik-gucunu-artirmak-oncelikli-hedeflerimiz-arasinda-yer-aliyor/4159956",
-            "title": "TFF Başkanı Hacıosmanoğlu: Türk futbolunun ekonomik gücünü artırmak öncelikli hedeflerimiz arasında yer alıyor",
-            "summary": "Türkiye Futbol Federasyonu (TFF) Başkanı İbrahim Hacıosmanoğlu, Türk futbolunun ekonomik gücünü artırmanın öncelikli hedefleri arasında yer aldığını belirtti.",
-            "publishedAt": "2026-12-15T13:51:10.000Z"
-          },
-          {
-            "sourceId": "haberturk",
-            "url": "https://www.haberturk.com/spor/tff-baskani-ibrahim-haciosmanoglu-hedefimiz-daha-rekabetci-bir-turk-futbolu-3935198",
-            "title": "\"Hedefimiz daha rekabetçi bir Türk futbolu\"",
-            "summary": "TFF Başkanı İbrahim Hacıosmanoğlu, öncelikli hedeflerinin Türk futbolunu ekonomik açıdan geliştirmek olduğunu söyledi. \"Yayın ihalesiyle yayın gelirlerimizi 182 milyon dolardan 342 milyon dolara yükselttik\" diyen Hacıosmanoğlu, \"Hedefimiz ekonomik gücü artan, altyapısı gelişen, uluslararası alanda daha rekabetçi ve daha saygın bir Türk futbolu inşa etmektir.\" ifadesini kullandı.",
-            "publishedAt": "2026-12-15T14:15:56.000Z",
-            "imageUrl": "https://im.haberturk.com/l/2026/12/15/ver1797344115/3935198/jpg/1920x1080"
-          }
-        ]
-      },
-      {
         "storyId": "4d4fabd13465d59c",
         "language": "en",
         "label": "single-source",
@@ -6347,7 +5979,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.63,
+        "score": 3.61,
         "firstSeenAt": "2026-12-15T23:20:06.000Z",
         "lastUpdatedAt": "2026-12-15T23:20:06.000Z",
         "image": {
@@ -6391,7 +6023,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.56,
+        "score": 3.54,
         "firstSeenAt": "2026-12-15T22:28:00.000Z",
         "lastUpdatedAt": "2026-12-15T22:28:00.000Z",
         "image": {
@@ -6426,6 +6058,138 @@
             "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfee/live/2d361e80-f8d5-11f1-b1df-b36f4258840e.png"
           }
         ]
+      },
+      {
+        "storyId": "c5f15dd1a5bcfb1b",
+        "language": "en",
+        "label": "single-source",
+        "developing": false,
+        "reasons": [
+          "single-owner"
+        ],
+        "score": 3.5,
+        "firstSeenAt": "2026-12-15T22:00:03.000Z",
+        "lastUpdatedAt": "2026-12-15T22:00:03.000Z",
+        "image": {
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e22f/live/9d26c050-f7e5-11f1-a11e-7d1d67700488.jpg",
+          "sourceId": "bbc-sport-football",
+          "sourceName": "BBC Sport",
+          "articleUrl": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss"
+        },
+        "sources": [
+          {
+            "id": "bbc-sport-football",
+            "name": "BBC Sport",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-15T22:00:03.000Z",
+            "sourceId": "bbc-sport-football"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "bbc-sport-football",
+            "url": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
+            "title": "West Ham co-owner Sullivan faces new sexual misconduct claims",
+            "summary": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
+            "publishedAt": "2026-12-15T22:00:03.000Z",
+            "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e22f/live/9d26c050-f7e5-11f1-a11e-7d1d67700488.jpg"
+          }
+        ]
+      },
+      {
+        "storyId": "c6ad6dd04e2da7c9",
+        "language": "en",
+        "label": "single-source",
+        "developing": false,
+        "reasons": [
+          "single-owner"
+        ],
+        "score": 3.5,
+        "firstSeenAt": "2026-12-15T22:00:00.000Z",
+        "lastUpdatedAt": "2026-12-15T22:00:00.000Z",
+        "image": {
+          "url": "https://e2.365dm.com/26/08/1920x1080/skysports-sunderland-club-blog_7326707.jpg?20260820165538",
+          "sourceId": "sky-sports-transfers",
+          "sourceName": "Sky Sports",
+          "articleUrl": "https://www.skysports.com/football/live-blog/11095/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
+        },
+        "sources": [
+          {
+            "id": "sky-sports-transfers",
+            "name": "Sky Sports",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-15T22:00:00.000Z",
+            "sourceId": "sky-sports-transfers"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "sky-sports-transfers",
+            "url": "https://www.skysports.com/football/live-blog/11095/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+            "title": "Sunderland latest: Le Bris missing Le Fee and Xhaka for quarter-final",
+            "summary": "",
+            "publishedAt": "2026-12-15T22:00:00.000Z",
+            "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-sunderland-club-blog_7326707.jpg?20260820165538"
+          }
+        ]
+      },
+      {
+        "storyId": "dc422b2b46f53c86",
+        "language": "en",
+        "label": "single-source",
+        "developing": false,
+        "reasons": [
+          "single-owner"
+        ],
+        "score": 3.5,
+        "firstSeenAt": "2026-12-15T21:57:54.000Z",
+        "lastUpdatedAt": "2026-12-15T21:57:54.000Z",
+        "image": {
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3224/live/9db2b750-f8cf-11f1-9c22-6372077a69e0.jpg",
+          "sourceId": "bbc-sport-football",
+          "sourceName": "BBC Sport",
+          "articleUrl": "https://www.bbc.co.uk/sport/football/articles/c8qlqnzeddg2o?at_medium=RSS&at_campaign=rss"
+        },
+        "sources": [
+          {
+            "id": "bbc-sport-football",
+            "name": "BBC Sport",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-15T21:57:54.000Z",
+            "sourceId": "bbc-sport-football"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "bbc-sport-football",
+            "url": "https://www.bbc.co.uk/sport/football/articles/c8qlqnzeddg2o?at_medium=RSS&at_campaign=rss",
+            "title": "Swansea City stronger after Matos exit - Gorringe",
+            "summary": "Swansea City stronger after Matos departure says Gorringe",
+            "publishedAt": "2026-12-15T21:57:54.000Z",
+            "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3224/live/9db2b750-f8cf-11f1-9c22-6372077a69e0.jpg"
+          }
+        ]
       }
     ],
     "abroad": [
@@ -6438,7 +6202,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 10.31,
+        "score": 10.29,
         "firstSeenAt": "2026-12-15T18:09:06.000Z",
         "lastUpdatedAt": "2026-12-15T19:29:52.000Z",
         "image": {
@@ -6545,7 +6309,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.36,
+        "score": 3.34,
         "firstSeenAt": "2026-12-15T20:02:26.000Z",
         "lastUpdatedAt": "2026-12-15T20:02:26.000Z",
         "image": {
@@ -6592,7 +6356,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 2.97,
+        "score": 2.95,
         "firstSeenAt": "2026-12-15T14:15:02.000Z",
         "lastUpdatedAt": "2026-12-15T15:21:48.000Z",
         "image": {
@@ -6654,7 +6418,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 1,
+        "score": 0.98,
         "firstSeenAt": "2026-12-15T15:44:36.000Z",
         "lastUpdatedAt": "2026-12-15T15:44:36.000Z",
         "image": {
@@ -6701,7 +6465,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 1,
+        "score": 0.98,
         "firstSeenAt": "2026-12-15T15:42:24.000Z",
         "lastUpdatedAt": "2026-12-15T15:42:24.000Z",
         "image": {
@@ -6742,14 +6506,5 @@
       }
     ]
   },
-  "failures": [
-    {
-      "sourceId": "medyascope",
-      "reason": "HTTP 403"
-    },
-    {
-      "sourceId": "diken",
-      "reason": "HTTP 403"
-    }
-  ]
+  "failures": []
 }
