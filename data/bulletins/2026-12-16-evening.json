@@ -223,7 +223,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b22986f5b4c3821c6cea190.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b22986f5b4c3821c6cea190.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogandan-onemli-aciklamalar-43416099"
@@ -351,9 +351,9 @@
           ],
           "place": {
             "name": "Van",
-            "region": "Türkiye",
             "lat": 38.49,
-            "lon": 43.38
+            "lon": 43.38,
+            "region": "Türkiye"
           },
           "terms": [
             {
@@ -441,9 +441,9 @@
           ],
           "place": {
             "name": "Van",
-            "region": "Türkiye",
             "lat": 38.49,
-            "lon": 43.38
+            "lon": 43.38,
+            "region": "Türkiye"
           },
           "terms": [
             {
@@ -1267,9 +1267,9 @@
           ],
           "place": {
             "name": "Homel",
-            "region": "Belarus",
             "lat": 52.43,
-            "lon": 30.98
+            "lon": 30.98,
+            "region": "Belarus"
           },
           "news": "More than 2,000 prisoners changed sides on Tuesday and Wednesday, while Russian missiles killed at least seven people in Kyiv overnight.",
           "terms": [
@@ -1366,9 +1366,9 @@
           ],
           "place": {
             "name": "Homel",
-            "region": "Belarus",
             "lat": 52.43,
-            "lon": 30.98
+            "lon": 30.98,
+            "region": "Belarus"
           },
           "news": "Salı ve çarşamba günleri 2 binden fazla esir takas edildi; Rus füzeleri gece Kiev’de en az yedi kişiyi öldürdü.",
           "terms": [
@@ -1782,9 +1782,9 @@
           ],
           "place": {
             "name": "Les Invalides, Paris",
-            "region": "France",
             "lat": 48.86,
-            "lon": 2.31
+            "lon": 2.31,
+            "region": "France"
           },
           "terms": [
             {
@@ -1861,9 +1861,9 @@
           ],
           "place": {
             "name": "Les Invalides, Paris",
-            "region": "France",
             "lat": 48.86,
-            "lon": 2.31
+            "lon": 2.31,
+            "region": "France"
           },
           "terms": [
             {
@@ -1954,6 +1954,70 @@
           "question": "Yeni planla İngiltere’de her hane BBC için yılda ne kadar ödeyecek?",
           "options": ["100 sterlin", "150 sterlin", "186 sterlin"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "euroleague-e2026-170",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["cedi-osman"],
+      "name": {
+        "en": "Cedi Osman",
+        "tr": "Cedi Osman"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Panathinaikos AKTOR Athens",
+        "ours": true,
+        "team": "panathinaikos-aktor-athens"
+      },
+      "away": {
+        "name": "Crvena Zvezda Meridianbet Belgrade",
+        "ours": false,
+        "team": "crvena-zvezda-meridianbet-belgrade"
+      },
+      "startsAt": "2026-12-16T19:15:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/170"
+      }
+    },
+    {
+      "id": "espn-401910128",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "away": {
+        "name": "Milwaukee Bucks",
+        "short": "Bucks",
+        "ours": false,
+        "team": "milwaukee-bucks"
+      },
+      "startsAt": "2026-12-17T01:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910128"
       }
     }
   ]
