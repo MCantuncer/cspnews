@@ -1501,5 +1501,69 @@
         }
       }
     }
+  ],
+  "tonight": [
+    {
+      "id": "euroleague-e2026-170",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["cedi-osman"],
+      "name": {
+        "en": "Cedi Osman",
+        "tr": "Cedi Osman"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Panathinaikos AKTOR Athens",
+        "ours": true,
+        "team": "panathinaikos-aktor-athens"
+      },
+      "away": {
+        "name": "Crvena Zvezda Meridianbet Belgrade",
+        "ours": false,
+        "team": "crvena-zvezda-meridianbet-belgrade"
+      },
+      "startsAt": "2026-12-16T19:15:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/170"
+      }
+    },
+    {
+      "id": "espn-401910128",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "away": {
+        "name": "Milwaukee Bucks",
+        "short": "Bucks",
+        "ours": false,
+        "team": "milwaukee-bucks"
+      },
+      "startsAt": "2026-12-17T01:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910128"
+      }
+    }
   ]
 }
