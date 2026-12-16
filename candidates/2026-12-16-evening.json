@@ -4,351 +4,13 @@
     "slot": "evening",
     "publishAt": "2026-12-16T15:30:00.000Z"
   },
-  "generatedAt": "2026-12-16T14:45:43.967Z",
+  "generatedAt": "2026-12-16T14:55:34.494Z",
   "window": {
-    "since": "2026-12-16T00:45:43.967Z",
-    "until": "2026-12-16T14:45:43.967Z"
+    "since": "2026-12-16T00:55:34.494Z",
+    "until": "2026-12-16T14:55:34.494Z"
   },
   "sections": {
     "turkey": [
-      {
-        "storyId": "48fff22a4dbed91a",
-        "language": "tr",
-        "label": "confirmed",
-        "developing": true,
-        "reasons": [
-          "independent-sources",
-          "cross-camp"
-        ],
-        "score": 19,
-        "firstSeenAt": "2026-12-16T13:58:00.000Z",
-        "lastUpdatedAt": "2026-12-16T14:45:05.000Z",
-        "image": {
-          "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b22986f5b4c3821c6cea190.jpg",
-          "sourceId": "hurriyet",
-          "sourceName": "Hürriyet",
-          "articleUrl": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogandan-onemli-aciklamalar-43416099"
-        },
-        "sources": [
-          {
-            "id": "hurriyet",
-            "name": "Hürriyet",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "a-haber",
-            "name": "A Haber",
-            "camp": "pro-government",
-            "tier": "partisan",
-            "confirms": true
-          },
-          {
-            "id": "medyascope",
-            "name": "Medyascope",
-            "camp": "independent",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "sozcu",
-            "name": "Sözcü",
-            "camp": "opposition",
-            "tier": "partisan",
-            "confirms": true
-          },
-          {
-            "id": "cumhuriyet",
-            "name": "Cumhuriyet",
-            "camp": "opposition",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "haberturk",
-            "name": "Habertürk",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "ntv",
-            "name": "NTV",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-16T13:58:00.000Z",
-            "sourceId": "hurriyet"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T13:58:47.000Z",
-            "sourceId": "a-haber"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-16T13:58:47.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T14:04:50.000Z",
-            "sourceId": "medyascope"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T14:10:13.000Z",
-            "sourceId": "sozcu"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T14:11:00.000Z",
-            "sourceId": "cumhuriyet"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T14:23:59.000Z",
-            "sourceId": "haberturk"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T14:45:05.000Z",
-            "sourceId": "ntv"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "hurriyet",
-            "url": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogandan-onemli-aciklamalar-43416099",
-            "title": "'Endonezya'yla temaslar oldu' | Cumhurbaşkanı Erdoğan: S-400’ler konusunda girişimlerimiz devam ediyor",
-            "summary": "G20 Liderler Zirvesi için ABD'ye resmi ziyaret gerçekleştiren Cumhurbaşkanı Recep Tayyip Erdoğan, yurda döndü. Erdoğan, uçakta beraberindeki gazetecilerin sorularını yanıtladı. Erdoğan, S400'lerin Endonezya'ya verileceği iddiaları için \"Geçen sene 48 KAAN satışına ilişkin imzalar İstanbul'da IDEF’te atıldı. Ayrıca savaş gemisi imalatında da beraber çalışıyoruz. Daha bunun dışında pek çok projemiz var. Öte yandan S-400’ler konusunda girişimlerimiz bir süredir devam ediyor. Bu çerçevede Endonezya'yla da arkadaşlarımızın temasları oldu.\" dedi.",
-            "publishedAt": "2026-12-16T13:58:00.000Z",
-            "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b22986f5b4c3821c6cea190.jpg"
-          },
-          {
-            "sourceId": "a-haber",
-            "url": "https://www.ahaber.com.tr/gundem/2026/12/16/baskan-erdogandan-abd-donusu-f-35-s-400-ve-kaan-mesaji-endonezya-ile-temaslari-acikladi",
-            "title": "Başkan Erdoğan'dan ABD dönüşü F-35, S-400 ve KAAN mesajı! Endonezya ile temasları açıkladı",
-            "summary": "Başkan Recep Tayyip Erdoğan, ABD'nin Miami kentinde düzenlenen G20 Liderler Zirvesi'nin ardından uçakta gazetecilerin sorularını yanıtlayarak gündeme ilişkin önemli açıklamalarda bulundu. Zirvede... Devamı için tıklayınız",
-            "publishedAt": "2026-12-16T13:58:47.000Z",
-            "imageUrl": "https://iaahbr.tmgrup.com.tr/1bafe4/0/0/0/0/2048/1395?u=https://iahbr.tmgrup.com.tr/2026/12/16/baskan-erdogandan-abd-donusu-f-35-s-400-ve-kaan-mesaji-endonezya-ile-temaslari-acikladi-1797430989904.jpeg"
-          },
-          {
-            "sourceId": "medyascope",
-            "url": "https://medyascope.tv/2026/12/16/erdogan-s-400ler-icin-endonezya-ile-temas-kuruldugunu-acikladi/",
-            "title": "Cumhurbaşkanı Erdoğan: “S-400’ler konusunda Endonezya ile temaslarımız oldu”",
-            "summary": "Erdoğan, G20 dönüşünde S-400’ler için Endonezya ile temas kurulduğunu açıkladı; F-35, KAAN ve AB’nin Made in EU tasarısını değerlendirdi. Cumhurbaşkanı Erdoğan: “S-400’ler konusunda Endonezya ile temaslarımız oldu” Medyascope",
-            "publishedAt": "2026-12-16T14:04:50.000Z"
-          },
-          {
-            "sourceId": "sozcu",
-            "url": "https://www.sozcu.com.tr/cumhurbaskani-erdogan-made-in-eu-tasarisina-tepki-gosterdi-s-400-ve-f-35-lerle-ilgili-mesaj-verdi-p390187",
-            "title": "Cumhurbaşkanı Erdoğan “Made in EU” tasarısına tepki gösterdi, S-400 ve F-35’lerle ilgili mesaj verdi",
-            "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, ABD dönüşü uçakta gazetecilere yaptığı açıklamalarda Avrupa Birliği'nin \"Made in EU\"...",
-            "publishedAt": "2026-12-16T14:10:13.000Z",
-            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/667jpg-SzQHWlAzw0q2UmMcp9rq4Q.jpg"
-          },
-          {
-            "sourceId": "cumhuriyet",
-            "url": "https://www.cumhuriyet.com.tr/siyaset/erdogan-abd-donusu-sorulari-yanitladi-ab-ye-made-in-europe-mesaji-hatada-israr-ederlerse-2565488",
-            "title": "Erdoğan, ABD dönüşü soruları yanıtladı... AB'ye 'Made in Europe' mesajı: 'Hatada ısrar ederlerse...'",
-            "summary": "AKP'li Cumhurbaşkanı Recep Tayyip Erdoğan, AB'nin Türkiye'yi kapsam dışında bırakan \"Made in EU\" düzenlemesine tepki gösterirken \"Hatada ısrar edilirse, kendi alternatiflerimizi üretir, yola çok daha güçlü bir şekilde devam ederiz\" dedi. S-400'lerin geleceğine ilişkin Endonezya ile temasların sürdüğünü belirten AKP'li Cumhurbaşkanı, ABD'de senato ve meclisin yeni yılda Demokratların kontrolüne girecek olmasına ilişkin de \"İnanıyorum ki rasyonel zeminde düşünüldüğünde Amerikan Kongresi de ülkelerinin çıkarlarına uygun adımlar atacaktır\" yorumunda bulundu.",
-            "publishedAt": "2026-12-16T14:11:00.000Z",
-            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/8dbfb823-2e58-4194-a688-872a63547318.jpg"
-          },
-          {
-            "sourceId": "haberturk",
-            "url": "https://www.haberturk.com/dunya/son-dakika-cumhurbaskani-erdogan-f-35-e-donus-iradesi-guclendi-3935485",
-            "title": "Cumhurbaşkanı Erdoğan: F-35'e dönüş iradesi güçlendi",
-            "summary": "Cumhurbaşkanı Erdoğan, G20 Zirvesi dönüşü açıklamalarda bulundu. Erdoğan, \"Trump ile müttefiklik bağımızı teyit etmiş olduk. F-35 programına dönüş iradesi güçlendi\" dedi. Erdoğan ayrıca, Rus yapımı S-400 hava savunma sistemlerinin 3. bir ülkeye devri konusunda Endonezya'yla temasta olduklarını açıkladı.",
-            "publishedAt": "2026-12-16T14:23:59.000Z",
-            "imageUrl": "https://im.haberturk.com/l/2026/12/16/ver1797430914/3935485/jpg/1920x1080"
-          },
-          {
-            "sourceId": "ntv",
-            "url": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-f-35-ayri-kaan-ayri-s-400ler-icin-endonezyayla-da-temasimiz-oldu-1755845",
-            "title": "Cumhurbaşkanı Erdoğan: F-35 ayrı, KAAN ayrı; S-400'ler için Endonezya'yla da temasımız oldu",
-            "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Türkiye'nin F-35 savaş uçağı programına dönüşü için siyasi iradenin güçlendiğini söyledi. Erdoğan, S-400'ler için Endonezya ile görüşüldüğünü de belirtti.",
-            "publishedAt": "2026-12-16T14:45:05.000Z",
-            "imageUrl": "https://images.ntv.com.tr/images/Cumhurba%C5%9Fkan%C4%B1Erdo%C4%9FanABD-836076.jpeg"
-          }
-        ]
-      },
-      {
-        "storyId": "2160c3b637d7a750",
-        "language": "tr",
-        "label": "confirmed",
-        "developing": false,
-        "reasons": [
-          "independent-sources",
-          "cross-camp"
-        ],
-        "score": 18.92,
-        "firstSeenAt": "2026-12-16T08:34:35.000Z",
-        "lastUpdatedAt": "2026-12-16T13:45:00.000Z",
-        "image": {
-          "url": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/ae07/live/579054f0-f92c-11f1-93c6-db28be1b7370.png",
-          "sourceId": "bbc-turkce",
-          "sourceName": "BBC Türkçe",
-          "articleUrl": "https://www.bbc.com/turkce/articles/c6lykepxyxkvo?at_medium=RSS&at_campaign=rss"
-        },
-        "sources": [
-          {
-            "id": "diken",
-            "name": "Diken",
-            "camp": "independent",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "sozcu",
-            "name": "Sözcü",
-            "camp": "opposition",
-            "tier": "partisan",
-            "confirms": true
-          },
-          {
-            "id": "bbc-turkce",
-            "name": "BBC Türkçe",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "haberturk",
-            "name": "Habertürk",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "ntv",
-            "name": "NTV",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "euronews-tr",
-            "name": "Euronews Türkçe",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "dw-turkce",
-            "name": "DW Türkçe",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-16T08:34:35.000Z",
-            "sourceId": "diken"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T09:05:36.000Z",
-            "sourceId": "sozcu"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-16T09:05:36.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T09:17:10.000Z",
-            "sourceId": "bbc-turkce"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T09:22:26.000Z",
-            "sourceId": "haberturk"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T11:19:56.000Z",
-            "sourceId": "ntv"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T11:38:16.000Z",
-            "sourceId": "euronews-tr"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T13:45:00.000Z",
-            "sourceId": "dw-turkce"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "diken",
-            "url": "https://www.diken.com.tr/hrant-dink-cinayetinde-yeni-raporlar-ogun-samast-cinayeti-tek-islemedi/",
-            "title": "Hrant Dink cinayetinde yeni raporlar: Ogün Samast cinayeti tek işlemedi",
-            "summary": "Hrant Dink cinayetinde yeni raporlar: Ogün Samast cinayeti tek işlemedi 16.12.2026 Diken Hrant Dink'in ailesi ve avukatları, iki bağımsız araştırma kuruluşunun raporlarını açıkladı: \"Ogün Samast'ın cinayeti tek işlemiş olması mümkün değil.\" The post Hrant Dink cinayetinde yeni raporlar: Ogün Samast cinayeti tek işlemedi appeared first on #site_linkat 16.12.2026 .",
-            "publishedAt": "2026-12-16T08:34:35.000Z"
-          },
-          {
-            "sourceId": "sozcu",
-            "url": "https://www.sozcu.com.tr/hrant-dink-cinayetinde-flas-gelisme-aile-savciliga-rapor-sundu-p390095",
-            "title": "Hrant Dink cinayetinde 20 yıl sonra yeni rapor: \"Ogün Samast cinayeti işlemiş olamaz\"",
-            "summary": "Agos Gazetesi Genel Yayın Yönetmeni Hrant Dink’in öldürülmesine ilişkin soruşturmada, olay yerine dair yeni bulgular içe...",
-            "publishedAt": "2026-12-16T09:05:36.000Z",
-            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/41jpg-oV5Z3ftRq06IphEOyHBKjA.jpg"
-          },
-          {
-            "sourceId": "bbc-turkce",
-            "url": "https://www.bbc.com/turkce/articles/c6lykepxyxkvo?at_medium=RSS&at_campaign=rss",
-            "title": "Hrant Dink cinayeti: 'Silah atışlarının tamamından Samast sorumlu olmayabilir'",
-            "summary": "Gazeteci ve yazar Hrant Dink'in 19 Ocak 2007'de öldürülmesine ilişkin yeni bulgular içeren iki uzman raporu İstanbul Cumhuriyet Başsavcılığı'na sunuldu. Dink ailesi ve avukatları rapora ilişkin açıklama yaptı.",
-            "publishedAt": "2026-12-16T09:17:10.000Z",
-            "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ae07/live/579054f0-f92c-11f1-93c6-db28be1b7370.png"
-          },
-          {
-            "sourceId": "haberturk",
-            "url": "https://www.haberturk.com/gundem/hrant-dink-ailesinden-iki-yeni-rapor-cinayeti-ogun-samast-islememis-olabilir-3935390",
-            "title": "Hrant Dink ailesinden iki yeni rapor",
-            "summary": "Hrant Dink cinayetinde, ailenin avukatları iki uluslararası bağımsız kuruluş tarafından yapılan raporları İstanbul Cumhuriyet Başsavcılığı’na sundu. Raporlara göre; cinayeti Ogün Samast işlememiş olabilir, ayrıca cinayet alanında Samast dışında iki kişi daha olabilir...",
-            "publishedAt": "2026-12-16T09:22:26.000Z",
-            "imageUrl": "https://im.haberturk.com/l/2026/12/16/ver1797412921/3935390/jpg/1920x1080"
-          },
-          {
-            "sourceId": "ntv",
-            "url": "https://www.ntv.com.tr/turkiye/hrant-dink-suikastiyla-ilgili-yeni-raporlar-ogun-samast-cinayeti-tek-basina-islemedi-iddiasi-1755812",
-            "title": "Hrant Dink suikastıyla ilgili yeni raporlar. “Ogün Samast cinayeti tek başına işlemedi\" iddiası",
-            "summary": "Hrant Dink'in ölümüyle ilgili yeni raporlarda \"silah atışlarının tamamının Ogün Samast tarafından yapılmasının imkansız olduğu\" ileri sürüldü. Aile diğer tetikçi ya da tetikçilerin tespitini istedi.",
-            "publishedAt": "2026-12-16T11:19:56.000Z",
-            "imageUrl": "https://images.ntv.com.tr/images/hrant-dink-577091.jpg"
-          },
-          {
-            "sourceId": "euronews-tr",
-            "url": "https://tr.euronews.com/2026/12/16/hrant-dink-cinayetinde-yeni-bulgular-ogun-samast-tek-tetikci-olmayabilir",
-            "title": "Hrant Dink cinayetinde yeni bulgular: Ogün Samast tek tetikçi olmayabilir",
-            "summary": "Dink ailesi, kamera kayıtları ve silah seslerini inceleyen iki bağımsız raporu savcılığa sundu. Avukat Hülya Deveci, bulguların cinayet yerindeki tüm atışların Ogün Samast tarafından yapıldığı kabulünü sorguladığını belirterek yeni soruşturma talep ettiklerini açıkladı.",
-            "publishedAt": "2026-12-16T11:38:16.000Z"
-          },
-          {
-            "sourceId": "dw-turkce",
-            "url": "https://www.dw.com/tr/hrant-dink-cinayetinde-yeni-bulgular-og%C3%BCn-samast-yaln%C4%B1z-de%C4%9Fil-miydi/a-80237897?maca=tur-rss-tur-all-1495-rdf",
-            "title": "Hrant Dink cinayetinde yeni bulgular: Ogün Samast yalnız değil miydi?",
-            "summary": "İki bağımsız rapor, Hrant Dink cinayetinde atışların tamamını Ogün Samast'ın yapmadığına işaret ediyor. Aile, yeni soruşturma talebiyle savcılığa başvurdu.",
-            "publishedAt": "2026-12-16T13:45:00.000Z"
-          }
-        ]
-      },
       {
         "storyId": "1e7e444b2318870d",
         "language": "tr",
@@ -358,9 +20,9 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 18.84,
+        "score": 18.99,
         "firstSeenAt": "2026-12-16T06:23:02.000Z",
-        "lastUpdatedAt": "2026-12-16T12:52:49.000Z",
+        "lastUpdatedAt": "2026-12-16T14:49:36.000Z",
         "image": {
           "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2234449a08a601f67d2ea0.jpg",
           "sourceId": "hurriyet",
@@ -598,6 +260,352 @@
             "summary": "Kurtlar Vadisi Pusu dizisindeki oyunculardan Erdem Ergüney ile Adnan Erdoğan, Kaşif Kozinoğlu soruşturmasında \"örgüte üye olma\" suçlamasıyla gözaltına alındı.",
             "publishedAt": "2026-12-16T12:52:49.000Z",
             "imageUrl": "https://images.ntv.com.tr/images/kurtlar-vadisi-550561.jpg"
+          },
+          {
+            "sourceId": "haberler-magazin",
+            "url": "https://www.haberler.com/magazin/gozaltina-alinan-deli-hikmetin-tepki-ceken-20532353-haberi/",
+            "title": "Gözaltına alınan Deli Hikmet'in tepki çeken sahnesi: Bu kaşara bak da anla",
+            "summary": "Kurtlar Vadisi Pusu dizisinde Deli Hikmet karakterini canlandıran Erdem Ergüney ile Deli Hüsnü karakterine hayat veren Adnan Erdoğan gözaltına alındı. İki oyuncunun, eski MİT görevlisi Kaşif Kozinoğlu'nun itibarını zedelemek amacıyla oluşturulduğu öne sürülen karakterin kurgulanması ve oyuncu seçimlerinde rol aldıkları iddiasıyla gözaltına alınmasının ardından diziden yıllar önce yayınlanan bir sahne yeniden gündeme geldi.",
+            "publishedAt": "2026-12-16T14:49:36.000Z",
+            "imageUrl": "https://foto.haberler.com/haber/2026/12/16/gozaltina-alinan-deli-hikmetin-tepki-ceken_5a0a54eb37_amp.jpg"
+          }
+        ]
+      },
+      {
+        "storyId": "48fff22a4dbed91a",
+        "language": "tr",
+        "label": "confirmed",
+        "developing": true,
+        "reasons": [
+          "independent-sources",
+          "cross-camp"
+        ],
+        "score": 18.99,
+        "firstSeenAt": "2026-12-16T13:58:00.000Z",
+        "lastUpdatedAt": "2026-12-16T14:48:13.000Z",
+        "image": {
+          "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b22986f5b4c3821c6cea190.jpg",
+          "sourceId": "hurriyet",
+          "sourceName": "Hürriyet",
+          "articleUrl": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogandan-onemli-aciklamalar-43416099"
+        },
+        "sources": [
+          {
+            "id": "hurriyet",
+            "name": "Hürriyet",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "a-haber",
+            "name": "A Haber",
+            "camp": "pro-government",
+            "tier": "partisan",
+            "confirms": true
+          },
+          {
+            "id": "medyascope",
+            "name": "Medyascope",
+            "camp": "independent",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "sozcu",
+            "name": "Sözcü",
+            "camp": "opposition",
+            "tier": "partisan",
+            "confirms": true
+          },
+          {
+            "id": "cumhuriyet",
+            "name": "Cumhuriyet",
+            "camp": "opposition",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "haberturk",
+            "name": "Habertürk",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "ntv",
+            "name": "NTV",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-16T13:58:00.000Z",
+            "sourceId": "hurriyet"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-16T13:58:47.000Z",
+            "sourceId": "a-haber"
+          },
+          {
+            "kind": "label-changed",
+            "at": "2026-12-16T13:58:47.000Z",
+            "from": "single-source",
+            "to": "confirmed"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-16T14:04:50.000Z",
+            "sourceId": "medyascope"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-16T14:10:13.000Z",
+            "sourceId": "sozcu"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-16T14:11:00.000Z",
+            "sourceId": "cumhuriyet"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-16T14:23:59.000Z",
+            "sourceId": "haberturk"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-16T14:48:13.000Z",
+            "sourceId": "ntv"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "hurriyet",
+            "url": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogandan-onemli-aciklamalar-43416099",
+            "title": "'Endonezya'yla temaslar oldu' | Cumhurbaşkanı Erdoğan: S-400’ler konusunda girişimlerimiz devam ediyor",
+            "summary": "G20 Liderler Zirvesi için ABD'ye resmi ziyaret gerçekleştiren Cumhurbaşkanı Recep Tayyip Erdoğan, yurda döndü. Erdoğan, uçakta beraberindeki gazetecilerin sorularını yanıtladı. Erdoğan, S400'lerin Endonezya'ya verileceği iddiaları için \"Geçen sene 48 KAAN satışına ilişkin imzalar İstanbul'da IDEF’te atıldı. Ayrıca savaş gemisi imalatında da beraber çalışıyoruz. Daha bunun dışında pek çok projemiz var. Öte yandan S-400’ler konusunda girişimlerimiz bir süredir devam ediyor. Bu çerçevede Endonezya'yla da arkadaşlarımızın temasları oldu.\" dedi.",
+            "publishedAt": "2026-12-16T13:58:00.000Z",
+            "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b22986f5b4c3821c6cea190.jpg"
+          },
+          {
+            "sourceId": "a-haber",
+            "url": "https://www.ahaber.com.tr/gundem/2026/12/16/baskan-erdogandan-abd-donusu-f-35-s-400-ve-kaan-mesaji-endonezya-ile-temaslari-acikladi",
+            "title": "Başkan Erdoğan'dan ABD dönüşü F-35, S-400 ve KAAN mesajı! Endonezya ile temasları açıkladı",
+            "summary": "Başkan Recep Tayyip Erdoğan, ABD'nin Miami kentinde düzenlenen G20 Liderler Zirvesi'nin ardından uçakta gazetecilerin sorularını yanıtlayarak gündeme ilişkin önemli açıklamalarda bulundu. Zirvede... Devamı için tıklayınız",
+            "publishedAt": "2026-12-16T13:58:47.000Z",
+            "imageUrl": "https://iaahbr.tmgrup.com.tr/1bafe4/0/0/0/0/2048/1395?u=https://iahbr.tmgrup.com.tr/2026/12/16/baskan-erdogandan-abd-donusu-f-35-s-400-ve-kaan-mesaji-endonezya-ile-temaslari-acikladi-1797430989904.jpeg"
+          },
+          {
+            "sourceId": "medyascope",
+            "url": "https://medyascope.tv/2026/12/16/erdogan-s-400ler-icin-endonezya-ile-temas-kuruldugunu-acikladi/",
+            "title": "Cumhurbaşkanı Erdoğan: “S-400’ler konusunda Endonezya ile temaslarımız oldu”",
+            "summary": "Erdoğan, G20 dönüşünde S-400’ler için Endonezya ile temas kurulduğunu açıkladı; F-35, KAAN ve AB’nin Made in EU tasarısını değerlendirdi. Cumhurbaşkanı Erdoğan: “S-400’ler konusunda Endonezya ile temaslarımız oldu” Medyascope",
+            "publishedAt": "2026-12-16T14:04:50.000Z"
+          },
+          {
+            "sourceId": "sozcu",
+            "url": "https://www.sozcu.com.tr/cumhurbaskani-erdogan-made-in-eu-tasarisina-tepki-gosterdi-s-400-ve-f-35-lerle-ilgili-mesaj-verdi-p390187",
+            "title": "Cumhurbaşkanı Erdoğan “Made in EU” tasarısına tepki gösterdi, S-400 ve F-35’lerle ilgili mesaj verdi",
+            "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, ABD dönüşü uçakta gazetecilere yaptığı açıklamalarda Avrupa Birliği'nin \"Made in EU\"...",
+            "publishedAt": "2026-12-16T14:10:13.000Z",
+            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/667jpg-SzQHWlAzw0q2UmMcp9rq4Q.jpg"
+          },
+          {
+            "sourceId": "cumhuriyet",
+            "url": "https://www.cumhuriyet.com.tr/siyaset/erdogan-abd-donusu-sorulari-yanitladi-ab-ye-made-in-europe-mesaji-hatada-israr-ederlerse-2565488",
+            "title": "Erdoğan, ABD dönüşü soruları yanıtladı... AB'ye 'Made in Europe' mesajı: 'Hatada ısrar ederlerse...'",
+            "summary": "AKP'li Cumhurbaşkanı Recep Tayyip Erdoğan, AB'nin Türkiye'yi kapsam dışında bırakan \"Made in EU\" düzenlemesine tepki gösterirken \"Hatada ısrar edilirse, kendi alternatiflerimizi üretir, yola çok daha güçlü bir şekilde devam ederiz\" dedi. S-400'lerin geleceğine ilişkin Endonezya ile temasların sürdüğünü belirten AKP'li Cumhurbaşkanı, ABD'de senato ve meclisin yeni yılda Demokratların kontrolüne girecek olmasına ilişkin de \"İnanıyorum ki rasyonel zeminde düşünüldüğünde Amerikan Kongresi de ülkelerinin çıkarlarına uygun adımlar atacaktır\" yorumunda bulundu.",
+            "publishedAt": "2026-12-16T14:11:00.000Z",
+            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/8dbfb823-2e58-4194-a688-872a63547318.jpg"
+          },
+          {
+            "sourceId": "haberturk",
+            "url": "https://www.haberturk.com/dunya/son-dakika-cumhurbaskani-erdogan-f-35-e-donus-iradesi-guclendi-3935485",
+            "title": "Cumhurbaşkanı Erdoğan: F-35'e dönüş iradesi güçlendi",
+            "summary": "Cumhurbaşkanı Erdoğan, G20 Zirvesi dönüşü açıklamalarda bulundu. Erdoğan, \"Trump ile müttefiklik bağımızı teyit etmiş olduk. F-35 programına dönüş iradesi güçlendi\" dedi. Erdoğan ayrıca, Rus yapımı S-400 hava savunma sistemlerinin 3. bir ülkeye devri konusunda Endonezya'yla temasta olduklarını açıkladı.",
+            "publishedAt": "2026-12-16T14:23:59.000Z",
+            "imageUrl": "https://im.haberturk.com/l/2026/12/16/ver1797430914/3935485/jpg/1920x1080"
+          },
+          {
+            "sourceId": "ntv",
+            "url": "https://www.ntv.com.tr/turkiye/cumhurbaskani-erdogan-f-35-ayri-kaan-ayri-s-400ler-icin-endonezyayla-da-temasimiz-oldu-1755845",
+            "title": "Cumhurbaşkanı Erdoğan: F-35 ayrı, KAAN ayrı; S-400'ler için Endonezya'yla da temasımız oldu",
+            "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Türkiye'nin F-35 savaş uçağı programına dönüşü için siyasi iradenin güçlendiğini söyledi. Erdoğan, S-400'ler için Endonezya ile görüşüldüğünü de belirtti.",
+            "publishedAt": "2026-12-16T14:48:13.000Z",
+            "imageUrl": "https://images.ntv.com.tr/images/Cumhurba%C5%9Fkan%C4%B1Erdo%C4%9FanABD-836076.jpeg"
+          }
+        ]
+      },
+      {
+        "storyId": "2160c3b637d7a750",
+        "language": "tr",
+        "label": "confirmed",
+        "developing": false,
+        "reasons": [
+          "independent-sources",
+          "cross-camp"
+        ],
+        "score": 18.9,
+        "firstSeenAt": "2026-12-16T08:34:35.000Z",
+        "lastUpdatedAt": "2026-12-16T13:45:00.000Z",
+        "image": {
+          "url": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/ae07/live/579054f0-f92c-11f1-93c6-db28be1b7370.png",
+          "sourceId": "bbc-turkce",
+          "sourceName": "BBC Türkçe",
+          "articleUrl": "https://www.bbc.com/turkce/articles/c6lykepxyxkvo?at_medium=RSS&at_campaign=rss"
+        },
+        "sources": [
+          {
+            "id": "diken",
+            "name": "Diken",
+            "camp": "independent",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "sozcu",
+            "name": "Sözcü",
+            "camp": "opposition",
+            "tier": "partisan",
+            "confirms": true
+          },
+          {
+            "id": "bbc-turkce",
+            "name": "BBC Türkçe",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "haberturk",
+            "name": "Habertürk",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "ntv",
+            "name": "NTV",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "euronews-tr",
+            "name": "Euronews Türkçe",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "dw-turkce",
+            "name": "DW Türkçe",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-16T08:34:35.000Z",
+            "sourceId": "diken"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-16T09:05:36.000Z",
+            "sourceId": "sozcu"
+          },
+          {
+            "kind": "label-changed",
+            "at": "2026-12-16T09:05:36.000Z",
+            "from": "single-source",
+            "to": "confirmed"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-16T09:17:10.000Z",
+            "sourceId": "bbc-turkce"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-16T09:22:26.000Z",
+            "sourceId": "haberturk"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-16T11:19:56.000Z",
+            "sourceId": "ntv"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-16T11:38:16.000Z",
+            "sourceId": "euronews-tr"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-16T13:45:00.000Z",
+            "sourceId": "dw-turkce"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "diken",
+            "url": "https://www.diken.com.tr/hrant-dink-cinayetinde-yeni-raporlar-ogun-samast-cinayeti-tek-islemedi/",
+            "title": "Hrant Dink cinayetinde yeni raporlar: Ogün Samast cinayeti tek işlemedi",
+            "summary": "Hrant Dink cinayetinde yeni raporlar: Ogün Samast cinayeti tek işlemedi 16.12.2026 Diken Hrant Dink'in ailesi ve avukatları, iki bağımsız araştırma kuruluşunun raporlarını açıkladı: \"Ogün Samast'ın cinayeti tek işlemiş olması mümkün değil.\" The post Hrant Dink cinayetinde yeni raporlar: Ogün Samast cinayeti tek işlemedi appeared first on #site_linkat 16.12.2026 .",
+            "publishedAt": "2026-12-16T08:34:35.000Z"
+          },
+          {
+            "sourceId": "sozcu",
+            "url": "https://www.sozcu.com.tr/hrant-dink-cinayetinde-flas-gelisme-aile-savciliga-rapor-sundu-p390095",
+            "title": "Hrant Dink cinayetinde 20 yıl sonra yeni rapor: \"Ogün Samast cinayeti işlemiş olamaz\"",
+            "summary": "Agos Gazetesi Genel Yayın Yönetmeni Hrant Dink’in öldürülmesine ilişkin soruşturmada, olay yerine dair yeni bulgular içe...",
+            "publishedAt": "2026-12-16T09:05:36.000Z",
+            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/41jpg-oV5Z3ftRq06IphEOyHBKjA.jpg"
+          },
+          {
+            "sourceId": "bbc-turkce",
+            "url": "https://www.bbc.com/turkce/articles/c6lykepxyxkvo?at_medium=RSS&at_campaign=rss",
+            "title": "Hrant Dink cinayeti: 'Silah atışlarının tamamından Samast sorumlu olmayabilir'",
+            "summary": "Gazeteci ve yazar Hrant Dink'in 19 Ocak 2007'de öldürülmesine ilişkin yeni bulgular içeren iki uzman raporu İstanbul Cumhuriyet Başsavcılığı'na sunuldu. Dink ailesi ve avukatları rapora ilişkin açıklama yaptı.",
+            "publishedAt": "2026-12-16T09:17:10.000Z",
+            "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ae07/live/579054f0-f92c-11f1-93c6-db28be1b7370.png"
+          },
+          {
+            "sourceId": "haberturk",
+            "url": "https://www.haberturk.com/gundem/hrant-dink-ailesinden-iki-yeni-rapor-cinayeti-ogun-samast-islememis-olabilir-3935390",
+            "title": "Hrant Dink ailesinden iki yeni rapor",
+            "summary": "Hrant Dink cinayetinde, ailenin avukatları iki uluslararası bağımsız kuruluş tarafından yapılan raporları İstanbul Cumhuriyet Başsavcılığı’na sundu. Raporlara göre; cinayeti Ogün Samast işlememiş olabilir, ayrıca cinayet alanında Samast dışında iki kişi daha olabilir...",
+            "publishedAt": "2026-12-16T09:22:26.000Z",
+            "imageUrl": "https://im.haberturk.com/l/2026/12/16/ver1797412921/3935390/jpg/1920x1080"
+          },
+          {
+            "sourceId": "ntv",
+            "url": "https://www.ntv.com.tr/turkiye/hrant-dink-suikastiyla-ilgili-yeni-raporlar-ogun-samast-cinayeti-tek-basina-islemedi-iddiasi-1755812",
+            "title": "Hrant Dink suikastıyla ilgili yeni raporlar. “Ogün Samast cinayeti tek başına işlemedi\" iddiası",
+            "summary": "Hrant Dink'in ölümüyle ilgili yeni raporlarda \"silah atışlarının tamamının Ogün Samast tarafından yapılmasının imkansız olduğu\" ileri sürüldü. Aile diğer tetikçi ya da tetikçilerin tespitini istedi.",
+            "publishedAt": "2026-12-16T11:19:56.000Z",
+            "imageUrl": "https://images.ntv.com.tr/images/hrant-dink-577091.jpg"
+          },
+          {
+            "sourceId": "euronews-tr",
+            "url": "https://tr.euronews.com/2026/12/16/hrant-dink-cinayetinde-yeni-bulgular-ogun-samast-tek-tetikci-olmayabilir",
+            "title": "Hrant Dink cinayetinde yeni bulgular: Ogün Samast tek tetikçi olmayabilir",
+            "summary": "Dink ailesi, kamera kayıtları ve silah seslerini inceleyen iki bağımsız raporu savcılığa sundu. Avukat Hülya Deveci, bulguların cinayet yerindeki tüm atışların Ogün Samast tarafından yapıldığı kabulünü sorguladığını belirterek yeni soruşturma talep ettiklerini açıkladı.",
+            "publishedAt": "2026-12-16T11:38:16.000Z"
+          },
+          {
+            "sourceId": "dw-turkce",
+            "url": "https://www.dw.com/tr/hrant-dink-cinayetinde-yeni-bulgular-og%C3%BCn-samast-yaln%C4%B1z-de%C4%9Fil-miydi/a-80237897?maca=tur-rss-tur-all-1495-rdf",
+            "title": "Hrant Dink cinayetinde yeni bulgular: Ogün Samast yalnız değil miydi?",
+            "summary": "İki bağımsız rapor, Hrant Dink cinayetinde atışların tamamını Ogün Samast'ın yapmadığına işaret ediyor. Aile, yeni soruşturma talebiyle savcılığa başvurdu.",
+            "publishedAt": "2026-12-16T13:45:00.000Z"
           }
         ]
       },
@@ -607,12 +615,13 @@
         "label": "confirmed",
         "developing": true,
         "reasons": [
+          "copies-not-counted",
           "independent-sources",
           "cross-camp"
         ],
-        "score": 17,
+        "score": 16.99,
         "firstSeenAt": "2026-12-16T10:54:45.000Z",
-        "lastUpdatedAt": "2026-12-16T14:45:18.000Z",
+        "lastUpdatedAt": "2026-12-16T14:48:59.000Z",
         "image": {
           "url": "https://media.cumhuriyet.com.tr/Archive/7b6199cb-6f9f-472b-9aa6-036d328ed40e.jpg",
           "sourceId": "cumhuriyet",
@@ -668,6 +677,13 @@
             "camp": "opposition",
             "tier": "partisan",
             "confirms": true
+          },
+          {
+            "id": "sabah",
+            "name": "Sabah",
+            "camp": "pro-government",
+            "tier": "partisan",
+            "confirms": false
           }
         ],
         "timeline": [
@@ -813,6 +829,14 @@
             "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/600jpg-rW8bgzpfpUCeHP11DLt5rQ.jpg"
           },
           {
+            "sourceId": "sabah",
+            "url": "https://www.sabah.com.tr/yasam/son-dakika-balikesirde-40-buyuklugunde-deprem-afad-duyurdu-7723387",
+            "title": "SON DAKİKA | Balıkesir'de 4.0 büyüklüğünde deprem! AFAD duyurdu",
+            "summary": "Son dakika haberleri... Balıkesir'in Sındırgı ilçesinde 4.0 büyüklüğünde deprem meydana geldi. Sarsıntının ardından ilk belirlemelere göre herhangi olumsuz bir durum yaşanmadı. Devamı için tıklayınız",
+            "publishedAt": "2026-12-16T14:42:45.000Z",
+            "imageUrl": "https://iasbh.tmgrup.com.tr/cad039/1200/675/0/0/864/486?u=https://isbh.tmgrup.com.tr/sbh/2026/12/16/son-dakika-balikesirde-40-buyuklugunde-deprem-afad-duyurdu-1797432161984.jpeg"
+          },
+          {
             "sourceId": "diken",
             "url": "https://www.diken.com.tr/balikesirde-40-buyuklugunde-deprem/",
             "title": "Balıkesir'de 4,0 büyüklüğünde deprem",
@@ -820,12 +844,37 @@
             "publishedAt": "2026-12-16T14:44:57.000Z"
           },
           {
+            "sourceId": "onedio",
+            "url": "https://onedio.com/haber/afad-acikladi-balikesir-de-4-0-buyuklugunde-deprem-meydana-geldi-1403199",
+            "title": "AFAD Açıkladı: Balıkesir'de 4.0 Büyüklüğünde Deprem Meydana Geldi",
+            "summary": "AFAD'ın paylaşımına göre saat 17:36'da Balıkesir'in Sındırgı ilçesinde 4.0 büyüklüğünde deprem meydana geldi.",
+            "publishedAt": "2026-12-16T14:46:29.000Z",
+            "imageUrl": "https://img-s1.onedio.com/id-6b22a4135e23410a4e2bbd56/rev-0/w-1200/h-675/f-jpg/s-b24a6fda95c512d6243aeb1fbcab1da657350493.jpg"
+          },
+          {
             "sourceId": "sozcu",
             "url": "https://www.sozcu.com.tr/balikesir-deprem-16-aralik-2026-p390202",
             "title": "Balıkesir'de 4 büyüklüğünde deprem",
             "summary": "AFAD, Balıkesir Sındırgı'da 4 büyüklüğünde deprem meydana geldiğini bildirdi.",
-            "publishedAt": "2026-12-16T14:45:18.000Z",
+            "publishedAt": "2026-12-16T14:47:07.000Z",
             "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/son-dakikajpg-nA_2tu14NUaurK69hhNT6Q.jpg"
+          },
+          {
+            "sourceId": "cumhuriyet",
+            "url": "https://www.cumhuriyet.com.tr/turkiye/son-dakika-balikesir-de-4-buyuklugunde-deprem-2565502",
+            "title": "Son dakika... Balıkesir'de 4 büyüklüğünde deprem",
+            "summary": "Afet ve Acil Durum Yönetimi Başkanlığı tarafından yapılan açıklamaya göre, Balıkesir'in Sındırgı ilçesinde 4 büyüklüğünde deprem meydana geldi.",
+            "publishedAt": "2026-12-16T14:48:00.000Z",
+            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/327eee1c-27a4-4538-8427-00a4b7d78e7c.jpg"
+          },
+          {
+            "sourceId": "ntv",
+            "url": "https://www.ntv.com.tr/turkiye/balikesirde-4-buyuklugunde-deprem-1755849",
+            "title": "Balıkesir'de 4 büyüklüğünde deprem",
+            "summary": "Balıkesir'in Sındırgı ilçesinde 4 büyüklüğünde deprem meydana geldi.",
+            "publishedAt": "2026-12-16T14:48:59.000Z",
+            "copyOf": "5d791c5379058a86",
+            "imageUrl": "https://images.ntv.com.tr/images/thumbs_b_c_3cee94f87f3a2f21b0fe3d750d08d114-432179.jpg"
           }
         ]
       },
@@ -838,7 +887,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 16.9,
+        "score": 16.89,
         "firstSeenAt": "2026-12-16T09:55:56.000Z",
         "lastUpdatedAt": "2026-12-16T13:36:05.000Z",
         "image": {
@@ -1002,6 +1051,155 @@
         ]
       },
       {
+        "storyId": "87a77f1bea5ccf56",
+        "language": "tr",
+        "label": "confirmed",
+        "developing": true,
+        "reasons": [
+          "copies-not-counted",
+          "independent-sources",
+          "cross-camp"
+        ],
+        "score": 12.98,
+        "firstSeenAt": "2026-12-16T09:02:21.000Z",
+        "lastUpdatedAt": "2026-12-16T14:38:42.000Z",
+        "image": {
+          "url": "https://im.haberturk.com/l/2026/12/16/ver1797411604/3935376/jpg/1920x1080",
+          "sourceId": "haberturk",
+          "sourceName": "Habertürk",
+          "articleUrl": "https://www.haberturk.com/yasam/foto/turkiye-nin-2026-daki-en-onemli-10-arkeolojik-kesfi-3935376"
+        },
+        "sources": [
+          {
+            "id": "haberturk",
+            "name": "Habertürk",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "a-haber",
+            "name": "A Haber",
+            "camp": "pro-government",
+            "tier": "partisan",
+            "confirms": true
+          },
+          {
+            "id": "euronews-tr",
+            "name": "Euronews Türkçe",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "aa-tr",
+            "name": "Anadolu Ajansı",
+            "camp": "state-wire",
+            "tier": "wire",
+            "confirms": true
+          },
+          {
+            "id": "diken",
+            "name": "Diken",
+            "camp": "independent",
+            "tier": "established",
+            "confirms": false
+          },
+          {
+            "id": "onedio",
+            "name": "Onedio",
+            "camp": "specialist",
+            "tier": "low",
+            "confirms": false
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-16T09:02:21.000Z",
+            "sourceId": "haberturk"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-16T10:03:21.000Z",
+            "sourceId": "a-haber"
+          },
+          {
+            "kind": "label-changed",
+            "at": "2026-12-16T10:03:21.000Z",
+            "from": "single-source",
+            "to": "confirmed"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-16T11:11:55.000Z",
+            "sourceId": "euronews-tr"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-16T12:22:24.000Z",
+            "sourceId": "aa-tr"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "haberturk",
+            "url": "https://www.haberturk.com/yasam/foto/turkiye-nin-2026-daki-en-onemli-10-arkeolojik-kesfi-3935376",
+            "title": "Bir yılda toprağın altından çıkanlar şaşırttı!",
+            "summary": "Arkeofili arkeologları, 2026 yılında Türkiye'de gerçekleştirilen en önemli 10 arkeolojik keşfi açıkladı. Şanlıurfa'daki 10 bin 500 yıllık merdivenli yapının ilk sırada bulunduğu listede, Antalya Kekova açıklarındaki 4 bin 700 yıllık dünyanın bilinen en eski gemi batığı ikinci, Karaman'daki 15 bin 800 yıllık evcil köpek kalıntısı üçüncü sırada yer aldı",
+            "publishedAt": "2026-12-16T09:02:21.000Z",
+            "imageUrl": "https://im.haberturk.com/l/2026/12/16/ver1797411604/3935376/jpg/1920x1080"
+          },
+          {
+            "sourceId": "a-haber",
+            "url": "https://www.ahaber.com.tr/gundem/2026/12/16/arkeoloji-dergisinden-turkiyeye-buyuk-ilgi-kekova-ve-sefertepedeki-kesifler-listede",
+            "title": "Dünyanın en dikkat çekici 10 arkeolojik keşfinden ikisi Türkiye’den! Kekova ve Sefertepe damgası",
+            "summary": "Dünya arkeoloji gündeminde Türkiye'den iki önemli keşif öne çıktı. Kekova açıklarında bulunan ve dünyanın bilinen en eski ticaret gemisi batığı olabileceği değerlendirilen kalıntılar ile... Devamı için tıklayınız",
+            "publishedAt": "2026-12-16T10:03:21.000Z",
+            "imageUrl": "https://iaahbr.tmgrup.com.tr/d8af5e/0/0/0/0/1500/1356?u=https://iahbr.tmgrup.com.tr/2026/12/16/dunyanin-en-dikkat-cekici-10-arkeolojik-kesfinden-ikisi-turkiyeden-kekova-ve-sefertepe-damgasi-1797415856092.png"
+          },
+          {
+            "sourceId": "euronews-tr",
+            "url": "https://tr.euronews.com/2026/12/16/turkiyeden-2-arkeolojik-kesif-dunyanin-en-dikkat-cekici-10-bulgusu-arasinda",
+            "title": "Türkiye'den 2 arkeolojik keşif dünyanın en dikkat çekici 10 bulgusu arasında",
+            "summary": "ABD merkezli Archaeology Magazine'in 2026'nın en dikkat çekici 10 arkeolojik keşfini sıraladığı seçkide, Antalya'nın Kekova kıyılarındaki yaklaşık 4 bin 500 yıllık gemi batığı ile Şanlıurfa'nın Sefertepe yerleşiminde bulunan anıtsal taş merdiven de yer aldı.",
+            "publishedAt": "2026-12-16T11:11:55.000Z"
+          },
+          {
+            "sourceId": "aa-tr",
+            "url": "https://www.aa.com.tr/tr/kultur/turkiyeden-iki-arkeolojik-kesif-dunyanin-en-dikkat-cekici-10-bulgusu-arasinda/4161262",
+            "title": "Türkiye'den iki arkeolojik keşif dünyanın en dikkat çekici 10 bulgusu arasında",
+            "summary": "ABD merkezli Archaeology Magazine, 2026 yılının en dikkat çekici 10 arkeolojik keşfi arasında Türkiye'den iki bulguya yer verdi.",
+            "publishedAt": "2026-12-16T12:22:24.000Z"
+          },
+          {
+            "sourceId": "haberturk",
+            "url": "https://www.haberturk.com/yasam/dunyanin-en-dikkat-cekici-10-arkeolojik-kesfinden-ikisi-turkiye-den-3935448",
+            "title": "Dünyanın en dikkat çekici 10 arkeolojik keşfinden ikisi Türkiye’den",
+            "summary": "Dünyanın önde gelen arkeoloji yayınlarından ABD merkezli Archaeology Magazine, 2026 yılının en dikkat çekici 10 arkeolojik keşfi arasında Türkiye’den iki önemli bulguya yer verdi. Antalya’nın Kekova açıklarında keşfedilen ve dünyanın bilinen en eski ticaret gemisi batığı olabileceği değerlendirilen yaklaşık 4 bin 500 yıllık batık ile Şanlıurfa’nın Sefertepe yerleşiminde gün ışığına çıkarılan dünyanın bilinen en eski anıtsal taş merdiveni, derginin Ocak-Şubat 2027 sayısında yer aldı. Türkiye, üst üste iki yıl dünyanın en dikkat çekici 10 arkeolojik keşfi arasına iki bulguyla girerek uluslararası arkeoloji gündemindeki güçlü konumunu pekiştirdi",
+            "publishedAt": "2026-12-16T12:34:31.000Z",
+            "copyOf": "5533860d1026fd05",
+            "imageUrl": "https://im.haberturk.com/l/2026/12/16/ver1797424465/3935448/jpg/1920x1080"
+          },
+          {
+            "sourceId": "diken",
+            "url": "https://www.diken.com.tr/yilin-en-dikkat-cekici-10-arkeolojik-kesfi-turkiyeden-iki-bulgu-listede/",
+            "title": "Yılın en dikkat çekici 10 arkeolojik keşfi: Türkiye'den iki bulgu listede",
+            "summary": "Yılın en dikkat çekici 10 arkeolojik keşfi: Türkiye'den iki bulgu listede 16.12.2026 Diken ABD merkezli Archaeology Magazine, 2026 yılının en dikkat çekici 10 arkeolojik keşfi arasında Türkiye'den iki bulguya yer verdi. The post Yılın en dikkat çekici 10 arkeolojik keşfi: Türkiye'den iki bulgu listede appeared first on #site_linkat 16.12.2026 .",
+            "publishedAt": "2026-12-16T13:08:18.000Z",
+            "copyOf": "5533860d1026fd05"
+          },
+          {
+            "sourceId": "onedio",
+            "url": "https://onedio.com/haber/yilin-en-onemli-10-arkeolojik-kesfi-secildi-listede-turkiye-den-iki-bulgu-var-1403194",
+            "title": "Yılın En Önemli 10 Arkeolojik Keşfi Seçildi: Listede Türkiye'den İki Bulgu Var",
+            "summary": "Amerika Arkeoloji Enstitüsü'nün (AIA) yayımladığı Archaeology Magazine, 2026'nın en heyecan verici 10 arkeolojik keşfini açıkladı. Derginin editörlerinin seçtiği listede Antalya'nın Kekova açıklarındaki yaklaşık 4 bin 500 yıllık gemi batığı ile Şanlıurfa'daki Sefertepe'de bulunan anıtsal taş merdiven de yer alıyor. İşte yılın keşifleri!Kaynak",
+            "publishedAt": "2026-12-16T14:38:42.000Z",
+            "imageUrl": "https://img-s1.onedio.com/id-6b22a26983787c326c2629ed/rev-0/w-1200/h-675/f-jpg/s-2c66e6ae2909fa6ee3ed420c61d376961f827135.jpg"
+          }
+        ]
+      },
+      {
         "storyId": "56fd6d81f5e4977c",
         "language": "tr",
         "label": "confirmed",
@@ -1010,7 +1208,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 12.99,
+        "score": 12.98,
         "firstSeenAt": "2026-12-16T10:41:00.000Z",
         "lastUpdatedAt": "2026-12-16T14:37:38.000Z",
         "image": {
@@ -1131,116 +1329,6 @@
         ]
       },
       {
-        "storyId": "f303c0289dc8e1ec",
-        "language": "tr",
-        "label": "confirmed",
-        "developing": true,
-        "reasons": [
-          "independent-sources",
-          "cross-camp"
-        ],
-        "score": 12.96,
-        "firstSeenAt": "2026-12-16T13:32:29.000Z",
-        "lastUpdatedAt": "2026-12-16T14:14:22.000Z",
-        "image": {
-          "url": "https://media.cumhuriyet.com.tr/Archive/a5037388-a629-4c35-8bec-f0a61e93cba8.jpg",
-          "sourceId": "cumhuriyet",
-          "sourceName": "Cumhuriyet",
-          "articleUrl": "https://www.cumhuriyet.com.tr/spor/tff-duyurdu-2027-de-fifa-kokarti-takacak-hakemler-aciklandi-2565482"
-        },
-        "sources": [
-          {
-            "id": "sabah",
-            "name": "Sabah",
-            "camp": "pro-government",
-            "tier": "partisan",
-            "confirms": true
-          },
-          {
-            "id": "cumhuriyet",
-            "name": "Cumhuriyet",
-            "camp": "opposition",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "aa-tr",
-            "name": "Anadolu Ajansı",
-            "camp": "state-wire",
-            "tier": "wire",
-            "confirms": true
-          },
-          {
-            "id": "haberturk",
-            "name": "Habertürk",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-16T13:32:29.000Z",
-            "sourceId": "sabah"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T13:49:00.000Z",
-            "sourceId": "cumhuriyet"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-16T13:49:00.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T13:54:00.000Z",
-            "sourceId": "aa-tr"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T14:14:22.000Z",
-            "sourceId": "haberturk"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "sabah",
-            "url": "https://www.sabah.com.tr/spor/futbol/2026/12/16/mhk-fifa-kokarti-takmaya-hak-kazanan-hakemleri-acikladi",
-            "title": "MHK FIFA kokartı takmaya hak kazanan hakemleri açıkladı",
-            "summary": "MHK, 2027 yılında FIFA kokartı takmaya hak kazanan hakemleri açıkladı. Devamı için tıklayınız",
-            "publishedAt": "2026-12-16T13:32:29.000Z",
-            "imageUrl": "https://iasbh.tmgrup.com.tr/cbd268/1200/675/0/213/2048/1365?u=https://isbh.tmgrup.com.tr/sbh/2026/12/16/mhk-fifa-kokarti-takmaya-hak-kazanan-hakemleri-acikladi-1797428153279.jpg"
-          },
-          {
-            "sourceId": "cumhuriyet",
-            "url": "https://www.cumhuriyet.com.tr/spor/tff-duyurdu-2027-de-fifa-kokarti-takacak-hakemler-aciklandi-2565482",
-            "title": "TFF duyurdu: 2027'de FIFA kokartı takacak hakemler açıklandı",
-            "summary": "Türkiye Futbol Federasyonu (TFF) Merkez Hakem Kurulu, 2027 yılında FIFA kokartı takmaya hak kazanan hakemleri açıkladı.",
-            "publishedAt": "2026-12-16T13:49:00.000Z",
-            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/a5037388-a629-4c35-8bec-f0a61e93cba8.jpg"
-          },
-          {
-            "sourceId": "aa-tr",
-            "url": "https://www.aa.com.tr/tr/spor/tff-2027-yilinin-fifa-hakemleri-listesini-acikladi/4161397",
-            "title": "TFF, 2027 yılının FIFA hakemleri listesini açıkladı",
-            "summary": "Türkiye Futbol Federasyonu (TFF), 2027 yılında FIFA kokartı takmaya hak kazanan hakemlerin listesini duyurdu.",
-            "publishedAt": "2026-12-16T13:54:00.000Z"
-          },
-          {
-            "sourceId": "haberturk",
-            "url": "https://www.haberturk.com/spor/tff-yeni-yilda-fifa-kokarti-takacak-hakemleri-acikladi-3935487",
-            "title": "FIFA kokartı takacak hakemler açıklandı",
-            "summary": "Türkiye Futbol Federasyonu (TFF), 1 Ocak 2027 itibarıyla FIFA kokartı takacak hakemleri açıkladı.",
-            "publishedAt": "2026-12-16T14:14:22.000Z",
-            "imageUrl": "https://im.haberturk.com/l/2026/12/16/ver1797430396/3935487/jpg/1920x1080"
-          }
-        ]
-      },
-      {
         "storyId": "e1dde5387b8bc07b",
         "language": "tr",
         "label": "confirmed",
@@ -1249,7 +1337,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 12.93,
+        "score": 12.92,
         "firstSeenAt": "2026-12-16T11:07:00.000Z",
         "lastUpdatedAt": "2026-12-16T13:58:29.000Z",
         "image": {
@@ -1358,242 +1446,6 @@
         ]
       },
       {
-        "storyId": "b29eead832746959",
-        "language": "tr",
-        "label": "confirmed",
-        "developing": false,
-        "reasons": [
-          "independent-sources",
-          "cross-camp"
-        ],
-        "score": 12.93,
-        "firstSeenAt": "2026-12-16T00:49:53.000Z",
-        "lastUpdatedAt": "2026-12-16T13:52:06.000Z",
-        "image": {
-          "url": "https://images.ntv.com.tr/images/masterchef15aral%C4%B1k-1-571745.jpg",
-          "sourceId": "ntv-yasam",
-          "sourceName": "NTV Yaşam",
-          "articleUrl": "https://www.ntv.com.tr/yasam/galeri-masterchefte-eren-kasikciya-buyuk-vefa-eski-yarismacilar-studyoya-dondu-1755761"
-        },
-        "sources": [
-          {
-            "id": "cnnturk-magazin",
-            "name": "CNN Türk Magazin",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "ntv-yasam",
-            "name": "NTV Yaşam",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "cumhuriyet",
-            "name": "Cumhuriyet",
-            "camp": "opposition",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "haberler-magazin",
-            "name": "Haberler.com Magazin",
-            "camp": "specialist",
-            "tier": "low",
-            "confirms": false
-          },
-          {
-            "id": "sozcu-magazin",
-            "name": "Sözcü Magazin",
-            "camp": "opposition",
-            "tier": "partisan",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-16T00:49:53.000Z",
-            "sourceId": "cnnturk-magazin"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T07:01:57.000Z",
-            "sourceId": "ntv-yasam"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-16T07:01:57.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T10:55:00.000Z",
-            "sourceId": "cumhuriyet"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T13:52:06.000Z",
-            "sourceId": "sozcu-magazin"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "cnnturk-magazin",
-            "url": "https://www.cnnturk.com/magazin/masterchefte-eleme-adayi-kim-oldu-15-aralik-masterchef-turkiyede-dokunulmazligi-kim-kazandi-3507633",
-            "title": "MASTERCHEF'TE ELEME ADAYI KİM OLDU? 15 Aralık MasterChef Türkiye'de dokunulmazlığı kim kazandı?",
-            "summary": "MasterChef takım oyununda bu akşam kırmızı ve mavi takımın mücadelesi ekranlara geldi. MasterChef Eren'in anısına bu bölümde eski yarışmacılar Sergen, Kıvanç, Alican, Batuhan, Fatma Nur, Furkan mavi ve kırmızı takımlara dağılarak yardım etti. Bu gece Eren'in memleketi olan Tokat yöresel lezzetleri hazırlandı. Peki MasterChef'te eleme adayı kim oldu? 15 Aralık MasterChef Türkiye'de dokunulmazlığı kim kazandı?",
-            "publishedAt": "2026-12-16T00:49:53.000Z"
-          },
-          {
-            "sourceId": "ntv-yasam",
-            "url": "https://www.ntv.com.tr/yasam/galeri-masterchefte-eren-kasikciya-buyuk-vefa-eski-yarismacilar-studyoya-dondu-1755761",
-            "title": "MasterChef'te Eren Kaşıkçı'ya büyük vefa. Eski yarışmacılar stüdyoya döndü",
-            "summary": "MasterChef Türkiye'de büyük finale sayılı günler kala heyecan artıyor. Eren Kaşıkçı anısına özel bir hafta düzenlenen MasterChef'te eski yarışmacılar da stüdyoya dönüp mutfağa girdi.",
-            "publishedAt": "2026-12-16T07:01:57.000Z",
-            "imageUrl": "https://images.ntv.com.tr/images/masterchef15aral%C4%B1k-1-571745.jpg"
-          },
-          {
-            "sourceId": "cumhuriyet",
-            "url": "https://www.cumhuriyet.com.tr/yasam/masterchef-ten-eren-kasikci-ya-buyuk-vefa-tum-gelir-kizina-verilecek-2565422",
-            "title": "MasterChef'ten Eren Kaşıkçı'ya büyük vefa! Tüm gelir kızına verilecek",
-            "summary": "MasterChef Türkiye, hayatını kaybeden eski şampiyonu Eren Kaşıkçı'yı unutmadı. Anma haftası kapsamında eski yarışmacılar yeniden mutfağa dönerken, 20 Aralık'ta düzenlenecek etkinlikten elde edilecek tüm gelirin Kaşıkçı'nın kızı Maya'ya verileceği açıklandı.",
-            "publishedAt": "2026-12-16T10:55:00.000Z",
-            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/ee863ebf-358e-4697-8704-b82cac091ca1.jpg"
-          },
-          {
-            "sourceId": "haberler-magazin",
-            "url": "https://www.haberler.com/haberler/masterchefte-eren-kasikci-haftasi-8-eski-20531741-haberi/",
-            "title": "MasterChef'te Eren Kaşıkçı'ya özel hafta! Eski yarışmacılar geri döndü",
-            "summary": "MasterChef Türkiye, temmuz ayının sonunda hayatını kaybeden 2021 şampiyonu Eren Kaşıkçı'yı özel bölümlerle anarken, eski yarışmacıların yeniden tezgah başına geçtiği anma haftası, geliri Kaşıkçı'nın ailesine bırakılacak özel bir etkinlikle sona erecek.",
-            "publishedAt": "2026-12-16T12:35:30.000Z",
-            "imageUrl": "https://foto.haberler.com/haber/2026/12/16/masterchefte-eren-kasikci-haftasi-8-eski-20531741_5993_amp.jpg"
-          },
-          {
-            "sourceId": "sozcu-magazin",
-            "url": "https://www.sozcu.com.tr/hayatini-kaybeden-eren-kasikci-ile-anisini-anlatti-masterchef-emre-sozleriyle-duygulandirdi-p390186",
-            "title": "Hayatını kaybeden Eren Kaşıkçı ile anısını anlattı: MasterChef Emre sözleriyle duygulandırdı",
-            "summary": "MasterChef Türkiye'nin bu akşamki bölümünde eski yarışmacılar yeniden mutfağa döndü. Şampiyonlar ve finalistlerin 2026 y...",
-            "publishedAt": "2026-12-16T13:52:06.000Z",
-            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/hayatini-kaybeden-eren-kasikci-ile-anisini-anlatti-masterchef-emre-sozleriyle-duygulandirdipng-R6EuuyI1Xk2pNhwOn0iGPg.png"
-          }
-        ]
-      },
-      {
-        "storyId": "45f5543dd0e1d735",
-        "language": "tr",
-        "label": "confirmed",
-        "developing": true,
-        "reasons": [
-          "independent-sources",
-          "cross-camp"
-        ],
-        "score": 12.91,
-        "firstSeenAt": "2026-12-16T12:47:00.000Z",
-        "lastUpdatedAt": "2026-12-16T13:44:00.000Z",
-        "image": {
-          "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b228aa85b4c3821c6cea0fb.jpg",
-          "sourceId": "hurriyet",
-          "sourceName": "Hürriyet",
-          "articleUrl": "https://www.hurriyet.com.tr/gundem/iha-destekli-operasyonla-yakalandilar-hesaplarinda-2-6-milyar-tl-tespit-edildi-43416422"
-        },
-        "sources": [
-          {
-            "id": "hurriyet",
-            "name": "Hürriyet",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "sozcu",
-            "name": "Sözcü",
-            "camp": "opposition",
-            "tier": "partisan",
-            "confirms": true
-          },
-          {
-            "id": "haberturk",
-            "name": "Habertürk",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "cumhuriyet",
-            "name": "Cumhuriyet",
-            "camp": "opposition",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-16T12:47:00.000Z",
-            "sourceId": "hurriyet"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T12:54:31.000Z",
-            "sourceId": "sozcu"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-16T12:54:31.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T13:25:42.000Z",
-            "sourceId": "haberturk"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T13:44:00.000Z",
-            "sourceId": "cumhuriyet"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "hurriyet",
-            "url": "https://www.hurriyet.com.tr/gundem/iha-destekli-operasyonla-yakalandilar-hesaplarinda-2-6-milyar-tl-tespit-edildi-43416422",
-            "title": "İHA destekli operasyonla yakalandılar: Hesaplarında 2,6 milyar TL tespit edildi",
-            "summary": "İçişleri Bakanlığı, Şanlıurfa’da “Göçmen Kaçakçılığı ve İnsan Ticareti’’ suçlarına yönelik düzenlenen operasyonlarda hesaplarında 2 Milyar 640 Milyon TL para hareketliliği bulunan 37 şüphelinin yakalandığını duyurdu.",
-            "publishedAt": "2026-12-16T12:47:00.000Z",
-            "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b228aa85b4c3821c6cea0fb.jpg"
-          },
-          {
-            "sourceId": "sozcu",
-            "url": "https://www.sozcu.com.tr/sanliurfa-da-insan-ticareti-sebekesine-darbe-dev-islem-hacmi-tespit-edildi-p390163",
-            "title": "Şanlıurfa'da insan ticareti şebekesine darbe! Dev işlem hacmi tespit edildi",
-            "summary": "İçişleri Bakanlığı, Şanlıurfa’da 'Göçmen kaçakçılığı ve insan ticareti' suçlarına yönelik düzenlenen operasyonlarda hesa...",
-            "publishedAt": "2026-12-16T12:54:31.000Z",
-            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/yeni-proje-20261216t154733864png-MpznBKE3y0OQsgPTkPgcqQ.png"
-          },
-          {
-            "sourceId": "haberturk",
-            "url": "https://www.haberturk.com/gundem/sanliurfa-da-gocmen-kacakciligi-operasyonu-hesaplarinda-2-milyar-640-milyon-lira-hareketlilik-cikan-37-supheli-yakalandi-3935471",
-            "title": "2,6 milyarlık göçmen kaçakçılığı: 37 gözaltı",
-            "summary": "Şanlıurfa’da göçmen kaçakçılığı ve insan ticaretine yönelik düzenlenen operasyonda 37 şüpheli yakalandı. Şüphelilerin banka hesaplarında 2 milyar 640 milyon liralık para hareketliliği tespit edilirken, göçmenlerin sınır hattından geçirilmesinde arazi motosikletleri ile termal ve gece görüş cihazlarının kullanıldığı belirlendi",
-            "publishedAt": "2026-12-16T13:25:42.000Z",
-            "imageUrl": "https://im.haberturk.com/l/2026/12/16/ver1797427488/3935471/jpg/1920x1080"
-          },
-          {
-            "sourceId": "cumhuriyet",
-            "url": "https://www.cumhuriyet.com.tr/turkiye/sanliurfa-da-gocmen-kacakciligi-operasyonu-cok-sayida-gozalti-2565481",
-            "title": "Şanlıurfa'da 'göçmen kaçakçılığı' operasyonu: Çok sayıda gözaltı!",
-            "summary": "İçişleri Bakanlığı, Şanlıurfa’da göçmen kaçakçılığı ve insan ticaretine yönelik operasyonda 37 şüphelinin yakalandığını açıkladı. Şüphelilerin hesaplarında toplam 2 milyar 640 milyon liralık para hareketliliği tespit edildi.",
-            "publishedAt": "2026-12-16T13:44:00.000Z",
-            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/b79154b3-21e9-4b07-b2dc-6d26dfcf72f4.jpg"
-          }
-        ]
-      },
-      {
         "storyId": "a492cd95581942b1",
         "language": "tr",
         "label": "confirmed",
@@ -1602,7 +1454,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 12.89,
+        "score": 12.88,
         "firstSeenAt": "2026-12-16T09:58:58.000Z",
         "lastUpdatedAt": "2026-12-16T13:29:27.000Z",
         "image": {
@@ -1744,7 +1596,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 12.87,
+        "score": 12.85,
         "firstSeenAt": "2026-12-16T05:49:40.000Z",
         "lastUpdatedAt": "2026-12-16T13:09:42.000Z",
         "image": {
@@ -1920,140 +1772,6 @@
         ]
       },
       {
-        "storyId": "87a77f1bea5ccf56",
-        "language": "tr",
-        "label": "confirmed",
-        "developing": false,
-        "reasons": [
-          "copies-not-counted",
-          "independent-sources",
-          "cross-camp"
-        ],
-        "score": 12.86,
-        "firstSeenAt": "2026-12-16T09:02:21.000Z",
-        "lastUpdatedAt": "2026-12-16T13:08:18.000Z",
-        "image": {
-          "url": "https://im.haberturk.com/l/2026/12/16/ver1797411604/3935376/jpg/1920x1080",
-          "sourceId": "haberturk",
-          "sourceName": "Habertürk",
-          "articleUrl": "https://www.haberturk.com/yasam/foto/turkiye-nin-2026-daki-en-onemli-10-arkeolojik-kesfi-3935376"
-        },
-        "sources": [
-          {
-            "id": "haberturk",
-            "name": "Habertürk",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "a-haber",
-            "name": "A Haber",
-            "camp": "pro-government",
-            "tier": "partisan",
-            "confirms": true
-          },
-          {
-            "id": "euronews-tr",
-            "name": "Euronews Türkçe",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "aa-tr",
-            "name": "Anadolu Ajansı",
-            "camp": "state-wire",
-            "tier": "wire",
-            "confirms": true
-          },
-          {
-            "id": "diken",
-            "name": "Diken",
-            "camp": "independent",
-            "tier": "established",
-            "confirms": false
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-16T09:02:21.000Z",
-            "sourceId": "haberturk"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T10:03:21.000Z",
-            "sourceId": "a-haber"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-16T10:03:21.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T11:11:55.000Z",
-            "sourceId": "euronews-tr"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T12:22:24.000Z",
-            "sourceId": "aa-tr"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "haberturk",
-            "url": "https://www.haberturk.com/yasam/foto/turkiye-nin-2026-daki-en-onemli-10-arkeolojik-kesfi-3935376",
-            "title": "Bir yılda toprağın altından çıkanlar şaşırttı!",
-            "summary": "Arkeofili arkeologları, 2026 yılında Türkiye'de gerçekleştirilen en önemli 10 arkeolojik keşfi açıkladı. Şanlıurfa'daki 10 bin 500 yıllık merdivenli yapının ilk sırada bulunduğu listede, Antalya Kekova açıklarındaki 4 bin 700 yıllık dünyanın bilinen en eski gemi batığı ikinci, Karaman'daki 15 bin 800 yıllık evcil köpek kalıntısı üçüncü sırada yer aldı",
-            "publishedAt": "2026-12-16T09:02:21.000Z",
-            "imageUrl": "https://im.haberturk.com/l/2026/12/16/ver1797411604/3935376/jpg/1920x1080"
-          },
-          {
-            "sourceId": "a-haber",
-            "url": "https://www.ahaber.com.tr/gundem/2026/12/16/arkeoloji-dergisinden-turkiyeye-buyuk-ilgi-kekova-ve-sefertepedeki-kesifler-listede",
-            "title": "Dünyanın en dikkat çekici 10 arkeolojik keşfinden ikisi Türkiye’den! Kekova ve Sefertepe damgası",
-            "summary": "Dünya arkeoloji gündeminde Türkiye'den iki önemli keşif öne çıktı. Kekova açıklarında bulunan ve dünyanın bilinen en eski ticaret gemisi batığı olabileceği değerlendirilen kalıntılar ile... Devamı için tıklayınız",
-            "publishedAt": "2026-12-16T10:03:21.000Z",
-            "imageUrl": "https://iaahbr.tmgrup.com.tr/d8af5e/0/0/0/0/1500/1356?u=https://iahbr.tmgrup.com.tr/2026/12/16/dunyanin-en-dikkat-cekici-10-arkeolojik-kesfinden-ikisi-turkiyeden-kekova-ve-sefertepe-damgasi-1797415856092.png"
-          },
-          {
-            "sourceId": "euronews-tr",
-            "url": "https://tr.euronews.com/2026/12/16/turkiyeden-2-arkeolojik-kesif-dunyanin-en-dikkat-cekici-10-bulgusu-arasinda",
-            "title": "Türkiye'den 2 arkeolojik keşif dünyanın en dikkat çekici 10 bulgusu arasında",
-            "summary": "ABD merkezli Archaeology Magazine'in 2026'nın en dikkat çekici 10 arkeolojik keşfini sıraladığı seçkide, Antalya'nın Kekova kıyılarındaki yaklaşık 4 bin 500 yıllık gemi batığı ile Şanlıurfa'nın Sefertepe yerleşiminde bulunan anıtsal taş merdiven de yer aldı.",
-            "publishedAt": "2026-12-16T11:11:55.000Z"
-          },
-          {
-            "sourceId": "aa-tr",
-            "url": "https://www.aa.com.tr/tr/kultur/turkiyeden-iki-arkeolojik-kesif-dunyanin-en-dikkat-cekici-10-bulgusu-arasinda/4161262",
-            "title": "Türkiye'den iki arkeolojik keşif dünyanın en dikkat çekici 10 bulgusu arasında",
-            "summary": "ABD merkezli Archaeology Magazine, 2026 yılının en dikkat çekici 10 arkeolojik keşfi arasında Türkiye'den iki bulguya yer verdi.",
-            "publishedAt": "2026-12-16T12:22:24.000Z"
-          },
-          {
-            "sourceId": "haberturk",
-            "url": "https://www.haberturk.com/yasam/dunyanin-en-dikkat-cekici-10-arkeolojik-kesfinden-ikisi-turkiye-den-3935448",
-            "title": "Dünyanın en dikkat çekici 10 arkeolojik keşfinden ikisi Türkiye’den",
-            "summary": "Dünyanın önde gelen arkeoloji yayınlarından ABD merkezli Archaeology Magazine, 2026 yılının en dikkat çekici 10 arkeolojik keşfi arasında Türkiye’den iki önemli bulguya yer verdi. Antalya’nın Kekova açıklarında keşfedilen ve dünyanın bilinen en eski ticaret gemisi batığı olabileceği değerlendirilen yaklaşık 4 bin 500 yıllık batık ile Şanlıurfa’nın Sefertepe yerleşiminde gün ışığına çıkarılan dünyanın bilinen en eski anıtsal taş merdiveni, derginin Ocak-Şubat 2027 sayısında yer aldı. Türkiye, üst üste iki yıl dünyanın en dikkat çekici 10 arkeolojik keşfi arasına iki bulguyla girerek uluslararası arkeoloji gündemindeki güçlü konumunu pekiştirdi",
-            "publishedAt": "2026-12-16T12:34:31.000Z",
-            "copyOf": "5533860d1026fd05",
-            "imageUrl": "https://im.haberturk.com/l/2026/12/16/ver1797424465/3935448/jpg/1920x1080"
-          },
-          {
-            "sourceId": "diken",
-            "url": "https://www.diken.com.tr/yilin-en-dikkat-cekici-10-arkeolojik-kesfi-turkiyeden-iki-bulgu-listede/",
-            "title": "Yılın en dikkat çekici 10 arkeolojik keşfi: Türkiye'den iki bulgu listede",
-            "summary": "Yılın en dikkat çekici 10 arkeolojik keşfi: Türkiye'den iki bulgu listede 16.12.2026 Diken ABD merkezli Archaeology Magazine, 2026 yılının en dikkat çekici 10 arkeolojik keşfi arasında Türkiye'den iki bulguya yer verdi. The post Yılın en dikkat çekici 10 arkeolojik keşfi: Türkiye'den iki bulgu listede appeared first on #site_linkat 16.12.2026 .",
-            "publishedAt": "2026-12-16T13:08:18.000Z",
-            "copyOf": "5533860d1026fd05"
-          }
-        ]
-      },
-      {
         "storyId": "2057a09367cf2631",
         "language": "tr",
         "label": "confirmed",
@@ -2062,7 +1780,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 12.64,
+        "score": 12.63,
         "firstSeenAt": "2026-12-16T09:00:24.000Z",
         "lastUpdatedAt": "2026-12-16T10:29:00.000Z",
         "image": {
@@ -2186,6 +1904,120 @@
         ]
       },
       {
+        "storyId": "e4c5b63197193856",
+        "language": "tr",
+        "label": "confirmed",
+        "developing": false,
+        "reasons": [
+          "independent-sources",
+          "cross-camp"
+        ],
+        "score": 10.99,
+        "firstSeenAt": "2026-12-16T07:47:44.000Z",
+        "lastUpdatedAt": "2026-12-16T14:45:31.000Z",
+        "image": {
+          "url": "https://im.haberturk.com/l/2026/12/16/ver1797401087/3935292/jpg/1920x1080",
+          "sourceId": "haberturk-magazin",
+          "sourceName": "Habertürk Magazin",
+          "articleUrl": "https://www.haberturk.com/magazin/tuba-unsal-ciddi-bir-hastaligim-var-3935292"
+        },
+        "sources": [
+          {
+            "id": "haberturk-magazin",
+            "name": "Habertürk Magazin",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "sozcu-magazin",
+            "name": "Sözcü Magazin",
+            "camp": "opposition",
+            "tier": "partisan",
+            "confirms": true
+          },
+          {
+            "id": "haberler-magazin",
+            "name": "Haberler.com Magazin",
+            "camp": "specialist",
+            "tier": "low",
+            "confirms": false
+          },
+          {
+            "id": "cumhuriyet",
+            "name": "Cumhuriyet",
+            "camp": "opposition",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-16T07:47:44.000Z",
+            "sourceId": "haberturk-magazin"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-16T08:06:58.000Z",
+            "sourceId": "sozcu-magazin"
+          },
+          {
+            "kind": "label-changed",
+            "at": "2026-12-16T08:06:58.000Z",
+            "from": "single-source",
+            "to": "confirmed"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-16T11:03:00.000Z",
+            "sourceId": "cumhuriyet"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "haberturk-magazin",
+            "url": "https://www.haberturk.com/magazin/tuba-unsal-ciddi-bir-hastaligim-var-3935292",
+            "title": "\"Ciddi bir hastalığım var\"",
+            "summary": "18 yıldır Ailevi Akdeniz Ateşi (FMF) ile mücadele eden ve geçtiğimiz haftalarda katıldığı bir festivalde atak geçiren oyuncu Tuba Ünsal, \"Ciddi bir hastalığım var. Hayatıma ve sağlığıma dikkat etmem gerekiyor\" dedi",
+            "publishedAt": "2026-12-16T07:47:44.000Z",
+            "imageUrl": "https://im.haberturk.com/l/2026/12/16/ver1797401087/3935292/jpg/1920x1080"
+          },
+          {
+            "sourceId": "sozcu-magazin",
+            "url": "https://www.sozcu.com.tr/bir-yildir-acisini-cekiyor-tuba-unsal-hastaligini-acikladi-p390082",
+            "title": "Bir yıldır acısını çekiyor:Tuba Ünsal hastalığını açıkladı",
+            "summary": "18 yıldır Ailevi Akdeniz Ateşi (FMF) ile mücadele eden oyuncu Tuba Ünsal, yaşadığı sağlık sorunlarıyla ilgili konuştu. G...",
+            "publishedAt": "2026-12-16T08:06:58.000Z",
+            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/tubaunsalljpg-hG_d9mLTjEWm4MQpMQLCGA.jpg"
+          },
+          {
+            "sourceId": "haberler-magazin",
+            "url": "https://www.haberler.com/haberler/tuba-unsal-18-yillik-hastaligini-anlatti-bir-20530640-haberi/",
+            "title": "Tuba Ünsal 18 yıllık hastalığını anlattı: Bir yıldır acısını çekiyorum",
+            "summary": "Oyuncu Tuba Ünsal, 18 yıldır mücadele ettiği Ailevi Akdeniz Ateşi (FMF) hastalığının son bir yılda kendisini çok daha fazla zorladığını İstanbul'da gazetecilere anlattı.",
+            "publishedAt": "2026-12-16T08:37:01.000Z",
+            "imageUrl": "https://foto.haberler.com/haber/2026/12/16/tuba-unsal-18-yillik-hastaligini-anlatti-bir-20530640_8252_amp.jpg"
+          },
+          {
+            "sourceId": "cumhuriyet",
+            "url": "https://www.cumhuriyet.com.tr/yasam/odul-toreninde-atak-gecirmisti-tuba-unsal-hastaligini-acikladi-2565426",
+            "title": "Ödül töreninde atak geçirmişti! Tuba Ünsal hastalığını açıkladı",
+            "summary": "18 yıldır Ailevi Akdeniz Ateşi (FMF) hastalığıyla mücadele eden Tuba Ünsal, yaşadığı sağlık sorunlarını anlattı. Berlin'deki festivalde de atak geçiren oyuncu, son bir yıldır hastalığının etkilerini yoğun şekilde hissettiğini belirterek sağlığına dikkat ederek yaşamak zorunda olduğunu söyledi.",
+            "publishedAt": "2026-12-16T11:03:00.000Z",
+            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/334bcd50-3d9c-4a9d-b57b-3a2a65c059e2.jpg"
+          },
+          {
+            "sourceId": "haberler-magazin",
+            "url": "https://www.haberler.com/haberler/tugba-unsal-saglik-sorununu-anlatti-bir-yildir-20532336-haberi/",
+            "title": "Tuğba Ünsal sağlık sorununu anlattı: Bir yıldır bunun acısını çekiyorum",
+            "summary": "Bir süredir televizyon ekranlarından uzak olan oyuncu Tuğba Ünsal, Arnavutköy'de basın mensuplarının sorularını yanıtlarken yaklaşık bir yıldır kendisini zorlayan ciddi bir sağlık sorunuyla mücadele ettiğini açıkladı. Hastalığının hayatını değiştirdiğini belirten Ünsal, \"Benim ciddi bir hastalığım var. Bir yıldır bunun acısını çekiyorum.\" dedi.",
+            "publishedAt": "2026-12-16T14:45:31.000Z",
+            "imageUrl": "https://foto.haberler.com/haber/2026/12/16/tugba-unsal-saglik-sorununu-anlatti-bir-yildir_ddf4e3d01f_amp.jpg"
+          }
+        ]
+      },
+      {
         "storyId": "a9f678fe236ebefa",
         "language": "tr",
         "label": "confirmed",
@@ -2195,7 +2027,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 10.99,
+        "score": 10.98,
         "firstSeenAt": "2026-12-16T11:45:00.000Z",
         "lastUpdatedAt": "2026-12-16T14:39:02.000Z",
         "image": {
@@ -2270,7 +2102,7 @@
             "sourceId": "cumhuriyet",
             "url": "https://www.cumhuriyet.com.tr/spor/corum-fk-de-burak-yilmaz-donemi-resmen-sona-erdi-2565440",
             "title": "Çorum FK'de Burak Yılmaz dönemi resmen sona erdi",
-            "summary": "Süper Lig ekiplerinden Çorum FK, teknik direktör Burak Yılmaz ile yolları ayırdıklarını açıkladı.",
+            "summary": "Süper Lig ekiplerinden Çorum FK, teknik direktör Burak Yılmaz ile yollarını ayırdıklarını açıkladı.",
             "publishedAt": "2026-12-16T12:01:00.000Z",
             "copyOf": "a9f678fe236ebefa",
             "imageUrl": "https://media.cumhuriyet.com.tr/Archive/f7e25725-fa5d-4389-aa05-5957db1109c6.jpg"
@@ -2291,6 +2123,209 @@
             "publishedAt": "2026-12-16T14:39:02.000Z"
           }
         ]
+      },
+      {
+        "storyId": "c8a3ae905a2f1d64",
+        "language": "tr",
+        "label": "confirmed",
+        "developing": false,
+        "reasons": [
+          "independent-sources",
+          "cross-camp"
+        ],
+        "score": 10.96,
+        "firstSeenAt": "2026-12-16T06:19:34.000Z",
+        "lastUpdatedAt": "2026-12-16T14:25:00.000Z",
+        "image": {
+          "url": "https://im.haberturk.com/l/2026/12/16/ver1797412746/3935304/jpg/1920x1080",
+          "sourceId": "haberturk",
+          "sourceName": "Habertürk",
+          "articleUrl": "https://www.haberturk.com/spor/foto/trabzonspor-da-ilk-8-heyecani-konferans-ligi-nde-son-16-turu-icin-son-rakip-kizilyildiz-3935304"
+        },
+        "sources": [
+          {
+            "id": "aa-spor",
+            "name": "AA Spor",
+            "camp": "state-wire",
+            "tier": "wire",
+            "confirms": true
+          },
+          {
+            "id": "haberturk",
+            "name": "Habertürk",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "cumhuriyet",
+            "name": "Cumhuriyet",
+            "camp": "opposition",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-16T06:19:34.000Z",
+            "sourceId": "aa-spor"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-16T09:19:13.000Z",
+            "sourceId": "haberturk"
+          },
+          {
+            "kind": "label-changed",
+            "at": "2026-12-16T09:19:13.000Z",
+            "from": "single-source",
+            "to": "confirmed"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-16T14:25:00.000Z",
+            "sourceId": "cumhuriyet"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "aa-spor",
+            "url": "https://www.aa.com.tr/tr/spor/trabzonspor-uefa-konferans-liginde-yarin-kizilyildiz-ile-karsilasacak/4160777",
+            "title": "Trabzonspor, UEFA Konferans Ligi'nde yarın Kızılyıldız ile karşılaşacak",
+            "summary": "Trabzonspor, UEFA Konferans Ligi'nin 6. ve son haftasında deplasmanda Sırbistan'ın Kızılyıldız takımı ile karşılaşacak.",
+            "publishedAt": "2026-12-16T06:19:34.000Z"
+          },
+          {
+            "sourceId": "aa-spor",
+            "url": "https://www.aa.com.tr/tr/spor/uefa-konferans-liginde-6-hafta-maclari-yarin-yapilacak/4160872",
+            "title": "UEFA Konferans Ligi'nde 6. hafta maçları yarın yapılacak",
+            "summary": "UEFA Konferans Ligi'nde 6. hafta karşılaşmaları yarın oynanacak.",
+            "publishedAt": "2026-12-16T07:53:04.000Z"
+          },
+          {
+            "sourceId": "haberturk",
+            "url": "https://www.haberturk.com/spor/foto/trabzonspor-da-ilk-8-heyecani-konferans-ligi-nde-son-16-turu-icin-son-rakip-kizilyildiz-3935304",
+            "title": "Trabzonspor'da ilk 8 heyecanı!",
+            "summary": "UEFA Konferans Ligi'nin 6. haftasında temsilcimiz Trabzonspor, deplasmanda Sırp ekibi Kızılyıldız ile kozlarını paylaşacak. Bordo-mavililer zorlu mücadeleden istediği sonucu alarak lig aşamasını ilk 8 içerisinde bitirmek ve adını doğrudan son 16 turuna yazdırmayı hedefliyor.",
+            "publishedAt": "2026-12-16T09:19:13.000Z",
+            "imageUrl": "https://im.haberturk.com/l/2026/12/16/ver1797412746/3935304/jpg/1920x1080"
+          },
+          {
+            "sourceId": "haberturk",
+            "url": "https://www.haberturk.com/spor/kizilyildiz-maci-oncesi-trabzonspor-un-kamp-kadrosu-aciklandi-salah-ve-fabinho-kadroya-yok-3935397",
+            "title": "Trabzonspor'un kamp kadrosu açıklandı!",
+            "summary": "UEFA Avrupa Konferans Ligi'nin 6. haftasında temsilcimiz Trabzonspor, Sırp ekibi Kızılyıldız ile deplasmanda karşılaşacak. Zorlu mücadele öncesi bordo-mavililerin kamp kadrosu açıklandı.",
+            "publishedAt": "2026-12-16T09:41:13.000Z",
+            "imageUrl": "https://im.haberturk.com/l/2026/12/16/ver1797414027/3935397/jpg/1920x1080"
+          },
+          {
+            "sourceId": "haberturk",
+            "url": "https://www.haberturk.com/bilgi/uefa-konferans-ligi-kizilyildiz-trabzonspor-maci-ne-zaman-saat-kacta-ve-hangi-kanalda-canli-yayinlanacak-3935352",
+            "title": "Trabzonspor, Kızılyıldız deplasmanında!",
+            "summary": "UEFA Konferans Ligi'nde 6. hafta heyecanı Kızılyıldız-Trabzonspor karşılaşmasıyla devam ediyor. Avrupa kupalarında yoluna devam eden bordo-mavililer, deplasmanda oynayacağı kritik mücadelede sahaya galibiyet hedefiyle çıkacak. Peki, Kızılyıldız-Trabzonspor maçı ne zaman, saat kaçta başlayacak ve hangi kanalda canlı yayınlanacak? İşte, UEFA Konferans Ligi Kızılyıldız-Trabzonspor maçı canlı yayın izleme ekranı hakkında merak edilenler…",
+            "publishedAt": "2026-12-16T11:16:44.000Z",
+            "imageUrl": "https://im.haberturk.com/l/2026/12/16/ver1797407783/3935352/jpg/1920x1080"
+          },
+          {
+            "sourceId": "cumhuriyet",
+            "url": "https://www.cumhuriyet.com.tr/spor/albert-riera-dan-trabzonspor-maci-aciklamasi-en-onemli-sey-sadece-kazanmak-degil-2565492",
+            "title": "Albert Riera'dan Trabzonspor maçı açıklaması: 'En önemli şey sadece kazanmak değil'",
+            "summary": "UEFA Avrupa Konferans Ligi'nin 6. haftasında temsilcimiz Trabzonspor'u konuk edecek Kızılyıldız'da İspanyol teknik direktör Albert Riera, maç öncesi düzenlenen basın toplantısında görüşlerini aktardı.",
+            "publishedAt": "2026-12-16T14:25:00.000Z",
+            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/d1078727-1d0b-4d02-ba74-ceba19b2df20.jpg"
+          }
+        ]
+      },
+      {
+        "storyId": "f0798dedb238bcfb",
+        "language": "tr",
+        "label": "confirmed",
+        "developing": false,
+        "reasons": [
+          "independent-sources",
+          "cross-camp"
+        ],
+        "score": 10.95,
+        "firstSeenAt": "2026-12-16T06:15:20.000Z",
+        "lastUpdatedAt": "2026-12-16T14:16:24.000Z",
+        "image": {
+          "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2222b89a7be0d9c9fab71d.jpg",
+          "sourceId": "hurriyet",
+          "sourceName": "Hürriyet",
+          "articleUrl": "https://www.hurriyet.com.tr/dunya/israilden-dikkat-ceken-f-35-itirafi-trumpin-kararini-degistiremeyiz-43415677"
+        },
+        "sources": [
+          {
+            "id": "hurriyet",
+            "name": "Hürriyet",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "sabah",
+            "name": "Sabah",
+            "camp": "pro-government",
+            "tier": "partisan",
+            "confirms": true
+          },
+          {
+            "id": "aa-tr",
+            "name": "Anadolu Ajansı",
+            "camp": "state-wire",
+            "tier": "wire",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-16T06:15:20.000Z",
+            "sourceId": "hurriyet"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-16T13:57:13.000Z",
+            "sourceId": "sabah"
+          },
+          {
+            "kind": "label-changed",
+            "at": "2026-12-16T13:57:13.000Z",
+            "from": "single-source",
+            "to": "confirmed"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-16T14:16:24.000Z",
+            "sourceId": "aa-tr"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "hurriyet",
+            "url": "https://www.hurriyet.com.tr/dunya/israilden-dikkat-ceken-f-35-itirafi-trumpin-kararini-degistiremeyiz-43415677",
+            "title": "İsrail ile Yunanistan'dan dikkat çeken F-35 itirafları! 'Trump'ın kararını değiştiremeyiz'",
+            "summary": "ABD Başkanı Donald Trump'ın Miami'de düzenlenen G20 Liderler Zirvesi'nde Cumhurbaşkanı Recep Tayyip Erdoğan'a F-35 ve F-16 savaş uçaklarının teslimatına ilişkin verdiği mesajlar İsrail'de yankı uyandırdı. İsrail basını, Türkiye'nin F-35 programına dönüş olasılığının Tel Aviv'de endişeleri artırdığını yazdı. Yunan gazeteleri ise Atina'nın ABD Başkanı Donald Trump'ın açıklamaları karşısında \"şok içinde olduğunu\" belirtti.",
+            "publishedAt": "2026-12-16T06:15:20.000Z",
+            "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2222b89a7be0d9c9fab71d.jpg"
+          },
+          {
+            "sourceId": "sabah",
+            "url": "https://www.sabah.com.tr/gundem/2026/12/16/baskan-erdogandan-abd-donusu-carpici-aciklamalar-f-35-ayri-yerli-hamleler-ayri",
+            "title": "Başkan Erdoğan’dan ABD dönüşü çarpıcı açıklamalar! F-35 ayrı yerli hamleler ayrı",
+            "summary": "ABD ziyaretinin dönüşünde uçakta basın mensuplarının sorularını yanıtlayan Başkan Recep Tayyip Erdoğan, Donald Trump ile yaptığı görüşmede Türkiye'nin F-35 programına yeniden katılması yönündeki siyasi... Devamı için tıklayınız",
+            "publishedAt": "2026-12-16T13:57:13.000Z",
+            "imageUrl": "https://iasbh.tmgrup.com.tr/73610f/1200/675/0/182/1600/1082?u=https://isbh.tmgrup.com.tr/sbh/2026/12/16/baskan-erdogandan-abd-donusu-carpici-aciklamalar-f-35-ayri-yerli-hamleler-ayri-1797429225638.jpeg"
+          },
+          {
+            "sourceId": "aa-tr",
+            "url": "https://www.aa.com.tr/tr/dunya/turkiyenin-f-35leri-hizli-bir-sekilde-alacak-olmasi-israilin-gundeminde-/4161543",
+            "title": "Türkiye'nin F-35'leri \"hızlı bir şekilde\" alacak olması İsrail'in gündeminde",
+            "summary": "ABD Başkanı Donald Trump'ın Türkiye'nin F-35 savaş uçaklarını \"hızlı bir şekilde\" alacağını açıklaması, İsrail basınında gündem oldu.",
+            "publishedAt": "2026-12-16T14:16:24.000Z"
+          }
+        ]
       }
     ],
     "tech": [
@@ -2302,7 +2337,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 10.59,
+        "score": 10.57,
         "firstSeenAt": "2026-12-16T06:02:47.000Z",
         "lastUpdatedAt": "2026-12-16T09:48:44.000Z",
         "sources": [
@@ -2385,7 +2420,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.99,
+        "score": 8.97,
         "firstSeenAt": "2026-12-16T13:13:06.000Z",
         "lastUpdatedAt": "2026-12-16T14:37:29.000Z",
         "sources": [
@@ -2463,7 +2498,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.94,
+        "score": 8.92,
         "firstSeenAt": "2026-12-16T05:06:20.000Z",
         "lastUpdatedAt": "2026-12-16T14:00:09.000Z",
         "sources": [
@@ -2579,12 +2614,12 @@
         "storyId": "dcf9434bdd9a2c1a",
         "language": "tr",
         "label": "confirmed",
-        "developing": true,
+        "developing": false,
         "reasons": [
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.88,
+        "score": 8.87,
         "firstSeenAt": "2026-12-16T13:00:00.000Z",
         "lastUpdatedAt": "2026-12-16T13:21:44.000Z",
         "sources": [
@@ -2647,7 +2682,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 4,
+        "score": 3.98,
         "firstSeenAt": "2026-12-16T14:43:16.000Z",
         "lastUpdatedAt": "2026-12-16T14:43:16.000Z",
         "image": {
@@ -2691,7 +2726,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.98,
+        "score": 3.97,
         "firstSeenAt": "2026-12-16T14:30:39.000Z",
         "lastUpdatedAt": "2026-12-16T14:30:39.000Z",
         "sources": [
@@ -2728,7 +2763,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.98,
+        "score": 3.96,
         "firstSeenAt": "2026-12-16T12:00:00.000Z",
         "lastUpdatedAt": "2026-12-16T14:30:00.000Z",
         "sources": [
@@ -2782,7 +2817,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.95,
+        "score": 3.94,
         "firstSeenAt": "2026-12-16T14:00:00.000Z",
         "lastUpdatedAt": "2026-12-16T14:10:00.000Z",
         "sources": [
@@ -2826,7 +2861,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.94,
+        "score": 3.92,
         "firstSeenAt": "2026-12-16T14:00:00.000Z",
         "lastUpdatedAt": "2026-12-16T14:00:00.000Z",
         "sources": [
@@ -2863,7 +2898,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.94,
+        "score": 3.92,
         "firstSeenAt": "2026-12-16T14:00:00.000Z",
         "lastUpdatedAt": "2026-12-16T14:00:00.000Z",
         "sources": [
@@ -2900,7 +2935,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.94,
+        "score": 3.92,
         "firstSeenAt": "2026-12-16T14:00:00.000Z",
         "lastUpdatedAt": "2026-12-16T14:00:00.000Z",
         "sources": [
@@ -2937,7 +2972,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.93,
+        "score": 3.92,
         "firstSeenAt": "2026-12-16T13:57:42.000Z",
         "lastUpdatedAt": "2026-12-16T13:57:42.000Z",
         "image": {
@@ -2981,7 +3016,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.91,
+        "score": 3.9,
         "firstSeenAt": "2026-12-16T13:40:00.000Z",
         "lastUpdatedAt": "2026-12-16T13:40:00.000Z",
         "sources": [
@@ -3019,7 +3054,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.89,
+        "score": 3.88,
         "firstSeenAt": "2026-12-16T13:30:00.000Z",
         "lastUpdatedAt": "2026-12-16T13:30:00.000Z",
         "sources": [
@@ -3056,7 +3091,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.89,
+        "score": 3.88,
         "firstSeenAt": "2026-12-16T13:30:00.000Z",
         "lastUpdatedAt": "2026-12-16T13:30:00.000Z",
         "sources": [
@@ -3095,7 +3130,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 16.97,
+        "score": 14.95,
         "firstSeenAt": "2026-12-16T06:48:18.000Z",
         "lastUpdatedAt": "2026-12-16T14:22:58.000Z",
         "image": {
@@ -3115,13 +3150,6 @@
           {
             "id": "al-jazeera",
             "name": "Al Jazeera English",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "france-24",
-            "name": "France 24",
             "camp": "international",
             "tier": "established",
             "confirms": true
@@ -3167,11 +3195,6 @@
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-16T10:02:26.000Z",
-            "sourceId": "france-24"
-          },
-          {
-            "kind": "outlet-joined",
             "at": "2026-12-16T11:11:23.000Z",
             "sourceId": "scmp-world"
           },
@@ -3200,14 +3223,6 @@
             "title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
             "summary": "Peace talks are stalled, but more than 3,000 prisoners are to be exchanged over two days.",
             "publishedAt": "2026-12-16T09:11:53.000Z"
-          },
-          {
-            "sourceId": "france-24",
-            "url": "https://www.france24.com/en/video/20261216-russian-strikes-on-kyiv-kill-seven-largest-prisoner-exchange-of-war-underway",
-            "title": "Russian strikes on Kyiv kill seven, largest prisoner exchange of war underway",
-            "summary": "Russian missile strikes killed at least seven people in Ukraine's capital on Tuesday night and knocked out some of Kyiv's heating, the city's mayor said, as temperatures dropped below zero degrees. It came as on the first day of the largest prisoner swap between the countries during five years of war. Each side handed over 500 prisoners of war, according to Russia's defence ministry.",
-            "publishedAt": "2026-12-16T10:02:26.000Z",
-            "imageUrl": "https://s.france24.com/media/display/9f4a8686-f935-11f1-904c-c96e65c7c051/w:1024/p:16x9/EN-20261216-100209-100551-CS.jpg"
           },
           {
             "sourceId": "scmp-world",
@@ -3251,7 +3266,7 @@
         ],
         "score": 10.99,
         "firstSeenAt": "2026-12-16T06:05:32.000Z",
-        "lastUpdatedAt": "2026-12-16T14:38:42.000Z",
+        "lastUpdatedAt": "2026-12-16T14:49:41.000Z",
         "image": {
           "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f82d/live/32034fa0-f925-11f1-a177-cdd300155b36.jpg",
           "sourceId": "bbc-entertainment",
@@ -3345,20 +3360,20 @@
             "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ab2/live/35f727a0-f93c-11f1-a11e-7d1d67700488.jpg"
           },
           {
-            "sourceId": "bbc-entertainment",
-            "url": "https://www.bbc.co.uk/news/articles/cz9k27yy839o?at_medium=RSS&at_campaign=rss",
-            "title": "How will the BBC licence fee change?",
-            "summary": "The annual cost will be reduced but all households will be required to pay, under an overhauled system.",
-            "publishedAt": "2026-12-16T13:48:05.000Z",
-            "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea58/live/8e00f6c0-f94a-11f1-8195-9b194497d3ab.png"
-          },
-          {
             "sourceId": "guardian-world",
             "url": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
             "title": "New BBC licence fee will be £100 for poorer households and HQ should move out of London, Nandy says – UK politics live",
             "summary": "The culture secretary says, with the exception of the chair who is appointed by the government, the BBC will no longer have political appointees on its board Andy Burnham’s growth agenda risks being undermined if he delays welfare changes and fails to press ahead with a third runway at Heathrow, according to the City grandee who previously advised the government on the airport’s expansion. Richard Partington has the story. Andy Burnham has said that he would like to see salaries come down for some of the highest-paid people at the BBC. I think we do need to see action on inflated salaries. Now, I don’t want the BBC to shrink back and not put on the programmes that we all [watch], those moments where the country comes together, we all watch those great programmes, Traitors, Strictly, whatever it might be. Those things matter. We should be tough on salaries. There are inflated salaries I can’t justify. Continue reading...",
             "publishedAt": "2026-12-16T14:38:42.000Z",
             "imageUrl": "https://i.guim.co.uk/img/media/583656d05838d457f38c3fa388ace431a9c62a50/449_0_4910_3928/master/4910.jpg?width=140&quality=85&auto=format&fit=max&s=c7cdace61dfd58448a531012193d8950"
+          },
+          {
+            "sourceId": "bbc-entertainment",
+            "url": "https://www.bbc.co.uk/news/articles/cz9k27yy839o?at_medium=RSS&at_campaign=rss",
+            "title": "How will the BBC licence fee change?",
+            "summary": "The annual cost will be reduced but all households will be required to pay, under an overhauled system.",
+            "publishedAt": "2026-12-16T14:49:41.000Z",
+            "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea58/live/8e00f6c0-f94a-11f1-8195-9b194497d3ab.png"
           }
         ]
       },
@@ -3370,7 +3385,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 10.97,
+        "score": 10.96,
         "firstSeenAt": "2026-12-16T10:55:22.000Z",
         "lastUpdatedAt": "2026-12-16T14:27:00.000Z",
         "sources": [
@@ -3452,7 +3467,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 10.59,
+        "score": 10.57,
         "firstSeenAt": "2026-12-16T06:02:47.000Z",
         "lastUpdatedAt": "2026-12-16T09:48:44.000Z",
         "sources": [
@@ -3535,7 +3550,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.99,
+        "score": 8.97,
         "firstSeenAt": "2026-12-16T13:13:06.000Z",
         "lastUpdatedAt": "2026-12-16T14:37:29.000Z",
         "sources": [
@@ -3606,6 +3621,70 @@
         ]
       },
       {
+        "storyId": "ec3390fa92e16b6e",
+        "language": "en",
+        "label": "confirmed",
+        "developing": true,
+        "reasons": [
+          "independent-sources"
+        ],
+        "score": 8.96,
+        "firstSeenAt": "2026-12-16T13:54:51.000Z",
+        "lastUpdatedAt": "2026-12-16T14:26:50.000Z",
+        "sources": [
+          {
+            "id": "guardian-world",
+            "name": "The Guardian World",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "france-24",
+            "name": "France 24",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-16T13:54:51.000Z",
+            "sourceId": "guardian-world"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-16T14:26:50.000Z",
+            "sourceId": "france-24"
+          },
+          {
+            "kind": "label-changed",
+            "at": "2026-12-16T14:26:50.000Z",
+            "from": "single-source",
+            "to": "confirmed"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "guardian-world",
+            "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+            "title": "‘If any country deserves peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
+            "summary": "French president hosts Zelenskyy a day after Trump suggested the Ukrainian leader was unwilling to negotiate Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on Tuesday , the defence ministry said, after ⁠it scrambled several fighter jets ⁠to ​monitor two objects. The ministry had earlier said F-16 fighter jet pilots reported the two aerial targets looked ⁠like weather balloons. It did not specify their origin, Reuters stressed. Continue reading...",
+            "publishedAt": "2026-12-16T13:54:51.000Z",
+            "imageUrl": "https://i.guim.co.uk/img/media/684aa950f8b453d219ed34dbc60c58c8455ba2a4/467_0_3975_3180/master/3975.jpg?width=140&quality=85&auto=format&fit=max&s=0e70da7a39ac7149cde8194bff95bc20"
+          },
+          {
+            "sourceId": "france-24",
+            "url": "https://www.france24.com/en/video/20261216-replay-macron-hits-back-at-trump-on-ukraine-after-zelensky-meeting",
+            "title": "REPLAY: Macron hits back at Trump on Ukraine after Zelensky meeting",
+            "summary": "French President Emmanuel Macron on Wednesday hit back at Donald Trump after his American counterpart suggested at the G20 President Volodymyr Zelensky did not want a deal to end the war with Russia, saying \"if there is a country that wants peace, it is Ukraine\". \"But Ukraine, like all of us Europeans, wants a just and lasting peace that is not a capitulation and a violation of national sovereignty meaning insecurity for all Europeans in the long term,\" Macron added after meeting Zelensky in Paris. \"Whoever respects Europeans cannot call for capitulation.\"",
+            "publishedAt": "2026-12-16T14:26:50.000Z",
+            "imageUrl": "https://s.france24.com/media/display/9283c38e-f95a-11f1-afbe-93f4f5b28d02/w:1024/p:16x9/EN-20261216-133526-135738-CS.jpg"
+          }
+        ]
+      },
+      {
         "storyId": "0a60c9a8ded32920",
         "language": "en",
         "label": "confirmed",
@@ -3613,7 +3692,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.97,
+        "score": 8.96,
         "firstSeenAt": "2026-12-16T12:01:59.000Z",
         "lastUpdatedAt": "2026-12-16T14:24:00.000Z",
         "image": {
@@ -3683,7 +3762,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.97,
+        "score": 8.95,
         "firstSeenAt": "2026-12-16T12:14:12.000Z",
         "lastUpdatedAt": "2026-12-16T14:21:56.000Z",
         "image": {
@@ -3753,7 +3832,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.95,
+        "score": 8.94,
         "firstSeenAt": "2026-12-16T06:36:17.000Z",
         "lastUpdatedAt": "2026-12-16T14:11:05.000Z",
         "sources": [
@@ -3809,6 +3888,70 @@
         ]
       },
       {
+        "storyId": "d64b287624dd481d",
+        "language": "en",
+        "label": "confirmed",
+        "developing": true,
+        "reasons": [
+          "independent-sources"
+        ],
+        "score": 8.93,
+        "firstSeenAt": "2026-12-16T12:52:22.000Z",
+        "lastUpdatedAt": "2026-12-16T14:07:09.000Z",
+        "sources": [
+          {
+            "id": "guardian-world",
+            "name": "The Guardian World",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "france-24",
+            "name": "France 24",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-16T12:52:22.000Z",
+            "sourceId": "guardian-world"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-16T14:07:09.000Z",
+            "sourceId": "france-24"
+          },
+          {
+            "kind": "label-changed",
+            "at": "2026-12-16T14:07:09.000Z",
+            "from": "single-source",
+            "to": "confirmed"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "guardian-world",
+            "url": "https://www.theguardian.com/us-news/2026/dec/16/first-thing-trump-g20-lavrov-photo-op-ukraine-snub",
+            "title": "First Thing: Lavrov photo op and Ukraine snub overshadow Trump’s G20 summit",
+            "summary": "Declaration that fails to mention Ukraine and images of Russian minister chatting with US figures prompt sharp rebukes. Plus, the sad demise of the Eskimo curlew Don’t already get First Thing in your inbox? Sign up here Good morning. The White House has published a 3,000-word declaration from the G20 leaders summit that made no mention of Ukraine or Russia’s invasion of the country, hours after Marco Rubio and JD Vance were pictured bantering with the Russian foreign minister, Sergei Lavrov. While the summit delivered few firm trade deals, it led to fierce controversy after the Russian foreign ministry posted photos of Lavrov chatting warmly with US figures a day after European leaders had confronted him over Ukraine. Russian diplomats hailed the images as proof that the Kremlin was breaking out of western isolation. It drew sharp condemnation from senior US Democrats, former diplomats and prominent Ukrainians. What did Trump say about AI after meeting with China’s Xi? Experts and tec…",
+            "publishedAt": "2026-12-16T12:52:22.000Z",
+            "imageUrl": "https://i.guim.co.uk/img/media/ea787149fb12a4e0cd0aaff83dfe26697712344d/896_0_4700_3760/master/4700.jpg?width=140&quality=85&auto=format&fit=max&s=6ed2c741bc9c1106c957ad32fce9fad4"
+          },
+          {
+            "sourceId": "france-24",
+            "url": "https://www.france24.com/en/video/20261216-trump-says-he-believes-zelensky-doesn-t-want-deal-as-ukraine-war-overshadows-g20",
+            "title": "Trump says he believes Zelensky doesn't want deal as Ukraine war overshadows G20",
+            "summary": "After two days where Russia's war in Ukraine dominated the G20 summit, in the end the subject did not even get a mention in the final declaration, much to the chagrin of many European leaders. It summed up the divisions over Ukraine that have overshadowed the summit, with Donald Trump declaring that he believed that Russia’s President Vladimir Putin wanted to make a deal but his Ukrainian counterpart Volodymyr Zelensky did not.",
+            "publishedAt": "2026-12-16T14:07:09.000Z",
+            "imageUrl": "https://s.france24.com/media/display/8b3ee12c-f94f-11f1-b9d8-dda51d11c6f2/w:1024/p:16x9/EN-20261216-120137-120331-CS-01.jpg"
+          }
+        ]
+      },
+      {
         "storyId": "cf0778a6720c630e",
         "language": "en",
         "label": "confirmed",
@@ -3816,7 +3959,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.94,
+        "score": 8.92,
         "firstSeenAt": "2026-12-16T05:06:20.000Z",
         "lastUpdatedAt": "2026-12-16T14:00:09.000Z",
         "sources": [
@@ -3936,7 +4079,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.87,
+        "score": 8.86,
         "firstSeenAt": "2026-12-16T06:22:27.000Z",
         "lastUpdatedAt": "2026-12-16T13:11:56.000Z",
         "sources": [
@@ -4007,7 +4150,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.81,
+        "score": 8.79,
         "firstSeenAt": "2026-12-16T03:00:46.000Z",
         "lastUpdatedAt": "2026-12-16T12:25:49.000Z",
         "image": {
@@ -4077,7 +4220,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.73,
+        "score": 8.71,
         "firstSeenAt": "2026-12-16T10:50:06.000Z",
         "lastUpdatedAt": "2026-12-16T11:29:06.000Z",
         "image": {
@@ -4139,172 +4282,71 @@
         ]
       },
       {
-        "storyId": "e3fd4307c334c151",
+        "storyId": "1070a1643555fc54",
         "language": "en",
         "label": "confirmed",
         "developing": false,
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.56,
-        "firstSeenAt": "2026-12-16T05:41:11.000Z",
-        "lastUpdatedAt": "2026-12-16T09:26:46.000Z",
+        "score": 8.68,
+        "firstSeenAt": "2026-12-16T08:01:20.000Z",
+        "lastUpdatedAt": "2026-12-16T11:05:29.000Z",
         "image": {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/044f/live/6ed0cf40-f90f-11f1-aa03-45dfc36afd8b.jpg",
-          "sourceId": "bbc-world",
-          "sourceName": "BBC News World",
-          "articleUrl": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss"
+          "url": "https://s.france24.com/media/display/9a2b83fc-f940-11f1-9f47-b345180e84f4/w:1024/p:16x9/ad05eda9f167949eff88f0df3b5e1d14f6782551.jpg",
+          "sourceId": "france-24",
+          "sourceName": "France 24",
+          "articleUrl": "https://www.france24.com/en/live-news/20261216-israel-pm-vows-crackdown-after-racist-anti-arab-riot"
         },
         "sources": [
-          {
-            "id": "bbc-world",
-            "name": "BBC News World",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          },
           {
             "id": "euronews-en",
             "name": "Euronews",
             "camp": "international",
             "tier": "established",
             "confirms": true
+          },
+          {
+            "id": "france-24",
+            "name": "France 24",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
           }
         ],
         "timeline": [
           {
             "kind": "first-reported",
-            "at": "2026-12-16T05:41:11.000Z",
-            "sourceId": "bbc-world"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T09:26:46.000Z",
+            "at": "2026-12-16T08:01:20.000Z",
             "sourceId": "euronews-en"
           },
           {
+            "kind": "outlet-joined",
+            "at": "2026-12-16T11:05:29.000Z",
+            "sourceId": "france-24"
+          },
+          {
             "kind": "label-changed",
-            "at": "2026-12-16T09:26:46.000Z",
+            "at": "2026-12-16T11:05:29.000Z",
             "from": "single-source",
             "to": "confirmed"
           }
         ],
         "articles": [
-          {
-            "sourceId": "bbc-world",
-            "url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
-            "title": "Five dead after eating anthrax-infected hippo meat in Kenya",
-            "summary": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures.",
-            "publishedAt": "2026-12-16T05:41:11.000Z",
-            "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/044f/live/6ed0cf40-f90f-11f1-aa03-45dfc36afd8b.jpg"
-          },
           {
             "sourceId": "euronews-en",
-            "url": "https://www.euronews.com/2026/12/16/anthrax-infected-hippo-meat-kills-five-people-and-sends-23-to-hospital-in-kenya",
-            "title": "Anthrax-infected hippo meat kills five people and sends 23 to hospital in Kenya",
-            "summary": "Anthrax, which spreads through bacteria in soil, commonly infects grazing livestock and wild animals but can kill humans with symptoms including skin lesions, blisters and swollen lymph nodes.",
-            "publishedAt": "2026-12-16T09:26:46.000Z"
-          }
-        ]
-      },
-      {
-        "storyId": "1dacc201847e549b",
-        "language": "en",
-        "label": "confirmed",
-        "developing": false,
-        "reasons": [
-          "independent-sources"
-        ],
-        "score": 8.54,
-        "firstSeenAt": "2026-12-16T07:54:11.000Z",
-        "lastUpdatedAt": "2026-12-16T09:12:12.000Z",
-        "sources": [
-          {
-            "id": "al-jazeera",
-            "name": "Al Jazeera English",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
+            "url": "https://www.euronews.com/2026/12/16/israels-pm-gadi-eisenkot-vows-crackdown-on-racist-violence-against-arab-citizens",
+            "title": "Israel's PM Gadi Eisenkot vows crackdown on 'racist' violence against Arab citizens",
+            "summary": "Netanyahu and his allies have questioned the legitimacy of Eisenkot's government as he needed the votes of the Arab minority, descendants of Palestinians who stayed in Israel after its creation in 1948.",
+            "publishedAt": "2026-12-16T08:01:20.000Z"
           },
           {
-            "id": "scmp-world",
-            "name": "South China Morning Post",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-16T07:54:11.000Z",
-            "sourceId": "al-jazeera"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T09:12:12.000Z",
-            "sourceId": "scmp-world"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-16T09:12:12.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "al-jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/16/thousands-gather-in-thailand-for-queen-mother-sirikits-cremation-rites?traffic_source=rss",
-            "title": "Thousands gather in Thailand for Queen Mother Sirikit’s funeral",
-            "summary": "Sirikit's remains will be kept in the same final resting places as her husband - the Grand Palace and two royal temples.",
-            "publishedAt": "2026-12-16T07:54:11.000Z"
-          },
-          {
-            "sourceId": "scmp-world",
-            "url": "https://www.scmp.com/week-asia/people/article/3378316/pageantry-grief-and-final-farewell-thais-honour-queen-sirikit",
-            "title": "Pageantry, grief and a final farewell: Thais honour Queen Sirikit",
-            "summary": "Brahmin priests and lines of royal guards in bearskin hats marched in the elaborate funeral procession of the late Queen Sirikit – the mother of Thailand’s King Vajiralongkorn – through historic Bangkok on Wednesday as the cremation ceremony began in a five-day ritual. Black-clad mourners lined the streets, hands clasped in a wai of respect, as the procession made its way towards Sanam Luang, a ceremonial field in front of the royal palace where the cremation will begin on Wednesday evening,...",
-            "publishedAt": "2026-12-16T09:12:12.000Z",
-            "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/09738121-8eec-49cb-86bc-ff838a931ac2_28495feb.jpg?itok=1tJnFzC8&v=1797412326"
-          }
-        ]
-      },
-      {
-        "storyId": "530b814803fa0d59",
-        "language": "en",
-        "label": "single-source",
-        "developing": true,
-        "reasons": [
-          "single-owner"
-        ],
-        "score": 3.99,
-        "firstSeenAt": "2026-12-16T14:39:32.000Z",
-        "lastUpdatedAt": "2026-12-16T14:39:32.000Z",
-        "sources": [
-          {
-            "id": "guardian-world",
-            "name": "The Guardian World",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-16T14:39:32.000Z",
-            "sourceId": "guardian-world"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "guardian-world",
-            "url": "https://www.theguardian.com/society/2026/dec/16/head-uk-coastguard-resigns-rescue-officers-pay",
-            "title": "Head of UK coastguard resigns after collapse of plan to strip rescue officers of pay",
-            "summary": "Virginia McVea’s departure from Maritime and Coastguard Agency follows no-confidence vote and bullying allegations The head of the UK’s coastguard has resigned after the collapse of a plan to strip rescue officers of pay, an investigation into bullying allegations, and an official rebuke for using unverified data. While critics welcomed Virginia McVea’s resignation on Tuesday, they said the Maritime and Coastguard Agency (MCA) would need to do much more to regain coastguards’ trust. Continue reading...",
-            "publishedAt": "2026-12-16T14:39:32.000Z",
-            "imageUrl": "https://i.guim.co.uk/img/media/920073752de5d12185c1c565fa73fab045922819/348_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=65930b98b970e37b32bd0683edb0bdd0"
+            "sourceId": "france-24",
+            "url": "https://www.france24.com/en/live-news/20261216-israel-pm-vows-crackdown-after-racist-anti-arab-riot",
+            "title": "Israel PM vows crackdown after 'racist' anti-Arab riot",
+            "summary": "Israeli Prime Minister Gadi Eisenkot on Wednesday condemned \"racist\" violence against the Arab minority and vowed a crackdown, after repeated attacks during right-wing protests against his new government.",
+            "publishedAt": "2026-12-16T11:05:29.000Z",
+            "imageUrl": "https://s.france24.com/media/display/9a2b83fc-f940-11f1-9f47-b345180e84f4/w:1024/p:16x9/ad05eda9f167949eff88f0df3b5e1d14f6782551.jpg"
           }
         ]
       }
@@ -4312,131 +4354,6 @@
   },
   "desks": {
     "light": [
-      {
-        "storyId": "b29eead832746959",
-        "language": "tr",
-        "label": "confirmed",
-        "developing": false,
-        "reasons": [
-          "independent-sources",
-          "cross-camp"
-        ],
-        "score": 12.93,
-        "firstSeenAt": "2026-12-16T00:49:53.000Z",
-        "lastUpdatedAt": "2026-12-16T13:52:06.000Z",
-        "image": {
-          "url": "https://images.ntv.com.tr/images/masterchef15aral%C4%B1k-1-571745.jpg",
-          "sourceId": "ntv-yasam",
-          "sourceName": "NTV Yaşam",
-          "articleUrl": "https://www.ntv.com.tr/yasam/galeri-masterchefte-eren-kasikciya-buyuk-vefa-eski-yarismacilar-studyoya-dondu-1755761"
-        },
-        "sources": [
-          {
-            "id": "cnnturk-magazin",
-            "name": "CNN Türk Magazin",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "ntv-yasam",
-            "name": "NTV Yaşam",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "cumhuriyet",
-            "name": "Cumhuriyet",
-            "camp": "opposition",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "haberler-magazin",
-            "name": "Haberler.com Magazin",
-            "camp": "specialist",
-            "tier": "low",
-            "confirms": false
-          },
-          {
-            "id": "sozcu-magazin",
-            "name": "Sözcü Magazin",
-            "camp": "opposition",
-            "tier": "partisan",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-16T00:49:53.000Z",
-            "sourceId": "cnnturk-magazin"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T07:01:57.000Z",
-            "sourceId": "ntv-yasam"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-16T07:01:57.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T10:55:00.000Z",
-            "sourceId": "cumhuriyet"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T13:52:06.000Z",
-            "sourceId": "sozcu-magazin"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "cnnturk-magazin",
-            "url": "https://www.cnnturk.com/magazin/masterchefte-eleme-adayi-kim-oldu-15-aralik-masterchef-turkiyede-dokunulmazligi-kim-kazandi-3507633",
-            "title": "MASTERCHEF'TE ELEME ADAYI KİM OLDU? 15 Aralık MasterChef Türkiye'de dokunulmazlığı kim kazandı?",
-            "summary": "MasterChef takım oyununda bu akşam kırmızı ve mavi takımın mücadelesi ekranlara geldi. MasterChef Eren'in anısına bu bölümde eski yarışmacılar Sergen, Kıvanç, Alican, Batuhan, Fatma Nur, Furkan mavi ve kırmızı takımlara dağılarak yardım etti. Bu gece Eren'in memleketi olan Tokat yöresel lezzetleri hazırlandı. Peki MasterChef'te eleme adayı kim oldu? 15 Aralık MasterChef Türkiye'de dokunulmazlığı kim kazandı?",
-            "publishedAt": "2026-12-16T00:49:53.000Z"
-          },
-          {
-            "sourceId": "ntv-yasam",
-            "url": "https://www.ntv.com.tr/yasam/galeri-masterchefte-eren-kasikciya-buyuk-vefa-eski-yarismacilar-studyoya-dondu-1755761",
-            "title": "MasterChef'te Eren Kaşıkçı'ya büyük vefa. Eski yarışmacılar stüdyoya döndü",
-            "summary": "MasterChef Türkiye'de büyük finale sayılı günler kala heyecan artıyor. Eren Kaşıkçı anısına özel bir hafta düzenlenen MasterChef'te eski yarışmacılar da stüdyoya dönüp mutfağa girdi.",
-            "publishedAt": "2026-12-16T07:01:57.000Z",
-            "imageUrl": "https://images.ntv.com.tr/images/masterchef15aral%C4%B1k-1-571745.jpg"
-          },
-          {
-            "sourceId": "cumhuriyet",
-            "url": "https://www.cumhuriyet.com.tr/yasam/masterchef-ten-eren-kasikci-ya-buyuk-vefa-tum-gelir-kizina-verilecek-2565422",
-            "title": "MasterChef'ten Eren Kaşıkçı'ya büyük vefa! Tüm gelir kızına verilecek",
-            "summary": "MasterChef Türkiye, hayatını kaybeden eski şampiyonu Eren Kaşıkçı'yı unutmadı. Anma haftası kapsamında eski yarışmacılar yeniden mutfağa dönerken, 20 Aralık'ta düzenlenecek etkinlikten elde edilecek tüm gelirin Kaşıkçı'nın kızı Maya'ya verileceği açıklandı.",
-            "publishedAt": "2026-12-16T10:55:00.000Z",
-            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/ee863ebf-358e-4697-8704-b82cac091ca1.jpg"
-          },
-          {
-            "sourceId": "haberler-magazin",
-            "url": "https://www.haberler.com/haberler/masterchefte-eren-kasikci-haftasi-8-eski-20531741-haberi/",
-            "title": "MasterChef'te Eren Kaşıkçı'ya özel hafta! Eski yarışmacılar geri döndü",
-            "summary": "MasterChef Türkiye, temmuz ayının sonunda hayatını kaybeden 2021 şampiyonu Eren Kaşıkçı'yı özel bölümlerle anarken, eski yarışmacıların yeniden tezgah başına geçtiği anma haftası, geliri Kaşıkçı'nın ailesine bırakılacak özel bir etkinlikle sona erecek.",
-            "publishedAt": "2026-12-16T12:35:30.000Z",
-            "imageUrl": "https://foto.haberler.com/haber/2026/12/16/masterchefte-eren-kasikci-haftasi-8-eski-20531741_5993_amp.jpg"
-          },
-          {
-            "sourceId": "sozcu-magazin",
-            "url": "https://www.sozcu.com.tr/hayatini-kaybeden-eren-kasikci-ile-anisini-anlatti-masterchef-emre-sozleriyle-duygulandirdi-p390186",
-            "title": "Hayatını kaybeden Eren Kaşıkçı ile anısını anlattı: MasterChef Emre sözleriyle duygulandırdı",
-            "summary": "MasterChef Türkiye'nin bu akşamki bölümünde eski yarışmacılar yeniden mutfağa döndü. Şampiyonlar ve finalistlerin 2026 y...",
-            "publishedAt": "2026-12-16T13:52:06.000Z",
-            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/hayatini-kaybeden-eren-kasikci-ile-anisini-anlatti-masterchef-emre-sozleriyle-duygulandirdipng-R6EuuyI1Xk2pNhwOn0iGPg.png"
-          }
-        ]
-      },
       {
         "storyId": "d464864474cd83cd",
         "language": "tr",
@@ -4446,7 +4363,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 12.87,
+        "score": 12.85,
         "firstSeenAt": "2026-12-16T05:49:40.000Z",
         "lastUpdatedAt": "2026-12-16T13:09:42.000Z",
         "image": {
@@ -4630,9 +4547,9 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 10.69,
+        "score": 10.99,
         "firstSeenAt": "2026-12-16T07:47:44.000Z",
-        "lastUpdatedAt": "2026-12-16T11:03:00.000Z",
+        "lastUpdatedAt": "2026-12-16T14:45:31.000Z",
         "image": {
           "url": "https://im.haberturk.com/l/2026/12/16/ver1797401087/3935292/jpg/1920x1080",
           "sourceId": "haberturk-magazin",
@@ -4724,6 +4641,120 @@
             "summary": "18 yıldır Ailevi Akdeniz Ateşi (FMF) hastalığıyla mücadele eden Tuba Ünsal, yaşadığı sağlık sorunlarını anlattı. Berlin'deki festivalde de atak geçiren oyuncu, son bir yıldır hastalığının etkilerini yoğun şekilde hissettiğini belirterek sağlığına dikkat ederek yaşamak zorunda olduğunu söyledi.",
             "publishedAt": "2026-12-16T11:03:00.000Z",
             "imageUrl": "https://media.cumhuriyet.com.tr/Archive/334bcd50-3d9c-4a9d-b57b-3a2a65c059e2.jpg"
+          },
+          {
+            "sourceId": "haberler-magazin",
+            "url": "https://www.haberler.com/haberler/tugba-unsal-saglik-sorununu-anlatti-bir-yildir-20532336-haberi/",
+            "title": "Tuğba Ünsal sağlık sorununu anlattı: Bir yıldır bunun acısını çekiyorum",
+            "summary": "Bir süredir televizyon ekranlarından uzak olan oyuncu Tuğba Ünsal, Arnavutköy'de basın mensuplarının sorularını yanıtlarken yaklaşık bir yıldır kendisini zorlayan ciddi bir sağlık sorunuyla mücadele ettiğini açıkladı. Hastalığının hayatını değiştirdiğini belirten Ünsal, \"Benim ciddi bir hastalığım var. Bir yıldır bunun acısını çekiyorum.\" dedi.",
+            "publishedAt": "2026-12-16T14:45:31.000Z",
+            "imageUrl": "https://foto.haberler.com/haber/2026/12/16/tugba-unsal-saglik-sorununu-anlatti-bir-yildir_ddf4e3d01f_amp.jpg"
+          }
+        ]
+      },
+      {
+        "storyId": "699cabf493f0baed",
+        "language": "tr",
+        "label": "confirmed",
+        "developing": false,
+        "reasons": [
+          "independent-sources",
+          "cross-camp"
+        ],
+        "score": 10.91,
+        "firstSeenAt": "2026-12-16T07:01:57.000Z",
+        "lastUpdatedAt": "2026-12-16T13:52:06.000Z",
+        "image": {
+          "url": "https://images.ntv.com.tr/images/masterchef15aral%C4%B1k-1-571745.jpg",
+          "sourceId": "ntv-yasam",
+          "sourceName": "NTV Yaşam",
+          "articleUrl": "https://www.ntv.com.tr/yasam/galeri-masterchefte-eren-kasikciya-buyuk-vefa-eski-yarismacilar-studyoya-dondu-1755761"
+        },
+        "sources": [
+          {
+            "id": "ntv-yasam",
+            "name": "NTV Yaşam",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "cumhuriyet",
+            "name": "Cumhuriyet",
+            "camp": "opposition",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "haberler-magazin",
+            "name": "Haberler.com Magazin",
+            "camp": "specialist",
+            "tier": "low",
+            "confirms": false
+          },
+          {
+            "id": "sozcu-magazin",
+            "name": "Sözcü Magazin",
+            "camp": "opposition",
+            "tier": "partisan",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-16T07:01:57.000Z",
+            "sourceId": "ntv-yasam"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-16T10:55:00.000Z",
+            "sourceId": "cumhuriyet"
+          },
+          {
+            "kind": "label-changed",
+            "at": "2026-12-16T10:55:00.000Z",
+            "from": "single-source",
+            "to": "confirmed"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-16T13:52:06.000Z",
+            "sourceId": "sozcu-magazin"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "ntv-yasam",
+            "url": "https://www.ntv.com.tr/yasam/galeri-masterchefte-eren-kasikciya-buyuk-vefa-eski-yarismacilar-studyoya-dondu-1755761",
+            "title": "MasterChef'te Eren Kaşıkçı'ya büyük vefa. Eski yarışmacılar stüdyoya döndü",
+            "summary": "MasterChef Türkiye'de büyük finale sayılı günler kala heyecan artıyor. Eren Kaşıkçı anısına özel bir hafta düzenlenen MasterChef'te eski yarışmacılar da stüdyoya dönüp mutfağa girdi.",
+            "publishedAt": "2026-12-16T07:01:57.000Z",
+            "imageUrl": "https://images.ntv.com.tr/images/masterchef15aral%C4%B1k-1-571745.jpg"
+          },
+          {
+            "sourceId": "cumhuriyet",
+            "url": "https://www.cumhuriyet.com.tr/yasam/masterchef-ten-eren-kasikci-ya-buyuk-vefa-tum-gelir-kizina-verilecek-2565422",
+            "title": "MasterChef'ten Eren Kaşıkçı'ya büyük vefa! Tüm gelir kızına verilecek",
+            "summary": "MasterChef Türkiye, hayatını kaybeden eski şampiyonu Eren Kaşıkçı'yı unutmadı. Anma haftası kapsamında eski yarışmacılar yeniden mutfağa dönerken, 20 Aralık'ta düzenlenecek etkinlikten elde edilecek tüm gelirin Kaşıkçı'nın kızı Maya'ya verileceği açıklandı.",
+            "publishedAt": "2026-12-16T10:55:00.000Z",
+            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/ee863ebf-358e-4697-8704-b82cac091ca1.jpg"
+          },
+          {
+            "sourceId": "haberler-magazin",
+            "url": "https://www.haberler.com/haberler/masterchefte-eren-kasikci-haftasi-8-eski-20531741-haberi/",
+            "title": "MasterChef'te Eren Kaşıkçı'ya özel hafta! Eski yarışmacılar geri döndü",
+            "summary": "MasterChef Türkiye, temmuz ayının sonunda hayatını kaybeden 2021 şampiyonu Eren Kaşıkçı'yı özel bölümlerle anarken, eski yarışmacıların yeniden tezgah başına geçtiği anma haftası, geliri Kaşıkçı'nın ailesine bırakılacak özel bir etkinlikle sona erecek.",
+            "publishedAt": "2026-12-16T12:35:30.000Z",
+            "imageUrl": "https://foto.haberler.com/haber/2026/12/16/masterchefte-eren-kasikci-haftasi-8-eski-20531741_5993_amp.jpg"
+          },
+          {
+            "sourceId": "sozcu-magazin",
+            "url": "https://www.sozcu.com.tr/hayatini-kaybeden-eren-kasikci-ile-anisini-anlatti-masterchef-emre-sozleriyle-duygulandirdi-p390186",
+            "title": "Hayatını kaybeden Eren Kaşıkçı ile anısını anlattı: MasterChef Emre sözleriyle duygulandırdı",
+            "summary": "MasterChef Türkiye'nin bu akşamki bölümünde eski yarışmacılar yeniden mutfağa döndü. Şampiyonlar ve finalistlerin 2026 y...",
+            "publishedAt": "2026-12-16T13:52:06.000Z",
+            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/hayatini-kaybeden-eren-kasikci-ile-anisini-anlatti-masterchef-emre-sozleriyle-duygulandirdipng-R6EuuyI1Xk2pNhwOn0iGPg.png"
           }
         ]
       },
@@ -4737,7 +4768,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.99,
+        "score": 8.98,
         "firstSeenAt": "2026-12-16T04:44:45.000Z",
         "lastUpdatedAt": "2026-12-16T14:42:00.000Z",
         "image": {
@@ -4857,7 +4888,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.86,
+        "score": 8.84,
         "firstSeenAt": "2026-12-16T06:51:03.000Z",
         "lastUpdatedAt": "2026-12-16T13:02:40.000Z",
         "image": {
@@ -4943,7 +4974,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.85,
+        "score": 8.84,
         "firstSeenAt": "2026-12-16T08:09:06.000Z",
         "lastUpdatedAt": "2026-12-16T13:01:00.000Z",
         "image": {
@@ -5028,7 +5059,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.82,
+        "score": 8.81,
         "firstSeenAt": "2026-12-16T11:38:09.000Z",
         "lastUpdatedAt": "2026-12-16T12:38:18.000Z",
         "image": {
@@ -5099,7 +5130,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.82,
+        "score": 8.81,
         "firstSeenAt": "2026-12-16T07:55:08.000Z",
         "lastUpdatedAt": "2026-12-16T12:38:16.000Z",
         "image": {
@@ -5190,7 +5221,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.81,
+        "score": 8.8,
         "firstSeenAt": "2026-12-16T10:29:17.000Z",
         "lastUpdatedAt": "2026-12-16T12:29:00.000Z",
         "image": {
@@ -5262,7 +5293,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.77,
+        "score": 8.76,
         "firstSeenAt": "2026-12-16T08:32:28.000Z",
         "lastUpdatedAt": "2026-12-16T12:00:49.000Z",
         "image": {
@@ -5348,7 +5379,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.72,
+        "score": 8.71,
         "firstSeenAt": "2026-12-16T06:18:47.000Z",
         "lastUpdatedAt": "2026-12-16T11:26:22.000Z",
         "image": {
@@ -5433,7 +5464,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.72,
+        "score": 8.71,
         "firstSeenAt": "2026-12-16T08:04:53.000Z",
         "lastUpdatedAt": "2026-12-16T11:23:31.000Z",
         "image": {
@@ -5519,7 +5550,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.62,
+        "score": 8.6,
         "firstSeenAt": "2026-12-16T09:15:04.000Z",
         "lastUpdatedAt": "2026-12-16T10:08:54.000Z",
         "image": {
@@ -5589,7 +5620,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.51,
+        "score": 8.5,
         "firstSeenAt": "2026-12-16T08:27:43.000Z",
         "lastUpdatedAt": "2026-12-16T08:52:20.000Z",
         "image": {
@@ -5652,77 +5683,6 @@
         ]
       },
       {
-        "storyId": "cb261a76d642080d",
-        "language": "tr",
-        "label": "confirmed",
-        "developing": false,
-        "reasons": [
-          "independent-sources",
-          "cross-camp"
-        ],
-        "score": 8.44,
-        "firstSeenAt": "2026-12-16T07:55:10.000Z",
-        "lastUpdatedAt": "2026-12-16T08:03:39.000Z",
-        "image": {
-          "url": "https://images.ntv.com.tr/images/3-COCUK-ANNESI-ARILARIYLA-AILE-EKONOMIS_1661652_494180-356194.jpg",
-          "sourceId": "ntv-yasam",
-          "sourceName": "NTV Yaşam",
-          "articleUrl": "https://www.ntv.com.tr/yasam/galeri-3-cocuk-annesi-gulhan-10-yildir-uretiyor-aile-ekonomisine-katki-sagliyor-1755772"
-        },
-        "sources": [
-          {
-            "id": "ntv-yasam",
-            "name": "NTV Yaşam",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "sozcu",
-            "name": "Sözcü",
-            "camp": "opposition",
-            "tier": "partisan",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-16T07:55:10.000Z",
-            "sourceId": "ntv-yasam"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T08:03:39.000Z",
-            "sourceId": "sozcu"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-16T08:03:39.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "ntv-yasam",
-            "url": "https://www.ntv.com.tr/yasam/galeri-3-cocuk-annesi-gulhan-10-yildir-uretiyor-aile-ekonomisine-katki-sagliyor-1755772",
-            "title": "3 çocuk annesi Gülhan, 10 yıldır üretiyor. Aile ekonomisine katkı sağlıyor",
-            "summary": "Muğla'da yaşayan 3 çocuk annesi Gülhan Çamlı, kadınların üretimdeki gücünü arı kovanlarının başında gösteriyor.",
-            "publishedAt": "2026-12-16T07:55:10.000Z",
-            "imageUrl": "https://images.ntv.com.tr/images/3-COCUK-ANNESI-ARILARIYLA-AILE-EKONOMIS_1661652_494180-356194.jpg"
-          },
-          {
-            "sourceId": "sozcu",
-            "url": "https://www.sozcu.com.tr/buyuk-imkanlara-gerek-yok-diyerek-bu-ise-basladi-gecimini-boyle-sagliyor-p390079",
-            "title": "Büyük imkanlara gerek yok diyerek bu işe başladı: Geçimini böyle sağlıyor",
-            "summary": "Muğla'da yaşayan 3 çocuk annesi Gülhan Çamlı, büyük imkanlara ihtiyaç duymadan başladığı arıcılıkta 10 yıldır üretim yap...",
-            "publishedAt": "2026-12-16T08:03:39.000Z",
-            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/arijpg-dfbnDXRL5ESVXk7drly-QA.jpg"
-          }
-        ]
-      },
-      {
         "storyId": "0053ed2d134e7ef8",
         "language": "tr",
         "label": "confirmed",
@@ -5731,7 +5691,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.37,
+        "score": 8.36,
         "firstSeenAt": "2026-12-16T06:01:23.000Z",
         "lastUpdatedAt": "2026-12-16T07:14:52.000Z",
         "image": {
@@ -5814,7 +5774,7 @@
         ]
       },
       {
-        "storyId": "2172a2522a86dbb1",
+        "storyId": "de13c60e8558fb62",
         "language": "tr",
         "label": "confirmed",
         "developing": false,
@@ -5822,28 +5782,28 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.35,
-        "firstSeenAt": "2026-12-16T05:27:01.000Z",
+        "score": 8.34,
+        "firstSeenAt": "2026-12-16T06:20:09.000Z",
         "lastUpdatedAt": "2026-12-16T07:00:23.000Z",
         "image": {
-          "url": "https://images.ntv.com.tr/images/AA-20261119-43128668-43128660-ISTANBULDA_GUN_BATIMI-549520.jpg",
-          "sourceId": "ntv",
-          "sourceName": "NTV",
-          "articleUrl": "https://www.ntv.com.tr/turkiye/galeri-sicaklik-8-derece-birden-yukseliyor-istanbul-hafta-sonu-bahari-yasayacak-1755733"
+          "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2130949a7be0d9c9fab30f.jpg",
+          "sourceId": "hurriyet",
+          "sourceName": "Hürriyet",
+          "articleUrl": "https://www.hurriyet.com.tr/gundem/kar-beklerken-yalanci-bahar-surprizi-sicakliklar-16-17-dereceye-cikacak-uzman-isim-iki-tarihe-dikkat-cekti-43414914"
         },
         "sources": [
-          {
-            "id": "ntv",
-            "name": "NTV",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
           {
             "id": "hurriyet",
             "name": "Hürriyet",
             "camp": "mainstream",
             "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "a-haber",
+            "name": "A Haber",
+            "camp": "pro-government",
+            "tier": "partisan",
             "confirms": true
           },
           {
@@ -5857,30 +5817,22 @@
         "timeline": [
           {
             "kind": "first-reported",
-            "at": "2026-12-16T05:27:01.000Z",
-            "sourceId": "ntv"
-          },
-          {
-            "kind": "outlet-joined",
             "at": "2026-12-16T06:20:09.000Z",
             "sourceId": "hurriyet"
           },
           {
+            "kind": "outlet-joined",
+            "at": "2026-12-16T07:00:18.000Z",
+            "sourceId": "a-haber"
+          },
+          {
             "kind": "label-changed",
-            "at": "2026-12-16T06:20:09.000Z",
+            "at": "2026-12-16T07:00:18.000Z",
             "from": "single-source",
             "to": "confirmed"
           }
         ],
         "articles": [
-          {
-            "sourceId": "ntv",
-            "url": "https://www.ntv.com.tr/turkiye/galeri-sicaklik-8-derece-birden-yukseliyor-istanbul-hafta-sonu-bahari-yasayacak-1755733",
-            "title": "Sıcaklık 8 derece birden yükseliyor. İstanbul hafta sonu baharı yaşayacak",
-            "summary": "Haftalardır etkili olan soğuk ve yağışlı hava bugün yurdu terk ediyor. Sıcaklık kademeli olarak yükselişe geçiyor. İstanbul'da bugün sıcaklık 7 derece iken pazar günü 15 dereceye yükselecek.",
-            "publishedAt": "2026-12-16T05:27:01.000Z",
-            "imageUrl": "https://images.ntv.com.tr/images/AA-20261119-43128668-43128660-ISTANBULDA_GUN_BATIMI-549520.jpg"
-          },
           {
             "sourceId": "hurriyet",
             "url": "https://www.hurriyet.com.tr/gundem/kar-beklerken-yalanci-bahar-surprizi-sicakliklar-16-17-dereceye-cikacak-uzman-isim-iki-tarihe-dikkat-cekti-43414914",
@@ -5888,6 +5840,14 @@
             "summary": "Aralık ayının başında etkili olan soğuk ve yağışlı hava, yerini kısa süreli bir mini bahar havasına bırakmaya hazırlanıyor. Yalancı bahar olarak nitelendirilen bu ılıman dönemin ardından kış koşullarının ne zaman yeniden etkisini göstereceği merak konusu oldu. Yılbaşında kar ihtimali de gündemdeki yerini korurken, Meteoroloji Mühendisi Dr. Öğr. Üyesi Güven Özdemir, önümüzdeki günlere ilişkin dikkat çeken değerlendirmelerde bulundu.",
             "publishedAt": "2026-12-16T06:20:09.000Z",
             "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2130949a7be0d9c9fab30f.jpg"
+          },
+          {
+            "sourceId": "a-haber",
+            "url": "https://www.ahaber.com.tr/gundem/2026/12/16/meteorolojiden-16-aralik-uyarisi-soguk-hava-gidiyor-sicakliklar-18-dereceye-cikiyor",
+            "title": "\"Tuna'dan buzlar gelecek\" deniyordu! Uzman isim canlı yayında noktayı koydu: Yalancı bahar kapıda",
+            "summary": "Meteoroloji Genel Müdürlüğü'nün 16 Aralık tahminlerine göre Doğu Karadeniz ve Ordu çevrelerinde kuvvetli yağış, yüksek kesimlerde kar ve çığ tehlikesi bekleniyor. Birçok bölgede fırtına, buzlanma ve... Devamı için tıklayınız",
+            "publishedAt": "2026-12-16T07:00:18.000Z",
+            "imageUrl": "https://iaahbr.tmgrup.com.tr/f1fe7b/0/0/0/0/1672/941?u=https://iahbr.tmgrup.com.tr/2026/12/16/meteorolojiden-16-aralik-uyarisi-soguk-hava-gidiyor-sicakliklar-18-dereceye-cikiyor-1797404240872.png"
           },
           {
             "sourceId": "onedio",
@@ -5908,7 +5868,7 @@
           "independent-sources",
           "single-camp"
         ],
-        "score": 7.96,
+        "score": 7.95,
         "firstSeenAt": "2026-12-16T04:26:47.000Z",
         "lastUpdatedAt": "2026-12-16T14:17:56.000Z",
         "image": {
@@ -6014,7 +5974,7 @@
           "independent-sources",
           "single-camp"
         ],
-        "score": 7.95,
+        "score": 7.93,
         "firstSeenAt": "2026-12-16T04:55:11.000Z",
         "lastUpdatedAt": "2026-12-16T14:08:00.000Z",
         "image": {
@@ -6092,7 +6052,7 @@
         ]
       },
       {
-        "storyId": "049710cd5d7c28f8",
+        "storyId": "363c784bfdb1324c",
         "language": "tr",
         "label": "single-source",
         "developing": true,
@@ -6100,82 +6060,31 @@
           "single-owner"
         ],
         "score": 4,
-        "firstSeenAt": "2026-12-16T09:06:00.000Z",
-        "lastUpdatedAt": "2026-12-16T14:45:43.967Z",
-        "image": {
-          "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b225419640bbb504c80cda7.jpg",
-          "sourceId": "hurriyet-kelebek",
-          "sourceName": "Hürriyet Kelebek",
-          "articleUrl": "https://www.hurriyet.com.tr/kelebek/hayat/firtinali-bir-ask-hikayesi-43415995"
-        },
+        "firstSeenAt": "2026-12-16T14:55:34.494Z",
+        "lastUpdatedAt": "2026-12-16T14:55:34.494Z",
         "sources": [
-          {
-            "id": "hurriyet-kelebek",
-            "name": "Hürriyet Kelebek",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "haberler-magazin",
-            "name": "Haberler.com Magazin",
-            "camp": "specialist",
-            "tier": "low",
-            "confirms": false
-          },
           {
             "id": "cnnturk-magazin",
             "name": "CNN Türk Magazin",
             "camp": "mainstream",
             "tier": "established",
-            "confirms": false
+            "confirms": true
           }
         ],
         "timeline": [
           {
             "kind": "first-reported",
-            "at": "2026-12-16T09:06:00.000Z",
-            "sourceId": "hurriyet-kelebek"
+            "at": "2026-12-16T14:55:34.494Z",
+            "sourceId": "cnnturk-magazin"
           }
         ],
         "articles": [
-          {
-            "sourceId": "hurriyet-kelebek",
-            "url": "https://www.hurriyet.com.tr/kelebek/hayat/firtinali-bir-ask-hikayesi-43415995",
-            "title": "Karakuyu... Fırtınalı bir aşk hikayesi",
-            "summary": "Kanal D’nin yeni dizisi ‘Karakuyu’ yarın başlıyor. Onur Tuna ve Özge Törer’in başrollerini paylaştığı dizi, “Bir kadın kaç kez doğabilir?” sorusuna yanıt arayacak. Geçmişin hesaplaşmalarını, aile bağlarını ve imkânsızlıklarla sınanan bir aşk hikâyesini konu alan dizi izleyiciyi ekrana kilitleyecek.",
-            "publishedAt": "2026-12-16T09:06:00.000Z",
-            "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b225419640bbb504c80cda7.jpg"
-          },
-          {
-            "sourceId": "haberler-magazin",
-            "url": "https://www.haberler.com/haberler/ozge-torerli-karakuyu-yarin-kanal-dde-basliyor-20530940-haberi/",
-            "title": "Özge Törer'li Karakuyu yarın Kanal D'de başlıyor! Canlandıracağı zor rol belli oldu",
-            "summary": "Onur Tuna ile Özge Törer'in başrollerini paylaştığı Kanal D'nin yeni dizisi Karakuyu, 17 Aralık Perşembe akşamı saat 20.00'de ilk bölümüyle izleyici karşısına çıkacak.",
-            "publishedAt": "2026-12-16T09:38:34.000Z"
-          },
-          {
-            "sourceId": "haberler-magazin",
-            "url": "https://www.haberler.com/haber/karakuyu-dizisi-nerede-cekiliyor-tokat-erbaa-mi-20531222-haberi/",
-            "title": "Karakuyu dizisi nerede çekiliyor, Tokat Erbaa mı? Karakuyu Muslu Ağa Köşkü nerede?",
-            "summary": "Kanal D'nin Karakuyu dizisinin çekim mekânları, tanıtım görüntülerinin ardından merak konusu oldu. Özge Törer ve Onur Tuna'nın başrollerini paylaştığı yapımı takip eden izleyiciler, “Karakuyu dizisi nerede çekiliyor, Tokat Erbaa mı? Karakuyu Muslu Ağa Köşkü nerede?” sorularına yanıt arıyor.",
-            "publishedAt": "2026-12-16T10:46:33.000Z",
-            "imageUrl": "https://foto.haberler.com/haber/2026/12/16/karakuyu-dizisi-nerede-cekiliyor-tokat-erbaa-mi_b21424778f_amp.jpg"
-          },
-          {
-            "sourceId": "hurriyet-kelebek",
-            "url": "https://www.hurriyet.com.tr/kelebek/televizyon/karakuyu-kahramani-donusturecek-43416486",
-            "title": "Karakuyu, Kahraman'ı dönüştürecek",
-            "summary": "Kanal D’nin ekran yolculuğuna yarın (17 Aralık Perşembe) akşam başlayacak yeni dizisi Karakuyu ile ekranlara dönecek olan Onur Tuna, hayat verdiği Kahraman’ı anlattı. Karakterin büyük bir yas ve intikam duygusuyla yaşadığına dikkat çekti. Ferda (Özge Törer) sayesinde büyük bir dönüşüm yaşayacağını söyledi.",
-            "publishedAt": "2026-12-16T13:38:00.000Z",
-            "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b229443640bbb504c80ce1a.jpg"
-          },
           {
             "sourceId": "cnnturk-magazin",
             "url": "https://www.cnnturk.com/magazin/karakuyunun-tanitimi-aglatti-gorse-anasi-tanimasin-3507946",
             "title": "Karakuyu'nun Tanıtımı Ağlattı: \"Görse Anası Tanımasın\"",
             "summary": "Kanal D’nin yarın (17 Aralık Perşembe) akşam ekran yolculuğuna başlayacak yeni dizisi Karakuyu’nun yayınlanan son tanıtımı, duygu dolu sahneleriyle izleyenleri derinden etkiledi.",
-            "publishedAt": "2026-12-16T14:45:43.967Z"
+            "publishedAt": "2026-12-16T14:55:34.494Z"
           }
         ]
       },
@@ -6187,11 +6096,11 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.99,
-        "firstSeenAt": "2026-12-16T14:36:20.000Z",
-        "lastUpdatedAt": "2026-12-16T14:36:20.000Z",
+        "score": 4,
+        "firstSeenAt": "2026-12-16T14:54:09.000Z",
+        "lastUpdatedAt": "2026-12-16T14:54:09.000Z",
         "image": {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4fff/live/7ec41880-f94b-11f1-a11e-7d1d67700488.jpg",
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/edff/live/d8589790-f95f-11f1-a11e-7d1d67700488.jpg",
           "sourceId": "bbc-entertainment",
           "sourceName": "BBC Entertainment",
           "articleUrl": "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss"
@@ -6208,7 +6117,7 @@
         "timeline": [
           {
             "kind": "first-reported",
-            "at": "2026-12-16T14:36:20.000Z",
+            "at": "2026-12-16T14:54:09.000Z",
             "sourceId": "bbc-entertainment"
           }
         ],
@@ -6218,8 +6127,159 @@
             "url": "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss",
             "title": "Banksy unveils mysterious new artwork in Wales",
             "summary": "The artwork, which Banksy has named The office party, has appeared in Skinner Street in Newport.",
-            "publishedAt": "2026-12-16T14:36:20.000Z",
-            "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fff/live/7ec41880-f94b-11f1-a11e-7d1d67700488.jpg"
+            "publishedAt": "2026-12-16T14:54:09.000Z",
+            "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edff/live/d8589790-f95f-11f1-a11e-7d1d67700488.jpg"
+          }
+        ]
+      },
+      {
+        "storyId": "49a7ef1a9f148e0a",
+        "language": "tr",
+        "label": "single-source",
+        "developing": false,
+        "reasons": [
+          "single-owner"
+        ],
+        "score": 3.99,
+        "firstSeenAt": "2026-12-16T04:23:59.000Z",
+        "lastUpdatedAt": "2026-12-16T14:46:23.000Z",
+        "image": {
+          "url": "https://im.haberturk.com/l/2026/12/15/ver1797355382/3935229/jpg/1920x1080",
+          "sourceId": "haberturk-magazin",
+          "sourceName": "Habertürk Magazin",
+          "articleUrl": "https://www.haberturk.com/magazin/foto/beste-kokdemir-hic-kiskanc-degilim-3935229"
+        },
+        "sources": [
+          {
+            "id": "haberturk-magazin",
+            "name": "Habertürk Magazin",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "onedio",
+            "name": "Onedio",
+            "camp": "specialist",
+            "tier": "low",
+            "confirms": false
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-16T04:23:59.000Z",
+            "sourceId": "haberturk-magazin"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "haberturk-magazin",
+            "url": "https://www.haberturk.com/magazin/foto/beste-kokdemir-hic-kiskanc-degilim-3935229",
+            "title": "\"Hiç kıskanç değilim\"",
+            "summary": "Eşi Fazlı Erdinç Çatak ile ilgili samimi açıklamalarda bulunan oyuncu Beste Kökdemir, onu hiç kıskanmadığını ifade ederek \"Hiç kıskanç değilimdir, Erdinç istediği gibi istediği yere gider\" dedi",
+            "publishedAt": "2026-12-16T04:23:59.000Z",
+            "imageUrl": "https://im.haberturk.com/l/2026/12/15/ver1797355382/3935229/jpg/1920x1080"
+          },
+          {
+            "sourceId": "onedio",
+            "url": "https://onedio.com/haber/engin-gunaydin-iliskide-kiskancliga-bakisini-anlatti-1403198",
+            "title": "Engin Günaydın İlişkide Kıskançlığa Bakışını Anlattı",
+            "summary": "Avrupa Yakası’nın Burhan Altıntop’u Engin Günaydın, Saba Tümer’in YouTube programı Kafayı Değiştir’e konuk oldu. Sohbet ilişkilerden açılınca Günaydın, kıskançlık konusunda ne düşündüğünü anlattı. Kıskançlığı güvensizlikle ilişkilendiren oyuncu, ilişkide hem kıskanmak hem de kıskanılmak istemediğini söyledi.Kaynak: Saba Tümer ile Kafayı Değiştir",
+            "publishedAt": "2026-12-16T14:46:23.000Z",
+            "imageUrl": "https://img-s1.onedio.com/id-6b22a40d83787cdd8d26320c/rev-0/w-1200/h-675/f-jpg/s-401250d4bd86f2574d53710387408c21a8f66471.jpg"
+          }
+        ]
+      },
+      {
+        "storyId": "67173521efc5b60d",
+        "language": "tr",
+        "label": "single-source",
+        "developing": true,
+        "reasons": [
+          "copies-not-counted",
+          "single-owner"
+        ],
+        "score": 3.99,
+        "firstSeenAt": "2026-12-16T13:07:09.000Z",
+        "lastUpdatedAt": "2026-12-16T14:46:00.000Z",
+        "image": {
+          "url": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/zehrapng-THMzhF9hZ0GJLJiVn_Yeqg.png",
+          "sourceId": "sozcu",
+          "sourceName": "Sözcü",
+          "articleUrl": "https://www.sozcu.com.tr/hulya-avsar-in-kizi-zehra-cilingiroglu-nun-ehliyetine-el-konuldu-p390172"
+        },
+        "sources": [
+          {
+            "id": "sozcu",
+            "name": "Sözcü",
+            "camp": "opposition",
+            "tier": "partisan",
+            "confirms": true
+          },
+          {
+            "id": "haberler-magazin",
+            "name": "Haberler.com Magazin",
+            "camp": "specialist",
+            "tier": "low",
+            "confirms": false
+          },
+          {
+            "id": "ntv-yasam",
+            "name": "NTV Yaşam",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": false
+          },
+          {
+            "id": "onedio",
+            "name": "Onedio",
+            "camp": "specialist",
+            "tier": "low",
+            "confirms": false
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-16T13:07:09.000Z",
+            "sourceId": "sozcu"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "sozcu",
+            "url": "https://www.sozcu.com.tr/hulya-avsar-in-kizi-zehra-cilingiroglu-nun-ehliyetine-el-konuldu-p390172",
+            "title": "Hülya Avşar’ın kızı Zehra Çilingiroğlu’nun ehliyetine el konuldu",
+            "summary": "Hülya Avşar’ın kızı Zehra Çilingiroğlu, İstanbul’da gece saatlerinde yapılan trafik denetiminde durduruldu. Alkol testin...",
+            "publishedAt": "2026-12-16T13:07:09.000Z",
+            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/zehrapng-THMzhF9hZ0GJLJiVn_Yeqg.png"
+          },
+          {
+            "sourceId": "haberler-magazin",
+            "url": "https://www.haberler.com/magazin/zehra-cilingiroglu-trafik-cevirmesine-takildi-20531912-haberi/",
+            "title": "Zehra Çilingiroğlu trafik çevirmesine takıldı! Ehliyeti gitti",
+            "summary": "Hülya Avşar'ın kızı Zehra Çilingiroğlu, İstanbul'da gece saatlerinde yapılan trafik denetiminde 1,05 promil alkollü çıktı. Ehliyetine el konulan Çilingiroğlu hakkında trafik güvenliğini tehlikeye sokma suçundan işlem yapıldı.",
+            "publishedAt": "2026-12-16T13:13:59.000Z",
+            "imageUrl": "https://foto.haberler.com/haber/2026/12/16/zehra-cilingiroglu-trafik-cevirmesine-takildi_5195e9f784_amp.jpg"
+          },
+          {
+            "sourceId": "ntv-yasam",
+            "url": "https://www.ntv.com.tr/yasam/hulya-avsarin-kizi-zehra-cilingiroglunun-ehliyetine-el-konuldu-iddiasi-1755844",
+            "title": "Hülya Avşar'ın kızı Zehra Çilingiroğlu'nun ehliyetine el konuldu iddiası",
+            "summary": "Hülya Avşar'ın kızı Zehra Çilingiroğlu'nun İstanbul'da gece saatlerinde yapılan trafik denetiminde alkollü araç kullanırken yakalandığı ve ehliyetine el konulduğu iddia edildi.",
+            "publishedAt": "2026-12-16T14:03:44.000Z",
+            "copyOf": "67173521efc5b60d",
+            "imageUrl": "https://images.ntv.com.tr/images/ZEHRA%C3%87%C4%B0L%C4%B0NG%C4%B0RO%C4%9ELU-779201.jpg"
+          },
+          {
+            "sourceId": "onedio",
+            "url": "https://onedio.com/haber/hulya-avsar-in-kizi-zehra-cilingiroglu-alkollu-yakalandi-ehliyetine-el-konuldu-1403182",
+            "title": "Hülya Avşar’ın Kızı Zehra Çilingiroğlu Alkollü Yakalandı, Ehliyetine El Konuldu",
+            "summary": "Hülya Avşar ile Kaya Çilingiroğlu’nun kızı Zehra Çilingiroğlu, İstanbul’da gece saatlerinde yapılan trafik denetiminde alkollü araç kullanırken yakalandı. Ehliyetine el konulan Çilingiroğlu hakkında adli işlem başlatıldı.Kaynak: tv100",
+            "publishedAt": "2026-12-16T14:46:00.000Z",
+            "copyOf": "67173521efc5b60d",
+            "imageUrl": "https://img-s2.onedio.com/id-6b22925783787ced6625abe7/rev-0/w-1200/h-675/f-jpg/s-f6748053aa3ca0c43e7c01d152bb994962d72402.jpg"
           }
         ]
       },
@@ -6231,7 +6291,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.97,
+        "score": 3.96,
         "firstSeenAt": "2026-12-16T11:38:27.000Z",
         "lastUpdatedAt": "2026-12-16T14:26:33.000Z",
         "image": {
@@ -6288,29 +6348,28 @@
         ]
       },
       {
-        "storyId": "67173521efc5b60d",
+        "storyId": "049710cd5d7c28f8",
         "language": "tr",
         "label": "single-source",
         "developing": true,
         "reasons": [
-          "copies-not-counted",
           "single-owner"
         ],
-        "score": 3.94,
-        "firstSeenAt": "2026-12-16T13:07:09.000Z",
-        "lastUpdatedAt": "2026-12-16T14:03:44.000Z",
+        "score": 3.89,
+        "firstSeenAt": "2026-12-16T09:06:00.000Z",
+        "lastUpdatedAt": "2026-12-16T13:38:00.000Z",
         "image": {
-          "url": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/zehrapng-THMzhF9hZ0GJLJiVn_Yeqg.png",
-          "sourceId": "sozcu",
-          "sourceName": "Sözcü",
-          "articleUrl": "https://www.sozcu.com.tr/hulya-avsar-in-kizi-zehra-cilingiroglu-nun-ehliyetine-el-konuldu-p390172"
+          "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b225419640bbb504c80cda7.jpg",
+          "sourceId": "hurriyet-kelebek",
+          "sourceName": "Hürriyet Kelebek",
+          "articleUrl": "https://www.hurriyet.com.tr/kelebek/hayat/firtinali-bir-ask-hikayesi-43415995"
         },
         "sources": [
           {
-            "id": "sozcu",
-            "name": "Sözcü",
-            "camp": "opposition",
-            "tier": "partisan",
+            "id": "hurriyet-kelebek",
+            "name": "Hürriyet Kelebek",
+            "camp": "mainstream",
+            "tier": "established",
             "confirms": true
           },
           {
@@ -6319,143 +6378,46 @@
             "camp": "specialist",
             "tier": "low",
             "confirms": false
-          },
-          {
-            "id": "ntv-yasam",
-            "name": "NTV Yaşam",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": false
           }
         ],
         "timeline": [
           {
             "kind": "first-reported",
-            "at": "2026-12-16T13:07:09.000Z",
-            "sourceId": "sozcu"
+            "at": "2026-12-16T09:06:00.000Z",
+            "sourceId": "hurriyet-kelebek"
           }
         ],
         "articles": [
           {
-            "sourceId": "sozcu",
-            "url": "https://www.sozcu.com.tr/hulya-avsar-in-kizi-zehra-cilingiroglu-nun-ehliyetine-el-konuldu-p390172",
-            "title": "Hülya Avşar’ın kızı Zehra Çilingiroğlu’nun ehliyetine el konuldu",
-            "summary": "Hülya Avşar’ın kızı Zehra Çilingiroğlu, İstanbul’da gece saatlerinde yapılan trafik denetiminde durduruldu. Alkol testin...",
-            "publishedAt": "2026-12-16T13:07:09.000Z",
-            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/zehrapng-THMzhF9hZ0GJLJiVn_Yeqg.png"
+            "sourceId": "hurriyet-kelebek",
+            "url": "https://www.hurriyet.com.tr/kelebek/hayat/firtinali-bir-ask-hikayesi-43415995",
+            "title": "Karakuyu... Fırtınalı bir aşk hikayesi",
+            "summary": "Kanal D’nin yeni dizisi ‘Karakuyu’ yarın başlıyor. Onur Tuna ve Özge Törer’in başrollerini paylaştığı dizi, “Bir kadın kaç kez doğabilir?” sorusuna yanıt arayacak. Geçmişin hesaplaşmalarını, aile bağlarını ve imkânsızlıklarla sınanan bir aşk hikâyesini konu alan dizi izleyiciyi ekrana kilitleyecek.",
+            "publishedAt": "2026-12-16T09:06:00.000Z",
+            "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b225419640bbb504c80cda7.jpg"
           },
           {
             "sourceId": "haberler-magazin",
-            "url": "https://www.haberler.com/magazin/zehra-cilingiroglu-trafik-cevirmesine-takildi-20531912-haberi/",
-            "title": "Zehra Çilingiroğlu trafik çevirmesine takıldı! Ehliyeti gitti",
-            "summary": "Hülya Avşar'ın kızı Zehra Çilingiroğlu, İstanbul'da gece saatlerinde yapılan trafik denetiminde 1,05 promil alkollü çıktı. Ehliyetine el konulan Çilingiroğlu hakkında trafik güvenliğini tehlikeye sokma suçundan işlem yapıldı.",
-            "publishedAt": "2026-12-16T13:13:59.000Z",
-            "imageUrl": "https://foto.haberler.com/haber/2026/12/16/zehra-cilingiroglu-trafik-cevirmesine-takildi_5195e9f784_amp.jpg"
+            "url": "https://www.haberler.com/haberler/ozge-torerli-karakuyu-yarin-kanal-dde-basliyor-20530940-haberi/",
+            "title": "Özge Törer'li Karakuyu yarın Kanal D'de başlıyor! Canlandıracağı zor rol belli oldu",
+            "summary": "Onur Tuna ile Özge Törer'in başrollerini paylaştığı Kanal D'nin yeni dizisi Karakuyu, 17 Aralık Perşembe akşamı saat 20.00'de ilk bölümüyle izleyici karşısına çıkacak.",
+            "publishedAt": "2026-12-16T09:38:34.000Z"
           },
           {
-            "sourceId": "ntv-yasam",
-            "url": "https://www.ntv.com.tr/yasam/hulya-avsarin-kizi-zehra-cilingiroglunun-ehliyetine-el-konuldu-iddiasi-1755844",
-            "title": "Hülya Avşar'ın kızı Zehra Çilingiroğlu'nun ehliyetine el konuldu iddiası",
-            "summary": "Hülya Avşar'ın kızı Zehra Çilingiroğlu'nun İstanbul'da gece saatlerinde yapılan trafik denetiminde alkollü araç kullanırken yakalandığı ve ehliyetine el konulduğu iddia edildi.",
-            "publishedAt": "2026-12-16T14:03:44.000Z",
-            "copyOf": "67173521efc5b60d",
-            "imageUrl": "https://images.ntv.com.tr/images/ZEHRA%C3%87%C4%B0L%C4%B0NG%C4%B0RO%C4%9ELU-779201.jpg"
-          }
-        ]
-      },
-      {
-        "storyId": "83ff7fdca96c8a57",
-        "language": "tr",
-        "label": "single-source",
-        "developing": true,
-        "reasons": [
-          "single-owner"
-        ],
-        "score": 3.93,
-        "firstSeenAt": "2026-12-16T08:46:00.000Z",
-        "lastUpdatedAt": "2026-12-16T13:58:00.000Z",
-        "image": {
-          "url": "https://media.cumhuriyet.com.tr/Archive/686b0888-9ca7-4c68-926c-724dddc2d0b3.jpg",
-          "sourceId": "cumhuriyet",
-          "sourceName": "Cumhuriyet",
-          "articleUrl": "https://www.cumhuriyet.com.tr/gurme/yilbasi-sofrasinda-ne-pisirsem-diyenlere-corbadan-tatliya-birbirinden-ozel-8-tarif-2565400"
-        },
-        "sources": [
-          {
-            "id": "onedio",
-            "name": "Onedio",
-            "camp": "specialist",
-            "tier": "low",
-            "confirms": false
+            "sourceId": "haberler-magazin",
+            "url": "https://www.haberler.com/haber/karakuyu-dizisi-nerede-cekiliyor-tokat-erbaa-mi-20531222-haberi/",
+            "title": "Karakuyu dizisi nerede çekiliyor, Tokat Erbaa mı? Karakuyu Muslu Ağa Köşkü nerede?",
+            "summary": "Kanal D'nin Karakuyu dizisinin çekim mekânları, tanıtım görüntülerinin ardından merak konusu oldu. Özge Törer ve Onur Tuna'nın başrollerini paylaştığı yapımı takip eden izleyiciler, “Karakuyu dizisi nerede çekiliyor, Tokat Erbaa mı? Karakuyu Muslu Ağa Köşkü nerede?” sorularına yanıt arıyor.",
+            "publishedAt": "2026-12-16T10:46:33.000Z",
+            "imageUrl": "https://foto.haberler.com/haber/2026/12/16/karakuyu-dizisi-nerede-cekiliyor-tokat-erbaa-mi_b21424778f_amp.jpg"
           },
           {
-            "id": "cumhuriyet",
-            "name": "Cumhuriyet",
-            "camp": "opposition",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-16T08:46:00.000Z",
-            "sourceId": "onedio"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-16T09:41:00.000Z",
-            "sourceId": "cumhuriyet"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "onedio",
-            "url": "https://onedio.com/haber/yilbasi-ve-kis-sofralarinda-yemek-sonrasi-ikram-edebilecegin-10-sik-kahve-tarifi-1400256",
-            "title": "Yılbaşı ve Kış Sofralarında Yemek Sonrası İkram Edebileceğin 10 Şık Kahve Tarifi",
-            "summary": "<p>Yılbaşı akşamı ya da kalabalık bir kış sofrasında yemekler bittikten sonra masaya gelecek kahve, gecenin havasını belirliyor. Biraz krema, biraz baharat ve küçük dokunuşlarla sıradan bir fincanı şık bir ikrama dönüştürmek mümkün.</p><p>Misafirlerini etkileyecek, hazırlaması kolay 10 kahve tarifini senin için seçtik.</p>",
-            "publishedAt": "2026-12-16T08:46:00.000Z",
-            "imageUrl": "https://img-s3.onedio.com/id-6b1330a2ebb3dcf99b84dcc5/rev-0/w-1200/h-669/f-jpg/s-d07793f49f9af84b3c63e0ebc7784ea1c330b818.jpg"
-          },
-          {
-            "sourceId": "cumhuriyet",
-            "url": "https://www.cumhuriyet.com.tr/gurme/yilbasi-sofrasinda-ne-pisirsem-diyenlere-corbadan-tatliya-birbirinden-ozel-8-tarif-2565400",
-            "title": "Yılbaşı sofrasında ne pişirsem diyenlere: Çorbadan tatlıya birbirinden özel 8 tarif",
-            "summary": "Yılbaşı sofralarına renk ve lezzet katacak, kış mevsimine özgü malzemelerle hazırlanan birbirinden özel tarifler bir araya geliyor. İşte yılbaşı sofralarına yakışacak 8 farklı yemek tarifi...",
-            "publishedAt": "2026-12-16T09:41:00.000Z",
-            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/686b0888-9ca7-4c68-926c-724dddc2d0b3.jpg"
-          },
-          {
-            "sourceId": "cumhuriyet",
-            "url": "https://www.cumhuriyet.com.tr/gurme/lezzetiyle-yeni-yila-damga-vuracak-yilbasi-sofrasina-renk-katacak-7-salata-tarifi-2565438",
-            "title": "Lezzetiyle yeni yıla damga vuracak: Yılbaşı sofrasına renk katacak 7 salata tarifi",
-            "summary": "Yılbaşı akşamında sevdikleriyle lezzetli ve gösterişli bir sofra hazırlamak isteyenler için birbirinden farklı salata tarifleri öne çıkıyor. İşte yılbaşı menüsüne renk, lezzet ve doyuruculuk katacak, kolayca hazırlayabileceğiniz 7 nefis salata tarifi...",
-            "publishedAt": "2026-12-16T11:56:00.000Z",
-            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/25dd4f66-3470-4045-bf53-bf83a0a94c20.jpg"
-          },
-          {
-            "sourceId": "cumhuriyet",
-            "url": "https://www.cumhuriyet.com.tr/gurme/goruntusuyle-buyuluyor-lezzetiyle-hayran-birakiyor-yeni-yil-ruhunu-yansitan-8-kurabiye-tarifi-2565468",
-            "title": "Görüntüsüyle büyülüyor, lezzetiyle hayran bırakıyor: Yeni yıl ruhunu yansıtan 8 kurabiye tarifi",
-            "summary": "Yeni yıl heyecanını mutfağına taşımak isteyenler için birbirinden lezzetli kurabiye tarifleri öne çıkıyor. İşte yılbaşı sofralarına renk ve tat katacak, görünümüyle büyüleyen 8 farklı kurabiye tarifi...",
-            "publishedAt": "2026-12-16T13:04:00.000Z",
-            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/021e12b6-04ef-4af8-ba94-c9120c41bf47.jpg"
-          },
-          {
-            "sourceId": "cumhuriyet",
-            "url": "https://www.cumhuriyet.com.tr/gurme/hem-pratik-hem-gosterisli-yilbasi-sofrasi-icin-8-tuzlu-atistirmalik-tarifi-2565483",
-            "title": "Hem pratik hem gösterişli: Yılbaşı sofrası için 8 tuzlu atıştırmalık tarifi",
-            "summary": "Yeni yıl heyecanını lezzetli tariflerle taçlandırmak isteyenler için birbirinden pratik tuzlu atıştırmalıklar öne çıkıyor. İşte yılbaşı sofralarına yakışacak nefis tuzlu tarifler...",
-            "publishedAt": "2026-12-16T13:53:00.000Z",
-            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/1f361548-0768-4433-a710-01db2074d2e1.jpg"
-          },
-          {
-            "sourceId": "cumhuriyet",
-            "url": "https://www.cumhuriyet.com.tr/gurme/sofralara-ferahlik-katan-lezzet-yogurtlu-kereviz-salatasi-tarifi-2565485",
-            "title": "Sofralara ferahlık katan lezzet: Yoğurtlu kereviz salatası tarifi",
-            "summary": "Kerevizin kendine özgü aroması, yoğurdun ferahlığı ve cevizin kıtırlığıyla buluşuyor. Az malzemeyle hazırlanan bu lezzet, sofralarda meze olarak fark yaratıyor.",
-            "publishedAt": "2026-12-16T13:58:00.000Z",
-            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/163b81fe-ad30-45ca-92d6-3f3cad1c9da7.jpg"
+            "sourceId": "hurriyet-kelebek",
+            "url": "https://www.hurriyet.com.tr/kelebek/televizyon/karakuyu-kahramani-donusturecek-43416486",
+            "title": "Karakuyu, Kahraman'ı dönüştürecek",
+            "summary": "Kanal D’nin ekran yolculuğuna yarın (17 Aralık Perşembe) akşam başlayacak yeni dizisi Karakuyu ile ekranlara dönecek olan Onur Tuna, hayat verdiği Kahraman’ı anlattı. Karakterin büyük bir yas ve intikam duygusuyla yaşadığına dikkat çekti. Ferda (Özge Törer) sayesinde büyük bir dönüşüm yaşayacağını söyledi.",
+            "publishedAt": "2026-12-16T13:38:00.000Z",
+            "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b229443640bbb504c80ce1a.jpg"
           }
         ]
       },
@@ -6467,7 +6429,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.9,
+        "score": 3.88,
         "firstSeenAt": "2026-12-16T08:23:44.000Z",
         "lastUpdatedAt": "2026-12-16T13:32:35.000Z",
         "image": {
@@ -6531,7 +6493,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.87,
+        "score": 3.85,
         "firstSeenAt": "2026-12-16T13:09:11.000Z",
         "lastUpdatedAt": "2026-12-16T13:09:11.000Z",
         "image": {
@@ -6575,7 +6537,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.82,
+        "score": 3.8,
         "firstSeenAt": "2026-12-16T09:27:56.000Z",
         "lastUpdatedAt": "2026-12-16T12:33:05.000Z",
         "image": {
@@ -6654,7 +6616,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.77,
+        "score": 3.76,
         "firstSeenAt": "2026-12-16T12:00:38.000Z",
         "lastUpdatedAt": "2026-12-16T12:00:38.000Z",
         "sources": [
@@ -6692,7 +6654,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.73,
+        "score": 3.72,
         "firstSeenAt": "2026-12-16T07:06:56.000Z",
         "lastUpdatedAt": "2026-12-16T11:33:00.000Z",
         "image": {
@@ -6744,6 +6706,70 @@
         ]
       },
       {
+        "storyId": "df82ae594a31e861",
+        "language": "tr",
+        "label": "single-source",
+        "developing": false,
+        "reasons": [
+          "single-owner"
+        ],
+        "score": 3.66,
+        "firstSeenAt": "2026-12-16T10:49:35.000Z",
+        "lastUpdatedAt": "2026-12-16T10:53:54.000Z",
+        "image": {
+          "url": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/thumbsbcc12cf9355ff0de7d2a817512ffa62a70webp-VOf4G0cXrUK-mVZW3EP6Wg.webp",
+          "sourceId": "sozcu",
+          "sourceName": "Sözcü",
+          "articleUrl": "https://www.sozcu.com.tr/istanbul-un-hava-kirliligi-haritasi-degisti-en-kirli-ilce-belli-oldu-p390137"
+        },
+        "sources": [
+          {
+            "id": "onedio",
+            "name": "Onedio",
+            "camp": "specialist",
+            "tier": "low",
+            "confirms": false
+          },
+          {
+            "id": "sozcu",
+            "name": "Sözcü",
+            "camp": "opposition",
+            "tier": "partisan",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-16T10:49:35.000Z",
+            "sourceId": "onedio"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-16T10:53:54.000Z",
+            "sourceId": "sozcu"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "onedio",
+            "url": "https://onedio.com/haber/istanbul-un-havasi-en-kirli-ve-en-temiz-ilceleri-aciklandi-kasimda-kirlilik-yuzde-38-azaldi-1403119",
+            "title": "İstanbul'un Havası En Kirli ve En Temiz İlçeleri Açıklandı: Kasımda Kirlilik Yüzde 38 Azaldı",
+            "summary": "İstanbul'da kasım ayında solunan hava, geçen yılın aynı ayına göre belirgin biçimde temizlendi. İTÜ İklim Bilimi ve Meteoroloji Mühendisliği Bölüm Başkanı Prof. Dr. Hüseyin Toros'un 26 ölçüm istasyonunun verisiyle yaptığı karşılaştırmaya göre PM10 ortalaması 48,09 mikrogramdan 30,02 mikrograma indi, yani kirlilik yüzde 38 azaldı. Listenin en kirli noktası yine Sultangazi oldu, en temiz hava ise Üsküdar'da ölçüldü.",
+            "publishedAt": "2026-12-16T10:49:35.000Z",
+            "imageUrl": "https://img-s1.onedio.com/id-6b226c4483787c531b244ebf/rev-0/w-1200/h-675/f-jpg/s-fb060676d979288783f408b7db196b43e169a66b.jpg"
+          },
+          {
+            "sourceId": "sozcu",
+            "url": "https://www.sozcu.com.tr/istanbul-un-hava-kirliligi-haritasi-degisti-en-kirli-ilce-belli-oldu-p390137",
+            "title": "İstanbul’un hava kirliliği haritası değişti: En kirli ilçe belli oldu",
+            "summary": "İstanbul’da hava kirliliğine ilişkin son araştırma, ilçeler arasındaki sıralamayı ortaya koydu... İTÜ’nün verilerine gör...",
+            "publishedAt": "2026-12-16T10:53:54.000Z",
+            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/thumbsbcc12cf9355ff0de7d2a817512ffa62a70webp-VOf4G0cXrUK-mVZW3EP6Wg.webp"
+          }
+        ]
+      },
+      {
         "storyId": "f26da898a6fc7d7d",
         "language": "tr",
         "label": "single-source",
@@ -6751,7 +6777,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.62,
+        "score": 3.6,
         "firstSeenAt": "2026-12-16T09:35:00.000Z",
         "lastUpdatedAt": "2026-12-16T10:09:19.000Z",
         "image": {
@@ -6810,7 +6836,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.5,
+        "score": 3.49,
         "firstSeenAt": "2026-12-16T08:45:28.000Z",
         "lastUpdatedAt": "2026-12-16T08:45:28.000Z",
         "image": {
@@ -6854,7 +6880,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.47,
+        "score": 3.46,
         "firstSeenAt": "2026-12-16T07:24:08.000Z",
         "lastUpdatedAt": "2026-12-16T08:24:18.000Z",
         "image": {
@@ -6913,7 +6939,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.46,
+        "score": 3.45,
         "firstSeenAt": "2026-12-16T08:18:35.000Z",
         "lastUpdatedAt": "2026-12-16T08:18:35.000Z",
         "image": {
@@ -6957,7 +6983,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.46,
+        "score": 3.45,
         "firstSeenAt": "2026-12-16T08:18:00.000Z",
         "lastUpdatedAt": "2026-12-16T08:18:00.000Z",
         "image": {
@@ -7001,7 +7027,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.44,
+        "score": 3.43,
         "firstSeenAt": "2026-12-16T08:03:56.000Z",
         "lastUpdatedAt": "2026-12-16T08:03:56.000Z",
         "image": {
@@ -7045,7 +7071,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.4,
+        "score": 3.39,
         "firstSeenAt": "2026-12-16T07:35:38.000Z",
         "lastUpdatedAt": "2026-12-16T07:35:38.000Z",
         "image": {
@@ -7082,109 +7108,6 @@
         ]
       },
       {
-        "storyId": "654a4360c0c22e48",
-        "language": "tr",
-        "label": "single-source",
-        "developing": false,
-        "reasons": [
-          "single-owner"
-        ],
-        "score": 3.38,
-        "firstSeenAt": "2026-12-16T07:07:17.000Z",
-        "lastUpdatedAt": "2026-12-16T07:17:14.000Z",
-        "image": {
-          "url": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/yapay-zeka-meslekjpeg-G00OYI9EkEyKbCrFq-sGxg.jpeg",
-          "sourceId": "sozcu",
-          "sourceName": "Sözcü",
-          "articleUrl": "https://www.sozcu.com.tr/834-milyon-kisiyi-ilgilendiren-rapor-yayimlandi-iste-yapay-zekanin-ele-gecirecegi-meslekler-p390055"
-        },
-        "sources": [
-          {
-            "id": "sozcu",
-            "name": "Sözcü",
-            "camp": "opposition",
-            "tier": "partisan",
-            "confirms": true
-          },
-          {
-            "id": "onedio",
-            "name": "Onedio",
-            "camp": "specialist",
-            "tier": "low",
-            "confirms": false
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-16T07:07:17.000Z",
-            "sourceId": "sozcu"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "sozcu",
-            "url": "https://www.sozcu.com.tr/834-milyon-kisiyi-ilgilendiren-rapor-yayimlandi-iste-yapay-zekanin-ele-gecirecegi-meslekler-p390055",
-            "title": "834 milyon kişiyi ilgilendiren rapor yayımlandı: İşte yapay zekanın ele geçireceği meslekler",
-            "summary": "Uluslararası Çalışma Örgütü (ILO) ve Dünya Ekonomik Forumu (WEF) verileri iş dünyasındaki büyük değişimi ortaya koydu. Ü...",
-            "publishedAt": "2026-12-16T07:07:17.000Z",
-            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/yapay-zeka-meslekjpeg-G00OYI9EkEyKbCrFq-sGxg.jpeg"
-          },
-          {
-            "sourceId": "onedio",
-            "url": "https://onedio.com/haber/ilo-acikladi-yapay-zeka-834-milyon-isi-etkileyebilir-en-riskli-meslekler-belli-oldu-1403040",
-            "title": "ILO Açıkladı: Yapay Zeka 834 Milyon İşi Etkileyebilir, En Riskli Meslekler Belli Oldu",
-            "summary": "Uluslararası Çalışma Örgütü'ne (ILO) göre dünyadaki işlerin yüzde 24'ü, yani yaklaşık 834 milyon iş üretken yapay zekadan doğrudan etkilenebilir. Listenin başında muhasebeci, sekreter, banka gişe görevlisi gibi ofis meslekleri var; grafik tasarımcılar, çevirmenler ve gazeteciler de baskı altında. Kadınların ağırlıkta olduğu işlerde risk daha yüksek. Zanaat, inşaat, tarım ve sağlıkta ise etki sınırlı. Dünya Ekonomik Forumu da bu ay yayımladığı raporda yapay zekanın beş yılda net 400 bin iş ekleyeceğini hesapladı.Kaynak: CNBC-e",
-            "publishedAt": "2026-12-16T07:17:14.000Z",
-            "imageUrl": "https://img-s2.onedio.com/id-6b2238b7a6ab6e264cc22be4/rev-0/w-1200/h-675/f-jpg/s-2a7a380b8159fffa43a3a59c2de12ed1f11ee967.jpg"
-          }
-        ]
-      },
-      {
-        "storyId": "c94afb70d58f7fcc",
-        "language": "tr",
-        "label": "single-source",
-        "developing": false,
-        "reasons": [
-          "single-owner"
-        ],
-        "score": 3.26,
-        "firstSeenAt": "2026-12-16T05:56:00.000Z",
-        "lastUpdatedAt": "2026-12-16T05:56:00.000Z",
-        "image": {
-          "url": "https://im.haberturk.com/l/2026/12/16/ver1797399769/3935291/jpg/1920x1080",
-          "sourceId": "haberturk-magazin",
-          "sourceName": "Habertürk Magazin",
-          "articleUrl": "https://www.haberturk.com/magazin/foto/seda-sayan-benim-bond-um-kenan-3935291"
-        },
-        "sources": [
-          {
-            "id": "haberturk-magazin",
-            "name": "Habertürk Magazin",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-16T05:56:00.000Z",
-            "sourceId": "haberturk-magazin"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "haberturk-magazin",
-            "url": "https://www.haberturk.com/magazin/foto/seda-sayan-benim-bond-um-kenan-3935291",
-            "title": "\"Benim Bond'um Kenan\"",
-            "summary": "Dünyaca ünlü aktör Robert Pattinson’ın yeni James Bond olmasıyla ilgili konuşan Seda Sayan, \"Türkiye’de James Bond kim olurdu?\" sorusuna \"Kenan İmirzalıoğlu birinci favorim\" yanıtını verdi",
-            "publishedAt": "2026-12-16T05:56:00.000Z",
-            "imageUrl": "https://im.haberturk.com/l/2026/12/16/ver1797399769/3935291/jpg/1920x1080"
-          }
-        ]
-      },
-      {
         "storyId": "f72f532c7f92fc9a",
         "language": "tr",
         "label": "single-source",
@@ -7192,7 +7115,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.23,
+        "score": 3.22,
         "firstSeenAt": "2026-12-16T01:24:38.000Z",
         "lastUpdatedAt": "2026-12-16T05:33:01.000Z",
         "image": {
@@ -7250,7 +7173,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.1,
+        "score": 3.09,
         "firstSeenAt": "2026-12-16T04:00:00.000Z",
         "lastUpdatedAt": "2026-12-16T04:00:00.000Z",
         "image": {
@@ -7285,6 +7208,43 @@
             "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b218992052c311acfb5dd78.jpg"
           }
         ]
+      },
+      {
+        "storyId": "0c6c6f8b0c5e8ee6",
+        "language": "tr",
+        "label": "single-source",
+        "developing": false,
+        "reasons": [
+          "single-owner"
+        ],
+        "score": 2.88,
+        "firstSeenAt": "2026-12-16T01:29:35.000Z",
+        "lastUpdatedAt": "2026-12-16T01:29:35.000Z",
+        "sources": [
+          {
+            "id": "cnnturk-magazin",
+            "name": "CNN Türk Magazin",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-16T01:29:35.000Z",
+            "sourceId": "cnnturk-magazin"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "cnnturk-magazin",
+            "url": "https://www.cnnturk.com/magazin/survivor-koray-polat-kimdir-koray-polat-kac-yasinda-ve-ne-is-yapiyor-nereli-evli-mi-bekar-mi-3507634",
+            "title": "SURVİVOR KORAY POLAT KİMDİR? Koray Polat kaç yaşında ve ne iş yapıyor? Nereli? Evli mi bekar mı?",
+            "summary": "Koray Polat Survivor 2027 kadrosunda yerini aldı. Parkurda sergilediği başarılı performansın ardından Dominik biletini alan Polat sezonun iddialı yarışmacılarından biri oldu. Survivor 2027 seyircisi Koray Polat hakkında araştırmalarını hızlandırdı. Peki Survivor Koray Polat kimdir? Koray Polat kaç yaşında ve ne iş yapıyor? Nereli? Evli mi bekar mı?",
+            "publishedAt": "2026-12-16T01:29:35.000Z"
+          }
+        ]
       }
     ],
     "transfers": [
@@ -7297,7 +7257,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 10.97,
+        "score": 10.96,
         "firstSeenAt": "2026-12-16T06:19:34.000Z",
         "lastUpdatedAt": "2026-12-16T14:25:00.000Z",
         "image": {
@@ -7409,7 +7369,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 10.86,
+        "score": 10.84,
         "firstSeenAt": "2026-12-16T12:00:00.000Z",
         "lastUpdatedAt": "2026-12-16T13:03:29.000Z",
         "image": {
@@ -7508,7 +7468,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.83,
+        "score": 8.82,
         "firstSeenAt": "2026-12-16T11:01:41.000Z",
         "lastUpdatedAt": "2026-12-16T12:44:14.000Z",
         "image": {
@@ -7577,7 +7537,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.8,
+        "score": 8.78,
         "firstSeenAt": "2026-12-16T10:00:00.000Z",
         "lastUpdatedAt": "2026-12-16T12:18:16.000Z",
         "image": {
@@ -7648,7 +7608,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.57,
+        "score": 8.56,
         "firstSeenAt": "2026-12-16T09:16:19.000Z",
         "lastUpdatedAt": "2026-12-16T09:37:02.000Z",
         "image": {
@@ -7717,7 +7677,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.94,
+        "score": 3.93,
         "firstSeenAt": "2026-12-16T13:25:47.000Z",
         "lastUpdatedAt": "2026-12-16T14:02:39.000Z",
         "image": {
@@ -7769,7 +7729,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.94,
+        "score": 3.92,
         "firstSeenAt": "2026-12-16T14:00:00.000Z",
         "lastUpdatedAt": "2026-12-16T14:00:00.000Z",
         "image": {
@@ -7813,7 +7773,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.89,
+        "score": 3.88,
         "firstSeenAt": "2026-12-16T13:30:00.000Z",
         "lastUpdatedAt": "2026-12-16T13:30:00.000Z",
         "image": {
@@ -7853,11 +7813,11 @@
         "storyId": "768e3b36b79d4eb2",
         "language": "en",
         "label": "single-source",
-        "developing": true,
+        "developing": false,
         "reasons": [
           "single-owner"
         ],
-        "score": 3.89,
+        "score": 3.87,
         "firstSeenAt": "2026-12-16T13:23:56.000Z",
         "lastUpdatedAt": "2026-12-16T13:23:56.000Z",
         "image": {
@@ -7901,7 +7861,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.85,
+        "score": 3.84,
         "firstSeenAt": "2026-12-16T13:00:00.000Z",
         "lastUpdatedAt": "2026-12-16T13:00:00.000Z",
         "image": {
@@ -7945,7 +7905,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.79,
+        "score": 3.78,
         "firstSeenAt": "2026-12-16T12:14:21.000Z",
         "lastUpdatedAt": "2026-12-16T12:14:21.000Z",
         "sources": [
@@ -7983,7 +7943,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.78,
+        "score": 3.77,
         "firstSeenAt": "2026-12-16T12:08:37.000Z",
         "lastUpdatedAt": "2026-12-16T12:08:37.000Z",
         "image": {
@@ -8030,7 +7990,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.81,
+        "score": 8.79,
         "firstSeenAt": "2026-12-16T10:45:50.000Z",
         "lastUpdatedAt": "2026-12-16T12:26:00.000Z",
         "image": {
@@ -8101,7 +8061,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.73,
+        "score": 8.71,
         "firstSeenAt": "2026-12-16T10:55:00.000Z",
         "lastUpdatedAt": "2026-12-16T11:28:32.000Z",
         "image": {
@@ -8174,7 +8134,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.74,
+        "score": 3.72,
         "firstSeenAt": "2026-12-16T10:24:00.000Z",
         "lastUpdatedAt": "2026-12-16T11:35:47.000Z",
         "image": {
