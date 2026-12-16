@@ -527,7 +527,7 @@
         }
       ],
       "image": {
-        "url": "https://media.cumhuriyet.com.tr/Archive/996ae186-a499-45cb-baba-ede816bbf51e.jpg",
+        "url": "https://media.cumhuriyet.com.tr/Archive//ff6b2c06-ffc6-4d86-b01c-655968aac000.jpg",
         "sourceId": "cumhuriyet",
         "sourceName": "Cumhuriyet",
         "articleUrl": "https://www.cumhuriyet.com.tr/siyaset/hrant-dink-cinayetinde-flas-gelisme-aile-savciliga-rapor-sundu-ogun-samast-in-tek-basina-yapmadigini-tespit-ettik-2565375"
@@ -644,9 +644,9 @@
           ],
           "place": {
             "name": "Miami",
-            "region": "Florida, United States",
             "lat": 25.76,
-            "lon": -80.19
+            "lon": -80.19,
+            "region": "Florida, United States"
           },
           "terms": [
             {
@@ -732,9 +732,9 @@
           ],
           "place": {
             "name": "Miami",
-            "region": "Florida, ABD",
             "lat": 25.76,
-            "lon": -80.19
+            "lon": -80.19,
+            "region": "Florida, ABD"
           },
           "terms": [
             {
@@ -1347,9 +1347,9 @@
           ],
           "place": {
             "name": "Pike River mine",
-            "region": "West Coast, New Zealand",
             "lat": -42.2,
-            "lon": 171.48
+            "lon": 171.48,
+            "region": "West Coast, New Zealand"
           },
           "terms": [
             {
@@ -1441,9 +1441,9 @@
           ],
           "place": {
             "name": "Pike River madeni",
-            "region": "West Coast, Yeni Zelanda",
             "lat": -42.2,
-            "lon": 171.48
+            "lon": 171.48,
+            "region": "West Coast, Yeni Zelanda"
           },
           "terms": [
             {
@@ -1540,6 +1540,70 @@
           "question": "İngiltere’de yıllık enflasyon kasımda kaç oldu?",
           "options": ["%3,6", "%3,7", "%4,1"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "euroleague-e2026-170",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["cedi-osman"],
+      "name": {
+        "en": "Cedi Osman",
+        "tr": "Cedi Osman"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Panathinaikos AKTOR Athens",
+        "ours": true,
+        "team": "panathinaikos-aktor-athens"
+      },
+      "away": {
+        "name": "Crvena Zvezda Meridianbet Belgrade",
+        "ours": false,
+        "team": "crvena-zvezda-meridianbet-belgrade"
+      },
+      "startsAt": "2026-12-16T19:15:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/170"
+      }
+    },
+    {
+      "id": "espn-401910128",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "away": {
+        "name": "Milwaukee Bucks",
+        "short": "Bucks",
+        "ours": false,
+        "team": "milwaukee-bucks"
+      },
+      "startsAt": "2026-12-17T01:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910128"
       }
     }
   ]
