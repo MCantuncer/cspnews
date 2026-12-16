@@ -84,13 +84,6 @@
               "source": "Anadolu Ajansı"
             }
           ],
-          "keyNumber": {
-            "label": "Diesel ÖTV per litre",
-            "unit": "₺",
-            "before": 12,
-            "after": 16.0166,
-            "source": "Onedio"
-          },
           "series": [
             {
               "date": "2026-08-13",
@@ -123,6 +116,13 @@
               "label": "New decree"
             }
           ],
+          "keyNumber": {
+            "label": "Diesel ÖTV per litre",
+            "unit": "₺",
+            "before": 12,
+            "after": 16.0166,
+            "source": "Onedio"
+          },
           "terms": [
             {
               "term": "special consumption tax",
@@ -207,13 +207,6 @@
               "source": "Anadolu Ajansı"
             }
           ],
-          "keyNumber": {
-            "label": "Motorinde litre başına ÖTV",
-            "unit": "₺",
-            "before": 12,
-            "after": 16.0166,
-            "source": "Onedio"
-          },
           "series": [
             {
               "date": "2026-08-13",
@@ -246,6 +239,13 @@
               "label": "Yeni karar"
             }
           ],
+          "keyNumber": {
+            "label": "Motorinde litre başına ÖTV",
+            "unit": "₺",
+            "before": 12,
+            "after": 16.0166,
+            "source": "Onedio"
+          },
           "terms": [
             {
               "term": "eşel mobil",
@@ -592,7 +592,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2172ff052c311acfb5dc69.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b2172ff052c311acfb5dc69.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/adalet-bakani-akin-gurlekten-fon-aciklamasi-43415438"
@@ -643,7 +643,6 @@
         "en": {
           "shortTitle": "Ankara objects to “Made in EU”",
           "title": "Bahçeli brands “Made in EU” car rules discrimination as Erdoğan objects",
-          "news": "Bahçeli called the plan discrimination and urged reciprocity, and Erdoğan told Macron and Merz the draft breaches the Customs Union.",
           "summary": {
             "what": "MHP leader Devlet Bahçeli called the EU’s “Made in EU” draft, which leaves Turkish-made cars out of some EU support, discriminatory and unacceptable.",
             "why": "Türkiye has been in a customs union with the EU for 30 years, and its car industry would lose access to EU purchase incentives and public tenders.",
@@ -726,6 +725,7 @@
               "source": "Habertürk"
             }
           ],
+          "news": "Bahçeli called the plan discrimination and urged reciprocity, and Erdoğan told Macron and Merz the draft breaches the Customs Union.",
           "terms": [
             {
               "term": "Customs Union",
@@ -744,7 +744,6 @@
         "tr": {
           "shortTitle": "Ankara’dan “Made in EU” tepkisi",
           "title": "Bahçeli’den “Made in EU” tepkisi: Ayrımcı; Erdoğan da konuyu Merz’e açtı",
-          "news": "Bahçeli düzenlemeyi ayrımcılık olarak niteledi ve mütekabiliyet çağrısı yaptı; Erdoğan da Macron ve Merz’e taslağın Gümrük Birliği’ne aykırı olduğunu söyledi.",
           "summary": {
             "what": "MHP lideri Devlet Bahçeli, Türkiye’de üretilen araçları bazı AB desteklerinin dışında bırakan “Made in EU” taslağını ayrımcı ve kabul edilemez buldu.",
             "why": "Türkiye 30 yıldır AB ile Gümrük Birliği’nde; otomotiv sanayisi AB’deki satın alma teşviklerinden ve kamu ihalelerinden dışlanabilir.",
@@ -825,6 +824,7 @@
               "source": "Habertürk"
             }
           ],
+          "news": "Bahçeli düzenlemeyi ayrımcılık olarak niteledi ve mütekabiliyet çağrısı yaptı; Erdoğan da Macron ve Merz’e taslağın Gümrük Birliği’ne aykırı olduğunu söyledi.",
           "terms": [
             {
               "term": "mütekabiliyet",
@@ -1608,7 +1608,6 @@
         "en": {
           "shortTitle": "Trump: Zelensky does not want deal",
           "title": "Trump ends G20 saying Putin wants a deal but Zelensky does not",
-          "news": "Closing the G20, Trump said Putin wants a deal and Zelensky does not, and told Zelensky to step down if he is willing, as missiles hit Kyiv.",
           "summary": {
             "what": "At the close of the G20 in Miami, Trump said he believes Russia wants a deal to end the war in Ukraine but Volodymyr Zelensky does not.",
             "why": "Putin was invited to address the summit by video while Zelensky was not, and the final declaration left Ukraine out, to Macron’s regret.",
@@ -1687,6 +1686,7 @@
               "source": "Al Jazeera"
             }
           ],
+          "news": "Closing the G20, Trump said Putin wants a deal and Zelensky does not, and told Zelensky to step down if he is willing, as missiles hit Kyiv.",
           "terms": [
             {
               "term": "ICC",
@@ -1697,7 +1697,6 @@
         "tr": {
           "shortTitle": "Trump: Putin anlaşma istiyor, Zelenski istemiyor",
           "title": "Trump G20’yi kapatırken: Putin anlaşma istiyor, Zelenski istemiyor",
-          "news": "Trump G20’yi kapatırken Putin’in anlaşma istediğini, Zelenski’nin istemediğini söyledi ve Zelenski’ye istiyorsa çekilmesini önerdi; Kiev’e füze saldırısı oldu.",
           "summary": {
             "what": "Trump Miami’deki G20 zirvesinin kapanışında Rusya’nın Ukrayna’daki savaşı bitirecek bir anlaşma istediğine, Volodimir Zelenski’nin ise istemediğine inandığını söyledi.",
             "why": "Putin zirveye video bağlantısıyla davet edildi, Zelenski davet edilmedi; sonuç bildirgesi de Ukrayna’dan söz etmedi, Macron bundan üzüntü duydu.",
@@ -1778,6 +1777,7 @@
               "source": "Al Jazeera"
             }
           ],
+          "news": "Trump G20’yi kapatırken Putin’in anlaşma istediğini, Zelenski’nin istemediğini söyledi ve Zelenski’ye istiyorsa çekilmesini önerdi; Kiev’e füze saldırısı oldu.",
           "terms": [
             {
               "term": "UCM",
@@ -2400,6 +2400,117 @@
           "question": "ESA bakanları Avrupalı astronot uçuşlarına ilk adım olarak ne kadar fon onayladı?",
           "options": ["26 milyon avro", "260 milyon avro", "10 milyar avro"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "euroleague-e2026-164",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "club",
+      "name": {
+        "en": "Fenerbahce Tarfin Istanbul",
+        "tr": "Fenerbahce Tarfin Istanbul"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Fenerbahce Tarfin Istanbul",
+        "ours": true,
+        "team": "fenerbahce-tarfin-istanbul"
+      },
+      "away": {
+        "name": "Hapoel IBI Tel Aviv",
+        "ours": false,
+        "team": "hapoel-ibi-tel-aviv"
+      },
+      "startsAt": "2026-12-15T19:15:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/164"
+      },
+      "result": {
+        "home": 75,
+        "away": 65
+      },
+      "scorers": [
+        {
+          "side": "home",
+          "name": "Shavon Shields",
+          "points": 14,
+          "photo": "euroleague-007831"
+        },
+        {
+          "side": "away",
+          "name": "Dan Oturu",
+          "points": 14,
+          "photo": "euroleague-012788"
+        }
+      ]
+    },
+    {
+      "id": "euroleague-e2026-170",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["cedi-osman"],
+      "name": {
+        "en": "Cedi Osman",
+        "tr": "Cedi Osman"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Panathinaikos AKTOR Athens",
+        "ours": true,
+        "team": "panathinaikos-aktor-athens"
+      },
+      "away": {
+        "name": "Crvena Zvezda Meridianbet Belgrade",
+        "ours": false,
+        "team": "crvena-zvezda-meridianbet-belgrade"
+      },
+      "startsAt": "2026-12-16T19:15:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/170"
+      }
+    },
+    {
+      "id": "espn-401910128",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "away": {
+        "name": "Milwaukee Bucks",
+        "short": "Bucks",
+        "ours": false,
+        "team": "milwaukee-bucks"
+      },
+      "startsAt": "2026-12-17T01:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910128"
       }
     }
   ]
