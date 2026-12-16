@@ -1,0 +1,2406 @@
+{
+  "version": 2,
+  "slot": "morning",
+  "publishAt": "2026-12-16T07:30:00+03:00",
+  "writtenAt": "2026-12-16T06:58:16+03:00",
+  "stories": [
+    {
+      "id": "f98512fc2985e2d1",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Fuel tax rise cancels price cut",
+          "title": "Fuel tax raised overnight, so the expected pump price cut never arrives",
+          "summary": {
+            "what": "A presidential decree raised the special consumption tax (ÖTV) on diesel to ₺16.0166 a litre and on 95-octane petrol to ₺16.2777, effective at once.",
+            "why": "Pump prices were due to fall by ₺4.82 for diesel and ₺1.74 for petrol on Wednesday; the tax rise absorbs the whole cut, so drivers pay the same.",
+            "next": "The finance ministry says pump prices will not rise; with other price parts unchanged, they should stay where they are."
+          },
+          "body": [
+            {
+              "subhead": "What changed overnight",
+              "blocks": [
+                {
+                  "text": "A presidential decree signed by Vice President Cevdet Yılmaz and published in the Official Gazette set new special consumption tax (ÖTV) amounts on fuel, Bloomberg HT reported. Diesel now carries ₺16.0166 a litre, 95-octane petrol ₺16.2777 and 98-octane petrol ₺16.9937. The decree took effect on the day it was published, and the finance minister is responsible for carrying it out."
+                },
+                {
+                  "text": "According to the Treasury and Finance Ministry, the new amounts were set so that the market price of the fuels does not change, Anadolu Ajansı reported. Lower oil prices balance out the higher tax, so the change will not show up as a rise at the pump, the agency said. In Ankara a litre of 95-octane petrol was selling for ₺75.94 and diesel for ₺87.02 at the latest prices."
+                }
+              ]
+            },
+            {
+              "subhead": "The cut that was coming",
+              "blocks": [
+                {
+                  "text": "Because of moves in international oil and fuel markets, diesel was expected to fall by ₺4.82 a litre and petrol by ₺1.74 from Wednesday 16 December, Onedio and Cumhuriyet reported. The decree, number 12131, was published at midnight, before the cut reached the pumps."
+                },
+                {
+                  "text": "Onedio worked out how the numbers fit. Diesel tax rose from ₺12 to ₺16.0166, an increase of ₺4.0166 a litre; with 20% VAT on top, that adds ₺4.82 to the pump price, exactly the expected cut. For 95-octane petrol the tax went from ₺14.8277 to ₺16.2777, a rise of ₺1.45 that comes to ₺1.74 with VAT. For 98-octane it went from ₺15.5437 to ₺16.9937."
+                }
+              ]
+            },
+            {
+              "subhead": "A year of tax steps",
+              "blocks": [
+                {
+                  "text": "The government had used a sliding-scale system this year to keep fuel prices from soaring, Anadolu Ajansı recalled. Under a decree of 4 March, rises in world prices or the exchange rate were offset by cutting ÖTV by 75%. A decree of 3 July phased that support down, and the system was due to end on 1 October."
+                },
+                {
+                  "text": "For diesel, a decree of 12 August ended the sliding scale and brought in a stepped tax instead: no ÖTV was charged through August, then ₺3 in September, ₺6 in October and ₺9 in November, Anadolu Ajansı reported, and ₺12 in December, according to Onedio. For petrol, the tax reached its pre-sliding-scale level of ₺14.8277 in December."
+                },
+                {
+                  "text": "Diesel tax had been due to rise to ₺13.9006 on 1 January 2027, Onedio wrote; the new decree takes it ₺2.116 a litre above that figure without waiting for January. It also repeals the earlier decrees, numbers 11606 and 11822, that set the stepped amounts. If no other part of the price changes, pump prices are expected to stay flat, Onedio said."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "New diesel tax per litre",
+              "value": "₺16.0166",
+              "source": "Official Gazette via Bloomberg HT"
+            },
+            {
+              "label": "New 95-octane tax per litre",
+              "value": "₺16.2777",
+              "source": "Official Gazette via Bloomberg HT"
+            },
+            {
+              "label": "Diesel cut that was expected",
+              "value": "₺4.82",
+              "source": "Onedio, Cumhuriyet"
+            },
+            {
+              "label": "Petrol cut that was expected",
+              "value": "₺1.74",
+              "source": "Onedio, Cumhuriyet"
+            },
+            {
+              "label": "95-octane in Ankara, per litre",
+              "value": "₺75.94",
+              "source": "Anadolu Ajansı"
+            }
+          ],
+          "keyNumber": {
+            "label": "Diesel ÖTV per litre",
+            "unit": "₺",
+            "before": 12,
+            "after": 16.0166,
+            "source": "Onedio"
+          },
+          "series": [
+            {
+              "date": "2026-08-13",
+              "value": "₺0",
+              "label": "Sliding scale ends for diesel; no tax charged"
+            },
+            {
+              "date": "2026-09-01",
+              "value": "₺3",
+              "label": "September step"
+            },
+            {
+              "date": "2026-10-01",
+              "value": "₺6",
+              "label": "October step"
+            },
+            {
+              "date": "2026-11-01",
+              "value": "₺9",
+              "label": "November step"
+            },
+            {
+              "date": "2026-12-01",
+              "value": "₺12",
+              "label": "December step"
+            },
+            {
+              "date": "2026-12-16",
+              "value": "₺16.0166",
+              "label": "New decree"
+            }
+          ],
+          "terms": [
+            {
+              "term": "special consumption tax",
+              "note": "Türkiye’s ÖTV, a fixed tax per litre on fuel (and on cars, tobacco and alcohol). It makes up a large part of what drivers pay at the pump."
+            },
+            {
+              "term": "sliding-scale system",
+              "note": "Eşel mobil: when world fuel prices or the lira pushed prices up, the state cut its fuel tax by the same amount so pump prices stayed steady."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "ÖTV zammı indirimi sildi",
+          "title": "Akaryakıtta ÖTV artırıldı, beklenen indirim pompaya yansımayacak",
+          "summary": {
+            "what": "Cumhurbaşkanı Kararı ile motorinde litre başına ÖTV 16,0166 liraya, 95 oktan benzinde 16,2777 liraya çıkarıldı; karar yayımlandığı gün yürürlüğe girdi.",
+            "why": "Çarşamba günü motorinde 4,82, benzinde 1,74 lira indirim bekleniyordu; vergi artışı indirimin tamamını karşıladı, sürücü aynı fiyatı ödeyecek.",
+            "next": "Hazine ve Maliye Bakanlığına göre pompa fiyatları artmayacak; diğer fiyat unsurları değişmezse fiyatların sabit kalması bekleniyor."
+          },
+          "body": [
+            {
+              "subhead": "Gece yarısı ne değişti?",
+              "blocks": [
+                {
+                  "text": "Bloomberg HT’nin haberine göre Cumhurbaşkanı Yardımcısı Cevdet Yılmaz’ın imzasını taşıyan karar Resmi Gazete’de yayımlandı ve akaryakıtta özel tüketim vergisi (ÖTV) tutarlarını yeniden belirledi. Motorinde litre başına ÖTV 16,0166 lira, 95 oktan benzinde 16,2777 lira, 98 oktan benzinde 16,9937 lira oldu. Karar yayımı tarihinde yürürlüğe girdi; hükümlerini Hazine ve Maliye Bakanı yürütecek."
+                },
+                {
+                  "text": "Anadolu Ajansı’nın Hazine ve Maliye Bakanlığından edindiği bilgiye göre tutarlar, ürünlerin piyasa fiyatını değiştirmeyecek şekilde belirlendi. Yeni ÖTV, petrol fiyatlarındaki gerilemeyle dengelendiği için pompaya artış olarak yansımayacak. Son fiyatlara göre Ankara’da 95 oktan benzinin litresi 75,94, motorinin litresi 87,02 liradan satılıyor."
+                }
+              ]
+            },
+            {
+              "subhead": "Gelmeyen indirim",
+              "blocks": [
+                {
+                  "text": "Onedio ve Cumhuriyet’e göre uluslararası piyasalardaki fiyat hareketleri nedeniyle 16 Aralık Çarşamba’dan itibaren motorinde litre başına 4,82, benzinde 1,74 lira indirim bekleniyordu. 12131 sayılı karar, indirim pompaya ulaşmadan gece yarısı yayımlandı."
+                },
+                {
+                  "text": "Onedio hesabı şöyle yaptı: Motorinde ÖTV 12 liradan 16,0166 liraya çıktı; litre başına 4,0166 liralık artış, yüzde 20 KDV ile birlikte pompada 4,82 lira ediyor, yani beklenen indirimin tamamı. 95 oktan benzinde ÖTV 14,8277 liradan 16,2777 liraya yükseldi; 1,45 liralık artış KDV dahil 1,74 liraya denk geliyor. 98 oktan benzinde tutar 15,5437 liradan 16,9937 liraya çıktı."
+                }
+              ]
+            },
+            {
+              "subhead": "Bir yıllık vergi takvimi",
+              "blocks": [
+                {
+                  "text": "Anadolu Ajansı’nın hatırlattığına göre bu yıl akaryakıtta geçici olarak eşel mobil sistemi uygulandı. 4 Mart tarihli kararla uluslararası fiyat ya da kur kaynaklı artışlarda ÖTV yüzde 75 indiriliyordu. 3 Temmuz tarihli kararla destek kademeli azaltıldı ve sistemin 1 Ekim’de bitmesi kararlaştırıldı."
+                },
+                {
+                  "text": "Motorinde 12 Ağustos tarihli kararla eşel mobil sona erdi ve kademeli bir vergiye geçildi: AA’ya göre ağustos boyunca ÖTV alınmadı, eylülde 3, ekimde 6, kasımda 9 lira uygulandı; Onedio’ya göre aralıkta tutar 12 liraya çıktı. Benzinde ÖTV aralıkta eşel mobil öncesi seviye olan 14,8277 liraya ulaşmıştı."
+                },
+                {
+                  "text": "Onedio’ya göre motorindeki ÖTV’nin 1 Ocak 2027’de 13,9006 liraya çıkması planlanıyordu; yeni karar ocağı beklemeden tutarı bu rakamın litre başına 2,116 lira üzerine taşıdı. Kararla kademeli tutarları belirleyen 11606 ve 11822 sayılı kararlar da yürürlükten kaldırıldı. Diğer fiyat unsurları değişmezse pompa fiyatlarının sabit kalması bekleniyor."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Motorinde yeni ÖTV (litre)",
+              "value": "16,0166 ₺",
+              "source": "Resmi Gazete, Bloomberg HT"
+            },
+            {
+              "label": "95 oktanda yeni ÖTV (litre)",
+              "value": "16,2777 ₺",
+              "source": "Resmi Gazete, Bloomberg HT"
+            },
+            {
+              "label": "Motorinde beklenen indirim",
+              "value": "4,82 ₺",
+              "source": "Onedio, Cumhuriyet"
+            },
+            {
+              "label": "Benzinde beklenen indirim",
+              "value": "1,74 ₺",
+              "source": "Onedio, Cumhuriyet"
+            },
+            {
+              "label": "Ankara’da 95 oktan (litre)",
+              "value": "75,94 ₺",
+              "source": "Anadolu Ajansı"
+            }
+          ],
+          "keyNumber": {
+            "label": "Motorinde litre başına ÖTV",
+            "unit": "₺",
+            "before": 12,
+            "after": 16.0166,
+            "source": "Onedio"
+          },
+          "series": [
+            {
+              "date": "2026-08-13",
+              "value": "0 ₺",
+              "label": "Motorinde eşel mobil bitti, ÖTV alınmadı"
+            },
+            {
+              "date": "2026-09-01",
+              "value": "3 ₺",
+              "label": "Eylül kademesi"
+            },
+            {
+              "date": "2026-10-01",
+              "value": "6 ₺",
+              "label": "Ekim kademesi"
+            },
+            {
+              "date": "2026-11-01",
+              "value": "9 ₺",
+              "label": "Kasım kademesi"
+            },
+            {
+              "date": "2026-12-01",
+              "value": "12 ₺",
+              "label": "Aralık kademesi"
+            },
+            {
+              "date": "2026-12-16",
+              "value": "16,0166 ₺",
+              "label": "Yeni karar"
+            }
+          ],
+          "terms": [
+            {
+              "term": "eşel mobil",
+              "note": "Dünya fiyatları ya da kur akaryakıtı pahalandırdığında devletin ÖTV’den aynı tutarda vazgeçip pompa fiyatını sabit tuttuğu sistem."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-15T21:08:03.000Z",
+          "sourceId": "bloomberg-ht"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-15T21:09:24.000Z",
+          "sourceId": "aa-tr"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-15T21:09:24.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-15T21:16:55.000Z",
+          "sourceId": "ntv"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-15T21:46:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-15T21:48:28.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-15T23:38:23.000Z",
+          "sourceId": "a-haber"
+        }
+      ],
+      "image": {
+        "url": "https://geoim.bloomberght.com/l/2026/12/16/ver1797369087/3797821/jpg/1280x720",
+        "sourceId": "bloomberg-ht",
+        "sourceName": "Bloomberg HT",
+        "articleUrl": "https://www.bloomberght.com/akaryakitta-otv-tutarlari-yeniden-belirlendi-3797821"
+      },
+      "sources": [
+        {
+          "sourceId": "bloomberg-ht",
+          "url": "https://www.bloomberght.com/akaryakitta-otv-tutarlari-yeniden-belirlendi-3797821",
+          "confirms": true
+        },
+        {
+          "sourceId": "aa-tr",
+          "url": "https://www.aa.com.tr/tr/ekonomi/bazi-akaryakit-urunlerinin-otvsi-pompa-fiyati-degismeyecek-sekilde-yeniden-belirlendi/4160561",
+          "confirms": true
+        },
+        {
+          "sourceId": "ntv",
+          "url": "https://www.ntv.com.tr/turkiye/benzin-ve-motorinde-otv-yeniden-belirlendi-1755710",
+          "confirms": true
+        },
+        {
+          "sourceId": "onedio",
+          "url": "https://onedio.com/haber/benzin-ve-motorinde-litre-basina-otv-tutarlari-yeniden-belirlendi-1403002",
+          "confirms": false
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/ekonomi/resmi-gazete-de-yayimlandi-akaryakitta-otv-artirildi-2565309",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/ekonomi/son-dakika-benzin-ve-motorinin-otv-tutarlarina-guncelleme-3935262",
+          "confirms": true
+        },
+        {
+          "sourceId": "a-haber",
+          "url": "https://www.ahaber.com.tr/gundem/2026/12/16/akaryakitta-otv-duzenlemesi-resmi-gazetede",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-16T07:30:00+03:00",
+      "updatedAt": "2026-12-16T07:30:00+03:00"
+    },
+    {
+      "id": "7644ce008cf6e8eb",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "679 suspects in fund probe",
+          "title": "Fund investigation has 679 suspects and 140 in jail, Gürlek tells parliament",
+          "summary": {
+            "what": "Justice Minister Akın Gürlek told parliament the investigation into funds has 679 suspects, 140 of them in custody, and indictments are coming soon.",
+            "why": "Opposition MPs keep asking about a list of names linked to the funds; Gürlek said everyone on it is among the 679 and will appear in the indictments.",
+            "next": "Gürlek said indictments will be drawn up soon, and that former minister Fatma Betül Sayan Kaya will also face a case despite her release."
+          },
+          "body": [
+            {
+              "subhead": "The numbers",
+              "blocks": [
+                {
+                  "text": "Justice Minister Akın Gürlek presented his ministry’s 2027 budget to the General Assembly of parliament on Tuesday and then answered MPs’ questions, including on the investigations into funds, Bloomberg HT and Habertürk reported. He said there were 679 suspects, 140 of whom were under arrest."
+                },
+                {
+                  "text": "According to NTV, Gürlek said 332 suspects were under judicial control, trustees had been appointed to 103 companies, and the assets of 530 individuals had been frozen or seized. Bloomberg HT and Habertürk quoted him as saying the assets of 224 legal entities had been seized; NTV gave the figure as 214."
+                }
+              ]
+            },
+            {
+              "subhead": "“Nobody should go looking for a list”",
+              "blocks": [
+                {
+                  "text": "MPs have repeatedly asked about a list of names that has been circulating in public. Gürlek said those names were among the 679 suspects."
+                },
+                {
+                  "quote": "You will see the names on this list among the 679 people too. Indictments will be drawn up soon. You will see the names on the list in these indictments.",
+                  "speaker": "Akın Gürlek",
+                  "sourceId": "bloomberg-ht",
+                  "translated": true
+                },
+                {
+                  "text": "“No one was shown mercy, no one was protected,” he added, according to Habertürk and NTV. Gürlek said he had been the first to use the word “organisation” about the case, that the investigation was still going on, and that permission had been given to investigate some public officials."
+                },
+                {
+                  "text": "In his budget speech he said the independent judiciary was doing its job properly and on time, and that nobody should doubt the investigations would be concluded within the law. “We have no time to spare for slander and smear campaigns,” he said, Bloomberg HT reported."
+                }
+              ]
+            },
+            {
+              "subhead": "Kaya’s release",
+              "blocks": [
+                {
+                  "text": "Asked about criticism of the release of former minister Fatma Betül Sayan Kaya, Gürlek said a case would still be opened against her, NTV reported."
+                },
+                {
+                  "quote": "The fact that a person has been released does not mean a criminal case will not be opened. Of course a case will be opened against that person too. Returning the money alone does not mean an investigation will not be opened.",
+                  "speaker": "Akın Gürlek",
+                  "sourceId": "ntv",
+                  "translated": true
+                },
+                {
+                  "text": "President Erdoğan had done what was politically necessary and her ties with the party had been cut, Gürlek said. Answering claims about judicial independence, he told the opposition that they could not praise a judge’s conscience on the day of a favourable ruling and then accuse the same judge of taking orders when the ruling went against them."
+                },
+                {
+                  "text": "At the end of the session, the General Assembly approved the budgets of the Justice Ministry and the Youth and Sports Ministry, along with those of the Constitutional Court, the Court of Cassation, the Council of State and the Council of Judges and Prosecutors, NTV reported. Gürlek also said that more than 13 million cases had been decided in 2026, Hürriyet reported."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Suspects in the fund investigation",
+              "value": "679",
+              "source": "Akın Gürlek via Bloomberg HT"
+            },
+            {
+              "label": "Under arrest",
+              "value": "140",
+              "source": "Akın Gürlek via Bloomberg HT"
+            },
+            {
+              "label": "Under judicial control",
+              "value": "332",
+              "source": "Akın Gürlek via NTV"
+            },
+            {
+              "label": "Individuals with assets frozen or seized",
+              "value": "530",
+              "source": "Akın Gürlek via Bloomberg HT"
+            },
+            {
+              "label": "Companies given trustees",
+              "value": "103",
+              "source": "Akın Gürlek via NTV"
+            }
+          ],
+          "place": {
+            "name": "Grand National Assembly",
+            "lat": 39.91,
+            "lon": 32.85,
+            "region": "Ankara, Türkiye"
+          },
+          "terms": [
+            {
+              "term": "judicial control",
+              "note": "Adli kontrol: a suspect stays free but under court conditions, such as signing in at a police station or a travel ban."
+            },
+            {
+              "term": "trustees",
+              "note": "Kayyum: a state-appointed manager who runs a company in place of its owners while an investigation goes on."
+            },
+            {
+              "term": "indictments",
+              "note": "The prosecutor’s formal charge sheet. Once a court accepts it, the suspects become defendants and a trial starts."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Fon soruşturmasında 679 şüpheli",
+          "title": "Gürlek: Fon soruşturmasında 679 şüpheli var, 140’ı tutuklu",
+          "summary": {
+            "what": "Adalet Bakanı Akın Gürlek Meclis’te fon soruşturmasında 679 şüpheli bulunduğunu, bunların 140’ının tutuklu olduğunu ve iddianamelerin yakında hazırlanacağını söyledi.",
+            "why": "Muhalefet kamuoyunda konuşulan listeyi soruyor; Gürlek listedeki isimlerin 679 şüphelinin arasında olduğunu ve iddianamelerde görüleceğini söyledi.",
+            "next": "Gürlek’e göre iddianameler yakında düzenlenecek; tahliye edilen eski bakan Fatma Betül Sayan Kaya hakkında da dava açılacak."
+          },
+          "body": [
+            {
+              "subhead": "Rakamlar",
+              "blocks": [
+                {
+                  "text": "Bloomberg HT ve Habertürk’ün haberine göre Adalet Bakanı Akın Gürlek salı günü TBMM Genel Kurulu’nda bakanlığının 2027 bütçesini sundu, ardından milletvekillerinin fon soruşturmalarına ilişkin sorularını yanıtladı. Gürlek, soruşturmada 679 şüpheli bulunduğunu, bunlardan 140’ının tutuklu olduğunu söyledi."
+                },
+                {
+                  "text": "NTV’ye göre Gürlek 332 şüphelinin adli kontrol altında olduğunu, 103 şirkete kayyum atandığını ve 530 gerçek kişinin mal varlığının dondurulduğunu ya da el konulduğunu açıkladı. Bloomberg HT ve Habertürk, Gürlek’in 224 tüzel kişinin mal varlığına el konulduğunu söylediğini aktardı; NTV bu sayıyı 214 olarak verdi."
+                }
+              ]
+            },
+            {
+              "subhead": "“Kimse liste aramasın”",
+              "blocks": [
+                {
+                  "text": "Milletvekilleri kamuoyunda konuşulan bir isim listesini sık sık soruyor. Gürlek, bu isimlerin 679 şüphelinin arasında olduğunu söyledi."
+                },
+                {
+                  "quote": "679 kişinin içinde bu listedeki isimleri de göreceksiniz. Yakında iddianameler düzenlenecek. Listenin içindeki isimleri bu iddianamelerde göreceksiniz.",
+                  "speaker": "Akın Gürlek",
+                  "sourceId": "bloomberg-ht"
+                },
+                {
+                  "text": "Habertürk ve NTV’ye göre Gürlek, “Kimsenin gözünün yaşına bakılmadı, kimse korunup kollanmadı” diye ekledi. Soruşturmada “örgüt” kavramını ilk kullananın kendisi olduğunu, soruşturmanın sürdüğünü ve bazı kamu görevlileri hakkında soruşturma izni verildiğini de söyledi."
+                },
+                {
+                  "text": "Bloomberg HT’ye göre Gürlek bütçe konuşmasında bağımsız yargının görevini yerinde ve zamanında yaptığını, soruşturmaların hukuk çerçevesinde sonuçlanacağından kimsenin şüphesi olmaması gerektiğini söyledi: “Bizim iftira ve karalama kampanyalarına ayıracak zamanımız yok.”"
+                }
+              ]
+            },
+            {
+              "subhead": "Kaya’nın tahliyesi",
+              "blocks": [
+                {
+                  "text": "NTV’nin aktardığına göre Gürlek, eski bakan Fatma Betül Sayan Kaya’nın tahliyesine yönelik eleştirilere şöyle yanıt verdi:"
+                },
+                {
+                  "quote": "Bir kişinin tahliye edilmiş olması, ceza davası açılmayacağı anlamına gelmez. O şahıs hakkında da elbette dava açılacaktır. Tek başına parayı iade etmesi soruşturma açılmayacağı anlamına gelmez.",
+                  "speaker": "Akın Gürlek",
+                  "sourceId": "ntv"
+                },
+                {
+                  "text": "Gürlek, Cumhurbaşkanı Erdoğan’ın siyaseten gereğini yaptığını ve Kaya’nın partiyle ilişkisini kestiğini söyledi. Yargı bağımsızlığı eleştirilerine de “Lehimize karar verildiği gün vicdanına kefil olduğumuz hakimi, aleyhine karar verdiğinde talimat almakla itham edemezsiniz” diye yanıt verdi."
+                },
+                {
+                  "text": "NTV’ye göre oturumun sonunda Adalet Bakanlığı ile Gençlik ve Spor Bakanlığının yanı sıra Anayasa Mahkemesi, Yargıtay, Danıştay ve HSK’nın bütçeleri kabul edildi. Hürriyet’e göre Gürlek, 2026’da 13 milyondan fazla dosyanın karara bağlandığını da söyledi."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Fon soruşturmasında şüpheli",
+              "value": "679",
+              "source": "Akın Gürlek, Bloomberg HT"
+            },
+            {
+              "label": "Tutuklu",
+              "value": "140",
+              "source": "Akın Gürlek, Bloomberg HT"
+            },
+            {
+              "label": "Adli kontrol altında",
+              "value": "332",
+              "source": "Akın Gürlek, NTV"
+            },
+            {
+              "label": "Mal varlığı dondurulan kişi",
+              "value": "530",
+              "source": "Akın Gürlek, Bloomberg HT"
+            },
+            {
+              "label": "Kayyum atanan şirket",
+              "value": "103",
+              "source": "Akın Gürlek, NTV"
+            }
+          ],
+          "place": {
+            "name": "TBMM",
+            "lat": 39.91,
+            "lon": 32.85,
+            "region": "Ankara, Türkiye"
+          },
+          "terms": [
+            {
+              "term": "adli kontrol",
+              "note": "Şüphelinin tutuklanmadan, karakola imza verme ya da yurt dışı yasağı gibi şartlarla serbest kalması."
+            },
+            {
+              "term": "kayyum",
+              "note": "Soruşturma sürerken şirketi sahipleri yerine yöneten, devletin atadığı yönetici."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-15T17:04:00.000Z",
+          "sourceId": "hurriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-15T18:48:14.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-15T18:48:14.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-15T18:49:56.000Z",
+          "sourceId": "bloomberg-ht"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-15T19:35:57.000Z",
+          "sourceId": "sozcu"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-15T23:17:42.000Z",
+          "sourceId": "ntv"
+        }
+      ],
+      "image": {
+        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2172ff052c311acfb5dc69.jpg",
+        "sourceId": "hurriyet",
+        "sourceName": "Hürriyet",
+        "articleUrl": "https://www.hurriyet.com.tr/gundem/adalet-bakani-akin-gurlekten-fon-aciklamasi-43415438"
+      },
+      "sources": [
+        {
+          "sourceId": "hurriyet",
+          "url": "https://www.hurriyet.com.tr/gundem/adalet-bakani-akin-gurlekten-fon-aciklamasi-43415438",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/gundem/adalet-bakani-akin-gurlek-meclis-te-fon-sorusturmasina-iliskin-sorulari-yanitladi-3935248",
+          "confirms": true
+        },
+        {
+          "sourceId": "bloomberg-ht",
+          "url": "https://www.bloomberght.com/bakan-gurlek-fon-sorusturmasinda-679-supheli-var-140-i-tutuklu-3797810",
+          "confirms": true
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/gurlek-ten-fon-sorusturmalarina-iliskin-aciklama-yargimiz-gorevini-yerinde-ve-zamaninda-yapiyor-2565257",
+          "confirms": false
+        },
+        {
+          "sourceId": "sozcu",
+          "url": "https://www.sozcu.com.tr/adalet-bakani-akin-gurlek-fon-aciklamasi-15-aralik-2026-p389919",
+          "confirms": true
+        },
+        {
+          "sourceId": "ntv",
+          "url": "https://www.ntv.com.tr/turkiye/bakan-gurlekten-fon-sorusturmasi-aciklamasi-kimse-liste-aramasin-iddianamede-goreceksiniz-1755713",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-16T07:30:00+03:00",
+      "updatedAt": "2026-12-16T07:30:00+03:00"
+    },
+    {
+      "id": "9939cbb4a6e92359",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": false,
+      "continues": "454184a65b0f05ea",
+      "versions": {
+        "en": {
+          "shortTitle": "Ankara objects to “Made in EU”",
+          "title": "Bahçeli brands “Made in EU” car rules discrimination as Erdoğan objects",
+          "news": "Bahçeli called the plan discrimination and urged reciprocity, and Erdoğan told Macron and Merz the draft breaches the Customs Union.",
+          "summary": {
+            "what": "MHP leader Devlet Bahçeli called the EU’s “Made in EU” draft, which leaves Turkish-made cars out of some EU support, discriminatory and unacceptable.",
+            "why": "Türkiye has been in a customs union with the EU for 30 years, and its car industry would lose access to EU purchase incentives and public tenders.",
+            "next": "The text passed European Parliament committees on 14 December but the law is not final; Bahçeli said Türkiye should weigh reciprocal measures."
+          },
+          "body": [
+            {
+              "subhead": "Bahçeli: “Neither understandable nor acceptable”",
+              "blocks": [
+                {
+                  "text": "MHP leader Devlet Bahçeli issued a written statement on Tuesday evening about the Industrial Accelerator Act, the European Commission proposal of 4 March 2026 known as “Made in EU”, Habertürk and Hürriyet reported. The will shown in the European Parliament’s talks to leave Türkiye out of its scope, especially in the car industry, was a new sign of the EU’s “discriminatory and ambivalent” attitude towards Türkiye, he said."
+                },
+                {
+                  "text": "It was understandable for the EU to protect its own industry and economic security, Bahçeli wrote, but not to make Turkish industry pay for it."
+                },
+                {
+                  "quote": "Europe’s attempt to make Turkish industrialists pay the bill for its own economic impasse, and to strip Turkish producers of their competitive means in order to raise its own competitiveness, is neither understandable nor acceptable.",
+                  "speaker": "Devlet Bahçeli",
+                  "sourceId": "a-haber",
+                  "translated": true
+                },
+                {
+                  "text": "He recalled that 63 years have passed since the Ankara Agreement of 1963, 30 years since the Customs Union and 21 years since membership talks began, Hürriyet reported. Those who praise Türkiye as essential to Europe’s security and knock on its door over energy and irregular migration were trying to keep it out when it came to sharing economic benefits, he wrote, according to Cumhuriyet."
+                }
+              ]
+            },
+            {
+              "subhead": "What Ankara wants",
+              "blocks": [
+                {
+                  "text": "Bahçeli asked EU institutions to drop the discriminatory approach while the legislative process is still open, and to guarantee clearly and permanently that Turkish-made industrial goods count the same as EU-made ones in public purchases and support schemes, A Haber reported. If the EU narrows Turkish industry’s room in the European market, Türkiye should consider measures on the basis of reciprocity to protect its own market, producers and jobs, he said, according to Anadolu Ajansı."
+                },
+                {
+                  "quote": "Our national goal is for products that say “Made in Türkiye” to be, in every corner of the world, a sign of the Turkish nation’s knowledge, technological superiority and economic might.",
+                  "speaker": "Devlet Bahçeli",
+                  "sourceId": "a-haber",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Erdoğan takes it to Macron and Merz",
+              "blocks": [
+                {
+                  "text": "At the G20 summit in Miami, President Recep Tayyip Erdoğan raised the draft with French President Emmanuel Macron and German Chancellor Friedrich Merz, Sabah and Habertürk reported. He told Macron that the draft in its current form excludes Türkiye, would hurt joint Turkish-French investments and breaches the Customs Union."
+                },
+                {
+                  "text": "In a closed meeting with Merz, attended by Foreign Minister Hakan Fidan, Erdoğan said the initiative would hurt Turkish-German joint investments and reduce Europe’s competitiveness, according to a statement from the presidency’s communications office carried by Cumhuriyet."
+                },
+                {
+                  "text": "European carmakers have their own complaints. The carmakers’ association ACEA, which represents 17 manufacturers, said the compromise text does not meet the industry’s main concerns, Habertürk reported. A study ACEA commissioned found that about 3 million cars might not qualify for “Made in EU” incentives if the law takes effect in 2028."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Commission proposal",
+              "value": "4 Mar 2026",
+              "source": "Devlet Bahçeli via Habertürk"
+            },
+            {
+              "label": "Passed EP committees",
+              "value": "14 Dec",
+              "source": "Habertürk"
+            },
+            {
+              "label": "Years in the Customs Union",
+              "value": "30",
+              "source": "Devlet Bahçeli via Hürriyet"
+            },
+            {
+              "label": "Cars that may miss EU incentives",
+              "value": "~3 million",
+              "source": "ACEA study via Habertürk"
+            },
+            {
+              "label": "Carmakers in ACEA",
+              "value": "17",
+              "source": "Habertürk"
+            }
+          ],
+          "terms": [
+            {
+              "term": "Customs Union",
+              "note": "Since 1996 Türkiye and the EU trade industrial goods with no tariffs and a shared outside tariff. Ankara says the draft breaks that deal."
+            },
+            {
+              "term": "reciprocity",
+              "note": "Treating the other side as it treats you: here, limiting EU goods in Türkiye if the EU limits Turkish goods."
+            },
+            {
+              "term": "Industrial Accelerator Act",
+              "note": "The EU’s planned law, called “Made in EU”, that favours goods made in the bloc in public purchases and subsidies."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Ankara’dan “Made in EU” tepkisi",
+          "title": "Bahçeli’den “Made in EU” tepkisi: Ayrımcı; Erdoğan da konuyu Merz’e açtı",
+          "news": "Bahçeli düzenlemeyi ayrımcılık olarak niteledi ve mütekabiliyet çağrısı yaptı; Erdoğan da Macron ve Merz’e taslağın Gümrük Birliği’ne aykırı olduğunu söyledi.",
+          "summary": {
+            "what": "MHP lideri Devlet Bahçeli, Türkiye’de üretilen araçları bazı AB desteklerinin dışında bırakan “Made in EU” taslağını ayrımcı ve kabul edilemez buldu.",
+            "why": "Türkiye 30 yıldır AB ile Gümrük Birliği’nde; otomotiv sanayisi AB’deki satın alma teşviklerinden ve kamu ihalelerinden dışlanabilir.",
+            "next": "Metin 14 Aralık’ta Avrupa Parlamentosu komitelerinden geçti ama yasa henüz kesinleşmedi; Bahçeli Türkiye’nin karşı tedbirleri değerlendirmesini istedi."
+          },
+          "body": [
+            {
+              "subhead": "Bahçeli: “Ne anlaşılabilir ne kabul edilebilir”",
+              "blocks": [
+                {
+                  "text": "Habertürk ve Hürriyet’in haberine göre MHP Genel Başkanı Devlet Bahçeli salı akşamı yazılı bir açıklama yaptı. Bahçeli, Avrupa Komisyonu’nun 4 Mart 2026’da sunduğu ve “Made in EU” olarak bilinen Sanayi Hızlandırma Yasası’nın Avrupa Parlamentosu’ndaki görüşmelerinde Türkiye’nin özellikle otomotivde kapsam dışında bırakılmak istenmesini, AB’nin “ayrımcı ve ikircikli” tutumunun yeni bir göstergesi olarak niteledi."
+                },
+                {
+                  "text": "Bahçeli, AB’nin kendi sanayisini korumak için tedbir almasının anlaşılabilir olduğunu, ama bunun faturasının Türk sanayisine kesilemeyeceğini yazdı."
+                },
+                {
+                  "quote": "Avrupa’nın içinde bulunduğu ekonomik açmazların faturasını Türk sanayicisine kesmeye kalkışması, kendi rekabet gücünü artırmak adına Türk üreticisinin rekabet imkanlarını elinden almaya tevessül etmesi ne anlaşılabilir ne de kabul edilebilir bir tutumdur.",
+                  "speaker": "Devlet Bahçeli",
+                  "sourceId": "a-haber"
+                },
+                {
+                  "text": "Hürriyet’e göre Bahçeli, 1963’teki Ankara Anlaşması’nın üzerinden 63, Gümrük Birliği’nin üzerinden 30, tam üyelik müzakerelerinin başlamasının üzerinden 21 yıl geçtiğini hatırlattı. Cumhuriyet’in aktardığına göre, enerji arz güvenliğinden düzensiz göçe kadar pek çok konuda Türkiye’nin kapısını aşındıranların, iş ekonomik menfaatlerin paylaşılmasına gelince Türkiye’yi dışarıda tutmaya çalışmasını “manidar” buldu."
+                }
+              ]
+            },
+            {
+              "subhead": "Ankara ne istiyor?",
+              "blocks": [
+                {
+                  "text": "A Haber’e göre Bahçeli, AB kurumlarından yasama süreci tamamlanmadan ayrımcı yaklaşımdan vazgeçilmesini ve Türk menşeli sanayi ürünlerinin kamu alımları ile destek mekanizmalarında AB menşeli ürünlerle eş değer kabul edilmesinin açık ve kalıcı biçimde güvenceye alınmasını istedi. Anadolu Ajansı’na göre Bahçeli, AB Türk sanayicisinin imkanlarını daraltırsa Türkiye’nin de mütekabiliyet ilkesiyle kendi pazarını, üreticisini ve istihdamını koruyacak tedbirleri değerlendirmesi gerektiğini söyledi."
+                },
+                {
+                  "quote": "Bizim milli hedefimiz, üzerinde ‘Made in Türkiye’ yazan ürünlerin dünyanın her köşesinde Türk milletinin ilmi birikiminin, teknolojik üstünlüğünün ve iktisadi kudretinin nişanesi olmasıdır.",
+                  "speaker": "Devlet Bahçeli",
+                  "sourceId": "a-haber"
+                }
+              ]
+            },
+            {
+              "subhead": "Erdoğan konuyu Macron ve Merz’e açtı",
+              "blocks": [
+                {
+                  "text": "Sabah ve Habertürk’e göre Cumhurbaşkanı Recep Tayyip Erdoğan, Miami’deki G20 zirvesinde Fransa Cumhurbaşkanı Emmanuel Macron ve Almanya Başbakanı Friedrich Merz ile görüştü. Erdoğan, Macron’a taslağın mevcut haliyle Türkiye’yi dışladığını, Fransa ile ortak yatırımları olumsuz etkileyeceğini ve Gümrük Birliği’ne aykırı olduğunu söyledi."
+                },
+                {
+                  "text": "Cumhuriyet’in aktardığı İletişim Başkanlığı açıklamasına göre Dışişleri Bakanı Hakan Fidan’ın da katıldığı basına kapalı görüşmede Erdoğan, Merz’e girişimin Türk-Alman ortak yatırımlarını olumsuz etkileyeceğini ve Avrupa’nın rekabet gücünü azaltacağını söyledi."
+                },
+                {
+                  "text": "Avrupalı üreticilerin de itirazı var. Habertürk’e göre 17 büyük üreticiyi temsil eden ACEA, uzlaşı metninin sektörün temel kaygılarını gidermediğini açıkladı. ACEA’nın yaptırdığı çalışmaya göre yasa 2028’de yürürlüğe girerse yaklaşık 3 milyon otomobil “Made in EU” teşviklerinden yararlanamayabilir."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Komisyon önerisi",
+              "value": "4 Mart 2026",
+              "source": "Devlet Bahçeli, Habertürk"
+            },
+            {
+              "label": "AP komitelerinden geçti",
+              "value": "14 Aralık",
+              "source": "Habertürk"
+            },
+            {
+              "label": "Gümrük Birliği’nde geçen yıl",
+              "value": "30",
+              "source": "Devlet Bahçeli, Hürriyet"
+            },
+            {
+              "label": "Teşvik dışı kalabilecek araç",
+              "value": "~3 milyon",
+              "source": "ACEA çalışması, Habertürk"
+            },
+            {
+              "label": "ACEA’daki üretici",
+              "value": "17",
+              "source": "Habertürk"
+            }
+          ],
+          "terms": [
+            {
+              "term": "mütekabiliyet",
+              "note": "Karşılıklılık: karşı taraf nasıl davranırsa ona öyle davranmak. Burada AB Türk ürünlerini kısıtlarsa AB ürünlerine de sınır getirmek."
+            },
+            {
+              "term": "Sanayi Hızlandırma Yasası",
+              "note": "AB’nin kamu alımlarında ve teşviklerde birlik içinde üretilen ürünleri öne çıkaran, “Made in EU” diye bilinen yasa tasarısı."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-15T14:24:01.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-15T19:42:06.000Z",
+          "sourceId": "a-haber"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-15T19:42:06.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-15T19:45:00.000Z",
+          "sourceId": "hurriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-15T19:46:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-15T19:58:05.000Z",
+          "sourceId": "sozcu"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-15T20:08:16.000Z",
+          "sourceId": "ntv"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-15T20:18:29.000Z",
+          "sourceId": "sabah"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-15T20:39:35.000Z",
+          "sourceId": "aa-tr"
+        }
+      ],
+      "image": {
+        "url": "https://im.haberturk.com/l/2026/12/15/ver1797344458/3935191/jpg/1920x1080",
+        "sourceId": "haberturk",
+        "sourceName": "Habertürk",
+        "articleUrl": "https://www.haberturk.com/ekonomi/avrupali-otomobil-ureticilerinden-ab-nin-yerli-uretim-yasasina-elektrikli-arac-uyarisi-3935191"
+      },
+      "sources": [
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/ekonomi/avrupali-otomobil-ureticilerinden-ab-nin-yerli-uretim-yasasina-elektrikli-arac-uyarisi-3935191",
+          "confirms": true
+        },
+        {
+          "sourceId": "a-haber",
+          "url": "https://www.ahaber.com.tr/gundem/2026/12/15/devlet-bahceliden-abye-made-in-eu-tepkisi-kabul-edilebilir-bir-tutum-degildir",
+          "confirms": true
+        },
+        {
+          "sourceId": "hurriyet",
+          "url": "https://www.hurriyet.com.tr/gundem/mhp-lideri-devlet-bahceliden-abye-made-in-eu-tepkisi-43415557",
+          "confirms": true
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/siyaset/son-dakika-bahceli-den-made-in-eu-tepkisi-pek-cok-meselede-ulkemizin-kapisini-asindiranlarin-2565273",
+          "confirms": true
+        },
+        {
+          "sourceId": "sozcu",
+          "url": "https://www.sozcu.com.tr/devlet-bahceli-made-in-eu-aciklamasi-p389928",
+          "confirms": true
+        },
+        {
+          "sourceId": "ntv",
+          "url": "https://www.ntv.com.tr/turkiye/bahceliden-avrupa-birligine-made-in-eu-tepkisi-1755700",
+          "confirms": true
+        },
+        {
+          "sourceId": "aa-tr",
+          "url": "https://www.aa.com.tr/tr/gundem/mhp-genel-baskani-bahceliden-abnin-made-in-eu-duzenlemesine-iliskin-aciklama/4160500",
+          "confirms": true
+        },
+        {
+          "sourceId": "sabah",
+          "url": "https://www.sabah.com.tr/dunya/baskan-erdogan-fransa-cumhurbaskani-macron-ve-almanya-basbakani-merz-ile-gorustu-7722892",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-16T07:30:00+03:00",
+      "updatedAt": "2026-12-16T07:30:00+03:00"
+    },
+    {
+      "id": "37cf59f57b777d6b",
+      "section": "tech",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Wikipedia’s hardware bill triples",
+          "title": "Wikipedia’s hardware bill triples to $13m as AI demand drives up prices",
+          "summary": {
+            "what": "The Wikimedia Foundation says its yearly hardware purchases now cost $13 million, up from $4 million to $5 million, as AI data centres soak up chips.",
+            "why": "Wikipedia runs on its own servers rather than the cloud, so a global shortage of RAM and other parts lands straight on a nonprofit budget.",
+            "next": "The foundation expects costs to keep rising and is consolidating servers, buying ahead and pressing tech firms to pay for bulk access."
+          },
+          "body": [
+            {
+              "subhead": "A bill that tripled",
+              "blocks": [
+                {
+                  "text": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price rises caused by the shortage of RAM and other components have tripled its hardware costs over the past year, The Verge reported. Its hardware purchases now cost $13 million a year, up from $4 million to $5 million in previous years, on top of its other operating costs."
+                },
+                {
+                  "quote": "Our hardware costs have tripled since December 2025 with no sign of easing in the near future.",
+                  "speaker": "Wikimedia Foundation blog post, 11 December",
+                  "sourceId": "ars-technica"
+                },
+                {
+                  "text": "The cause is competing demand from data centres, Ars Technica wrote: the build-out of AI infrastructure is straining chip supplies and pushing up prices for big companies and for people buying new laptops and phones alike."
+                }
+              ]
+            },
+            {
+              "subhead": "Why Wikipedia feels it more",
+              "blocks": [
+                {
+                  "text": "The foundation hosts all its projects on about 2,500 of its own servers instead of paying cloud providers, Ars Technica reported. That has usually kept costs down and helped protect user privacy, and the hardware budget had “remained relatively stable” for years even as Wikipedia grew. Rack space, power, cooling, network links and technical staff are paid for separately."
+                },
+                {
+                  "text": "AI bots make it worse. In the post, quoted by The Verge, the foundation said costly bot and scraper traffic is straining its infrastructure, and that investment in the technology behind Wikipedia, including the staff for its open-source software, is already about half its overall budget. Spikes in automated traffic “threaten to consume a disproportionate share of resources” and “can occasionally result in slowdowns or outages”, it said. Last month Wikimedia said bots run by OpenAI might have contributed to an outage earlier this year, The Verge noted."
+                }
+              ]
+            },
+            {
+              "subhead": "How it is coping",
+              "blocks": [
+                {
+                  "text": "The foundation says it has found new suppliers, bought more equipment upfront before prices rise further, standardised server set-ups so it can buy in bulk, and sometimes used parts that are less scarce, Ars Technica reported. It plans to consolidate hardware further and use more containerization and server virtualization."
+                },
+                {
+                  "text": "It is also exploring giving new machines mission-critical work in their first years and moving them to less critical tasks later in their life. And it has been pressing big tech companies such as Microsoft, Meta and Amazon to pay directly for high-volume access to Wikipedia content that may be used to train the large language models behind AI chatbots, Ars Technica wrote. The foundation said it expects the rising costs to have “more far-reaching implications” for its spending in the coming years."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Yearly hardware purchases now",
+              "value": "$13m",
+              "source": "Wikimedia Foundation via The Verge"
+            },
+            {
+              "label": "In previous years",
+              "value": "$4m–$5m",
+              "source": "Wikimedia Foundation via The Verge"
+            },
+            {
+              "label": "Servers it runs itself",
+              "value": "~2,500",
+              "source": "Ars Technica"
+            },
+            {
+              "label": "Share of budget spent on technology",
+              "value": "~50%",
+              "source": "Wikimedia Foundation via The Verge"
+            }
+          ],
+          "terms": [
+            {
+              "term": "scraper",
+              "note": "A program that copies web pages in bulk. AI firms use them to gather training text, which loads Wikipedia’s servers."
+            },
+            {
+              "term": "virtualization",
+              "note": "Running several separate virtual machines on one physical server, so fewer machines do the same work."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Wikipedia’nın donanım faturası üçlendi",
+          "title": "Yapay zekâ talebi fiyatları artırdı, Wikipedia’nın donanım faturası 13 milyon dolara çıktı",
+          "summary": {
+            "what": "Wikimedia Vakfı, yıllık donanım alımlarının maliyetinin 4-5 milyon dolardan 13 milyon dolara çıktığını açıkladı; nedeni yapay zekâ veri merkezlerinin çip talebi.",
+            "why": "Wikipedia bulut yerine kendi sunucularında çalışıyor; RAM ve diğer parçalardaki küresel kıtlık doğrudan kâr amacı gütmeyen bir vakfın bütçesine yansıyor.",
+            "next": "Vakıf maliyetlerin artmaya devam etmesini bekliyor; sunucuları birleştiriyor, önceden alım yapıyor ve teknoloji şirketlerinden toplu erişim için ödeme istiyor."
+          },
+          "body": [
+            {
+              "subhead": "Üç katına çıkan fatura",
+              "blocks": [
+                {
+                  "text": "The Verge’ün haberine göre Wikipedia’yı barındıran kâr amacı gütmeyen Wikimedia Vakfı, bir blog yazısında RAM ve diğer bileşenlerdeki kıtlığın yol açtığı fiyat artışlarının donanım maliyetlerini son bir yılda üç katına çıkardığını açıkladı. Donanım alımları artık yılda 13 milyon dolar tutuyor; önceki yıllarda bu rakam 4 ile 5 milyon dolar arasındaydı. Diğer işletme giderleri buna dahil değil."
+                },
+                {
+                  "quote": "Donanım maliyetlerimiz Aralık 2025’ten bu yana üç katına çıktı ve yakın gelecekte düşeceğine dair hiçbir işaret yok.",
+                  "speaker": "Wikimedia Vakfı blog yazısı, 11 Aralık",
+                  "sourceId": "ars-technica",
+                  "translated": true
+                },
+                {
+                  "text": "Ars Technica’ya göre nedeni veri merkezlerinin talebi: yapay zekâ altyapısına yapılan yatırımlar çip arzını zorluyor ve fiyatları hem büyük şirketler hem de yeni dizüstü bilgisayar ya da telefon alan tüketiciler için yükseltiyor."
+                }
+              ]
+            },
+            {
+              "subhead": "Wikipedia neden daha çok etkileniyor?",
+              "blocks": [
+                {
+                  "text": "Ars Technica’nın aktardığına göre vakıf, bulut sağlayıcılarına para ödemek yerine tüm projelerini kendine ait yaklaşık 2.500 sunucuda barındırıyor. Bu yöntem maliyeti genelde düşük tutmuş ve kullanıcı gizliliğini korumaya yardım etmişti; Wikipedia büyüse de donanım bütçesi yıllarca “görece sabit” kalmıştı. Kabin alanı, elektrik, soğutma, ağ bağlantısı ve teknik personel ayrıca ödeniyor."
+                },
+                {
+                  "text": "Yapay zekâ botları durumu ağırlaştırıyor. The Verge’ün aktardığı yazıda vakıf, pahalı bot ve “scraper” trafiğinin altyapıyı zorladığını, Wikipedia’nın arkasındaki teknolojiye ve açık kaynak yazılım ekibine yapılan yatırımın zaten toplam bütçenin yarısı kadar olduğunu belirtti. Otomatik trafikteki ani artışların kaynakların orantısız bir kısmını tüketme tehdidi taşıdığını ve zaman zaman yavaşlamalara ya da kesintilere yol açabildiğini söyledi. The Verge’e göre Wikimedia geçen ay, OpenAI’ın botlarının bu yılki bir kesintiye katkıda bulunmuş olabileceğini açıklamıştı."
+                }
+              ]
+            },
+            {
+              "subhead": "Vakıf nasıl idare ediyor?",
+              "blocks": [
+                {
+                  "text": "Ars Technica’ya göre vakıf yeni tedarikçiler buldu, fiyatlar daha da artmadan ekipmanı önceden aldı, toplu alım için sunucu yapılandırmalarını sadeleştirdi ve zaman zaman arzı daha az kısıtlı parçalar kullandı. Donanımı daha da birleştirmeyi, mümkün olan yerlerde konteynerleştirme ve sunucu sanallaştırmasını yaygınlaştırmayı planlıyor."
+                },
+                {
+                  "text": "Yeni makineleri ilk yıllarında kritik işlerde kullanıp ömürlerinin sonuna doğru daha az kritik görevlere kaydırmayı da düşünüyor. Ayrıca Microsoft, Meta ve Amazon gibi büyük şirketlerin, yapay zekâ sohbet botlarının dayandığı büyük dil modellerini (LLM) eğitmekte kullanılabilecek Wikipedia içeriğine yüksek hacimli erişim için doğrudan ödeme yapmasını istiyor. Vakıf, artan maliyetlerin önümüzdeki yıllarda harcamalarına “daha geniş etkileri” olacağını bekliyor."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Yıllık donanım alımı",
+              "value": "13 milyon $",
+              "source": "Wikimedia Vakfı, The Verge"
+            },
+            {
+              "label": "Önceki yıllarda",
+              "value": "4-5 milyon $",
+              "source": "Wikimedia Vakfı, The Verge"
+            },
+            {
+              "label": "Kendi sunucusu",
+              "value": "~2.500",
+              "source": "Ars Technica"
+            },
+            {
+              "label": "Bütçede teknolojinin payı",
+              "value": "~%50",
+              "source": "Wikimedia Vakfı, The Verge"
+            }
+          ],
+          "terms": [
+            {
+              "term": "scraper",
+              "note": "Web sayfalarını toplu halde kopyalayan program. Yapay zekâ şirketleri eğitim verisi toplamak için kullanıyor; bu da sunuculara yük bindiriyor."
+            },
+            {
+              "term": "sanallaştırma",
+              "note": "Tek bir fiziksel sunucuda birbirinden ayrı birkaç sanal makine çalıştırmak; aynı işi daha az makineyle yapmayı sağlar."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-15T16:46:04.000Z",
+          "sourceId": "the-verge-ai"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-15T18:49:20.000Z",
+          "sourceId": "ars-technica"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-15T18:49:20.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        }
+      ],
+      "image": {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Wikimedia-Foundation-server-1024x648.jpeg",
+        "sourceId": "ars-technica",
+        "sourceName": "Ars Technica",
+        "articleUrl": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/"
+      },
+      "sources": [
+        {
+          "sourceId": "the-verge-ai",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+          "confirms": true
+        },
+        {
+          "sourceId": "ars-technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-16T07:30:00+03:00",
+      "updatedAt": "2026-12-16T07:30:00+03:00"
+    },
+    {
+      "id": "fed82a17f3cf1723",
+      "section": "tech",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "FDA approves blood cancer test",
+          "title": "FDA approves Galleri blood test for dozens of cancers despite expert doubts",
+          "summary": {
+            "what": "The US Food and Drug Administration approved Grail’s Galleri, the first blood test that screens for many cancers at once, for people aged 50 and over.",
+            "why": "Most cancers have no screening test, but in trials Galleri missed most cancers and many of its positives were false, so experts doubt it saves lives.",
+            "next": "Grail is cutting the price from $950 to $800; Medicare will not cover it before 2029, and doctors say it must not replace mammograms or colonoscopies."
+          },
+          "body": [
+            {
+              "subhead": "A first for the regulator",
+              "blocks": [
+                {
+                  "text": "The FDA on Tuesday approved a blood test that looks for dozens of types of cancer in people aged 50 and older who have no symptoms, Ars Technica and The Guardian reported. It is the regulator’s first approval of a multi-cancer detection test. Galleri, made by California-based Grail, looks for cancer signals in cell-free DNA, fragments of DNA floating in the blood, by reading patterns of chemical tags called methylation. Grail says it can detect about 100 distinct cancer types."
+                },
+                {
+                  "quote": "Today’s approval is a landmark moment for cancer screening.",
+                  "speaker": "Michelle Tarver, FDA Center for Devices and Radiological Health",
+                  "sourceId": "ars-technica"
+                },
+                {
+                  "text": "The test has been sold without FDA approval since 2021 through a regulatory loophole, Ars Technica wrote. Grail said it will cut the price from $950 to $800 after approval; The Guardian put the usual price at about $700."
+                }
+              ]
+            },
+            {
+              "subhead": "What the trials found",
+              "blocks": [
+                {
+                  "text": "Experts have been wary because of the trial results. In the FDA’s review of a US and Canadian study, 303 of 21,418 people were diagnosed with cancer within 12 months, and Galleri had detected only 106 of them, a sensitivity of 35%, Ars Technica reported. A UK trial of more than 142,000 people, published in September in the New England Journal of Medicine, did not find fewer late-stage cancers among those screened."
+                },
+                {
+                  "quote": "It’s hard to see how they approved this. I don’t think this is really evidence-based.",
+                  "speaker": "Dr Ezekiel Emanuel, University of Pennsylvania",
+                  "sourceId": "guardian-world"
+                },
+                {
+                  "text": "Emanuel told The Guardian that in the data the test missed 60% of cancers and half of its positive results were false. For every 1,000 tests about nine come back positive, and half of those turn out to be cancer, according to research in Nature cited by The Guardian."
+                }
+              ]
+            },
+            {
+              "subhead": "Add-on, not substitute",
+              "blocks": [
+                {
+                  "text": "A “No Cancer Signal Detected” result does not rule cancer out, and the FDA said people who get one should keep following routine screening advice. Dr Larry Norton of Memorial Sloan Kettering told The Guardian that skipping mammograms or colonoscopies because of a normal result “would be a big mistake”, and that the test is hard to recommend for the general population."
+                },
+                {
+                  "text": "Epidemiologist Dr Celine Gounder advised treating it “as an add-on, not a substitute”, and asking a doctor what happens after a positive result before the blood is drawn. Approval could open the door to insurance coverage, but not soon: Medicare will not pay before 2029, and a government panel usually weighs in before private insurers cover preventive tests, The Guardian reported."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Cancers caught in FDA-reviewed study",
+              "value": "106 of 303",
+              "source": "FDA via Ars Technica"
+            },
+            {
+              "label": "Sensitivity in that study",
+              "value": "35%",
+              "source": "FDA via Ars Technica"
+            },
+            {
+              "label": "Approved for ages",
+              "value": "50+",
+              "source": "FDA via Ars Technica"
+            },
+            {
+              "label": "Cancer types Grail says it detects",
+              "value": "~100",
+              "source": "Grail via Ars Technica"
+            },
+            {
+              "label": "Medicare coverage not before",
+              "value": "2029",
+              "source": "The Guardian"
+            }
+          ],
+          "keyNumber": {
+            "label": "Galleri list price",
+            "unit": "$",
+            "before": 950,
+            "after": 800,
+            "source": "Grail via Ars Technica"
+          },
+          "terms": [
+            {
+              "term": "cell-free DNA",
+              "note": "Bits of DNA that cells shed into the bloodstream. Tumours shed some too, which is what the test looks for."
+            },
+            {
+              "term": "methylation",
+              "note": "Chemical tags on DNA that switch genes on or off. Cancer cells leave telltale patterns of them."
+            },
+            {
+              "term": "sensitivity",
+              "note": "The share of real cancers a test catches. At 35%, about two in three cancers in that study were missed."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "FDA kan testiyle kanser taramasını onayladı",
+          "title": "FDA, onlarca kanser türünü tarayan kan testi Galleri’yi onayladı; uzmanlar temkinli",
+          "summary": {
+            "what": "ABD Gıda ve İlaç Dairesi (FDA), Grail’in geliştirdiği ve birçok kanseri tek kan örneğiyle tarayan ilk test Galleri’yi 50 yaş ve üstü için onayladı.",
+            "why": "Çoğu kanserin tarama testi yok; ama denemelerde Galleri kanserlerin çoğunu kaçırdı ve pozitif sonuçların önemli kısmı yanlış çıktı.",
+            "next": "Grail fiyatı 950 dolardan 800 dolara indiriyor; Medicare 2029’dan önce ödemeyecek, doktorlar mamografi ve kolonoskopinin yerini tutmayacağını söylüyor."
+          },
+          "body": [
+            {
+              "subhead": "Kurumun ilk onayı",
+              "blocks": [
+                {
+                  "text": "Ars Technica ve The Guardian’ın haberine göre FDA salı günü, belirtisi olmayan 50 yaş ve üstü kişilerde onlarca kanser türünü arayan bir kan testini onayladı. Bu, kurumun çoklu kanser tespit testine verdiği ilk onay. Kaliforniya merkezli Grail’in ürettiği Galleri, kanda serbest dolaşan DNA parçalarında (hücre dışı DNA) “metilasyon” denen kimyasal işaret desenlerini okuyarak kanser sinyali arıyor. Grail testin yaklaşık 100 farklı kanser türünü saptayabildiğini söylüyor."
+                },
+                {
+                  "quote": "Bugünkü onay kanser taraması için dönüm noktası niteliğinde.",
+                  "speaker": "Michelle Tarver, FDA Tıbbi Cihaz ve Radyolojik Sağlık Merkezi",
+                  "sourceId": "ars-technica",
+                  "translated": true
+                },
+                {
+                  "text": "Ars Technica’ya göre test, düzenlemelerdeki bir boşluk sayesinde 2021’den beri FDA onayı olmadan satılıyordu. Grail onayın ardından fiyatı 950 dolardan 800 dolara indireceğini açıkladı; The Guardian ise testin genelde 700 dolar civarında satıldığını yazdı."
+                }
+              ]
+            },
+            {
+              "subhead": "Denemeler ne gösterdi?",
+              "blocks": [
+                {
+                  "text": "Uzmanlar deneme sonuçları nedeniyle temkinli. Ars Technica’ya göre FDA’nın incelediği ABD-Kanada çalışmasında 21.418 kişiden 303’üne 12 ay içinde kanser tanısı kondu; Galleri bunlardan yalnızca 106’sını yakaladı, yani testin duyarlılık oranı yüzde 35’te kaldı. 142 binden fazla kişinin katıldığı ve eylülde New England Journal of Medicine’de yayımlanan İngiltere denemesinde de taranan grupta ileri evre kanserlerin azalmadığı görüldü."
+                },
+                {
+                  "quote": "Bunu nasıl onayladıklarını anlamak zor. Bunun gerçekten kanıta dayalı olduğunu düşünmüyorum.",
+                  "speaker": "Dr. Ezekiel Emanuel, Pennsylvania Üniversitesi",
+                  "sourceId": "guardian-world",
+                  "translated": true
+                },
+                {
+                  "text": "Emanuel The Guardian’a verilerde testin kanserlerin yüzde 60’ını kaçırdığını, pozitif sonuçların yarısının da yanlış çıktığını söyledi. The Guardian’ın aktardığı Nature’daki araştırmaya göre her 1.000 testin yaklaşık dokuzu pozitif çıkıyor, bunların yarısı kanser oluyor."
+                }
+              ]
+            },
+            {
+              "subhead": "Ek test, yerine geçen değil",
+              "blocks": [
+                {
+                  "text": "“Kanser sinyali saptanmadı” sonucu kanseri dışlamıyor; FDA bu sonucu alanların rutin taramalara devam etmesi gerektiğini belirtti. Memorial Sloan Kettering’den Dr. Larry Norton The Guardian’a, normal sonuç yüzünden mamografi ya da kolonoskopiyi atlamanın “büyük bir hata” olacağını ve testi genel nüfusa önermenin zor olduğunu söyledi."
+                },
+                {
+                  "text": "Epidemiyolog Dr. Celine Gounder testin “yerine geçen değil, ek bir test” olarak görülmesini ve kan alınmadan önce doktora pozitif sonuçta ne olacağının sorulmasını önerdi. The Guardian’a göre onay sigorta kapsamının önünü açabilir ama yakında değil: Medicare 2029’dan önce ödemeyecek, özel sigortalar da önleyici testleri genelde bir hükümet kurulu görüş bildirdikten sonra karşılıyor."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "FDA çalışmasında yakalanan kanser",
+              "value": "303’te 106",
+              "source": "FDA, Ars Technica"
+            },
+            {
+              "label": "O çalışmadaki duyarlılık",
+              "value": "%35",
+              "source": "FDA, Ars Technica"
+            },
+            {
+              "label": "Onaylı yaş",
+              "value": "50+",
+              "source": "FDA, Ars Technica"
+            },
+            {
+              "label": "Grail’e göre saptanan tür",
+              "value": "~100",
+              "source": "Grail, Ars Technica"
+            },
+            {
+              "label": "Medicare kapsamı en erken",
+              "value": "2029",
+              "source": "The Guardian"
+            }
+          ],
+          "keyNumber": {
+            "label": "Galleri liste fiyatı",
+            "unit": "$",
+            "before": 950,
+            "after": 800,
+            "source": "Grail, Ars Technica"
+          },
+          "terms": [
+            {
+              "term": "hücre dışı DNA",
+              "note": "Hücrelerin kana bıraktığı DNA parçaları. Tümörler de bırakıyor; test bunların izini arıyor."
+            },
+            {
+              "term": "metilasyon",
+              "note": "Genleri açıp kapatan, DNA üzerindeki kimyasal işaretler. Kanser hücreleri bunlarda kendine özgü desenler bırakıyor."
+            },
+            {
+              "term": "duyarlılık",
+              "note": "Bir testin gerçek kanserlerin ne kadarını yakaladığı. Yüzde 35, o çalışmada her üç kanserden yaklaşık ikisinin kaçırıldığı anlamına geliyor."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-15T23:03:14.000Z",
+          "sourceId": "guardian-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-15T23:33:33.000Z",
+          "sourceId": "ars-technica"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-15T23:33:33.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        }
+      ],
+      "image": {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-1152x648.jpg",
+        "sourceId": "ars-technica",
+        "sourceName": "Ars Technica",
+        "articleUrl": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/"
+      },
+      "sources": [
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/blood-cancer-screening-fda",
+          "confirms": true
+        },
+        {
+          "sourceId": "ars-technica",
+          "url": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-16T07:30:00+03:00",
+      "updatedAt": "2026-12-16T07:30:00+03:00"
+    },
+    {
+      "id": "210921403214c304",
+      "section": "tech",
+      "sourceLanguage": "en",
+      "label": "single-source",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Allstate blames AI-driven cyberattacks",
+          "title": "Allstate admits weeks-long outage was caused by AI-driven cyberattacks",
+          "summary": {
+            "what": "US insurer Allstate told the SEC that the outage that hit its systems from 18 November was caused by what it now believes were AI-driven cyberattacks.",
+            "why": "Customers and agents were kept in the dark for weeks, and Allstate is one of several US insurers hit by attacks in recent weeks.",
+            "next": "Allstate is still investigating the scope of the attack, working with law enforcement and answering regulators, and says the financial impact is not material."
+          },
+          "body": [
+            {
+              "subhead": "What the filing says",
+              "blocks": [
+                {
+                  "text": "After telling employees that its large systems outage was “necessary”, Allstate admitted on Tuesday that it had been hit by a cyberattack, TechCrunch reported. In a new filing with the US Securities and Exchange Commission, the insurer said its systems had been struck by what it now believes were AI-driven cyberattacks, which forced it to take its applications offline and suspend access to other systems."
+                },
+                {
+                  "quote": "Beginning November 18, 2026, The Allstate Corporation identified periods of suspicious activity in its technology environment.",
+                  "speaker": "Allstate SEC filing",
+                  "sourceId": "techcrunch"
+                },
+                {
+                  "text": "The outage became public just before the US Thanksgiving holiday, when Allstate’s website stopped serving customers. The company says it is still investigating the “full scope, nature, and impact of the incident”, which are not yet known, but does not believe it had or will have a “material impact” on its financial condition."
+                }
+              ]
+            },
+            {
+              "subhead": "Agents left in the dark",
+              "blocks": [
+                {
+                  "text": "Allstate agents may see it differently, TechCrunch wrote. They lost business because of the outage and because of customer frustration over the company’s silence: customers were not told whether Allstate was under attack or whether their personal data was safe, could not reach their accounts, and found that their agents did not know what was going on either."
+                },
+                {
+                  "text": "Allstate says it will make good any losses that hit customers. In a recent internal meeting described to TechCrunch by sources, its leadership acknowledged that agencies had run up costs during the outage and offered them financial help, from a minimum of $500 to a maximum of $15,000 per agent, averaging about $2,000."
+                }
+              ]
+            },
+            {
+              "subhead": "The disclosure rule",
+              "blocks": [
+                {
+                  "text": "By law, US public companies must disclose a material cybersecurity incident in a Form 8-K filing with the SEC within four business days of deciding that it is material, meaning significant enough to matter to investors. Allstate filed nothing until now and, despite the payouts it has promised, still calls the impact immaterial, TechCrunch noted. The filing says the company is working with law enforcement and answering questions from regulators."
+                },
+                {
+                  "text": "Allstate is not alone. Insurer Athene said on Monday that hackers stole the personal information of a “substantial number” of people, MetLife has confirmed a breach after a November cyberattack, and Principal Financial says it is still recovering from an attack last week, TechCrunch reported."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Suspicious activity first seen",
+              "value": "18 Nov",
+              "source": "Allstate SEC filing via TechCrunch"
+            },
+            {
+              "label": "Help per agent, lowest",
+              "value": "$500",
+              "source": "TechCrunch sources"
+            },
+            {
+              "label": "Help per agent, highest",
+              "value": "$15,000",
+              "source": "TechCrunch sources"
+            },
+            {
+              "label": "Average help per agent",
+              "value": "~$2,000",
+              "source": "TechCrunch sources"
+            },
+            {
+              "label": "Deadline to disclose a material hack",
+              "value": "4 business days",
+              "source": "TechCrunch"
+            }
+          ],
+          "terms": [
+            {
+              "term": "Form 8-K",
+              "note": "A report US listed companies file with the SEC to tell investors about a major event, such as a serious hack, soon after it happens."
+            },
+            {
+              "term": "material",
+              "note": "In US securities law, significant enough that a reasonable investor would want to know about it."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Allstate: Kesintinin nedeni siber saldırı",
+          "title": "Allstate, kesintiye yapay zekâ destekli siber saldırıların yol açtığını kabul etti",
+          "summary": {
+            "what": "ABD’li sigorta şirketi Allstate, 18 Kasım’dan itibaren sistemlerini çökerten kesintinin yapay zekâ destekli siber saldırılardan kaynaklandığını SEC’e bildirdi.",
+            "why": "Müşteriler ve acenteler haftalarca bilgilendirilmedi; Allstate son haftalarda saldırıya uğrayan ABD’li sigortacılardan yalnızca biri.",
+            "next": "Allstate saldırının boyutunu araştırmayı sürdürüyor, kolluk kuvvetleriyle çalışıyor ve düzenleyicilerin sorularını yanıtlıyor; mali etkinin önemli olmadığını söylüyor."
+          },
+          "body": [
+            {
+              "subhead": "Bildirimde ne yazıyor?",
+              "blocks": [
+                {
+                  "text": "TechCrunch’ın haberine göre çalışanlarına büyük sistem kesintisinin “gerekli” olduğunu söyleyen Allstate, salı günü bir siber saldırıya uğradığını kabul etti. Şirket, ABD Menkul Kıymetler ve Borsa Komisyonu’na (SEC) yaptığı yeni bildirimde, sistemlerinin artık yapay zekâ destekli olduğuna inandığı siber saldırılarla vurulduğunu, bu yüzden uygulamalarını kapatıp diğer sistemlere erişimi askıya almak zorunda kaldığını açıkladı."
+                },
+                {
+                  "quote": "The Allstate Corporation, 18 Kasım 2026’dan itibaren teknoloji ortamında şüpheli hareketlilik dönemleri tespit etti.",
+                  "speaker": "Allstate’in SEC bildirimi",
+                  "sourceId": "techcrunch",
+                  "translated": true
+                },
+                {
+                  "text": "Kesinti, ABD’deki Şükran Günü tatilinin hemen öncesinde Allstate’in sitesi müşterilere hizmet veremez hale gelince duyuldu. Şirket olayın “tam kapsamını, niteliğini ve etkisini” hâlâ araştırdığını, bunların henüz bilinmediğini, ancak olayın mali durumu üzerinde “önemli bir etkisi” olmadığını ve olmayacağını düşündüğünü söylüyor."
+                }
+              ]
+            },
+            {
+              "subhead": "Karanlıkta kalan acenteler",
+              "blocks": [
+                {
+                  "text": "TechCrunch’a göre Allstate acenteleri farklı düşünebilir. Acenteler hem kesinti yüzünden hem de şirketin sessizliğinin müşterilerde yarattığı öfke yüzünden iş kaybetti: Müşterilere Allstate’in saldırı altında olup olmadığı ya da kişisel verilerinin güvende olup olmadığı söylenmedi, hesaplarına erişemediler, aradıkları acenteler de ne olduğunu bilmiyordu."
+                },
+                {
+                  "text": "Allstate müşterilerin uğradığı zararları karşılayacağını söylüyor. TechCrunch’a kaynakların aktardığı yakın tarihli bir iç toplantıda yönetim, acentelerin kesinti sırasında masraf yaptığını kabul edip acente başına en az 500, en fazla 15.000, ortalama 2.000 dolar civarında mali destek önerdi."
+                }
+              ]
+            },
+            {
+              "subhead": "Bildirim kuralı",
+              "blocks": [
+                {
+                  "text": "ABD yasalarına göre halka açık şirketler önemli bir siber güvenlik olayını, önemli olduğuna karar verdikten sonraki dört iş günü içinde SEC’e Form 8-K ile bildirmek zorunda. Önemli, yatırımcılar açısından dikkate alınacak kadar ciddi demek. TechCrunch’a göre Allstate şimdiye kadar hiçbir bildirim yapmadı ve vaat ettiği ödemelere rağmen etkiyi hâlâ önemsiz sayıyor. Bildirime göre şirket kolluk kuvvetleriyle çalışıyor ve düzenleyicilerin sorularını yanıtlıyor."
+                },
+                {
+                  "text": "Allstate yalnız değil. TechCrunch’a göre sigorta şirketi Athene pazartesi günü bilgisayar korsanlarının “önemli sayıda” kişinin kişisel bilgilerini çaldığını açıkladı, MetLife kasımdaki bir saldırının ardından veri ihlalini doğruladı, Principal Financial ise geçen haftaki saldırının etkilerini hâlâ gidermeye çalışıyor."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "İlk şüpheli hareketlilik",
+              "value": "18 Kasım",
+              "source": "Allstate SEC bildirimi, TechCrunch"
+            },
+            {
+              "label": "Acente başına en az destek",
+              "value": "500 $",
+              "source": "TechCrunch kaynakları"
+            },
+            {
+              "label": "Acente başına en fazla destek",
+              "value": "15.000 $",
+              "source": "TechCrunch kaynakları"
+            },
+            {
+              "label": "Ortalama destek",
+              "value": "~2.000 $",
+              "source": "TechCrunch kaynakları"
+            },
+            {
+              "label": "Önemli saldırıyı bildirme süresi",
+              "value": "4 iş günü",
+              "source": "TechCrunch"
+            }
+          ],
+          "terms": [
+            {
+              "term": "Form 8-K",
+              "note": "ABD’de borsada işlem gören şirketlerin ciddi bir siber saldırı gibi büyük olayları yatırımcılara duyurmak için SEC’e verdiği rapor."
+            },
+            {
+              "term": "SEC",
+              "note": "ABD Menkul Kıymetler ve Borsa Komisyonu; borsadaki şirketleri ve yatırımcıya yapılan açıklamaları denetleyen kurum."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-15T23:48:41.000Z",
+          "sourceId": "techcrunch"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-16T07:30:00+03:00",
+      "updatedAt": "2026-12-16T07:30:00+03:00"
+    },
+    {
+      "id": "e261b0e5a52f9bde",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "continues": "14a19dd2f5eaaa76",
+      "versions": {
+        "en": {
+          "shortTitle": "Trump: Zelensky does not want deal",
+          "title": "Trump ends G20 saying Putin wants a deal but Zelensky does not",
+          "news": "Closing the G20, Trump said Putin wants a deal and Zelensky does not, and told Zelensky to step down if he is willing, as missiles hit Kyiv.",
+          "summary": {
+            "what": "At the close of the G20 in Miami, Trump said he believes Russia wants a deal to end the war in Ukraine but Volodymyr Zelensky does not.",
+            "why": "Putin was invited to address the summit by video while Zelensky was not, and the final declaration left Ukraine out, to Macron’s regret.",
+            "next": "Zelensky meets Macron in Paris on Wednesday to talk about air defence; the next stages of the prisoner swap are due soon."
+          },
+          "body": [
+            {
+              "subhead": "Trump’s closing words",
+              "blocks": [
+                {
+                  "text": "Donald Trump ended the two-day G20 summit at his golf resort in Miami on Tuesday with a press conference in which he said he did not believe Zelensky wanted a deal to end the war, but that Moscow did, France 24 and the BBC reported."
+                },
+                {
+                  "quote": "I don’t believe that Zelensky wants to make a deal.",
+                  "speaker": "Donald Trump",
+                  "sourceId": "france-24"
+                },
+                {
+                  "text": "Asked about a Reuters interview in which Zelensky said he was ready to step aside and not run in future elections if Russia agreed to stop the war, Trump said: “Well, then he should do it. Let him do it.” He also said Zelensky “should go through an election”, France 24 reported. “I’m here to make peace,” Trump said, adding that his relationship with Putin was “a positive, not a negative”."
+                },
+                {
+                  "text": "Earlier in the day, Trump said Putin and Zelensky should meet, pointing to the peace deal he brokered between Armenia and Azerbaijan, Euronews reported. “President Putin and President Zelenskyy should do the same thing. It could take 10 minutes,” he said. Asked about European criticism, he said “it takes two to tango”, according to The Guardian."
+                }
+              ]
+            },
+            {
+              "subhead": "Zelensky’s answer",
+              "blocks": [
+                {
+                  "text": "In the Reuters interview, carried by France 24, Zelensky rejected Putin’s claim, repeated at the G20 on Monday, that the Ukrainian government is illegitimate, calling it an excuse for Moscow to drag out the war. He said Trump had asked him last week to go to Moscow for talks with Putin, but he had ruled that out and was open to talks at any neutral venue."
+                },
+                {
+                  "text": "On Tuesday evening, Russian missiles struck Kyiv, killing at least seven people and injuring 10, France 24 reported. The same day, Russia and Ukraine completed the first stage of the war’s largest prisoner exchange, with 500 prisoners of war freed on each side, Euronews reported."
+                }
+              ]
+            },
+            {
+              "subhead": "Putin in, Zelensky out",
+              "blocks": [
+                {
+                  "text": "Putin addressed leaders by video at Trump’s invitation, while Zelensky was not invited, Al Jazeera reported. “The fact that he’s there and that Zelenskyy is not, frankly, is the headline of this summit, and deservedly so,” Michael Carpenter, a former Biden national security official, told the network. Trump pointed to Russia’s G20 membership and Ukraine’s lack of it, although non-members such as Poland and Qatar were invited and founding member South Africa was left out."
+                },
+                {
+                  "text": "Putin has not attended a summit in person; an ICC arrest warrant issued in March 2023 has complicated his travel, Al Jazeera noted. French President Emmanuel Macron said he regretted that the summit’s final declaration did not mention Ukraine."
+                },
+                {
+                  "quote": "I regret that this declaration... does not mention Ukraine. I think it was necessary to mention it.",
+                  "speaker": "Emmanuel Macron",
+                  "sourceId": "france-24"
+                },
+                {
+                  "text": "Zelensky is due to meet Macron in Paris on Wednesday to discuss strengthening Ukraine’s air defences, Al Jazeera reported."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Killed in Kyiv missile strike",
+              "value": "7+",
+              "source": "France 24"
+            },
+            {
+              "label": "POWs freed by each side on day one",
+              "value": "500",
+              "source": "Euronews"
+            },
+            {
+              "label": "Putin ICC warrant issued",
+              "value": "Mar 2023",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Zelensky meets Macron",
+              "value": "16 Dec",
+              "source": "Al Jazeera"
+            }
+          ],
+          "terms": [
+            {
+              "term": "ICC",
+              "note": "The International Criminal Court in The Hague. Its 2023 warrant for Putin means member states should arrest him if he visits."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Trump: Putin anlaşma istiyor, Zelenski istemiyor",
+          "title": "Trump G20’yi kapatırken: Putin anlaşma istiyor, Zelenski istemiyor",
+          "news": "Trump G20’yi kapatırken Putin’in anlaşma istediğini, Zelenski’nin istemediğini söyledi ve Zelenski’ye istiyorsa çekilmesini önerdi; Kiev’e füze saldırısı oldu.",
+          "summary": {
+            "what": "Trump Miami’deki G20 zirvesinin kapanışında Rusya’nın Ukrayna’daki savaşı bitirecek bir anlaşma istediğine, Volodimir Zelenski’nin ise istemediğine inandığını söyledi.",
+            "why": "Putin zirveye video bağlantısıyla davet edildi, Zelenski davet edilmedi; sonuç bildirgesi de Ukrayna’dan söz etmedi, Macron bundan üzüntü duydu.",
+            "next": "Zelenski hava savunmasını görüşmek için çarşamba günü Paris’te Macron’la buluşacak; esir takasının sonraki aşamaları da yakında yapılacak."
+          },
+          "body": [
+            {
+              "subhead": "Trump’ın kapanış sözleri",
+              "blocks": [
+                {
+                  "text": "France 24 ve BBC’nin haberine göre Donald Trump, Miami’deki golf tesisinde düzenlenen iki günlük G20 zirvesini salı günü bir basın toplantısıyla kapattı. Trump, Zelenski’nin savaşı bitirecek bir anlaşma istediğine inanmadığını, Moskova’nın ise istediğini söyledi."
+                },
+                {
+                  "quote": "Zelenski’nin anlaşma yapmak istediğine inanmıyorum.",
+                  "speaker": "Donald Trump",
+                  "sourceId": "france-24",
+                  "translated": true
+                },
+                {
+                  "text": "France 24’e göre Trump, Zelenski’nin Reuters’a verdiği ve Rusya savaşı durdurursa görevden çekilip gelecek seçimlerde aday olmamaya hazır olduğunu söylediği röportaj sorulduğunda “O zaman yapsın. Bırakın yapsın” dedi. Zelenski’nin “seçime gitmesi gerektiğini” de söyledi. Trump “Ben barış yapmak için buradayım” dedi ve Putin’le ilişkisinin “olumsuz değil, olumlu” olduğunu ekledi."
+                },
+                {
+                  "text": "Euronews’e göre Trump günün erken saatlerinde, arabuluculuk yaptığı Ermenistan-Azerbaycan barışını örnek göstererek Putin ile Zelenski’nin görüşmesi gerektiğini söyledi: “Başkan Putin ve Başkan Zelenski de aynısını yapmalı. 10 dakika sürebilir.” The Guardian’a göre Avrupalıların eleştirilerine ise “Tango iki kişiyle yapılır” diye karşılık verdi."
+                }
+              ]
+            },
+            {
+              "subhead": "Zelenski’nin yanıtı",
+              "blocks": [
+                {
+                  "text": "France 24’ün aktardığı Reuters röportajında Zelenski, Putin’in pazartesi günü G20’de yinelediği Ukrayna hükümetinin meşru olmadığı iddiasını reddetti ve bunu Moskova’nın savaşı uzatma bahanesi olarak niteledi. Trump’ın geçen hafta kendisinden Putin’le görüşmek için Moskova’ya gitmesini istediğini, bunu reddettiğini ve tarafsız herhangi bir yerde görüşmeye açık olduğunu söyledi."
+                },
+                {
+                  "text": "France 24’e göre salı akşamı Rus füzeleri Kiev’i vurdu; en az yedi kişi öldü, 10 kişi yaralandı. Euronews’e göre aynı gün Rusya ve Ukrayna, savaşın en büyük esir takasının ilk aşamasını tamamladı ve iki taraf 500’er savaş esirini serbest bıraktı."
+                }
+              ]
+            },
+            {
+              "subhead": "Putin içeride, Zelenski dışarıda",
+              "blocks": [
+                {
+                  "text": "Al Jazeera’ya göre Putin, Trump’ın davetiyle liderlere video bağlantısıyla seslendi, Zelenski ise davet edilmedi. Eski Biden yönetiminden Michael Carpenter kanala, “Açıkçası onun orada olması ve Zelenski’nin olmaması bu zirvenin manşeti ve bunu hak ediyor” dedi. Trump, Rusya’nın G20 üyesi olduğunu, Ukrayna’nın olmadığını gerekçe gösterdi; ancak Polonya ve Katar gibi üye olmayan ülkeler davet edilirken kurucu üye Güney Afrika dışarıda bırakıldı."
+                },
+                {
+                  "text": "Al Jazeera’ya göre Putin zirvelere bizzat katılmıyor; Mart 2023’te çıkarılan UCM tutuklama kararı seyahatlerini zorlaştırıyor. Fransa Cumhurbaşkanı Emmanuel Macron, zirvenin sonuç bildirgesinde Ukrayna’dan söz edilmemesinden üzüntü duyduğunu söyledi."
+                },
+                {
+                  "quote": "Bu bildirgenin... Ukrayna’dan söz etmemesinden üzüntü duyuyorum. Bence söz edilmesi gerekiyordu.",
+                  "speaker": "Emmanuel Macron",
+                  "sourceId": "france-24",
+                  "translated": true
+                },
+                {
+                  "text": "Al Jazeera’ya göre Zelenski, Ukrayna’nın hava savunmasını güçlendirmeyi görüşmek için çarşamba günü Paris’te Macron’la buluşacak."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Kiev’deki füze saldırısında ölen",
+              "value": "7+",
+              "source": "France 24"
+            },
+            {
+              "label": "İlk gün her taraftan bırakılan esir",
+              "value": "500",
+              "source": "Euronews"
+            },
+            {
+              "label": "Putin için UCM kararı",
+              "value": "Mart 2023",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Zelenski-Macron görüşmesi",
+              "value": "16 Aralık",
+              "source": "Al Jazeera"
+            }
+          ],
+          "terms": [
+            {
+              "term": "UCM",
+              "note": "Lahey’deki Uluslararası Ceza Mahkemesi. 2023’te Putin hakkında çıkardığı karar, üye ülkelerin onu topraklarına gelirse tutuklaması gerektiği anlamına geliyor."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-15T18:57:08.000Z",
+          "sourceId": "euronews-en"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-15T20:04:26.000Z",
+          "sourceId": "al-jazeera"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-15T20:04:26.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-15T21:25:25.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-16T02:34:59.000Z",
+          "sourceId": "bbc-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-16T02:59:30.000Z",
+          "sourceId": "guardian-world"
+        }
+      ],
+      "image": {
+        "url": "https://s.france24.com/media/display/eaa95fce-f8c9-11f1-9b43-c96e65c7c051/w:1024/p:16x9/2026-12-15T191711Z-416147303-RC2G8PADOJCP-RTRMADP-3-UKRAINE-CRISIS-ZELENSKIY.jpg",
+        "sourceId": "france-24",
+        "sourceName": "France 24",
+        "articleUrl": "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war"
+      },
+      "sources": [
+        {
+          "sourceId": "euronews-en",
+          "url": "https://www.euronews.com/2026/12/15/trump-says-zelenskyy-and-putin-should-meet-for-talks-on-ending-ukraine-war",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20?traffic_source=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-16T07:30:00+03:00",
+      "updatedAt": "2026-12-16T07:30:00+03:00"
+    },
+    {
+      "id": "1f89c3b79d735368",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Agent charged over Pretti killing",
+          "title": "Border Patrol agent charged with murder over killing of nurse Alex Pretti",
+          "summary": {
+            "what": "Minnesota prosecutors charged Border Patrol agent Jesus Ochoa, 44, with second-degree murder over the January shooting of nurse Alex Pretti in Minneapolis.",
+            "why": "Pretti was one of two US citizens killed by federal agents during the Minnesota immigration crackdown; it is the first criminal charge in either death.",
+            "next": "A nationwide warrant has been issued for Ochoa; a second agent who fired two shots is still under investigation."
+          },
+          "body": [
+            {
+              "subhead": "The charges",
+              "blocks": [
+                {
+                  "text": "The Hennepin County attorney, Mary Moriarty, on Tuesday charged Jesus Ochoa, a 44-year-old US Customs and Border Protection agent from Texas, over the killing of Alex Pretti, The Guardian and Al Jazeera reported. Ochoa faces two counts of second-degree murder, one intentional and one unintentional, and a nationwide arrest warrant has been issued for him, according to Al Jazeera."
+                },
+                {
+                  "text": "Pretti, a 37-year-old intensive care nurse, was killed on 24 January in south Minneapolis during Operation Metro Surge, the Trump administration’s immigration crackdown in Minnesota. He was protesting and filming agents when he was shot."
+                }
+              ]
+            },
+            {
+              "subhead": "What the complaint says",
+              "blocks": [
+                {
+                  "text": "An autopsy found Pretti was shot 10 times within five seconds, eight of the shots fired by Ochoa, the criminal complaint says, according to Euronews. Another officer had already disarmed Pretti, “who was on his knees, holding his phone in one hand and his glasses in the other”, when Ochoa opened fire, and at least two agents were holding his upper body."
+                },
+                {
+                  "text": "Videos showed Pretti stepping between an officer and a woman the officer had pushed, The Guardian reported. An agent sprayed him with a chemical irritant and pulled him into the street by his hood. When his coat rode up on the ground, his holstered gun was visible; an agent removed it. Ochoa was the only agent involved who was not wearing a body camera, the complaint alleges. “At 9:01:08, Mr Pretti said his apparent last words: ‘We didn’t do anything,’” it says."
+                },
+                {
+                  "text": "A second agent, Raymundo Gutierrez, is alleged to have fired two shots but has not been charged; prosecutors say the investigation into him continues, Al Jazeera reported. The charges draw on previously undisclosed interviews with federal agents, some of whom said they did not see Pretti as an immediate threat."
+                }
+              ]
+            },
+            {
+              "subhead": "Reactions",
+              "blocks": [
+                {
+                  "text": "The Department of Homeland Security dismissed the charges on social media as “politically motivated retaliation” and blamed Minnesota’s sanctuary policies, The Guardian reported. Minneapolis Mayor Jacob Frey said Pretti had “dedicated his life to caring for others and died trying to protect his Minneapolis neighbors”."
+                },
+                {
+                  "quote": "Today’s charges are an important step toward justice for his family and our city.",
+                  "speaker": "Jacob Frey, mayor of Minneapolis",
+                  "sourceId": "euronews-en"
+                },
+                {
+                  "text": "Governor Tim Walz called it a “step towards justice” and wrote that it “must never happen again”, Euronews reported. Renee Good, a 37-year-old mother of three, was killed by an ICE officer earlier in January; that officer has not been charged, Wired reported."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Shots that hit Pretti",
+              "value": "10",
+              "source": "Criminal complaint via Euronews"
+            },
+            {
+              "label": "Fired by Ochoa",
+              "value": "8",
+              "source": "Criminal complaint via Euronews"
+            },
+            {
+              "label": "Seconds it took",
+              "value": "5",
+              "source": "Criminal complaint via Euronews"
+            },
+            {
+              "label": "Date of the killing",
+              "value": "24 Jan",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Murder counts",
+              "value": "2",
+              "source": "Al Jazeera"
+            }
+          ],
+          "place": {
+            "name": "Minneapolis",
+            "lat": 44.98,
+            "lon": -93.27,
+            "region": "Minnesota, United States"
+          },
+          "terms": [
+            {
+              "term": "second-degree murder",
+              "note": "In Minnesota, killing someone intentionally but without planning, or unintentionally while committing another serious crime."
+            },
+            {
+              "term": "sanctuary",
+              "note": "Local policies that limit how far city or state police help federal immigration agents."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Pretti cinayetinde ajana suçlama",
+          "title": "Hemşire Alex Pretti’yi öldüren sınır ajanına cinayet suçlaması",
+          "summary": {
+            "what": "Minnesota savcılığı, hemşire Alex Pretti’yi ocak ayında Minneapolis’te vuran 44 yaşındaki sınır ajanı Jesus Ochoa’yı ikinci derece cinayetle suçladı.",
+            "why": "Pretti, Minnesota’daki göçmen operasyonunda federal ajanların öldürdüğü iki ABD vatandaşından biriydi; iki ölümde de ilk ceza suçlaması bu.",
+            "next": "Ochoa hakkında ülke çapında yakalama kararı çıkarıldı; iki el ateş eden ikinci ajan hakkındaki soruşturma sürüyor."
+          },
+          "body": [
+            {
+              "subhead": "Suçlama",
+              "blocks": [
+                {
+                  "text": "The Guardian ve Al Jazeera’nın haberine göre Hennepin County Başsavcısı Mary Moriarty salı günü, Teksaslı 44 yaşındaki ABD Gümrük ve Sınır Koruma ajanı Jesus Ochoa’yı Alex Pretti’nin ölümü nedeniyle suçladı. Al Jazeera’ya göre Ochoa, biri kasıtlı biri kasıtsız iki ayrı ikinci derece cinayet suçlamasıyla karşı karşıya; hakkında ülke çapında yakalama kararı çıkarıldı."
+                },
+                {
+                  "text": "37 yaşındaki yoğun bakım hemşiresi Pretti, 24 Ocak’ta Minneapolis’in güneyinde, Trump yönetiminin Minnesota’daki göçmen operasyonu Operation Metro Surge sırasında öldürüldü. Vurulduğunda ajanları protesto ediyor ve kayda alıyordu."
+                }
+              ]
+            },
+            {
+              "subhead": "Suçlama belgesinde ne var?",
+              "blocks": [
+                {
+                  "text": "Euronews’e göre suçlama belgesinde otopsinin Pretti’nin beş saniye içinde 10 kurşunla vurulduğunu, bunların sekizini Ochoa’nın attığını ortaya koyduğu belirtiliyor. Ochoa ateş açtığında bir başka görevli Pretti’nin silahını çoktan almıştı; Pretti “dizlerinin üzerindeydi, bir elinde telefonu, diğerinde gözlükleri vardı” ve en az iki ajan onu üst bedeninden tutuyordu."
+                },
+                {
+                  "text": "The Guardian’a göre görüntülerde Pretti’nin bir görevli ile görevlinin ittiği bir kadının arasına girdiği görülüyor. Bir ajan yüzüne kimyasal sprey sıktı ve onu kapüşonundan çekerek yola sürükledi. Yerdeyken montu sıyrılınca belindeki kılıfta silahı göründü; bir ajan silahı aldı. Suçlama belgesine göre olaya karışan ajanlar arasında yaka kamerası takmayan tek kişi Ochoa’ydı. Belgede “Saat 9:01:08’de Bay Pretti’nin son sözleri gibi görünen sözleri: ‘Hiçbir şey yapmadık’” ifadesi yer alıyor."
+                },
+                {
+                  "text": "Al Jazeera’ya göre iki el ateş ettiği öne sürülen ikinci ajan Raymundo Gutierrez suçlanmadı; savcılar hakkındaki soruşturmanın sürdüğünü söylüyor. Suçlamalar, bazıları Pretti’yi acil bir tehdit olarak görmediğini söyleyen federal ajanlarla daha önce açıklanmamış görüşmelere dayanıyor."
+                }
+              ]
+            },
+            {
+              "subhead": "Tepkiler",
+              "blocks": [
+                {
+                  "text": "The Guardian’a göre İç Güvenlik Bakanlığı sosyal medyada suçlamaları “siyasi motivasyonlu misilleme” olarak niteledi ve Minnesota’nın “sığınak” politikalarını suçladı. Minneapolis Belediye Başkanı Jacob Frey, Pretti’nin “hayatını başkalarına bakmaya adadığını ve Minneapolisli komşularını korumaya çalışırken öldüğünü” söyledi."
+                },
+                {
+                  "quote": "Bugünkü suçlamalar, ailesi ve şehrimiz için adalete doğru önemli bir adım.",
+                  "speaker": "Jacob Frey, Minneapolis Belediye Başkanı",
+                  "sourceId": "euronews-en",
+                  "translated": true
+                },
+                {
+                  "text": "Euronews’e göre Vali Tim Walz da suçlamayı “adalete doğru bir adım” olarak niteledi ve bunun “bir daha asla yaşanmaması gerektiğini” yazdı. Wired’ın hatırlattığına göre üç çocuk annesi 37 yaşındaki Renee Good da ocak başında bir ICE görevlisi tarafından öldürülmüştü; o görevli suçlanmadı."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Pretti’ye isabet eden kurşun",
+              "value": "10",
+              "source": "Suçlama belgesi, Euronews"
+            },
+            {
+              "label": "Ochoa’nın attığı",
+              "value": "8",
+              "source": "Suçlama belgesi, Euronews"
+            },
+            {
+              "label": "Geçen süre (saniye)",
+              "value": "5",
+              "source": "Suçlama belgesi, Euronews"
+            },
+            {
+              "label": "Ölüm tarihi",
+              "value": "24 Ocak",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Cinayet suçlaması",
+              "value": "2",
+              "source": "Al Jazeera"
+            }
+          ],
+          "place": {
+            "name": "Minneapolis",
+            "lat": 44.98,
+            "lon": -93.27,
+            "region": "Minnesota, ABD"
+          },
+          "terms": [
+            {
+              "term": "ikinci derece cinayet",
+              "note": "Minnesota hukukunda birini planlamadan kasıtla ya da ağır bir suç işlerken kasıtsız öldürmek."
+            },
+            {
+              "term": "sığınak",
+              "note": "Yerel polisin federal göçmenlik ajanlarına ne ölçüde yardım edeceğini sınırlayan şehir ya da eyalet politikaları."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-15T20:01:22.000Z",
+          "sourceId": "wired"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-15T20:02:01.000Z",
+          "sourceId": "scmp-world"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-15T20:02:01.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-15T21:05:12.000Z",
+          "sourceId": "euronews-en"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-15T22:03:24.000Z",
+          "sourceId": "al-jazeera"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-15T22:18:24.000Z",
+          "sourceId": "guardian-world"
+        }
+      ],
+      "image": {
+        "url": "https://media.wired.com/photos/6b2164286a2ca0fdd70b4c2f/master/pass/GettyImages-2263567035.jpg",
+        "sourceId": "wired",
+        "sourceName": "Wired",
+        "articleUrl": "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/"
+      },
+      "sources": [
+        {
+          "sourceId": "wired",
+          "url": "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/",
+          "confirms": true
+        },
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378225/immigration-officer-charged-killing-us-citizen-alex-pretti-during-trump-crackdown",
+          "confirms": true
+        },
+        {
+          "sourceId": "euronews-en",
+          "url": "https://www.euronews.com/2026/12/15/us-immigration-officer-charged-over-fatal-shooting-of-nurse-alex-pretti",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/15/us-immigration-agent-who-shot-alex-pretti-charged-with-second-degree-murder?traffic_source=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-16T07:30:00+03:00",
+      "updatedAt": "2026-12-16T07:30:00+03:00"
+    },
+    {
+      "id": "a3e06395f55a444e",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Europe starts own astronaut programme",
+          "title": "Europe puts €260m into its first human spaceflight programme, without Nasa",
+          "summary": {
+            "what": "European Space Agency ministers meeting in Rome approved a €260m first step towards flying European astronauts on European rockets.",
+            "why": "Europe depends on Nasa and SpaceX to reach space, and several joint projects with the US have been cancelled or paused.",
+            "next": "ESA will draw up detailed plans; ministers decide in two years whether to fund the full €10bn, ten-year programme."
+          },
+          "body": [
+            {
+              "subhead": "A first step",
+              "blocks": [
+                {
+                  "text": "Ministers from member states of the European Space Agency (ESA), including the UK, agreed in Rome on Tuesday to start developing Europe’s first human spaceflight programme, The Guardian reported. They approved a €260m fund, money originally earmarked for joint programmes with Nasa that have been paused amid budget cuts and policy shifts under Donald Trump’s administration."
+                },
+                {
+                  "text": "The vote authorises ESA to draw up a concrete plan that could eventually let it send its own astronauts into space, first into low Earth orbit and later to the Moon, on its own rockets, the BBC reported. The resolution also calls for a launch vehicle able to carry heavy cargo into orbit, which would reduce dependence on SpaceX. Ministers will decide in two years whether to approve the full plan, which would cost €10bn over ten years, paid by member countries."
+                }
+              ]
+            },
+            {
+              "subhead": "“A historic decision”",
+              "blocks": [
+                {
+                  "quote": "Europe has made a historic decision.",
+                  "speaker": "Josef Aschbacher, ESA director general",
+                  "sourceId": "guardian-world"
+                },
+                {
+                  "text": "Aschbacher said the agency now had a mandate to develop “autonomous European capabilities in space exploration”, with its own crew transport vehicle for astronauts and more robotic exploration, The Guardian reported."
+                },
+                {
+                  "quote": "If we stand still, we risk losing industrial opportunities, strategic influence and the freedom to act independently.",
+                  "speaker": "Josef Aschbacher",
+                  "sourceId": "guardian-world"
+                },
+                {
+                  "text": "Plans include studying a European orbital outpost or access to commercial space stations after the International Space Station is retired; the ISS is due to be brought down by 2030. Simeon Barber of the Open University told the BBC the vote set a new direction but that “the big decisions, however, will be in a year’s time”."
+                }
+              ]
+            },
+            {
+              "subhead": "Why now",
+              "blocks": [
+                {
+                  "text": "Europe has never sent astronauts up on its own, The Guardian noted. Its last attempt at a crewed vehicle, the Hermes space plane meant to rival Nasa’s space shuttle, was abandoned in 1992 amid rising costs after the Challenger disaster. ESA built the service module of the Orion capsule that flew around the Moon in April, the BBC reported, but plans for a lunar space station were dropped after Nasa cancelled the project."
+                },
+                {
+                  "text": "Space has become a strategic sector for growth and security, dominated by the US, Russia and China, with India expected to join them, The Guardian wrote. The commercialisation of space by tycoons such as Elon Musk, and concerns over Russia’s military space plans, have exposed gaps in Europe’s own."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "First-stage fund",
+              "value": "€260m",
+              "source": "The Guardian"
+            },
+            {
+              "label": "Full programme cost",
+              "value": "€10bn",
+              "source": "BBC, The Guardian"
+            },
+            {
+              "label": "Length of the programme",
+              "value": "10 years",
+              "source": "BBC"
+            },
+            {
+              "label": "ISS due to be brought down",
+              "value": "by 2030",
+              "source": "The Guardian"
+            },
+            {
+              "label": "Hermes space plane abandoned",
+              "value": "1992",
+              "source": "The Guardian"
+            }
+          ],
+          "place": {
+            "name": "Rome",
+            "lat": 41.9,
+            "lon": 12.5,
+            "region": "Italy"
+          },
+          "terms": [
+            {
+              "term": "low Earth orbit",
+              "note": "The band of orbits closest to Earth, where the ISS flies. The first and easiest goal for a crewed programme."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Avrupa kendi astronot programını başlatıyor",
+          "title": "Avrupa, NASA’sız ilk insanlı uzay programına 260 milyon avro ayırdı",
+          "summary": {
+            "what": "Avrupa Uzay Ajansı (ESA) bakanları Roma’da, Avrupalı astronotları Avrupa roketleriyle uzaya göndermeye yönelik 260 milyon avroluk ilk adımı onayladı.",
+            "why": "Avrupa uzaya çıkmak için NASA’ya ve SpaceX’e bağımlı; ABD ile ortak projelerin bir kısmı iptal edildi ya da askıya alındı.",
+            "next": "ESA ayrıntılı planları hazırlayacak; bakanlar 10 yıllık, 10 milyar avroluk programın tamamına iki yıl sonra karar verecek."
+          },
+          "body": [
+            {
+              "subhead": "İlk adım",
+              "blocks": [
+                {
+                  "text": "The Guardian’ın haberine göre aralarında İngiltere’nin de bulunduğu Avrupa Uzay Ajansı (ESA) üyesi ülkelerin bakanları salı günü Roma’da Avrupa’nın ilk insanlı uzay uçuşu programını geliştirmeye başlama kararı aldı. Bakanlar 260 milyon avroluk bir fonu onayladı. Bu para aslında Trump yönetimindeki bütçe kesintileri ve politika değişiklikleri nedeniyle askıya alınan NASA ile ortak programlara ayrılmıştı."
+                },
+                {
+                  "text": "BBC’ye göre karar, ESA’ya kendi astronotlarını kendi roketleriyle önce alçak Dünya yörüngesine, ardından Ay’a gönderebilecek somut bir plan hazırlama yetkisi veriyor. Karar ayrıca ağır yükleri yörüngeye taşıyabilecek, SpaceX’e bağımlılığı azaltacak bir fırlatma aracı da istiyor. Bakanlar, maliyeti on yılda 10 milyar avroyu bulacak ve üye ülkelerce karşılanacak planın tamamını iki yıl sonra onaylayıp onaylamamaya karar verecek."
+                }
+              ]
+            },
+            {
+              "subhead": "“Tarihi bir karar”",
+              "blocks": [
+                {
+                  "quote": "Avrupa tarihi bir karar verdi.",
+                  "speaker": "Josef Aschbacher, ESA Genel Direktörü",
+                  "sourceId": "guardian-world",
+                  "translated": true
+                },
+                {
+                  "text": "The Guardian’a göre Aschbacher, ajansın artık uzay keşfinde “özerk Avrupa kabiliyetleri” geliştirme yetkisine sahip olduğunu, astronotlar için kendi mürettebat taşıma aracını yapacağını ve robotik keşfi artıracağını söyledi."
+                },
+                {
+                  "quote": "Yerimizde durursak sanayi fırsatlarını, stratejik etkimizi ve bağımsız hareket etme özgürlüğümüzü kaybetme riskiyle karşı karşıya kalırız.",
+                  "speaker": "Josef Aschbacher",
+                  "sourceId": "guardian-world",
+                  "translated": true
+                },
+                {
+                  "text": "Planlar arasında Uluslararası Uzay İstasyonu (ISS) emekliye ayrıldıktan sonra bir Avrupa yörünge üssü ya da ticari istasyonlara erişim seçeneklerinin incelenmesi var; ISS’in 2030’a kadar yörüngeden indirilmesi planlanıyor. Open University’den Simeon Barber BBC’ye kararın yeni bir yön belirlediğini, ama “asıl büyük kararların bir yıl sonra verileceğini” söyledi."
+                }
+              ]
+            },
+            {
+              "subhead": "Neden şimdi?",
+              "blocks": [
+                {
+                  "text": "The Guardian’a göre Avrupa hiçbir zaman kendi başına astronot göndermedi. İnsanlı araç için son girişimi olan ve NASA’nın uzay mekiğine rakip olması planlanan Hermes uzay uçağı, Challenger faciasının ardından artan maliyetler nedeniyle 1992’de rafa kaldırıldı. BBC’ye göre ESA, nisanda Ay’ın çevresinde dolaşan Orion kapsülünün servis modülünü yaptı; ancak NASA projeyi iptal edince Ay uzay istasyonu planları da suya düştü."
+                },
+                {
+                  "text": "The Guardian’a göre uzay, büyüme ve güvenlik için stratejik bir alana dönüştü ve ABD, Rusya ile Çin’in hâkimiyetinde; Hindistan’ın da yakında onlara katılması bekleniyor. Elon Musk gibi zenginlerin uzayı ticarileştirmesi ve Rusya’nın askeri uzay planlarına dair kaygılar Avrupa’nın açıklarını ortaya çıkardı."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "İlk aşama fonu",
+              "value": "260 milyon €",
+              "source": "The Guardian"
+            },
+            {
+              "label": "Programın toplam maliyeti",
+              "value": "10 milyar €",
+              "source": "BBC, The Guardian"
+            },
+            {
+              "label": "Programın süresi",
+              "value": "10 yıl",
+              "source": "BBC"
+            },
+            {
+              "label": "ISS’in indirilmesi",
+              "value": "2030’a kadar",
+              "source": "The Guardian"
+            },
+            {
+              "label": "Hermes’in rafa kalkması",
+              "value": "1992",
+              "source": "The Guardian"
+            }
+          ],
+          "place": {
+            "name": "Roma",
+            "lat": 41.9,
+            "lon": 12.5,
+            "region": "İtalya"
+          },
+          "terms": [
+            {
+              "term": "alçak Dünya yörüngesi",
+              "note": "ISS’in de dolaştığı, Dünya’ya en yakın yörüngeler; insanlı bir programın ilk ve en kolay hedefi."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-15T16:49:01.000Z",
+          "sourceId": "bbc-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-15T18:24:28.000Z",
+          "sourceId": "guardian-world"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-15T18:24:28.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/bd9e/live/413b45f0-f8a2-11f1-bf9a-b5a2f62eb40e.jpg",
+        "sourceId": "bbc-world",
+        "sourceName": "BBC News World",
+        "articleUrl": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-16T07:30:00+03:00",
+      "updatedAt": "2026-12-16T07:30:00+03:00"
+    }
+  ],
+  "quiz": [
+    {
+      "storyId": "f98512fc2985e2d1",
+      "answer": 2,
+      "versions": {
+        "en": {
+          "question": "What is the new special consumption tax on a litre of diesel?",
+          "options": ["₺9", "₺12", "₺16.02"]
+        },
+        "tr": {
+          "question": "Motorinin litresinden alınan yeni ÖTV tutarı ne kadar?",
+          "options": ["9 lira", "12 lira", "16,02 lira"]
+        }
+      }
+    },
+    {
+      "storyId": "fed82a17f3cf1723",
+      "answer": 0,
+      "versions": {
+        "en": {
+          "question": "What will Grail charge for its Galleri cancer test after FDA approval?",
+          "options": ["$800", "$950", "$1,200"]
+        },
+        "tr": {
+          "question": "Grail, FDA onayından sonra Galleri kanser testi için ne kadar fiyat isteyecek?",
+          "options": ["800 dolar", "950 dolar", "1.200 dolar"]
+        }
+      }
+    },
+    {
+      "storyId": "a3e06395f55a444e",
+      "answer": 1,
+      "versions": {
+        "en": {
+          "question": "How much did ESA ministers approve as the first step towards European astronaut flights?",
+          "options": ["€26m", "€260m", "€10bn"]
+        },
+        "tr": {
+          "question": "ESA bakanları Avrupalı astronot uçuşlarına ilk adım olarak ne kadar fon onayladı?",
+          "options": ["26 milyon avro", "260 milyon avro", "10 milyar avro"]
+        }
+      }
+    }
+  ]
+}
