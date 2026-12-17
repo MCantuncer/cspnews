@@ -491,7 +491,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b23efaa9a7be0d9c9fac399.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b23efaa9a7be0d9c9fac399.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/kirmizi-bultenle-aranan-kerem-akarsu-italyadan-turkiyeye-getirildi-43417824"
@@ -1013,7 +1013,6 @@
         "en": {
           "shortTitle": "House overrides Trump’s Epstein veto",
           "title": "House votes 415–5 to override Trump’s veto of the Epstein files bill",
-          "news": "The House voted 415 to 5 to override Trump’s veto of the Epstein files bill, and the Senate began its own override vote.",
           "summary": {
             "what": "The House of Representatives voted 415 to 5 to override President Donald Trump’s veto of a bill forcing the release of more Epstein files.",
             "why": "If the Senate also reaches two-thirds, the bill becomes law without Trump: the first override since his first term, in 2021.",
@@ -1081,6 +1080,7 @@
               "source": "Euronews"
             }
           ],
+          "news": "The House voted 415 to 5 to override Trump’s veto of the Epstein files bill, and the Senate began its own override vote.",
           "terms": [
             {
               "term": "override",
@@ -1091,7 +1091,6 @@
         "tr": {
           "shortTitle": "Meclis Trump’ın Epstein vetosunu aştı",
           "title": "Temsilciler Meclisi, Trump’ın Epstein vetosunu 5’e karşı 415 oyla aştı",
-          "news": "Temsilciler Meclisi Trump’ın Epstein dosyaları vetosunu 5’e karşı 415 oyla geçersiz kıldı; Senato da kendi oylamasına başladı.",
           "summary": {
             "what": "ABD Temsilciler Meclisi, Başkan Donald Trump’ın daha fazla Epstein belgesinin açıklanmasını öngören tasarıya koyduğu vetoyu 5’e karşı 415 oyla aştı.",
             "why": "Senato’da da üçte iki çoğunluk sağlanırsa tasarı Trump’sız yasalaşacak; bu, Trump’ın 2021’deki ilk döneminden bu yana ilk veto aşımı olacak.",
@@ -1160,6 +1159,7 @@
               "source": "Euronews"
             }
           ],
+          "news": "Temsilciler Meclisi Trump’ın Epstein dosyaları vetosunu 5’e karşı 415 oyla geçersiz kıldı; Senato da kendi oylamasına başladı.",
           "terms": [
             {
               "term": "veto aşımı",
@@ -1335,9 +1335,9 @@
           ],
           "place": {
             "name": "Osogbo",
-            "region": "Osun State, Nigeria",
             "lat": 7.77,
-            "lon": 4.56
+            "lon": 4.56,
+            "region": "Osun State, Nigeria"
           },
           "terms": [
             {
@@ -1424,9 +1424,9 @@
           ],
           "place": {
             "name": "Osogbo",
-            "region": "Osun eyaleti, Nijerya",
             "lat": 7.77,
-            "lon": 4.56
+            "lon": 4.56,
+            "region": "Osun eyaleti, Nijerya"
           },
           "terms": [
             {
@@ -1517,6 +1517,69 @@
           "question": "ABD’deki tasarı Çin araçlarını en az hangi yıla kadar pazarın dışında tutacak?",
           "options": ["2030", "2034", "2042"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "euroleague-e2026-173",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "club",
+      "name": {
+        "en": "Fenerbahce Tarfin Istanbul",
+        "tr": "Fenerbahce Tarfin Istanbul"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Fenerbahce Tarfin Istanbul",
+        "ours": true,
+        "team": "fenerbahce-tarfin-istanbul"
+      },
+      "away": {
+        "name": "Maccabi Rapyd Tel Aviv",
+        "ours": false,
+        "team": "maccabi-rapyd-tel-aviv"
+      },
+      "startsAt": "2026-12-17T19:00:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/173"
+      }
+    },
+    {
+      "id": "espn-401910131",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "away": {
+        "name": "Dallas Mavericks",
+        "short": "Mavericks",
+        "ours": false,
+        "team": "dallas-mavericks"
+      },
+      "startsAt": "2026-12-18T00:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910131"
       }
     }
   ]
