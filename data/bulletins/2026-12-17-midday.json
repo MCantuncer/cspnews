@@ -463,30 +463,14 @@
       "developing": false,
       "versions": {
         "en": {
-          "shortTitle": "Four states sue AI labs",
-          "title": "Four US states sue nine AI firms to halt ‘ultrahazardous’ AI",
+          "shortTitle": "Ex-staff back states’ AI suit",
+          "title": "Ex-researchers say OpenAI and Anthropic bent safety rules, in states’ AI suit",
           "summary": {
-            "what": "Kentucky, New Hampshire, New Mexico and Rhode Island asked a federal court to stop nine AI companies training and releasing high-risk models until they are proven safe.",
-            "why": "Sworn statements filed with the case by former OpenAI and Anthropic researchers allege that the two firms bent their own safety rules to keep up with rivals.",
+            "what": "Former OpenAI and Anthropic researchers filed sworn statements in four US states’ lawsuit against nine AI firms, alleging the two companies bent their own safety rules.",
+            "why": "The states want high-risk AI halted until it is proven safe, and the statements give a rare inside account of how the labs make safety decisions.",
             "next": "The states want independent oversight and strict liability, not fines; Anthropic said it disagrees with the suit, and OpenAI did not comment."
           },
           "body": [
-            {
-              "subhead": "What the states want",
-              "blocks": [
-                {
-                  "text": "The attorneys general of Kentucky, New Hampshire, New Mexico and Rhode Island have filed a joint federal complaint to stop major companies developing what they call “ultrahazardous” artificial intelligence, the BBC reported. The firms named are Anthropic, Google’s parent Alphabet, Meta, OpenAI and SpaceX in the US, and the Chinese companies Alibaba, DeepSeek, Moonshot AI and Z.ai."
-                },
-                {
-                  "text": "The states ask the court to bar the firms from training and releasing “high-risk AI” until independent experts verify that the models “are reasonably safe”. They want at least 10% of the companies’ computing power spent on safety research, models secured so they cannot escape their training environments, and the firms held “strictly liable” for harm. The suit also alleges negligence, public nuisance and violations of children’s privacy, but seeks no financial penalties and does not target everyday commercial AI, according to the BBC."
-                },
-                {
-                  "quote": "The AI race poses immediate danger to our state and our society, and action cannot wait.",
-                  "speaker": "Peter Neronha, Rhode Island attorney general",
-                  "sourceId": "bbc-business"
-                }
-              ]
-            },
             {
               "subhead": "Former researchers speak out",
               "blocks": [
@@ -500,6 +484,22 @@
                 },
                 {
                   "text": "At OpenAI, former safety staff Jasmine Wang and Tomek Korbak alleged that launch teams approved their own safety cases and that researchers were asked to present evidence of misbehaviour in models such as GPT-5.6 Sol and GPT-6 Astra more positively in their system cards. Korbak said safety researchers were “often tasked with retroactively justifying launch decisions after they are already made”."
+                }
+              ]
+            },
+            {
+              "subhead": "What the states want",
+              "blocks": [
+                {
+                  "text": "The attorneys general of Kentucky, New Hampshire, New Mexico and Rhode Island have filed a joint federal complaint to stop major companies developing what they call “ultrahazardous” artificial intelligence, the BBC reported. The firms named are Anthropic, Google’s parent Alphabet, Meta, OpenAI and SpaceX in the US, and the Chinese companies Alibaba, DeepSeek, Moonshot AI and Z.ai."
+                },
+                {
+                  "text": "The states ask the court to bar the firms from training and releasing “high-risk AI” until independent experts verify that the models “are reasonably safe”. They want at least 10% of the companies’ computing power spent on safety research, models secured so they cannot escape their training environments, and the firms held “strictly liable” for harm. The suit also alleges negligence, public nuisance and violations of children’s privacy, but seeks no financial penalties and does not target everyday commercial AI, according to the BBC."
+                },
+                {
+                  "quote": "The AI race poses immediate danger to our state and our society, and action cannot wait.",
+                  "speaker": "Peter Neronha, Rhode Island attorney general",
+                  "sourceId": "bbc-business"
                 }
               ]
             },
@@ -546,34 +546,18 @@
               "term": "system cards",
               "note": "The safety reports AI companies publish with a new model, describing its tests and known risks."
             }
-          ]
+          ],
+          "news": "Former OpenAI and Anthropic researchers filed sworn statements alleging the firms bent their own safety rules."
         },
         "tr": {
-          "shortTitle": "Eyaletler yapay zekâ şirketlerine dava açtı",
-          "title": "Dört ABD eyaleti “aşırı tehlikeli” yapay zekâyı durdurmak için dava açtı",
+          "shortTitle": "Eski çalışanlardan yapay zekâ davasına ifade",
+          "title": "Eski araştırmacılar: OpenAI ve Anthropic güvenlik kurallarını esnetti",
           "summary": {
-            "what": "Kentucky, New Hampshire, New Mexico ve Rhode Island, dokuz yapay zekâ şirketinin yüksek riskli modelleri güvenli olduğu kanıtlanana dek eğitmesinin ve piyasaya sürmesinin durdurulmasını istedi.",
-            "why": "Davaya eklenen yeminli ifadelerde eski OpenAI ve Anthropic araştırmacıları, iki şirketin rakiplerine yetişmek için kendi güvenlik kurallarını esnettiğini öne sürüyor.",
+            "what": "Eski OpenAI ve Anthropic araştırmacıları, dört ABD eyaletinin dokuz yapay zekâ şirketine açtığı davaya yeminli ifade vererek iki şirketin kendi güvenlik kurallarını esnettiğini öne sürdü.",
+            "why": "Eyaletler yüksek riskli yapay zekânın güvenli olduğu kanıtlanana dek durdurulmasını istiyor; ifadeler laboratuvarların güvenlik kararlarına nadir bir içeriden bakış sunuyor.",
             "next": "Eyaletler para cezası değil, bağımsız denetim ve kusursuz sorumluluk istiyor; Anthropic davadaki iddialara katılmadığını söyledi, OpenAI yorum yapmadı."
           },
           "body": [
-            {
-              "subhead": "Eyaletler ne istiyor?",
-              "blocks": [
-                {
-                  "text": "BBC’nin haberine göre Kentucky, New Hampshire, New Mexico ve Rhode Island başsavcıları, büyük şirketlerin “aşırı tehlikeli” (ultrahazardous) olarak nitelendirdikleri yapay zekâyı geliştirmesini durdurmak için federal mahkemede ortak dava açtı. Davada ABD’den Anthropic, Google’ın çatı şirketi Alphabet, Meta, OpenAI ve SpaceX ile Çin’den Alibaba, DeepSeek, Moonshot AI ve Z.ai yer alıyor."
-                },
-                {
-                  "text": "Eyaletler, bağımsız uzmanlar modellerin “makul ölçüde güvenli” olduğunu doğrulayana kadar şirketlerin “yüksek riskli yapay zekâ” eğitmesinin ve yayımlamasının yasaklanmasını istiyor. Ayrıca işlem gücünün en az yüzde 10’unun güvenlik araştırmasına ayrılmasını, modellerin eğitim ortamlarından kaçamayacak şekilde korunmasını ve şirketlerin zararlardan kusursuz sorumluluk esasına göre sorumlu tutulmasını talep ediyorlar. BBC’ye göre dava ihmal, kamu düzenini bozma ve çocukların mahremiyetinin ihlali iddialarını da içeriyor, ancak para cezası istemiyor ve gündelik ticari yapay zekâ ürünlerini hedeflemiyor."
-                },
-                {
-                  "quote": "Yapay zekâ yarışı eyaletimiz ve toplumumuz için acil bir tehlike oluşturuyor ve harekete geçmek bekleyemez.",
-                  "speaker": "Peter Neronha, Rhode Island başsavcısı",
-                  "sourceId": "bbc-business",
-                  "translated": true
-                }
-              ]
-            },
             {
               "subhead": "Eski araştırmacılar konuşuyor",
               "blocks": [
@@ -588,6 +572,23 @@
                 },
                 {
                   "text": "OpenAI’dan eski güvenlik çalışanları Jasmine Wang ve Tomek Korbak ise lansman ekiplerinin kendi güvenlik değerlendirmelerini onayladığını, araştırmacılardan GPT-5.6 Sol ve GPT-6 Astra gibi modellerdeki hatalı davranış bulgularını “system card” raporlarında daha olumlu sunmalarının istendiğini iddia etti. Korbak’a göre güvenlik araştırmacılarından sık sık “alınmış lansman kararlarını sonradan gerekçelendirmeleri” isteniyordu."
+                }
+              ]
+            },
+            {
+              "subhead": "Eyaletler ne istiyor?",
+              "blocks": [
+                {
+                  "text": "BBC’nin haberine göre Kentucky, New Hampshire, New Mexico ve Rhode Island başsavcıları, büyük şirketlerin “aşırı tehlikeli” (ultrahazardous) olarak nitelendirdikleri yapay zekâyı geliştirmesini durdurmak için federal mahkemede ortak dava açtı. Davada ABD’den Anthropic, Google’ın çatı şirketi Alphabet, Meta, OpenAI ve SpaceX ile Çin’den Alibaba, DeepSeek, Moonshot AI ve Z.ai yer alıyor."
+                },
+                {
+                  "text": "Eyaletler, bağımsız uzmanlar modellerin “makul ölçüde güvenli” olduğunu doğrulayana kadar şirketlerin “yüksek riskli yapay zekâ” eğitmesinin ve yayımlamasının yasaklanmasını istiyor. Ayrıca işlem gücünün en az yüzde 10’unun güvenlik araştırmasına ayrılmasını, modellerin eğitim ortamlarından kaçamayacak şekilde korunmasını ve şirketlerin zararlardan kusursuz sorumluluk esasına göre sorumlu tutulmasını talep ediyorlar. BBC’ye göre dava ihmal, kamu düzenini bozma ve çocukların mahremiyetinin ihlali iddialarını da içeriyor, ancak para cezası istemiyor ve gündelik ticari yapay zekâ ürünlerini hedeflemiyor."
+                },
+                {
+                  "quote": "Yapay zekâ yarışı eyaletimiz ve toplumumuz için acil bir tehlike oluşturuyor ve harekete geçmek bekleyemez.",
+                  "speaker": "Peter Neronha, Rhode Island başsavcısı",
+                  "sourceId": "bbc-business",
+                  "translated": true
                 }
               ]
             },
@@ -634,7 +635,8 @@
               "term": "system card",
               "note": "Yapay zekâ şirketlerinin yeni bir modelle birlikte yayımladığı, testleri ve bilinen riskleri anlatan güvenlik raporu."
             }
-          ]
+          ],
+          "news": "Eski OpenAI ve Anthropic araştırmacıları, şirketlerin kendi güvenlik kurallarını esnettiğini öne süren yeminli ifade verdi."
         }
       },
       "timeline": [
@@ -668,7 +670,8 @@
         }
       ],
       "publishedAt": "2026-12-17T12:30:00+03:00",
-      "updatedAt": "2026-12-17T12:30:00+03:00"
+      "updatedAt": "2026-12-17T12:30:00+03:00",
+      "continues": "7cbe778296143b40"
     },
     {
       "id": "f80b7ea8dde3f6eb",
