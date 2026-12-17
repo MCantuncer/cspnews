@@ -19,39 +19,6 @@
             "why": "Home sales have trailed last year’s every month since July, and second-hand sales fell hardest, by 16.7%.",
             "next": "Mortgaged sales are the one part of the housing market still growing, up 4.1% on the year in November."
           },
-          "facts": [
-            {
-              "label": "Homes sold, November",
-              "value": "130,167",
-              "source": "TÜİK via Anadolu Agency"
-            },
-            {
-              "label": "Second-hand sales, yearly change",
-              "value": "−16.7%",
-              "source": "TÜİK via Bloomberg HT"
-            },
-            {
-              "label": "Mortgaged home sales",
-              "value": "23,454",
-              "source": "TÜİK via Habertürk"
-            },
-            {
-              "label": "Homes sold, January–November",
-              "value": "1,354,158",
-              "source": "TÜİK via Cumhuriyet"
-            },
-            {
-              "label": "Homes sold to foreigners, November",
-              "value": "2,000",
-              "source": "TÜİK via Anadolu Agency"
-            }
-          ],
-          "terms": [
-            {
-              "term": "calendar-adjusted",
-              "note": "Figures corrected for the number of working days and holidays in a month, so one month can be compared fairly with another."
-            }
-          ],
           "body": [
             {
               "subhead": "Fewer homes changing hands",
@@ -86,6 +53,39 @@
                 }
               ]
             }
+          ],
+          "facts": [
+            {
+              "label": "Homes sold, November",
+              "value": "130,167",
+              "source": "TÜİK via Anadolu Agency"
+            },
+            {
+              "label": "Second-hand sales, yearly change",
+              "value": "−16.7%",
+              "source": "TÜİK via Bloomberg HT"
+            },
+            {
+              "label": "Mortgaged home sales",
+              "value": "23,454",
+              "source": "TÜİK via Habertürk"
+            },
+            {
+              "label": "Homes sold, January–November",
+              "value": "1,354,158",
+              "source": "TÜİK via Cumhuriyet"
+            },
+            {
+              "label": "Homes sold to foreigners, November",
+              "value": "2,000",
+              "source": "TÜİK via Anadolu Agency"
+            }
+          ],
+          "terms": [
+            {
+              "term": "calendar-adjusted",
+              "note": "Figures corrected for the number of working days and holidays in a month, so one month can be compared fairly with another."
+            }
           ]
         },
         "tr": {
@@ -96,39 +96,6 @@
             "why": "Konut satışları temmuzdan bu yana her ay geçen yılın gerisinde kalıyor; en sert düşüş yüzde 16,7 ile ikinci elde.",
             "next": "Konut piyasasında büyümeye devam eden tek kalem ipotekli satışlar: kasımda yıllık yüzde 4,1 arttı."
           },
-          "facts": [
-            {
-              "label": "Kasımda satılan konut",
-              "value": "130.167",
-              "source": "TÜİK, Anadolu Ajansı"
-            },
-            {
-              "label": "İkinci el satışlar, yıllık değişim",
-              "value": "−%16,7",
-              "source": "TÜİK, Bloomberg HT"
-            },
-            {
-              "label": "İpotekli konut satışı",
-              "value": "23.454",
-              "source": "TÜİK, Habertürk"
-            },
-            {
-              "label": "Ocak–kasım konut satışı",
-              "value": "1.354.158",
-              "source": "TÜİK, Cumhuriyet"
-            },
-            {
-              "label": "Kasımda yabancılara satış",
-              "value": "2.000",
-              "source": "TÜİK, Anadolu Ajansı"
-            }
-          ],
-          "terms": [
-            {
-              "term": "takvim etkilerinden arındırılmış",
-              "note": "Aydaki iş günü ve tatil sayısındaki farkların düzeltildiği veri; ayları birbiriyle adil biçimde kıyaslamayı sağlar."
-            }
-          ],
           "body": [
             {
               "subhead": "El değiştiren konut azalıyor",
@@ -163,14 +130,41 @@
                 }
               ]
             }
+          ],
+          "facts": [
+            {
+              "label": "Kasımda satılan konut",
+              "value": "130.167",
+              "source": "TÜİK, Anadolu Ajansı"
+            },
+            {
+              "label": "İkinci el satışlar, yıllık değişim",
+              "value": "−%16,7",
+              "source": "TÜİK, Bloomberg HT"
+            },
+            {
+              "label": "İpotekli konut satışı",
+              "value": "23.454",
+              "source": "TÜİK, Habertürk"
+            },
+            {
+              "label": "Ocak–kasım konut satışı",
+              "value": "1.354.158",
+              "source": "TÜİK, Cumhuriyet"
+            },
+            {
+              "label": "Kasımda yabancılara satış",
+              "value": "2.000",
+              "source": "TÜİK, Anadolu Ajansı"
+            }
+          ],
+          "terms": [
+            {
+              "term": "takvim etkilerinden arındırılmış",
+              "note": "Aydaki iş günü ve tatil sayısındaki farkların düzeltildiği veri; ayları birbiriyle adil biçimde kıyaslamayı sağlar."
+            }
           ]
         }
-      },
-      "image": {
-        "url": "https://geoim.bloomberght.com/l/2026/12/17/ver1797491090/3797985/jpg/1280x720",
-        "sourceId": "bloomberg-ht",
-        "sourceName": "Bloomberg HT",
-        "articleUrl": "https://www.bloomberght.com/konut-satislari-kasim-da-yuzde-11-4-azaldi-3797985"
       },
       "timeline": [
         {
@@ -200,6 +194,12 @@
           "sourceId": "aa-tr"
         }
       ],
+      "image": {
+        "url": "https://geoim.bloomberght.com/l/2026/12/17/ver1797491090/3797985/jpg/1280x720",
+        "sourceId": "bloomberg-ht",
+        "sourceName": "Bloomberg HT",
+        "articleUrl": "https://www.bloomberght.com/konut-satislari-kasim-da-yuzde-11-4-azaldi-3797985"
+      },
       "sources": [
         {
           "sourceId": "bloomberg-ht",
@@ -240,38 +240,6 @@
             "why": "The government wants Istanbul’s finance-centre ambitions backed by a legal system foreign investors trust, Gürlek said, under its 2025–2029 judicial reform plan.",
             "next": "A new Arbitration Department in the ministry will work with existing arbitration centres to build capacity, not to narrow their work, the minister said."
           },
-          "facts": [
-            {
-              "label": "Disputes settled by mediation, 2026",
-              "value": "774,234",
-              "source": "Gürlek via Anadolu Agency"
-            },
-            {
-              "label": "New judicial staff being hired",
-              "value": "15,000",
-              "source": "Gürlek via Habertürk"
-            },
-            {
-              "label": "Provinces with e-hearings in civil courts",
-              "value": "81",
-              "source": "Gürlek via Sözcü"
-            },
-            {
-              "label": "Justice helpline",
-              "value": "135",
-              "source": "Gürlek via NTV"
-            }
-          ],
-          "terms": [
-            {
-              "term": "arbitration",
-              "note": "Settling a dispute before private arbitrators the two sides choose instead of a state court; their decision is binding."
-            },
-            {
-              "term": "mediation",
-              "note": "Talks led by a neutral mediator to help two sides reach their own agreement; nothing is imposed on them."
-            }
-          ],
           "body": [
             {
               "subhead": "A target set in Ankara",
@@ -312,6 +280,38 @@
                 }
               ]
             }
+          ],
+          "facts": [
+            {
+              "label": "Disputes settled by mediation, 2026",
+              "value": "774,234",
+              "source": "Gürlek via Anadolu Agency"
+            },
+            {
+              "label": "New judicial staff being hired",
+              "value": "15,000",
+              "source": "Gürlek via Habertürk"
+            },
+            {
+              "label": "Provinces with e-hearings in civil courts",
+              "value": "81",
+              "source": "Gürlek via Sözcü"
+            },
+            {
+              "label": "Justice helpline",
+              "value": "135",
+              "source": "Gürlek via NTV"
+            }
+          ],
+          "terms": [
+            {
+              "term": "arbitration",
+              "note": "Settling a dispute before private arbitrators the two sides choose instead of a state court; their decision is binding."
+            },
+            {
+              "term": "mediation",
+              "note": "Talks led by a neutral mediator to help two sides reach their own agreement; nothing is imposed on them."
+            }
           ]
         },
         "tr": {
@@ -322,38 +322,6 @@
             "why": "Gürlek’e göre amaç, İstanbul’un finans merkezi kimliğini yabancı yatırımcının güvendiği güçlü bir hukuk ve tahkim altyapısıyla desteklemek.",
             "next": "Bakanlığın yeni Tahkim Daire Başkanlığı, mevcut tahkim merkezlerinin alanını daraltmadan onlarla birlikte çalışacak."
           },
-          "facts": [
-            {
-              "label": "2026’da arabuluculukla çözülen uyuşmazlık",
-              "value": "774.234",
-              "source": "Gürlek, Anadolu Ajansı"
-            },
-            {
-              "label": "Yeni personel alımı",
-              "value": "15.000",
-              "source": "Gürlek, Habertürk"
-            },
-            {
-              "label": "e-Duruşma uygulanan il",
-              "value": "81",
-              "source": "Gürlek, Sözcü"
-            },
-            {
-              "label": "Alo Adalet hattı",
-              "value": "135",
-              "source": "Gürlek, NTV"
-            }
-          ],
-          "terms": [
-            {
-              "term": "tahkim",
-              "note": "Uyuşmazlığın devlet mahkemesi yerine tarafların seçtiği hakemlerce çözülmesi; hakem kararı bağlayıcıdır."
-            },
-            {
-              "term": "arabuluculuk",
-              "note": "Tarafsız bir arabulucunun yardımıyla tarafların kendi aralarında anlaşmaya varması; kimseye karar dayatılmaz."
-            }
-          ],
           "body": [
             {
               "subhead": "Hedef Ankara’dan açıklandı",
@@ -393,14 +361,40 @@
                 }
               ]
             }
+          ],
+          "facts": [
+            {
+              "label": "2026’da arabuluculukla çözülen uyuşmazlık",
+              "value": "774.234",
+              "source": "Gürlek, Anadolu Ajansı"
+            },
+            {
+              "label": "Yeni personel alımı",
+              "value": "15.000",
+              "source": "Gürlek, Habertürk"
+            },
+            {
+              "label": "e-Duruşma uygulanan il",
+              "value": "81",
+              "source": "Gürlek, Sözcü"
+            },
+            {
+              "label": "Alo Adalet hattı",
+              "value": "135",
+              "source": "Gürlek, NTV"
+            }
+          ],
+          "terms": [
+            {
+              "term": "tahkim",
+              "note": "Uyuşmazlığın devlet mahkemesi yerine tarafların seçtiği hakemlerce çözülmesi; hakem kararı bağlayıcıdır."
+            },
+            {
+              "term": "arabuluculuk",
+              "note": "Tarafsız bir arabulucunun yardımıyla tarafların kendi aralarında anlaşmaya varması; kimseye karar dayatılmaz."
+            }
           ]
         }
-      },
-      "image": {
-        "url": "https://im.haberturk.com/l/2026/12/17/ver1797494523/3935646/jpg/1920x1080",
-        "sourceId": "haberturk",
-        "sourceName": "Habertürk",
-        "articleUrl": "https://www.haberturk.com/gundem/bakan-gurlek-istanbul-u-dunyanin-onde-gelen-tahkim-merkezlerinden-biri-haline-getirecegiz-3935646"
       },
       "timeline": [
         {
@@ -430,6 +424,12 @@
           "sourceId": "ntv"
         }
       ],
+      "image": {
+        "url": "https://im.haberturk.com/l/2026/12/17/ver1797494523/3935646/jpg/1920x1080",
+        "sourceId": "haberturk",
+        "sourceName": "Habertürk",
+        "articleUrl": "https://www.haberturk.com/gundem/bakan-gurlek-istanbul-u-dunyanin-onde-gelen-tahkim-merkezlerinden-biri-haline-getirecegiz-3935646"
+      },
       "sources": [
         {
           "sourceId": "sozcu",
@@ -470,38 +470,6 @@
             "why": "Sworn statements filed with the case by former OpenAI and Anthropic researchers allege that the two firms bent their own safety rules to keep up with rivals.",
             "next": "The states want independent oversight and strict liability, not fines; Anthropic said it disagrees with the suit, and OpenAI did not comment."
           },
-          "facts": [
-            {
-              "label": "States in the complaint",
-              "value": "4",
-              "source": "BBC"
-            },
-            {
-              "label": "Companies named",
-              "value": "9",
-              "source": "BBC"
-            },
-            {
-              "label": "Computing demanded for safety research",
-              "value": "10%+",
-              "source": "Complaint via BBC"
-            },
-            {
-              "label": "Former researchers quoted",
-              "value": "4",
-              "source": "TechCrunch"
-            }
-          ],
-          "terms": [
-            {
-              "term": "strictly liable",
-              "note": "Responsible for harm whether or not the company was careless; the victim does not have to prove negligence."
-            },
-            {
-              "term": "system cards",
-              "note": "The safety reports AI companies publish with a new model, describing its tests and known risks."
-            }
-          ],
           "body": [
             {
               "subhead": "What the states want",
@@ -546,6 +514,38 @@
                 }
               ]
             }
+          ],
+          "facts": [
+            {
+              "label": "States in the complaint",
+              "value": "4",
+              "source": "BBC"
+            },
+            {
+              "label": "Companies named",
+              "value": "9",
+              "source": "BBC"
+            },
+            {
+              "label": "Computing demanded for safety research",
+              "value": "10%+",
+              "source": "Complaint via BBC"
+            },
+            {
+              "label": "Former researchers quoted",
+              "value": "4",
+              "source": "TechCrunch"
+            }
+          ],
+          "terms": [
+            {
+              "term": "strictly liable",
+              "note": "Responsible for harm whether or not the company was careless; the victim does not have to prove negligence."
+            },
+            {
+              "term": "system cards",
+              "note": "The safety reports AI companies publish with a new model, describing its tests and known risks."
+            }
           ]
         },
         "tr": {
@@ -556,38 +556,6 @@
             "why": "Davaya eklenen yeminli ifadelerde eski OpenAI ve Anthropic araştırmacıları, iki şirketin rakiplerine yetişmek için kendi güvenlik kurallarını esnettiğini öne sürüyor.",
             "next": "Eyaletler para cezası değil, bağımsız denetim ve kusursuz sorumluluk istiyor; Anthropic davadaki iddialara katılmadığını söyledi, OpenAI yorum yapmadı."
           },
-          "facts": [
-            {
-              "label": "Davacı eyalet",
-              "value": "4",
-              "source": "BBC"
-            },
-            {
-              "label": "Dava edilen şirket",
-              "value": "9",
-              "source": "BBC"
-            },
-            {
-              "label": "Güvenlik araştırmasına istenen işlem gücü",
-              "value": "%10+",
-              "source": "Dava dilekçesi, BBC"
-            },
-            {
-              "label": "İfadesi aktarılan eski araştırmacı",
-              "value": "4",
-              "source": "TechCrunch"
-            }
-          ],
-          "terms": [
-            {
-              "term": "kusursuz sorumluluk",
-              "note": "Şirketin ihmali olup olmadığına bakılmaksızın zarardan sorumlu tutulması; zarar görenin kusur kanıtlaması gerekmez."
-            },
-            {
-              "term": "system card",
-              "note": "Yapay zekâ şirketlerinin yeni bir modelle birlikte yayımladığı, testleri ve bilinen riskleri anlatan güvenlik raporu."
-            }
-          ],
           "body": [
             {
               "subhead": "Eyaletler ne istiyor?",
@@ -634,14 +602,40 @@
                 }
               ]
             }
+          ],
+          "facts": [
+            {
+              "label": "Davacı eyalet",
+              "value": "4",
+              "source": "BBC"
+            },
+            {
+              "label": "Dava edilen şirket",
+              "value": "9",
+              "source": "BBC"
+            },
+            {
+              "label": "Güvenlik araştırmasına istenen işlem gücü",
+              "value": "%10+",
+              "source": "Dava dilekçesi, BBC"
+            },
+            {
+              "label": "İfadesi aktarılan eski araştırmacı",
+              "value": "4",
+              "source": "TechCrunch"
+            }
+          ],
+          "terms": [
+            {
+              "term": "kusursuz sorumluluk",
+              "note": "Şirketin ihmali olup olmadığına bakılmaksızın zarardan sorumlu tutulması; zarar görenin kusur kanıtlaması gerekmez."
+            },
+            {
+              "term": "system card",
+              "note": "Yapay zekâ şirketlerinin yeni bir modelle birlikte yayımladığı, testleri ve bilinen riskleri anlatan güvenlik raporu."
+            }
           ]
         }
-      },
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e79a/live/d23430b0-f958-11f1-b36e-f5b06db2f034.jpg",
-        "sourceId": "bbc-business",
-        "sourceName": "BBC News Business",
-        "articleUrl": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss"
       },
       "timeline": [
         {
@@ -691,45 +685,6 @@
             "why": "Nvidia makes most of the chips used to train AI, and police are checking whether earlier cases of missing Nvidia cargo in the state are linked.",
             "next": "The suspects pleaded not guilty to grand theft and appear in court again on 21 and 28 December; detectives are looking for others involved."
           },
-          "facts": [
-            {
-              "label": "Estimated retail value",
-              "value": "$200m+",
-              "source": "Fontana police via the Guardian"
-            },
-            {
-              "label": "Suspects arrested",
-              "value": "2",
-              "source": "Fontana police via Al Jazeera"
-            },
-            {
-              "label": "Truck stopped on",
-              "value": "9 Dec",
-              "source": "Al Jazeera"
-            },
-            {
-              "label": "Nvidia cargo lost after Oakland, August",
-              "value": "$11.4m",
-              "source": "Bay Area News Group via Al Jazeera"
-            },
-            {
-              "label": "Rail thefts at six largest operators, 2025",
-              "value": "75,000+",
-              "source": "Association of American Railroads via the Guardian"
-            }
-          ],
-          "place": {
-            "name": "Ontario",
-            "lat": 34.06,
-            "lon": -117.65,
-            "region": "California, United States"
-          },
-          "terms": [
-            {
-              "term": "grand theft",
-              "note": "The US legal term for stealing property above a set value; in California it can be charged as a felony."
-            }
-          ],
           "body": [
             {
               "subhead": "A stolen truck on the freeway",
@@ -769,6 +724,45 @@
                 }
               ]
             }
+          ],
+          "facts": [
+            {
+              "label": "Estimated retail value",
+              "value": "$200m+",
+              "source": "Fontana police via the Guardian"
+            },
+            {
+              "label": "Suspects arrested",
+              "value": "2",
+              "source": "Fontana police via Al Jazeera"
+            },
+            {
+              "label": "Truck stopped on",
+              "value": "9 Dec",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Nvidia cargo lost after Oakland, August",
+              "value": "$11.4m",
+              "source": "Bay Area News Group via Al Jazeera"
+            },
+            {
+              "label": "Rail thefts at six largest operators, 2025",
+              "value": "75,000+",
+              "source": "Association of American Railroads via the Guardian"
+            }
+          ],
+          "place": {
+            "name": "Ontario",
+            "lat": 34.06,
+            "lon": -117.65,
+            "region": "California, United States"
+          },
+          "terms": [
+            {
+              "term": "grand theft",
+              "note": "The US legal term for stealing property above a set value; in California it can be charged as a felony."
+            }
           ]
         },
         "tr": {
@@ -779,45 +773,6 @@
             "why": "Nvidia, yapay zekâ eğitiminde kullanılan çiplerin büyük kısmını üretiyor; polis eyaletteki önceki kayıp Nvidia sevkiyatlarıyla bağlantı olup olmadığını araştırıyor.",
             "next": "Şüpheliler nitelikli hırsızlık suçlamasını reddetti; 21 ve 28 Aralık’ta yeniden hâkim karşısına çıkacaklar. Dedektifler başka kişileri arıyor."
           },
-          "facts": [
-            {
-              "label": "Tahmini perakende değer",
-              "value": "200 milyon $+",
-              "source": "Fontana polisi, Guardian"
-            },
-            {
-              "label": "Gözaltına alınan şüpheli",
-              "value": "2",
-              "source": "Fontana polisi, Al Jazeera"
-            },
-            {
-              "label": "Kamyonun durdurulduğu gün",
-              "value": "9 Aralık",
-              "source": "Al Jazeera"
-            },
-            {
-              "label": "Ağustosta kaybolan Nvidia yükü",
-              "value": "11,4 milyon $",
-              "source": "Bay Area News Group, Al Jazeera"
-            },
-            {
-              "label": "En büyük 6 demiryolunda hırsızlık, 2025",
-              "value": "75.000+",
-              "source": "Amerikan Demiryolları Birliği, Guardian"
-            }
-          ],
-          "place": {
-            "name": "Ontario",
-            "lat": 34.06,
-            "lon": -117.65,
-            "region": "Kaliforniya, ABD"
-          },
-          "terms": [
-            {
-              "term": "nitelikli hırsızlık",
-              "note": "Burada ABD hukukundaki “grand theft” kastediliyor: belli bir değerin üzerindeki malın çalınması; Kaliforniya’da ağır suç sayılabiliyor."
-            }
-          ],
           "body": [
             {
               "subhead": "Otoyolda çalıntı tır",
@@ -857,6 +812,45 @@
                   "text": "Kargo hırsızlığı ABD’de giderek büyüyen bir sorun. Guardian’ın aktardığına göre Amerikan Demiryolları Birliği, ülkenin en büyük altı demiryolu işletmecisinde geçen yıl 75 binden fazla hırsızlık kaydedildiğini açıkladı. Olay, yapay zekâ çiplerinde açık ara lider olan Nvidia’nın Çin’e ulaşan çipler nedeniyle mercek altında olduğu bir döneme denk geldi: Guardian şirketin bazı işlemcilerin Çin’e sevkiyatını durdurduğunu yazdı, Al Jazeera ise New York Başsavcısı Letitia James’in Nvidia yönetiminin CEO Jensen Huang’ın tutumu hakkında ne bildiğini soruşturduğunu aktardı."
                 }
               ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Tahmini perakende değer",
+              "value": "200 milyon $+",
+              "source": "Fontana polisi, Guardian"
+            },
+            {
+              "label": "Gözaltına alınan şüpheli",
+              "value": "2",
+              "source": "Fontana polisi, Al Jazeera"
+            },
+            {
+              "label": "Kamyonun durdurulduğu gün",
+              "value": "9 Aralık",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Ağustosta kaybolan Nvidia yükü",
+              "value": "11,4 milyon $",
+              "source": "Bay Area News Group, Al Jazeera"
+            },
+            {
+              "label": "En büyük 6 demiryolunda hırsızlık, 2025",
+              "value": "75.000+",
+              "source": "Amerikan Demiryolları Birliği, Guardian"
+            }
+          ],
+          "place": {
+            "name": "Ontario",
+            "lat": 34.06,
+            "lon": -117.65,
+            "region": "Kaliforniya, ABD"
+          },
+          "terms": [
+            {
+              "term": "nitelikli hırsızlık",
+              "note": "Burada ABD hukukundaki “grand theft” kastediliyor: belli bir değerin üzerindeki malın çalınması; Kaliforniya’da ağır suç sayılabiliyor."
             }
           ]
         }
@@ -919,39 +913,6 @@
             "why": "Congress passed the bill 419 to 4 in the House and unanimously in the Senate, and some Republicans broke with Trump over the veto.",
             "next": "The House planned an override vote on Thursday morning; overturning the veto needs two-thirds of both chambers before the holiday recess."
           },
-          "facts": [
-            {
-              "label": "House vote for the bill",
-              "value": "419–4",
-              "source": "France 24, Euronews"
-            },
-            {
-              "label": "Senate vote",
-              "value": "Unanimous",
-              "source": "France 24"
-            },
-            {
-              "label": "Veto came before deadline",
-              "value": "20 min",
-              "source": "BBC"
-            },
-            {
-              "label": "Needed to override",
-              "value": "Two-thirds",
-              "source": "Euronews"
-            },
-            {
-              "label": "House override debate",
-              "value": "9am Thu",
-              "source": "Thomas Massie via Al Jazeera"
-            }
-          ],
-          "terms": [
-            {
-              "term": "override",
-              "note": "Congress can overturn a presidential veto if two-thirds of both the House and the Senate vote for the bill again."
-            }
-          ],
           "body": [
             {
               "subhead": "A veto at the last minute",
@@ -996,6 +957,39 @@
                 }
               ]
             }
+          ],
+          "facts": [
+            {
+              "label": "House vote for the bill",
+              "value": "419–4",
+              "source": "France 24, Euronews"
+            },
+            {
+              "label": "Senate vote",
+              "value": "Unanimous",
+              "source": "France 24"
+            },
+            {
+              "label": "Veto came before deadline",
+              "value": "20 min",
+              "source": "BBC"
+            },
+            {
+              "label": "Needed to override",
+              "value": "Two-thirds",
+              "source": "Euronews"
+            },
+            {
+              "label": "House override debate",
+              "value": "9am Thu",
+              "source": "Thomas Massie via Al Jazeera"
+            }
+          ],
+          "terms": [
+            {
+              "term": "override",
+              "note": "Congress can overturn a presidential veto if two-thirds of both the House and the Senate vote for the bill again."
+            }
           ]
         },
         "tr": {
@@ -1006,39 +1000,6 @@
             "why": "Tasarı Temsilciler Meclisi’nde 4’e karşı 419 oyla, Senato’da oybirliğiyle kabul edilmişti; bazı Cumhuriyetçiler de vetoya karşı çıktı.",
             "next": "Temsilciler Meclisi perşembe sabahı vetoyu aşmak için oylama planladı; bunun için tatil arasından önce iki kanatta da üçte iki çoğunluk gerekiyor."
           },
-          "facts": [
-            {
-              "label": "Temsilciler Meclisi oylaması",
-              "value": "419–4",
-              "source": "France 24, Euronews"
-            },
-            {
-              "label": "Senato oylaması",
-              "value": "Oybirliği",
-              "source": "France 24"
-            },
-            {
-              "label": "Vetonun süre dolmadan önce gelişi",
-              "value": "20 dk",
-              "source": "BBC"
-            },
-            {
-              "label": "Vetoyu aşmak için gereken",
-              "value": "Üçte iki",
-              "source": "Euronews"
-            },
-            {
-              "label": "Meclis’te veto görüşmesi",
-              "value": "Perş. 09.00",
-              "source": "Thomas Massie, Al Jazeera"
-            }
-          ],
-          "terms": [
-            {
-              "term": "vetoyu aşmak",
-              "note": "Kongre, Temsilciler Meclisi ve Senato’da üçte iki çoğunlukla tasarıyı yeniden kabul ederse başkanın vetosunu geçersiz kılabilir."
-            }
-          ],
           "body": [
             {
               "subhead": "Son dakikada veto",
@@ -1085,14 +1046,41 @@
                 }
               ]
             }
+          ],
+          "facts": [
+            {
+              "label": "Temsilciler Meclisi oylaması",
+              "value": "419–4",
+              "source": "France 24, Euronews"
+            },
+            {
+              "label": "Senato oylaması",
+              "value": "Oybirliği",
+              "source": "France 24"
+            },
+            {
+              "label": "Vetonun süre dolmadan önce gelişi",
+              "value": "20 dk",
+              "source": "BBC"
+            },
+            {
+              "label": "Vetoyu aşmak için gereken",
+              "value": "Üçte iki",
+              "source": "Euronews"
+            },
+            {
+              "label": "Meclis’te veto görüşmesi",
+              "value": "Perş. 09.00",
+              "source": "Thomas Massie, Al Jazeera"
+            }
+          ],
+          "terms": [
+            {
+              "term": "vetoyu aşmak",
+              "note": "Kongre, Temsilciler Meclisi ve Senato’da üçte iki çoğunlukla tasarıyı yeniden kabul ederse başkanın vetosunu geçersiz kılabilir."
+            }
           ]
         }
-      },
-      "image": {
-        "url": "https://s.france24.com/media/display/37b90894-f8c2-11f1-bac6-93f4f5b28d02/w:1024/p:16x9/AP26349719035428.jpg",
-        "sourceId": "france-24",
-        "sourceName": "France 24",
-        "articleUrl": "https://www.france24.com/en/americas/20261217-trump-vetoes-epstein-files-bill-minutes-before-deadline"
       },
       "timeline": [
         {
@@ -1127,6 +1115,12 @@
           "sourceId": "bbc-world"
         }
       ],
+      "image": {
+        "url": "https://s.france24.com/media/display/37b90894-f8c2-11f1-bac6-93f4f5b28d02/w:1024/p:16x9/AP26349719035428.jpg",
+        "sourceId": "france-24",
+        "sourceName": "France 24",
+        "articleUrl": "https://www.france24.com/en/americas/20261217-trump-vetoes-epstein-files-bill-minutes-before-deadline"
+      },
       "sources": [
         {
           "sourceId": "al-jazeera",
@@ -1172,6 +1166,46 @@
             "why": "It cuts tariffs on most goods, from European cars and wine to Indian garments, as both sides try to lean less on the US and China.",
             "next": "The deal still needs the approval of the European Parliament before it can take effect."
           },
+          "body": [
+            {
+              "subhead": "The ‘mother of all deals’",
+              "blocks": [
+                {
+                  "text": "India and the European Union signed a trade agreement in Brussels on Wednesday after nearly two decades of talks, the BBC reported. European Commission President Ursula von der Leyen called it the “mother of all deals”. Together, India and the 27-member bloc account for nearly two billion people, roughly a quarter of global GDP and a third of world trade, according to the BBC; Al Jazeera described the agreement as covering almost a quarter of the world’s GDP."
+                },
+                {
+                  "text": "France 24 said the pact took on new urgency as both sides try to reduce their dependence on the US and China, and that it opens opportunities for electrical equipment, cars, textiles and the agrifood industry. The deal will free up trade covering more than 96% of EU exports to India and 99% of Indian exports to the EU, the BBC reported."
+                },
+                {
+                  "quote": "At a time when new barriers were being put up in different regions across the world, India and the European Union together were building new bridges.",
+                  "speaker": "Narendra Modi",
+                  "sourceId": "bbc-business"
+                }
+              ]
+            },
+            {
+              "subhead": "Cheaper cars, wine and olive oil",
+              "blocks": [
+                {
+                  "text": "India has agreed to open its protected car market. The annual quota of European vehicles eligible for lower import duties will rise from 175,000 in the first year to 300,000 by the 14th year, the BBC said. Duties on premium European wines will fall from 150% to 20%, tariffs on olive oil will go to zero, and duties on processed food will drop from 50% to zero."
+                },
+                {
+                  "text": "The two sides traded nearly $220bn in goods and services in FY2026, with India running a $6.2bn surplus in goods, according to the Delhi-based think tank Global Trade Research Initiative (GTRI), cited by the BBC. More than 6,000 European companies operate in India, employing around three million people."
+                }
+              ]
+            },
+            {
+              "subhead": "Limits and frictions",
+              "blocks": [
+                {
+                  "text": "GTRI warned that an import quota of 100,000 tonnes for European apples could hurt growers in Kashmir and Himachal Pradesh. It also pointed out that about 55% of India’s exports already enter the EU duty-free, and that Indian exporters will still face strict EU rules, including carbon levies under the Carbon Border Adjustment Mechanism and pesticide limits on rice, spices and tea."
+                },
+                {
+                  "text": "The deal caps a week in which India also concluded trade agreements with the US and Canada, the BBC noted. India’s purchases of Russian oil remain a source of friction: European Council President Antonio Costa said India had “an important role to play in encouraging Russia to end its war”. The agreement still needs approval from the European Parliament."
+                }
+              ]
+            }
+          ],
           "facts": [
             {
               "label": "EU exports to India liberalised",
@@ -1217,46 +1251,6 @@
               "term": "Carbon Border Adjustment Mechanism",
               "note": "An EU charge on imports such as steel and cement based on the carbon emitted making them, so foreign producers pay what EU firms pay."
             }
-          ],
-          "body": [
-            {
-              "subhead": "The ‘mother of all deals’",
-              "blocks": [
-                {
-                  "text": "India and the European Union signed a trade agreement in Brussels on Wednesday after nearly two decades of talks, the BBC reported. European Commission President Ursula von der Leyen called it the “mother of all deals”. Together, India and the 27-member bloc account for nearly two billion people, roughly a quarter of global GDP and a third of world trade, according to the BBC; Al Jazeera described the agreement as covering almost a quarter of the world’s GDP."
-                },
-                {
-                  "text": "France 24 said the pact took on new urgency as both sides try to reduce their dependence on the US and China, and that it opens opportunities for electrical equipment, cars, textiles and the agrifood industry. The deal will free up trade covering more than 96% of EU exports to India and 99% of Indian exports to the EU, the BBC reported."
-                },
-                {
-                  "quote": "At a time when new barriers were being put up in different regions across the world, India and the European Union together were building new bridges.",
-                  "speaker": "Narendra Modi",
-                  "sourceId": "bbc-business"
-                }
-              ]
-            },
-            {
-              "subhead": "Cheaper cars, wine and olive oil",
-              "blocks": [
-                {
-                  "text": "India has agreed to open its protected car market. The annual quota of European vehicles eligible for lower import duties will rise from 175,000 in the first year to 300,000 by the 14th year, the BBC said. Duties on premium European wines will fall from 150% to 20%, tariffs on olive oil will go to zero, and duties on processed food will drop from 50% to zero."
-                },
-                {
-                  "text": "The two sides traded nearly $220bn in goods and services in FY2026, with India running a $6.2bn surplus in goods, according to the Delhi-based think tank Global Trade Research Initiative (GTRI), cited by the BBC. More than 6,000 European companies operate in India, employing around three million people."
-                }
-              ]
-            },
-            {
-              "subhead": "Limits and frictions",
-              "blocks": [
-                {
-                  "text": "GTRI warned that an import quota of 100,000 tonnes for European apples could hurt growers in Kashmir and Himachal Pradesh. It also pointed out that about 55% of India’s exports already enter the EU duty-free, and that Indian exporters will still face strict EU rules, including carbon levies under the Carbon Border Adjustment Mechanism and pesticide limits on rice, spices and tea."
-                },
-                {
-                  "text": "The deal caps a week in which India also concluded trade agreements with the US and Canada, the BBC noted. India’s purchases of Russian oil remain a source of friction: European Council President Antonio Costa said India had “an important role to play in encouraging Russia to end its war”. The agreement still needs approval from the European Parliament."
-                }
-              ]
-            }
           ]
         },
         "tr": {
@@ -1267,6 +1261,47 @@
             "why": "Anlaşma, Avrupa otomobil ve şaraplarından Hint hazır giyimine kadar çoğu üründe gümrük vergisini düşürüyor; iki taraf da ABD ve Çin’e bağımlılığı azaltmak istiyor.",
             "next": "Anlaşmanın yürürlüğe girmesi için Avrupa Parlamentosu’nun onayı gerekiyor."
           },
+          "body": [
+            {
+              "subhead": "“Anlaşmaların anası”",
+              "blocks": [
+                {
+                  "text": "BBC’nin haberine göre Hindistan ile Avrupa Birliği, yaklaşık yirmi yıllık müzakerenin ardından çarşamba günü Brüksel’de ticaret anlaşması imzaladı. Avrupa Komisyonu Başkanı Ursula von der Leyen anlaşmayı “anlaşmaların anası” olarak nitelendirdi. BBC’ye göre Hindistan ve 27 üyeli birlik birlikte iki milyara yakın nüfusu, küresel GSYH’nin yaklaşık dörtte birini ve dünya ticaretinin üçte birini temsil ediyor; Al Jazeera da anlaşmanın dünya GSYH’sinin neredeyse dörtte birini kapsadığını yazdı."
+                },
+                {
+                  "text": "France 24, iki tarafın ABD ve Çin’e bağımlılığını azaltma çabasıyla anlaşmanın aciliyet kazandığını ve elektrikli ekipman, otomobil, tekstil ile tarım-gıda sektörlerine yeni fırsatlar açtığını belirtti. BBC’ye göre anlaşma, AB’nin Hindistan’a ihracatının yüzde 96’sından fazlasını ve Hindistan’ın AB’ye ihracatının yüzde 99’unu kapsayan ticareti serbestleştirecek."
+                },
+                {
+                  "quote": "Dünyanın farklı bölgelerinde yeni engeller yükseltilirken Hindistan ve Avrupa Birliği birlikte yeni köprüler kuruyordu.",
+                  "speaker": "Narendra Modi",
+                  "sourceId": "bbc-business",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Otomobil, şarap ve zeytinyağı ucuzluyor",
+              "blocks": [
+                {
+                  "text": "Hindistan korumacı otomobil pazarını açmayı kabul etti. BBC’ye göre düşük gümrük vergisinden yararlanacak Avrupa araçlarının yıllık kotası ilk yıl 175 binden 14. yılda 300 bine çıkacak. Premium Avrupa şaraplarındaki vergi yüzde 150’den yüzde 20’ye inecek, zeytinyağında tarife sıfırlanacak, işlenmiş gıdada ise yüzde 50’den sıfıra düşecek."
+                },
+                {
+                  "text": "BBC’nin aktardığı Yeni Delhi merkezli düşünce kuruluşu Global Trade Research Initiative (GTRI) verilerine göre iki taraf 2026 mali yılında yaklaşık 220 milyar dolarlık mal ve hizmet ticareti yaptı; Hindistan mal ticaretinde 6,2 milyar dolar fazla verdi. Hindistan’da 6 binden fazla Avrupa şirketi faaliyet gösteriyor ve yaklaşık üç milyon kişiye istihdam sağlıyor."
+                }
+              ]
+            },
+            {
+              "subhead": "Sınırlar ve sürtüşmeler",
+              "blocks": [
+                {
+                  "text": "GTRI, Avrupa elmaları için tanınan 100 bin tonluk ithalat kotasının Keşmir ve Himaçal Pradeş’teki üreticilere zarar verebileceği uyarısında bulundu. Kuruluş, Hindistan ihracatının yaklaşık yüzde 55’inin zaten AB’ye vergisiz girdiğini ve Hint ihracatçıların CBAM kapsamındaki karbon vergileri ile pirinç, baharat ve çaydaki pestisit sınırları gibi sıkı AB kurallarıyla uğraşmaya devam edeceğini de hatırlattı."
+                },
+                {
+                  "text": "BBC, Hindistan’ın aynı hafta ABD ve Kanada ile de ticaret anlaşmaları tamamladığını kaydetti. Hindistan’ın Rus petrolü alımı ise sürtüşme konusu olmayı sürdürüyor: Avrupa Konseyi Başkanı Antonio Costa, Hindistan’ın “Rusya’yı savaşı bitirmeye teşvik etmede oynayacağı önemli bir rol” olduğunu söyledi. Anlaşmanın Avrupa Parlamentosu’nca onaylanması gerekiyor."
+                }
+              ]
+            }
+          ],
           "facts": [
             {
               "label": "Serbestleşen AB ihracatı",
@@ -1311,47 +1346,6 @@
             {
               "term": "CBAM",
               "note": "AB’nin Sınırda Karbon Düzenleme Mekanizması: çelik, çimento gibi ithal ürünlere üretimdeki karbon salımına göre konan ek maliyet."
-            }
-          ],
-          "body": [
-            {
-              "subhead": "“Anlaşmaların anası”",
-              "blocks": [
-                {
-                  "text": "BBC’nin haberine göre Hindistan ile Avrupa Birliği, yaklaşık yirmi yıllık müzakerenin ardından çarşamba günü Brüksel’de ticaret anlaşması imzaladı. Avrupa Komisyonu Başkanı Ursula von der Leyen anlaşmayı “anlaşmaların anası” olarak nitelendirdi. BBC’ye göre Hindistan ve 27 üyeli birlik birlikte iki milyara yakın nüfusu, küresel GSYH’nin yaklaşık dörtte birini ve dünya ticaretinin üçte birini temsil ediyor; Al Jazeera da anlaşmanın dünya GSYH’sinin neredeyse dörtte birini kapsadığını yazdı."
-                },
-                {
-                  "text": "France 24, iki tarafın ABD ve Çin’e bağımlılığını azaltma çabasıyla anlaşmanın aciliyet kazandığını ve elektrikli ekipman, otomobil, tekstil ile tarım-gıda sektörlerine yeni fırsatlar açtığını belirtti. BBC’ye göre anlaşma, AB’nin Hindistan’a ihracatının yüzde 96’sından fazlasını ve Hindistan’ın AB’ye ihracatının yüzde 99’unu kapsayan ticareti serbestleştirecek."
-                },
-                {
-                  "quote": "Dünyanın farklı bölgelerinde yeni engeller yükseltilirken Hindistan ve Avrupa Birliği birlikte yeni köprüler kuruyordu.",
-                  "speaker": "Narendra Modi",
-                  "sourceId": "bbc-business",
-                  "translated": true
-                }
-              ]
-            },
-            {
-              "subhead": "Otomobil, şarap ve zeytinyağı ucuzluyor",
-              "blocks": [
-                {
-                  "text": "Hindistan korumacı otomobil pazarını açmayı kabul etti. BBC’ye göre düşük gümrük vergisinden yararlanacak Avrupa araçlarının yıllık kotası ilk yıl 175 binden 14. yılda 300 bine çıkacak. Premium Avrupa şaraplarındaki vergi yüzde 150’den yüzde 20’ye inecek, zeytinyağında tarife sıfırlanacak, işlenmiş gıdada ise yüzde 50’den sıfıra düşecek."
-                },
-                {
-                  "text": "BBC’nin aktardığı Yeni Delhi merkezli düşünce kuruluşu Global Trade Research Initiative (GTRI) verilerine göre iki taraf 2026 mali yılında yaklaşık 220 milyar dolarlık mal ve hizmet ticareti yaptı; Hindistan mal ticaretinde 6,2 milyar dolar fazla verdi. Hindistan’da 6 binden fazla Avrupa şirketi faaliyet gösteriyor ve yaklaşık üç milyon kişiye istihdam sağlıyor."
-                }
-              ]
-            },
-            {
-              "subhead": "Sınırlar ve sürtüşmeler",
-              "blocks": [
-                {
-                  "text": "GTRI, Avrupa elmaları için tanınan 100 bin tonluk ithalat kotasının Keşmir ve Himaçal Pradeş’teki üreticilere zarar verebileceği uyarısında bulundu. Kuruluş, Hindistan ihracatının yaklaşık yüzde 55’inin zaten AB’ye vergisiz girdiğini ve Hint ihracatçıların CBAM kapsamındaki karbon vergileri ile pirinç, baharat ve çaydaki pestisit sınırları gibi sıkı AB kurallarıyla uğraşmaya devam edeceğini de hatırlattı."
-                },
-                {
-                  "text": "BBC, Hindistan’ın aynı hafta ABD ve Kanada ile de ticaret anlaşmaları tamamladığını kaydetti. Hindistan’ın Rus petrolü alımı ise sürtüşme konusu olmayı sürdürüyor: Avrupa Konseyi Başkanı Antonio Costa, Hindistan’ın “Rusya’yı savaşı bitirmeye teşvik etmede oynayacağı önemli bir rol” olduğunu söyledi. Anlaşmanın Avrupa Parlamentosu’nca onaylanması gerekiyor."
-                }
-              ]
             }
           ]
         }
@@ -1441,6 +1435,114 @@
           "question": "AB–Hindistan anlaşmasıyla premium Avrupa şarabındaki Hindistan vergisi yüzde 150’den kaça iniyor?",
           "options": ["Yüzde 20", "Yüzde 50", "Yüzde 75"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401910128",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "away": {
+        "name": "Milwaukee Bucks",
+        "short": "Bucks",
+        "ours": false,
+        "team": "milwaukee-bucks"
+      },
+      "startsAt": "2026-12-17T01:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910128"
+      },
+      "result": {
+        "home": 122,
+        "away": 111
+      },
+      "lines": [
+        {
+          "person": "alperen-sengun",
+          "points": 15,
+          "minutes": 26,
+          "rebounds": 6,
+          "assists": 5
+        }
+      ]
+    },
+    {
+      "id": "euroleague-e2026-173",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "club",
+      "name": {
+        "en": "Fenerbahce Tarfin Istanbul",
+        "tr": "Fenerbahce Tarfin Istanbul"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Fenerbahce Tarfin Istanbul",
+        "ours": true,
+        "team": "fenerbahce-tarfin-istanbul"
+      },
+      "away": {
+        "name": "Maccabi Rapyd Tel Aviv",
+        "ours": false,
+        "team": "maccabi-rapyd-tel-aviv"
+      },
+      "startsAt": "2026-12-17T19:00:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/173"
+      }
+    },
+    {
+      "id": "espn-401910131",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "away": {
+        "name": "Dallas Mavericks",
+        "short": "Mavericks",
+        "ours": false,
+        "team": "dallas-mavericks"
+      },
+      "startsAt": "2026-12-18T00:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910131"
       }
     }
   ]
