@@ -13,7 +13,6 @@
       "continues": "9939cbb4a6e92359",
       "versions": {
         "en": {
-          "news": "The full European Parliament voted 318 to 185 to open talks with member states on the “Made in EU” rules that leave out Turkish-made cars.",
           "shortTitle": "Parliament backs “Made in EU” talks",
           "title": "European Parliament votes 318–185 to start talks on “Made in EU” rules",
           "summary": {
@@ -89,6 +88,7 @@
               "source": "Cumhuriyet"
             }
           ],
+          "news": "The full European Parliament voted 318 to 185 to open talks with member states on the “Made in EU” rules that leave out Turkish-made cars.",
           "terms": [
             {
               "term": "Customs Union",
@@ -101,7 +101,6 @@
           ]
         },
         "tr": {
-          "news": "Avrupa Parlamentosu Genel Kurulu, Türkiye’de üretilen otomobilleri dışarıda bırakan “Made in EU” için müzakere yetkisini 318’e karşı 185 oyla verdi.",
           "shortTitle": "AP’den “Made in EU” müzakere onayı",
           "title": "Avrupa Parlamentosu “Made in EU” müzakerelerine 318’e karşı 185 oyla onay verdi",
           "summary": {
@@ -176,6 +175,7 @@
               "source": "Cumhuriyet"
             }
           ],
+          "news": "Avrupa Parlamentosu Genel Kurulu, Türkiye’de üretilen otomobilleri dışarıda bırakan “Made in EU” için müzakere yetkisini 318’e karşı 185 oyla verdi.",
           "terms": [
             {
               "term": "müzakere yetkisi",
@@ -723,7 +723,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b23c9cb640bbb504c80d263.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b23c9cb640bbb504c80d263.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/imamoglunun-belcika-diplomasina-iliskin-sorusturmada-sicak-gelisme-19-soru-belcika-adli-makamlarina-iletildi-43417548"
@@ -1820,9 +1820,9 @@
           ],
           "place": {
             "name": "Jenin",
-            "region": "Occupied West Bank",
             "lat": 32.46,
-            "lon": 35.3
+            "lon": 35.3,
+            "region": "Occupied West Bank"
           },
           "terms": [
             {
@@ -1909,9 +1909,9 @@
           ],
           "place": {
             "name": "Cenin",
-            "region": "İşgal altındaki Batı Şeria",
             "lat": 32.46,
-            "lon": 35.3
+            "lon": 35.3,
+            "region": "İşgal altındaki Batı Şeria"
           },
           "terms": [
             {
@@ -2002,6 +2002,69 @@
           "question": "İngiltere Merkez Bankası kurulu faizi yüzde 4’te tutma kararında nasıl bölündü?",
           "options": ["9’a 0", "5’e 4", "7’ye 2"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "euroleague-e2026-173",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "club",
+      "name": {
+        "en": "Fenerbahce Tarfin Istanbul",
+        "tr": "Fenerbahce Tarfin Istanbul"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Fenerbahce Tarfin Istanbul",
+        "ours": true,
+        "team": "fenerbahce-tarfin-istanbul"
+      },
+      "away": {
+        "name": "Maccabi Rapyd Tel Aviv",
+        "ours": false,
+        "team": "maccabi-rapyd-tel-aviv"
+      },
+      "startsAt": "2026-12-17T19:00:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/173"
+      }
+    },
+    {
+      "id": "espn-401910131",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "away": {
+        "name": "Dallas Mavericks",
+        "short": "Mavericks",
+        "ours": false,
+        "team": "dallas-mavericks"
+      },
+      "startsAt": "2026-12-18T00:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910131"
       }
     }
   ]
