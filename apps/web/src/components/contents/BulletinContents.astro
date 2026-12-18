@@ -16,7 +16,7 @@ import { songPath, songWordsFor } from '../../lib/song';
 import { GAME_PATHS, todayLine } from '../../lib/word';
 import Icon from '../ui/Icon.astro';
 import MusicIcon from '../music/MusicIcon.astro';
-import { genresOf, loadMusic, musicPath, musicWords, picksIn } from '../../lib/music';
+import { genresOf, allMusic, musicPath, musicWords, picksIn } from '../../lib/music';
 import Contents from './Contents.astro';
 import DayLanes from './DayLanes.astro';
 import Masthead from './Masthead.astro';
@@ -31,7 +31,7 @@ const { published, lang } = Astro.props;
 const words = wordsFor(lang);
 const music = musicWords(lang);
 const song = songWordsFor(lang);
-const latestMusic = loadMusic()[0];
+const latestMusic = allMusic()[0];
 const musicCount = latestMusic
   ? genresOf(latestMusic).reduce((sum, genre) => sum + picksIn(latestMusic, genre).length, 0)
   : 0;
