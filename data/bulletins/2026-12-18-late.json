@@ -20,7 +20,6 @@
             "why": "Handing the S-400s to a third country is the condition for lifting US CAATSA sanctions and for Türkiye’s return to the F-35 programme.",
             "next": "The ministry says the sanctions and the legal obstacles to the F-35 can be dealt with at the same time once the handover is complete."
           },
-          "news": "Defence Minister Güler told parliament Türkiye wants to give up its S-400s and swap them for other needs.",
           "body": [
             {
               "subhead": "“That is all there is to it”",
@@ -85,6 +84,7 @@
               "source": "Erdoğan, via NTV"
             }
           ],
+          "news": "Defence Minister Güler told parliament Türkiye wants to give up its S-400s and swap them for other needs.",
           "terms": [
             {
               "term": "CAATSA",
@@ -100,7 +100,6 @@
             "why": "S-400’lerin üçüncü bir ülkeye devri, ABD’nin CAATSA yaptırımlarının kalkmasının ve Türkiye’nin F-35 programına dönüşünün ön şartı.",
             "next": "Bakanlığa göre devir tamamlanınca yaptırımların kaldırılması ve F-35 önündeki hukuki engellerin aşılması eş zamanlı yürütülebilecek."
           },
-          "news": "Bakan Güler, TBMM’de S-400’leri başka ihtiyaçlarla değiştirip elden çıkarmak istediklerini söyledi.",
           "body": [
             {
               "subhead": "“Bütün olay bu”",
@@ -163,6 +162,7 @@
               "source": "Erdoğan, NTV aracılığıyla"
             }
           ],
+          "news": "Bakan Güler, TBMM’de S-400’leri başka ihtiyaçlarla değiştirip elden çıkarmak istediklerini söyledi.",
           "terms": [
             {
               "term": "CAATSA",
@@ -205,7 +205,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b25551b052c311acfb5f0c2.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b25551b052c311acfb5f0c2.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/son-dakika-milli-savunma-bakani-yasar-gulerden-s-400-aciklamasi-43419164"
@@ -693,7 +693,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2548d69a7be0d9c9faca11.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b2548d69a7be0d9c9faca11.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/turk-havacilik-tarihinde-yeni-rekor-ilklerin-sihasi-bayraktar-tb21-5-milyon-ucus-saatini-asti-43419105"
@@ -1025,9 +1025,9 @@
           ],
           "place": {
             "name": "Lampedusa",
-            "region": "Sicily, Italy",
             "lat": 35.5,
-            "lon": 12.61
+            "lon": 12.61,
+            "region": "Sicily, Italy"
           }
         },
         "tr": {
@@ -1114,9 +1114,9 @@
           ],
           "place": {
             "name": "Lampedusa",
-            "region": "Sicily, Italy",
             "lat": 35.5,
-            "lon": 12.61
+            "lon": 12.61,
+            "region": "Sicily, Italy"
           }
         }
       },
@@ -1424,6 +1424,130 @@
           "question": "Almanya’nın 16 eyaletinden kaçı AfD yasağının incelenmesine evet dedi?",
           "options": ["Dokuz", "On iki", "On dört"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "euroleague-e2026-176",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "club",
+      "name": {
+        "en": "Anadolu Efes Istanbul",
+        "tr": "Anadolu Efes Istanbul"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Anadolu Efes Istanbul",
+        "ours": true,
+        "team": "anadolu-efes-istanbul"
+      },
+      "away": {
+        "name": "Armani Olimpia Milan",
+        "ours": false,
+        "team": "armani-olimpia-milan"
+      },
+      "startsAt": "2026-12-18T17:30:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/176"
+      }
+    },
+    {
+      "id": "euroleague-e2026-179",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["cedi-osman"],
+      "name": {
+        "en": "Cedi Osman",
+        "tr": "Cedi Osman"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "FC Bayern Munich",
+        "ours": false,
+        "team": "fc-bayern-munich"
+      },
+      "away": {
+        "name": "Panathinaikos AKTOR Athens",
+        "ours": true,
+        "team": "panathinaikos-aktor-athens"
+      },
+      "startsAt": "2026-12-18T19:00:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/179"
+      }
+    },
+    {
+      "id": "espn-401874996",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["hakan-calhanoglu"],
+      "name": {
+        "en": "Hakan Çalhanoğlu",
+        "tr": "Hakan Çalhanoğlu"
+      },
+      "competition": {
+        "en": "Serie A",
+        "tr": "Serie A"
+      },
+      "home": {
+        "name": "Lecce",
+        "ours": false,
+        "team": "lecce"
+      },
+      "away": {
+        "name": "Internazionale",
+        "short": "Inter Milan",
+        "ours": true,
+        "team": "internazionale"
+      },
+      "startsAt": "2026-12-18T19:45:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/ita.1/401874996"
+      }
+    },
+    {
+      "id": "espn-401910140",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Memphis Grizzlies",
+        "short": "Grizzlies",
+        "ours": false,
+        "team": "memphis-grizzlies"
+      },
+      "away": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "startsAt": "2026-12-19T01:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910140"
       }
     }
   ]
