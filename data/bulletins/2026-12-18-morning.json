@@ -1893,5 +1893,221 @@
         }
       }
     }
+  ],
+  "tonight": [
+    {
+      "id": "euroleague-e2026-173",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "club",
+      "name": {
+        "en": "Fenerbahce Tarfin Istanbul",
+        "tr": "Fenerbahce Tarfin Istanbul"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Fenerbahce Tarfin Istanbul",
+        "ours": true,
+        "team": "fenerbahce-tarfin-istanbul"
+      },
+      "away": {
+        "name": "Maccabi Rapyd Tel Aviv",
+        "ours": false,
+        "team": "maccabi-rapyd-tel-aviv"
+      },
+      "startsAt": "2026-12-17T19:00:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/173"
+      },
+      "result": {
+        "home": 98,
+        "away": 85
+      },
+      "scorers": [
+        {
+          "side": "home",
+          "name": "Talen Horton Tucker",
+          "points": 28,
+          "photo": "euroleague-014124"
+        },
+        {
+          "side": "away",
+          "name": "O'Shae J Brissett",
+          "points": 19,
+          "photo": "euroleague-014127"
+        }
+      ]
+    },
+    {
+      "id": "espn-401910131",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "away": {
+        "name": "Dallas Mavericks",
+        "short": "Mavericks",
+        "ours": false,
+        "team": "dallas-mavericks"
+      },
+      "startsAt": "2026-12-18T00:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910131"
+      },
+      "result": {
+        "home": 111,
+        "away": 108
+      },
+      "lines": [
+        {
+          "person": "adem-bona",
+          "points": 0,
+          "minutes": 4,
+          "rebounds": 0,
+          "assists": 0
+        }
+      ]
+    },
+    {
+      "id": "euroleague-e2026-176",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "club",
+      "name": {
+        "en": "Anadolu Efes Istanbul",
+        "tr": "Anadolu Efes Istanbul"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Anadolu Efes Istanbul",
+        "ours": true,
+        "team": "anadolu-efes-istanbul"
+      },
+      "away": {
+        "name": "Armani Olimpia Milan",
+        "ours": false,
+        "team": "armani-olimpia-milan"
+      },
+      "startsAt": "2026-12-18T17:30:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/176"
+      }
+    },
+    {
+      "id": "euroleague-e2026-179",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["cedi-osman"],
+      "name": {
+        "en": "Cedi Osman",
+        "tr": "Cedi Osman"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "FC Bayern Munich",
+        "ours": false,
+        "team": "fc-bayern-munich"
+      },
+      "away": {
+        "name": "Panathinaikos AKTOR Athens",
+        "ours": true,
+        "team": "panathinaikos-aktor-athens"
+      },
+      "startsAt": "2026-12-18T19:00:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/179"
+      }
+    },
+    {
+      "id": "espn-401874996",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["hakan-calhanoglu"],
+      "name": {
+        "en": "Hakan Çalhanoğlu",
+        "tr": "Hakan Çalhanoğlu"
+      },
+      "competition": {
+        "en": "Serie A",
+        "tr": "Serie A"
+      },
+      "home": {
+        "name": "Lecce",
+        "ours": false,
+        "team": "lecce"
+      },
+      "away": {
+        "name": "Internazionale",
+        "short": "Inter Milan",
+        "ours": true,
+        "team": "internazionale"
+      },
+      "startsAt": "2026-12-18T19:45:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/ita.1/401874996"
+      }
+    },
+    {
+      "id": "espn-401910140",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Memphis Grizzlies",
+        "short": "Grizzlies",
+        "ours": false,
+        "team": "memphis-grizzlies"
+      },
+      "away": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "startsAt": "2026-12-19T01:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910140"
+      }
+    }
   ]
 }
