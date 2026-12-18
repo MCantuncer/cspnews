@@ -10,64 +10,6 @@
       "sourceLanguage": "tr",
       "label": "confirmed",
       "developing": true,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-18T12:25:59.000Z",
-          "sourceId": "haberturk"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-18T12:36:00.000Z",
-          "sourceId": "cumhuriyet"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-18T12:36:00.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-18T12:59:33.000Z",
-          "sourceId": "medyascope"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-18T13:32:52.000Z",
-          "sourceId": "hurriyet"
-        }
-      ],
-      "sources": [
-        {
-          "sourceId": "haberturk",
-          "url": "https://www.haberturk.com/gundem/son-dakika-haberi-icisleri-bakani-mustafa-ciftci-den-ahmet-ozer-aciklamasi-3936037",
-          "confirms": true
-        },
-        {
-          "sourceId": "cumhuriyet",
-          "url": "https://www.cumhuriyet.com.tr/turkiye/mustafa-ciftci-den-ahmet-ozer-aciklamasi-goreve-iade-konusunda-hukuki-bir-sikinti-yok-2566061",
-          "confirms": true
-        },
-        {
-          "sourceId": "medyascope",
-          "url": "https://medyascope.tv/2026/12/18/mustafa-ciftci-ahmet-ozerin-goreve-iadesine-iliskin-soruyu-yanitladi/",
-          "confirms": true
-        },
-        {
-          "sourceId": "hurriyet",
-          "url": "https://www.hurriyet.com.tr/gundem/bakan-ciftciden-kayyum-aciklamasi-yeni-goreve-iadeler-gundeme-gelebilir-43419004",
-          "confirms": true
-        }
-      ],
-      "image": {
-        "url": "https://im.haberturk.com/l/2026/12/18/ver1797596696/3936037/jpg/1920x1080",
-        "sourceId": "haberturk",
-        "sourceName": "Habertürk",
-        "articleUrl": "https://www.haberturk.com/gundem/son-dakika-haberi-icisleri-bakani-mustafa-ciftci-den-ahmet-ozer-aciklamasi-3936037"
-      },
-      "publishedAt": "2026-12-18T18:30:00+03:00",
-      "updatedAt": "2026-12-18T18:30:00+03:00",
       "versions": {
         "en": {
           "shortTitle": "Özer can return any time",
@@ -257,7 +199,65 @@
             }
           ]
         }
-      }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-18T12:25:59.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-18T12:36:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-18T12:36:00.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-18T12:59:33.000Z",
+          "sourceId": "medyascope"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-18T13:32:52.000Z",
+          "sourceId": "hurriyet"
+        }
+      ],
+      "image": {
+        "url": "https://im.haberturk.com/l/2026/12/18/ver1797596696/3936037/jpg/1920x1080",
+        "sourceId": "haberturk",
+        "sourceName": "Habertürk",
+        "articleUrl": "https://www.haberturk.com/gundem/son-dakika-haberi-icisleri-bakani-mustafa-ciftci-den-ahmet-ozer-aciklamasi-3936037"
+      },
+      "sources": [
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/gundem/son-dakika-haberi-icisleri-bakani-mustafa-ciftci-den-ahmet-ozer-aciklamasi-3936037",
+          "confirms": true
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/mustafa-ciftci-den-ahmet-ozer-aciklamasi-goreve-iade-konusunda-hukuki-bir-sikinti-yok-2566061",
+          "confirms": true
+        },
+        {
+          "sourceId": "medyascope",
+          "url": "https://medyascope.tv/2026/12/18/mustafa-ciftci-ahmet-ozerin-goreve-iadesine-iliskin-soruyu-yanitladi/",
+          "confirms": true
+        },
+        {
+          "sourceId": "hurriyet",
+          "url": "https://www.hurriyet.com.tr/gundem/bakan-ciftciden-kayyum-aciklamasi-yeni-goreve-iadeler-gundeme-gelebilir-43419004",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-18T18:30:00+03:00",
+      "updatedAt": "2026-12-18T18:30:00+03:00"
     },
     {
       "id": "515e4c9d4983166e",
@@ -265,79 +265,6 @@
       "sourceLanguage": "tr",
       "label": "confirmed",
       "developing": false,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-18T11:36:48.000Z",
-          "sourceId": "sabah"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-18T12:14:09.000Z",
-          "sourceId": "haberturk"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-18T12:14:09.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-18T12:44:00.000Z",
-          "sourceId": "cumhuriyet"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-18T12:51:18.000Z",
-          "sourceId": "sozcu"
-        }
-      ],
-      "sources": [
-        {
-          "sourceId": "sabah",
-          "url": "https://www.sabah.com.tr/gundem/2026/12/18/son-dakika-kirmizi-bultenle-araniyordu-suc-orgutu-elebasi-fatih-uzunyayla-yunanistandan-turkiyeye-getirildi",
-          "confirms": true
-        },
-        {
-          "sourceId": "a-haber",
-          "url": "https://www.ahaber.com.tr/gundem/2026/12/18/kirmizi-bultenle-aranan-suc-orgutu-elebasi-fatih-uzunyayla-yunanistandan-getirildi",
-          "confirms": false
-        },
-        {
-          "sourceId": "haberturk",
-          "url": "https://www.haberturk.com/gundem/son-dakika-haberi-daltonlarin-dayi-si-fatih-uzunyayla-turkiye-ye-getirildi-3936029",
-          "confirms": true
-        },
-        {
-          "sourceId": "aa-tr",
-          "url": "https://www.aa.com.tr/tr/gundem/kirmizi-bultenle-aranan-organize-suc-orgutu-elebasi-fatih-uzunyayla-yunanistandan-turkiyeye-getirildi/4163792",
-          "confirms": false
-        },
-        {
-          "sourceId": "cumhuriyet",
-          "url": "https://www.cumhuriyet.com.tr/turkiye/kirmizi-bultenle-araniyordu-suc-orgutu-elebasi-fatih-uzunyayla-yunanistan-dan-turkiye-ye-getirildi-2566068",
-          "confirms": true
-        },
-        {
-          "sourceId": "sozcu",
-          "url": "https://www.sozcu.com.tr/kahvesini-icerken-yunanistan-da-yakalanmisti-dayi-lakapli-suc-orgutu-elebasi-turkiye-ye-iade-edildi-p390768",
-          "confirms": true
-        },
-        {
-          "sourceId": "ntv",
-          "url": "https://www.ntv.com.tr/turkiye/bakan-ciftci-yurt-disindan-getirilen-suclu-sayisi-895e-ulasti-1756165",
-          "confirms": true
-        }
-      ],
-      "image": {
-        "url": "https://im.haberturk.com/l/2026/12/18/ver1797595692/3936029/jpg/1920x1080",
-        "sourceId": "haberturk",
-        "sourceName": "Habertürk",
-        "articleUrl": "https://www.haberturk.com/gundem/son-dakika-haberi-daltonlarin-dayi-si-fatih-uzunyayla-turkiye-ye-getirildi-3936029"
-      },
-      "publishedAt": "2026-12-18T18:30:00+03:00",
-      "updatedAt": "2026-12-18T18:30:00+03:00",
       "versions": {
         "en": {
           "shortTitle": "Daltons boss “Dayı” brought from Greece",
@@ -529,7 +456,80 @@
             }
           ]
         }
-      }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-18T11:36:48.000Z",
+          "sourceId": "sabah"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-18T12:14:09.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-18T12:14:09.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-18T12:44:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-18T12:51:18.000Z",
+          "sourceId": "sozcu"
+        }
+      ],
+      "image": {
+        "url": "https://im.haberturk.com/l/2026/12/18/ver1797595692/3936029/jpg/1920x1080",
+        "sourceId": "haberturk",
+        "sourceName": "Habertürk",
+        "articleUrl": "https://www.haberturk.com/gundem/son-dakika-haberi-daltonlarin-dayi-si-fatih-uzunyayla-turkiye-ye-getirildi-3936029"
+      },
+      "sources": [
+        {
+          "sourceId": "sabah",
+          "url": "https://www.sabah.com.tr/gundem/2026/12/18/son-dakika-kirmizi-bultenle-araniyordu-suc-orgutu-elebasi-fatih-uzunyayla-yunanistandan-turkiyeye-getirildi",
+          "confirms": true
+        },
+        {
+          "sourceId": "a-haber",
+          "url": "https://www.ahaber.com.tr/gundem/2026/12/18/kirmizi-bultenle-aranan-suc-orgutu-elebasi-fatih-uzunyayla-yunanistandan-getirildi",
+          "confirms": false
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/gundem/son-dakika-haberi-daltonlarin-dayi-si-fatih-uzunyayla-turkiye-ye-getirildi-3936029",
+          "confirms": true
+        },
+        {
+          "sourceId": "aa-tr",
+          "url": "https://www.aa.com.tr/tr/gundem/kirmizi-bultenle-aranan-organize-suc-orgutu-elebasi-fatih-uzunyayla-yunanistandan-turkiyeye-getirildi/4163792",
+          "confirms": false
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/kirmizi-bultenle-araniyordu-suc-orgutu-elebasi-fatih-uzunyayla-yunanistan-dan-turkiye-ye-getirildi-2566068",
+          "confirms": true
+        },
+        {
+          "sourceId": "sozcu",
+          "url": "https://www.sozcu.com.tr/kahvesini-icerken-yunanistan-da-yakalanmisti-dayi-lakapli-suc-orgutu-elebasi-turkiye-ye-iade-edildi-p390768",
+          "confirms": true
+        },
+        {
+          "sourceId": "ntv",
+          "url": "https://www.ntv.com.tr/turkiye/bakan-ciftci-yurt-disindan-getirilen-suclu-sayisi-895e-ulasti-1756165",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-18T18:30:00+03:00",
+      "updatedAt": "2026-12-18T18:30:00+03:00"
     },
     {
       "id": "19b361d245d3a5d2",
@@ -537,64 +537,6 @@
       "sourceLanguage": "tr",
       "label": "confirmed",
       "developing": false,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-18T09:45:42.000Z",
-          "sourceId": "hurriyet"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-18T10:32:00.000Z",
-          "sourceId": "cumhuriyet"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-18T10:32:00.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-18T11:25:15.000Z",
-          "sourceId": "sozcu"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-18T11:33:43.000Z",
-          "sourceId": "haberturk"
-        }
-      ],
-      "sources": [
-        {
-          "sourceId": "hurriyet",
-          "url": "https://www.hurriyet.com.tr/gundem/aksarayda-kapali-otoparkta-sarjdaki-elektrikli-arac-patladi-7-arac-kul-oldu-13-arac-hasar-gordu-43418616",
-          "confirms": true
-        },
-        {
-          "sourceId": "cumhuriyet",
-          "url": "https://www.cumhuriyet.com.tr/turkiye/kapali-otoparkta-patlama-7-arac-tamamen-yandi-13-arac-hasar-gordu-2566034",
-          "confirms": true
-        },
-        {
-          "sourceId": "sozcu",
-          "url": "https://www.sozcu.com.tr/skywell-et5-neden-yaniyor-sarj-edilen-elektrikli-otomobil-patladi-20-arac-yandi-p390740",
-          "confirms": true
-        },
-        {
-          "sourceId": "haberturk",
-          "url": "https://www.haberturk.com/gundem/elektrikli-otomobilde-cikan-yanginda-13-arac-hasar-gordu-3936007",
-          "confirms": true
-        }
-      ],
-      "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2500769a7be0d9c9fac85f.jpg",
-        "sourceId": "hurriyet",
-        "sourceName": "Hürriyet",
-        "articleUrl": "https://www.hurriyet.com.tr/gundem/aksarayda-kapali-otoparkta-sarjdaki-elektrikli-arac-patladi-7-arac-kul-oldu-13-arac-hasar-gordu-43418616"
-      },
-      "publishedAt": "2026-12-18T18:30:00+03:00",
-      "updatedAt": "2026-12-18T18:30:00+03:00",
       "versions": {
         "en": {
           "shortTitle": "Charging EV fire damages 20 cars",
@@ -787,7 +729,65 @@
             }
           ]
         }
-      }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-18T09:45:42.000Z",
+          "sourceId": "hurriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-18T10:32:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-18T10:32:00.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-18T11:25:15.000Z",
+          "sourceId": "sozcu"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-18T11:33:43.000Z",
+          "sourceId": "haberturk"
+        }
+      ],
+      "image": {
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b2500769a7be0d9c9fac85f.jpg",
+        "sourceId": "hurriyet",
+        "sourceName": "Hürriyet",
+        "articleUrl": "https://www.hurriyet.com.tr/gundem/aksarayda-kapali-otoparkta-sarjdaki-elektrikli-arac-patladi-7-arac-kul-oldu-13-arac-hasar-gordu-43418616"
+      },
+      "sources": [
+        {
+          "sourceId": "hurriyet",
+          "url": "https://www.hurriyet.com.tr/gundem/aksarayda-kapali-otoparkta-sarjdaki-elektrikli-arac-patladi-7-arac-kul-oldu-13-arac-hasar-gordu-43418616",
+          "confirms": true
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/kapali-otoparkta-patlama-7-arac-tamamen-yandi-13-arac-hasar-gordu-2566034",
+          "confirms": true
+        },
+        {
+          "sourceId": "sozcu",
+          "url": "https://www.sozcu.com.tr/skywell-et5-neden-yaniyor-sarj-edilen-elektrikli-otomobil-patladi-20-arac-yandi-p390740",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/gundem/elektrikli-otomobilde-cikan-yanginda-13-arac-hasar-gordu-3936007",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-18T18:30:00+03:00",
+      "updatedAt": "2026-12-18T18:30:00+03:00"
     },
     {
       "id": "7a8779ea8c0c15ab",
@@ -795,54 +795,6 @@
       "sourceLanguage": "en",
       "label": "confirmed",
       "developing": false,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-18T07:06:04.000Z",
-          "sourceId": "bbc-world"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-18T13:00:03.000Z",
-          "sourceId": "the-verge"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-18T13:00:03.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        }
-      ],
-      "sources": [
-        {
-          "sourceId": "bbc-world",
-          "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
-          "confirms": true
-        },
-        {
-          "sourceId": "the-verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-          "confirms": true
-        },
-        {
-          "sourceId": "webrazzi",
-          "url": "https://webrazzi.com/2026/12/18/anthropic-ten-claude-un-bilimsel-hipotezlerini-arastiracak-bilim-insanlarina-100-milyon-dolarlik-destek/",
-          "confirms": true
-        },
-        {
-          "sourceId": "diken",
-          "url": "https://www.diken.com.tr/anthropic-duyurdu-yapay-zekadan-yuzlerce-biyolojik-kesif/",
-          "confirms": true
-        }
-      ],
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f8ba/live/ad0a6670-fac4-11f1-857b-116d6e26972c.jpg",
-        "sourceId": "bbc-world",
-        "sourceName": "BBC News World",
-        "articleUrl": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss"
-      },
-      "publishedAt": "2026-12-18T18:30:00+03:00",
-      "updatedAt": "2026-12-18T18:30:00+03:00",
       "versions": {
         "en": {
           "shortTitle": "$100m to test Claude’s biology ideas",
@@ -1043,7 +995,55 @@
             }
           ]
         }
-      }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-18T07:06:04.000Z",
+          "sourceId": "bbc-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-18T13:00:03.000Z",
+          "sourceId": "the-verge"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-18T13:00:03.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f8ba/live/ad0a6670-fac4-11f1-857b-116d6e26972c.jpg",
+        "sourceId": "bbc-world",
+        "sourceName": "BBC News World",
+        "articleUrl": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "the-verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+          "confirms": true
+        },
+        {
+          "sourceId": "webrazzi",
+          "url": "https://webrazzi.com/2026/12/18/anthropic-ten-claude-un-bilimsel-hipotezlerini-arastiracak-bilim-insanlarina-100-milyon-dolarlik-destek/",
+          "confirms": true
+        },
+        {
+          "sourceId": "diken",
+          "url": "https://www.diken.com.tr/anthropic-duyurdu-yapay-zekadan-yuzlerce-biyolojik-kesif/",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-18T18:30:00+03:00",
+      "updatedAt": "2026-12-18T18:30:00+03:00"
     },
     {
       "id": "d2998be2b517b340",
@@ -1051,22 +1051,6 @@
       "sourceLanguage": "en",
       "label": "single-source",
       "developing": true,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-18T14:39:32.000Z",
-          "sourceId": "the-verge"
-        }
-      ],
-      "sources": [
-        {
-          "sourceId": "the-verge",
-          "url": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
-          "confirms": true
-        }
-      ],
-      "publishedAt": "2026-12-18T18:30:00+03:00",
-      "updatedAt": "2026-12-18T18:30:00+03:00",
       "versions": {
         "en": {
           "shortTitle": "Snap’s $2,195 Specs panned",
@@ -1241,7 +1225,23 @@
             }
           ]
         }
-      }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-18T14:39:32.000Z",
+          "sourceId": "the-verge"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "the-verge",
+          "url": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-18T18:30:00+03:00",
+      "updatedAt": "2026-12-18T18:30:00+03:00"
     },
     {
       "id": "8e804e3e978e5811",
@@ -1249,74 +1249,6 @@
       "sourceLanguage": "en",
       "label": "confirmed",
       "developing": false,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-18T06:57:24.000Z",
-          "sourceId": "france-24"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-18T06:59:58.000Z",
-          "sourceId": "euronews-en"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-18T06:59:58.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-18T10:34:43.000Z",
-          "sourceId": "al-jazeera"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-18T13:22:23.000Z",
-          "sourceId": "guardian-world"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-18T14:44:23.000Z",
-          "sourceId": "bbc-world"
-        }
-      ],
-      "sources": [
-        {
-          "sourceId": "france-24",
-          "url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says",
-          "confirms": true
-        },
-        {
-          "sourceId": "euronews-en",
-          "url": "https://www.euronews.com/2026/12/18/three-killed-in-ukrainian-strike-on-occupied-territory-as-explosions-heard-near-crimean-br",
-          "confirms": true
-        },
-        {
-          "sourceId": "al-jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
-          "confirms": true
-        },
-        {
-          "sourceId": "guardian-world",
-          "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
-          "confirms": true
-        },
-        {
-          "sourceId": "bbc-world",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "confirms": true
-        }
-      ],
-      "image": {
-        "url": "https://s.france24.com/media/display/ac8ba494-faaf-11f1-81e9-c96e65c7c051/w:1024/p:16x9/AP26320380275705.jpg",
-        "sourceId": "france-24",
-        "sourceName": "France 24",
-        "articleUrl": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says"
-      },
-      "publishedAt": "2026-12-18T18:30:00+03:00",
-      "updatedAt": "2026-12-18T18:30:00+03:00",
       "versions": {
         "en": {
           "shortTitle": "Ukraine hits Crimea rail bridge again",
@@ -1508,7 +1440,75 @@
             }
           ]
         }
-      }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-18T06:57:24.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-18T06:59:58.000Z",
+          "sourceId": "euronews-en"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-18T06:59:58.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-18T10:34:43.000Z",
+          "sourceId": "al-jazeera"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-18T13:22:23.000Z",
+          "sourceId": "guardian-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-18T14:44:23.000Z",
+          "sourceId": "bbc-world"
+        }
+      ],
+      "image": {
+        "url": "https://s.france24.com/media/display/ac8ba494-faaf-11f1-81e9-c96e65c7c051/w:1024/p:16x9/AP26320380275705.jpg",
+        "sourceId": "france-24",
+        "sourceName": "France 24",
+        "articleUrl": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says"
+      },
+      "sources": [
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says",
+          "confirms": true
+        },
+        {
+          "sourceId": "euronews-en",
+          "url": "https://www.euronews.com/2026/12/18/three-killed-in-ukrainian-strike-on-occupied-territory-as-explosions-heard-near-crimean-br",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-18T18:30:00+03:00",
+      "updatedAt": "2026-12-18T18:30:00+03:00"
     },
     {
       "id": "49c7c5aac71782f6",
@@ -1516,68 +1516,9 @@
       "sourceLanguage": "en",
       "label": "confirmed",
       "developing": true,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-18T05:33:27.000Z",
-          "sourceId": "guardian-world"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-18T07:36:07.000Z",
-          "sourceId": "france-24"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-18T07:36:07.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-18T09:45:03.000Z",
-          "sourceId": "al-jazeera"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-18T13:29:15.000Z",
-          "sourceId": "euronews-en"
-        }
-      ],
-      "sources": [
-        {
-          "sourceId": "guardian-world",
-          "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
-          "confirms": true
-        },
-        {
-          "sourceId": "france-24",
-          "url": "https://www.france24.com/en/asia-pacific/20261218-dozens-dead-in-india-coal-mine-explosion-rescuers-still-searching-for-survivors",
-          "confirms": true
-        },
-        {
-          "sourceId": "al-jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss",
-          "confirms": true
-        },
-        {
-          "sourceId": "euronews-en",
-          "url": "https://www.euronews.com/2026/12/18/death-toll-at-indian-coal-mine-blast-rises-to-42-as-rescue-efforts-temporarily-pause",
-          "confirms": true
-        }
-      ],
-      "image": {
-        "url": "https://s.france24.com/media/display/2d18f7f2-fab4-11f1-8b49-93f4f5b28d02/w:1024/p:16x9/AP26350312088520.jpg",
-        "sourceId": "france-24",
-        "sourceName": "France 24",
-        "articleUrl": "https://www.france24.com/en/asia-pacific/20261218-dozens-dead-in-india-coal-mine-explosion-rescuers-still-searching-for-survivors"
-      },
-      "publishedAt": "2026-12-18T18:30:00+03:00",
-      "updatedAt": "2026-12-18T18:30:00+03:00",
       "continues": "d8387917be5b5338",
       "versions": {
         "en": {
-          "news": "The death toll rose to 42 and the search was halted on Friday after the mine’s ventilation system broke down.",
           "shortTitle": "Indian mine blast toll reaches 42",
           "title": "Indian coal mine blast toll rises to 42 as rescue pauses",
           "summary": {
@@ -1664,6 +1605,7 @@
             "lon": 86.98,
             "region": "West Bengal, India"
           },
+          "news": "The death toll rose to 42 and the search was halted on Friday after the mine’s ventilation system broke down.",
           "terms": [
             {
               "term": "revenue-sharing",
@@ -1676,7 +1618,6 @@
           ]
         },
         "tr": {
-          "news": "Ölü sayısı 42’ye çıktı; madenin havalandırma sistemi bozulunca arama cuma günü durduruldu.",
           "shortTitle": "Hindistan maden faciasında ölü sayısı 42",
           "title": "Hindistan’daki maden patlamasında ölü sayısı 42’ye çıktı, arama durdu",
           "summary": {
@@ -1764,6 +1705,7 @@
             "lon": 86.98,
             "region": "Batı Bengal, Hindistan"
           },
+          "news": "Ölü sayısı 42’ye çıktı; madenin havalandırma sistemi bozulunca arama cuma günü durduruldu.",
           "terms": [
             {
               "term": "gelir paylaşımı",
@@ -1771,7 +1713,65 @@
             }
           ]
         }
-      }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-18T05:33:27.000Z",
+          "sourceId": "guardian-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-18T07:36:07.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-18T07:36:07.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-18T09:45:03.000Z",
+          "sourceId": "al-jazeera"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-18T13:29:15.000Z",
+          "sourceId": "euronews-en"
+        }
+      ],
+      "image": {
+        "url": "https://s.france24.com/media/display/2d18f7f2-fab4-11f1-8b49-93f4f5b28d02/w:1024/p:16x9/AP26350312088520.jpg",
+        "sourceId": "france-24",
+        "sourceName": "France 24",
+        "articleUrl": "https://www.france24.com/en/asia-pacific/20261218-dozens-dead-in-india-coal-mine-explosion-rescuers-still-searching-for-survivors"
+      },
+      "sources": [
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
+          "confirms": true
+        },
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/asia-pacific/20261218-dozens-dead-in-india-coal-mine-explosion-rescuers-still-searching-for-survivors",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/india-mine-blast-exposes-safety-lapses-as-death-toll-climbs?traffic_source=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "euronews-en",
+          "url": "https://www.euronews.com/2026/12/18/death-toll-at-indian-coal-mine-blast-rises-to-42-as-rescue-efforts-temporarily-pause",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-18T18:30:00+03:00",
+      "updatedAt": "2026-12-18T18:30:00+03:00"
     },
     {
       "id": "d1d42e4124f54a7a",
@@ -1779,44 +1779,6 @@
       "sourceLanguage": "en",
       "label": "confirmed",
       "developing": false,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-18T09:12:12.000Z",
-          "sourceId": "al-jazeera"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-18T10:11:35.000Z",
-          "sourceId": "france-24"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-18T10:11:35.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        }
-      ],
-      "sources": [
-        {
-          "sourceId": "al-jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
-          "confirms": true
-        },
-        {
-          "sourceId": "france-24",
-          "url": "https://www.france24.com/en/middle-east/20261218-israel-s-new-govt-vows-to-protect-journalists-after-attacks-during-right-wing-protests",
-          "confirms": true
-        }
-      ],
-      "image": {
-        "url": "https://s.france24.com/media/display/677e9052-facb-11f1-b6d4-93f4f5b28d02/w:1024/p:16x9/bcba6b8067fd9294f58d17aca9c0f74a6fe2fa70.jpg",
-        "sourceId": "france-24",
-        "sourceName": "France 24",
-        "articleUrl": "https://www.france24.com/en/middle-east/20261218-israel-s-new-govt-vows-to-protect-journalists-after-attacks-during-right-wing-protests"
-      },
-      "publishedAt": "2026-12-18T18:30:00+03:00",
-      "updatedAt": "2026-12-18T18:30:00+03:00",
       "versions": {
         "en": {
           "shortTitle": "Pro-Netanyahu protesters attack journalists",
@@ -1994,7 +1956,45 @@
             }
           ]
         }
-      }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-18T09:12:12.000Z",
+          "sourceId": "al-jazeera"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-18T10:11:35.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-18T10:11:35.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        }
+      ],
+      "image": {
+        "url": "https://s.france24.com/media/display/677e9052-facb-11f1-b6d4-93f4f5b28d02/w:1024/p:16x9/bcba6b8067fd9294f58d17aca9c0f74a6fe2fa70.jpg",
+        "sourceId": "france-24",
+        "sourceName": "France 24",
+        "articleUrl": "https://www.france24.com/en/middle-east/20261218-israel-s-new-govt-vows-to-protect-journalists-after-attacks-during-right-wing-protests"
+      },
+      "sources": [
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/middle-east/20261218-israel-s-new-govt-vows-to-protect-journalists-after-attacks-during-right-wing-protests",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-18T18:30:00+03:00",
+      "updatedAt": "2026-12-18T18:30:00+03:00"
     }
   ],
   "quiz": [
@@ -2038,6 +2038,130 @@
           "question": "Snap’in yeni Specs AR gözlüğünün fiyatı ne kadar?",
           "options": ["2.195 dolar", "999 dolar", "3.499 dolar"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "euroleague-e2026-176",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "club",
+      "name": {
+        "en": "Anadolu Efes Istanbul",
+        "tr": "Anadolu Efes Istanbul"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Anadolu Efes Istanbul",
+        "ours": true,
+        "team": "anadolu-efes-istanbul"
+      },
+      "away": {
+        "name": "Armani Olimpia Milan",
+        "ours": false,
+        "team": "armani-olimpia-milan"
+      },
+      "startsAt": "2026-12-18T17:30:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/176"
+      }
+    },
+    {
+      "id": "euroleague-e2026-179",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["cedi-osman"],
+      "name": {
+        "en": "Cedi Osman",
+        "tr": "Cedi Osman"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "FC Bayern Munich",
+        "ours": false,
+        "team": "fc-bayern-munich"
+      },
+      "away": {
+        "name": "Panathinaikos AKTOR Athens",
+        "ours": true,
+        "team": "panathinaikos-aktor-athens"
+      },
+      "startsAt": "2026-12-18T19:00:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/179"
+      }
+    },
+    {
+      "id": "espn-401874996",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["hakan-calhanoglu"],
+      "name": {
+        "en": "Hakan Çalhanoğlu",
+        "tr": "Hakan Çalhanoğlu"
+      },
+      "competition": {
+        "en": "Serie A",
+        "tr": "Serie A"
+      },
+      "home": {
+        "name": "Lecce",
+        "ours": false,
+        "team": "lecce"
+      },
+      "away": {
+        "name": "Internazionale",
+        "short": "Inter Milan",
+        "ours": true,
+        "team": "internazionale"
+      },
+      "startsAt": "2026-12-18T19:45:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/ita.1/401874996"
+      }
+    },
+    {
+      "id": "espn-401910140",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Memphis Grizzlies",
+        "short": "Grizzlies",
+        "ours": false,
+        "team": "memphis-grizzlies"
+      },
+      "away": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "startsAt": "2026-12-19T01:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910140"
       }
     }
   ]
