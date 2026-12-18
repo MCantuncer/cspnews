@@ -36,13 +36,28 @@ export interface LocatorMap {
   readonly y: number;
 }
 
-/** A map centred on the place, showing about `radiusKm` around it. */
+const drawn = new Map<string, LocatorMap>();
+
+/**
+ * A map centred on the place, showing about `radiusKm` around it. The same map shows on many
+ * pages (a story, its bulletin's Contents, the one-minute page), so each is drawn once per build.
+ */
 export function locatorMap(
   place: Place,
   width: number,
   height: number,
   radiusKm = 900,
 ): LocatorMap {
+  const key = [place.lon, place.lat, width, height, radiusKm].join(' ');
+  let map = drawn.get(key);
+  if (!map) {
+    map = drawLocatorMap(place, width, height, radiusKm);
+    drawn.set(key, map);
+  }
+  return map;
+}
+
+function drawLocatorMap(place: Place, width: number, height: number, radiusKm: number): LocatorMap {
   const point: [number, number] = [place.lon, place.lat];
   const projection = geoAzimuthalEqualArea()
     .rotate([-place.lon, -place.lat])

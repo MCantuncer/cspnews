@@ -50,6 +50,14 @@ export function loadMusic(directory = musicDirectory()): MusicEdition[] {
     .sort((a, b) => b.date.localeCompare(a.date));
 }
 
+let loaded: MusicEdition[] | undefined;
+
+/** Every edition, read once per build: pages that look at other editions use this. */
+export function allMusic(): MusicEdition[] {
+  loaded ??= loadMusic();
+  return loaded;
+}
+
 export function musicPath(lang: InterfaceLanguage, date?: string): string {
   return localePath(date ? `/music/${date}` : '/music', lang);
 }

@@ -7,7 +7,7 @@
  */
 import { nextBulletin } from '@cspnews/core';
 
-import { loadBulletins, type PublishedBulletin } from '../../lib/bulletins';
+import { allBulletins, type PublishedBulletin } from '../../lib/bulletins';
 import type { InterfaceLanguage } from '../../lib/evidence';
 import { formatTime } from '../../lib/format';
 import { nextBulletinAt } from '../../lib/i18n';
@@ -20,7 +20,9 @@ interface Props {
 const { published, lang } = Astro.props;
 const dueAt = nextBulletin(new Date(published.bulletin.publishAt)).publishAt;
 const time = formatTime(dueAt.toISOString(), lang);
-const newest = loadBulletins()
+// allBulletins, not loadBulletins: this runs on every page, and re-reading every bulletin
+// each time made the build grow with the square of the archive.
+const newest = allBulletins()
   .map((other) => Date.parse(other.bulletin.publishAt))
   .reduce((latest, at) => Math.max(latest, at), 0);
 const isLatest = Date.parse(published.bulletin.publishAt) >= newest;
