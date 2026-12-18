@@ -16,7 +16,7 @@ import {
   genresOf,
   picksIn,
   editionMinutes,
-  loadMusic,
+  allMusic,
   musicPath,
   musicWords,
 } from '../../lib/music';
@@ -30,7 +30,7 @@ interface Props {
 
 const { lang } = Astro.props;
 const words = musicWords(lang);
-const editions = loadMusic();
+const editions = allMusic();
 const edition = Astro.props.edition ?? editions[0];
 const genres = edition ? genresOf(edition) : [];
 const count = edition ? genres.reduce((sum, genre) => sum + picksIn(edition, genre).length, 0) : 0;
