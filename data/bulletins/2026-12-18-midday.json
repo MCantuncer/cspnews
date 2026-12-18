@@ -229,7 +229,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b24c80d9a08a601f67d389c.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b24c50f640bbb504c80d54b.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/futbolda-700-milyonluk-bahis-iddiasi-tff-yoneticisi-tahir-ediz-kiray-gozaltina-alindi-43418182"
@@ -300,7 +300,6 @@
         "en": {
           "shortTitle": "Ankara: “Made in EU” not law",
           "title": "Ankara says “Made in EU” is not law yet, vows all measures",
-          "news": "Türkiye’s Trade Ministry said the EU vote does not make “Made in EU” law, final rules could come in early 2027 at the soonest, and promised “all measures”.",
           "summary": {
             "what": "Türkiye’s Trade Ministry said Thursday’s European Parliament vote only opened talks on the “Made in EU” rules and that a final law is unlikely before the first half of 2027.",
             "why": "The Parliament’s text leaves cars assembled in Türkiye out of EU public tenders and purchase incentives, which Ankara says ignores 30 years of the Customs Union.",
@@ -383,6 +382,7 @@
               "source": "Ministry of Trade via Bloomberg HT"
             }
           ],
+          "news": "Türkiye’s Trade Ministry said the EU vote does not make “Made in EU” law, final rules could come in early 2027 at the soonest, and promised “all measures”.",
           "terms": [
             {
               "term": "trilogue",
@@ -397,7 +397,6 @@
         "tr": {
           "shortTitle": "Bakanlık: Made in EU yasalaşmadı",
           "title": "Ticaret Bakanlığı: “Made in EU” henüz yasalaşmadı, gerekli tüm tedbirleri alacağız",
-          "news": "Ticaret Bakanlığı: AP oylaması “Made in EU”yu yasalaştırmadı, süreç en erken 2027’nin ilk yarısında biter; “gerekli tüm tedbirleri” alacağız.",
           "summary": {
             "what": "Ticaret Bakanlığı, Avrupa Parlamentosu’ndaki oylamanın “Made in EU” düzenlemesinde yalnızca müzakereyi başlattığını, yasalaşmanın en erken 2027’nin ilk yarısında olabileceğini bildirdi.",
             "why": "AP’nin metni Türkiye’de monte edilen araçları AB kamu ihaleleri ve teşviklerinin dışında bırakıyor; Ankara bunun 30 yıllık Gümrük Birliği’ni yok saydığını söylüyor.",
@@ -478,6 +477,7 @@
               "source": "Ticaret Bakanlığı, Bloomberg HT"
             }
           ],
+          "news": "Ticaret Bakanlığı: AP oylaması “Made in EU”yu yasalaştırmadı, süreç en erken 2027’nin ilk yarısında biter; “gerekli tüm tedbirleri” alacağız.",
           "terms": [
             {
               "term": "trilog",
@@ -1532,6 +1532,175 @@
             "İkinci bir seçilmiş Avam Kamarası"
           ]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401910131",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "away": {
+        "name": "Dallas Mavericks",
+        "short": "Mavericks",
+        "ours": false,
+        "team": "dallas-mavericks"
+      },
+      "startsAt": "2026-12-18T00:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910131"
+      },
+      "result": {
+        "home": 111,
+        "away": 108
+      },
+      "lines": [
+        {
+          "person": "adem-bona",
+          "points": 0,
+          "minutes": 4,
+          "rebounds": 0,
+          "assists": 0
+        }
+      ]
+    },
+    {
+      "id": "euroleague-e2026-176",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "club",
+      "name": {
+        "en": "Anadolu Efes Istanbul",
+        "tr": "Anadolu Efes Istanbul"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Anadolu Efes Istanbul",
+        "ours": true,
+        "team": "anadolu-efes-istanbul"
+      },
+      "away": {
+        "name": "Armani Olimpia Milan",
+        "ours": false,
+        "team": "armani-olimpia-milan"
+      },
+      "startsAt": "2026-12-18T17:30:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/176"
+      }
+    },
+    {
+      "id": "euroleague-e2026-179",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["cedi-osman"],
+      "name": {
+        "en": "Cedi Osman",
+        "tr": "Cedi Osman"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "FC Bayern Munich",
+        "ours": false,
+        "team": "fc-bayern-munich"
+      },
+      "away": {
+        "name": "Panathinaikos AKTOR Athens",
+        "ours": true,
+        "team": "panathinaikos-aktor-athens"
+      },
+      "startsAt": "2026-12-18T19:00:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/179"
+      }
+    },
+    {
+      "id": "espn-401874996",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["hakan-calhanoglu"],
+      "name": {
+        "en": "Hakan Çalhanoğlu",
+        "tr": "Hakan Çalhanoğlu"
+      },
+      "competition": {
+        "en": "Serie A",
+        "tr": "Serie A"
+      },
+      "home": {
+        "name": "Lecce",
+        "ours": false,
+        "team": "lecce"
+      },
+      "away": {
+        "name": "Internazionale",
+        "short": "Inter Milan",
+        "ours": true,
+        "team": "internazionale"
+      },
+      "startsAt": "2026-12-18T19:45:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/ita.1/401874996"
+      }
+    },
+    {
+      "id": "espn-401910140",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Memphis Grizzlies",
+        "short": "Grizzlies",
+        "ours": false,
+        "team": "memphis-grizzlies"
+      },
+      "away": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "startsAt": "2026-12-19T01:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910140"
       }
     }
   ]
