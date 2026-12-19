@@ -86,9 +86,9 @@
           ],
           "place": {
             "name": "Ataşehir",
-            "region": "Istanbul, Türkiye",
             "lat": 40.99,
-            "lon": 29.12
+            "lon": 29.12,
+            "region": "Istanbul, Türkiye"
           },
           "terms": [
             {
@@ -171,9 +171,9 @@
           ],
           "place": {
             "name": "Ataşehir",
-            "region": "İstanbul, Türkiye",
             "lat": 40.99,
-            "lon": 29.12
+            "lon": 29.12,
+            "region": "İstanbul, Türkiye"
           }
         }
       },
@@ -904,7 +904,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b264caf5b4c3821c6ceacdd.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b264caf5b4c3821c6ceacdd.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/dunya/googleda-yapay-zeka-istifasi-acilen-yapilmali-43419757"
@@ -1197,9 +1197,9 @@
           },
           "place": {
             "name": "Mar-a-Lago, Palm Beach",
-            "region": "Florida, United States",
             "lat": 26.68,
-            "lon": -80.04
+            "lon": -80.04,
+            "region": "Florida, United States"
           },
           "terms": [
             {
@@ -1288,9 +1288,9 @@
           },
           "place": {
             "name": "Mar-a-Lago, Palm Beach",
-            "region": "Florida, ABD",
             "lat": 26.68,
-            "lon": -80.04
+            "lon": -80.04,
+            "region": "Florida, ABD"
           },
           "terms": [
             {
@@ -1433,9 +1433,9 @@
           ],
           "place": {
             "name": "San Vicente",
-            "region": "Manabí, Ecuador",
             "lat": -0.6,
-            "lon": -80.41
+            "lon": -80.41,
+            "region": "Manabí, Ecuador"
           },
           "terms": [
             {
@@ -1517,9 +1517,9 @@
           ],
           "place": {
             "name": "San Vicente",
-            "region": "Manabí, Ekvador",
             "lat": -0.6,
-            "lon": -80.41
+            "lon": -80.41,
+            "region": "Manabí, Ekvador"
           },
           "terms": [
             {
@@ -1604,6 +1604,84 @@
           "question": "Güney Kore lideri Lee uzun vadeli savunma harcaması hedefini kaç olarak verdi?",
           "options": ["GSYH’nin %2’si", "GSYH’nin %3,5’i", "GSYH’nin %5’i"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401884698",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["can-uzun"],
+      "name": {
+        "en": "Can Uzun",
+        "tr": "Can Uzun"
+      },
+      "competition": {
+        "en": "Bundesliga",
+        "tr": "Bundesliga"
+      },
+      "home": {
+        "name": "Bayer Leverkusen",
+        "short": "Leverkusen",
+        "ours": false,
+        "team": "bayer-leverkusen"
+      },
+      "away": {
+        "name": "Eintracht Frankfurt",
+        "short": "Frankfurt",
+        "ours": true,
+        "team": "eintracht-frankfurt"
+      },
+      "startsAt": "2026-12-19T14:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/ger.1/401884698"
+      },
+      "scorers": [
+        {
+          "side": "home",
+          "name": "Afonso Moreira",
+          "minutes": ["11'"]
+        }
+      ],
+      "lines": [
+        {
+          "person": "can-uzun",
+          "goals": 0,
+          "assists": 0
+        }
+      ]
+    },
+    {
+      "id": "espn-401874813",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["kenan-yildiz"],
+      "name": {
+        "en": "Kenan Yıldız",
+        "tr": "Kenan Yıldız"
+      },
+      "competition": {
+        "en": "Serie A",
+        "tr": "Serie A"
+      },
+      "home": {
+        "name": "AS Roma",
+        "ours": false,
+        "team": "as-roma"
+      },
+      "away": {
+        "name": "Juventus",
+        "ours": true,
+        "team": "juventus"
+      },
+      "startsAt": "2026-12-19T19:45:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/ita.1/401874813"
       }
     }
   ]
