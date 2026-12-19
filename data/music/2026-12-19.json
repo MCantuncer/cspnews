@@ -1,0 +1,486 @@
+{
+  "date": "2026-12-19",
+  "publishAt": "2026-12-19T18:00:00+03:00",
+  "genres": {
+    "global": [
+      {
+        "id": "wale-fly-away-pt-2",
+        "title": "Fly Away Pt. 2",
+        "artists": ["Wale"],
+        "released": "2026-12-11",
+        "kind": "new",
+        "reason": {
+          "en": "Out eight days and already up from 69 to 11 on Deezer's Rap/Hip Hop chart, Wale back to the laid-back wordplay he is known for.",
+          "tr": "Çıkalı sekiz gün oldu, Deezer Rap/Hip Hop listesinde 69'dan 11'e çıktı; Wale bildiğimiz rahat kelime oyunlarına dönüyor."
+        },
+        "evidence": [
+          {
+            "source": "deezer",
+            "metric": "rank",
+            "value": 11,
+            "chart": "Deezer Rap/Hip Hop chart",
+            "at": "2026-12-19T14:12:45Z",
+            "url": "https://api.deezer.com/chart/116/tracks?limit=100"
+          },
+          {
+            "source": "deezer",
+            "metric": "rankBefore",
+            "value": 69,
+            "chart": "Deezer Rap/Hip Hop chart",
+            "at": "2026-12-19T14:12:45Z",
+            "before": "2026-12-18",
+            "url": "https://api.deezer.com/chart/116/tracks?limit=100"
+          },
+          {
+            "source": "deezer",
+            "metric": "daysOnChart",
+            "value": 2,
+            "chart": "Deezer Rap/Hip Hop chart",
+            "at": "2026-12-19T14:12:45Z",
+            "url": "https://api.deezer.com/chart/116/tracks?limit=100"
+          }
+        ],
+        "duration": 223,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c8/a3/1b/c8a31b4f-4398-a10e-263a-83b38f830d01/26UM1IM55245.rgb.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/79/66/f27966ad-10ee-ecb2-b486-bcb920cd88fb/mzaf_17857068100862903265.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Wale%20Fly%20Away%20Pt.%202",
+          "appleMusic": "https://music.apple.com/us/album/fly-away-pt-2/6845219086?i=6845219718"
+        }
+      },
+      {
+        "id": "french-montana-ever-since-u-left-me-west-coast-remix",
+        "title": "Ever Since U Left Me (West Coast Remix)",
+        "artists": ["French Montana", "Max B", "Ty Dolla $ign"],
+        "released": "2026-05-21",
+        "kind": "climbing",
+        "reason": {
+          "en": "Jumped from 7 to number 1 on Apple Music US Hip-Hop/Rap: French Montana and Max B's wavy flex, rebuilt for the West Coast.",
+          "tr": "Apple Music US Hip-Hop/Rap'te 7'den 1 numaraya sıçradı: French Montana ile Max B'nin wavy flex'i, West Coast için yeniden kurulmuş hâliyle."
+        },
+        "evidence": [
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 1,
+            "chart": "Apple Music US Hip-Hop/Rap",
+            "at": "2026-12-19T14:12:45Z",
+            "url": "https://itunes.apple.com/us/rss/topsongs/limit=100/genre=18/json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 7,
+            "chart": "Apple Music US Hip-Hop/Rap",
+            "at": "2026-12-19T14:12:45Z",
+            "before": "2026-12-18",
+            "url": "https://itunes.apple.com/us/rss/topsongs/limit=100/genre=18/json"
+          },
+          {
+            "source": "apple",
+            "metric": "daysOnChart",
+            "value": 2,
+            "chart": "Apple Music US Hip-Hop/Rap",
+            "at": "2026-12-19T14:12:45Z",
+            "url": "https://itunes.apple.com/us/rss/topsongs/limit=100/genre=18/json"
+          }
+        ],
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/bb/d4/e1bbd496-1cec-26e8-1567-cf1782b64d8b/656465242037_cover.jpg/600x600bb.png",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/b3/ed/2fb3edf2-97e9-39be-8f13-108ed69a41df/mzaf_14296002512160486738.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/French%20Montana%20Ever%20Since%20U%20Left%20Me%20%28West%20Coast%20Remix%29",
+          "appleMusic": "https://music.apple.com/us/album/ever-since-u-left-me-west-coast-remix/6771771742"
+        }
+      },
+      {
+        "id": "ghostface-killah-daytona-500",
+        "title": "Daytona 500",
+        "artists": ["Ghostface Killah"],
+        "released": "1996-10-07",
+        "kind": "alltime",
+        "reason": {
+          "en": "Ghostface, Raekwon and Cappadonna race each other bar for bar on this Ironman deep cut from 1996.",
+          "tr": "Ghostface, Raekwon ve Cappadonna, 1996 tarihli Ironman'in bu derin parçasında satır satır yarışıyor."
+        },
+        "evidence": [],
+        "duration": 243,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/91/8c/90/918c9087-0610-d9a2-d54f-f8c46eada5d8/886448495505.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7f/b2/47/7fb24785-38d6-f946-0bef-1a2d39f239e3/mzaf_4072781208562323038.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Ghostface%20Killah%20Daytona%20500",
+          "appleMusic": "https://music.apple.com/us/album/daytona-500-feat-raekwon-cappadonna-radio-edit/1590585398?i=1590585401"
+        }
+      },
+      {
+        "id": "pusha-t-nosetalgia",
+        "title": "Nosetalgia",
+        "artists": ["Pusha T"],
+        "released": "2013-10-07",
+        "kind": "alltime",
+        "reason": {
+          "en": "Pusha T and Kendrick Lamar trade cold, precise verses about the trade their fathers knew, from 2013.",
+          "tr": "Pusha T ile Kendrick Lamar, babalarının bildiği işe dair soğuk ve keskin verse'ler atışıyor; 2013'ten."
+        },
+        "evidence": [],
+        "duration": 216,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ad/94/c7/ad94c772-be49-409b-5aad-12a5c6850b6f/13UAAIM81843.rgb.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/0f/25/5b0f25c7-2e83-6b3e-a03e-aac3fe5a67c3/mzaf_14803472963090970574.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Pusha%20T%20Nosetalgia",
+          "appleMusic": "https://music.apple.com/us/album/nosetalgia-feat-kendrick-lamar/1442451636?i=1442451855"
+        }
+      },
+      {
+        "id": "gang-starr-just-to-get-a-rep",
+        "title": "Just to Get a Rep",
+        "artists": ["Gang Starr"],
+        "released": "2006-12-26",
+        "kind": "alltime",
+        "reason": {
+          "en": "Guru's calm, cutting story of a stick-up kid chasing a name, over a DJ Premier loop from Step in the Arena.",
+          "tr": "Guru, isim yapmak için soygun yapan bir gencin hikâyesini sakin ama keskin anlatıyor; altında Step in the Arena'dan bir DJ Premier loop'u."
+        },
+        "evidence": [],
+        "duration": 158,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/87/9d/a0/879da0f2-a8a8-7fb7-6d6e-bb07fd4f9138/13UABIM53984.rgb.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/33/7f/e2337f91-9a1c-c2d1-f591-133fbddd0f01/mzaf_10170315406435852083.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Gang%20Starr%20Just%20to%20Get%20a%20Rep",
+          "appleMusic": "https://music.apple.com/us/album/just-to-get-a-rep/720099358?i=720099698"
+        }
+      }
+    ],
+    "turkey": [
+      {
+        "id": "motive-kimin-umrunda",
+        "title": "Kimin Umrunda ?",
+        "artists": ["Motive"],
+        "released": "2026-12-18",
+        "kind": "new",
+        "reason": {
+          "en": "Out one day: 16 on Apple Music Türkiye most played and 32 on its Hip-Hop/Rap chart, Motive asking who cares.",
+          "tr": "Çıkalı bir gün oldu: Apple Music Türkiye en çok dinlenenlerde 16, Hip-Hop/Rap listesinde 32; Motive soruyor, kimin umrunda?"
+        },
+        "evidence": [
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 16,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-19T14:12:45Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 45,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-19T14:12:45Z",
+            "before": "2026-12-18",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "daysOnChart",
+            "value": 2,
+            "chart": "Apple Music Türkiye most played",
+            "at": "2026-12-19T14:12:45Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/tr/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 32,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-19T14:12:45Z",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 15,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-19T14:12:45Z",
+            "before": "2026-12-18",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          },
+          {
+            "source": "apple",
+            "metric": "daysOnChart",
+            "value": 2,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-19T14:12:45Z",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          }
+        ],
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/ec/17/c0ec1775-fb3d-7928-8ac8-f6fef5076b8d/0.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fc/87/19/fc8719a1-dc57-da92-422f-d99ab78b6fa7/mzaf_3635189316716316561.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Motive%20Kimin%20Umrunda%20%3F",
+          "appleMusic": "https://music.apple.com/tr/album/kimin-umrunda/6846167673?i=6846167674"
+        }
+      },
+      {
+        "id": "blok3-allah-allah",
+        "title": "Allah Allah ?",
+        "artists": ["BLOK3"],
+        "released": "2026-06-04",
+        "kind": "climbing",
+        "reason": {
+          "en": "Up from 38 to 15 on Apple Music Türkiye Hip-Hop/Rap, with about 90 thousand plays a day on Spotify Türkiye.",
+          "tr": "Apple Music Türkiye Hip-Hop/Rap'te 38'den 15'e çıktı; Spotify Türkiye'de günde yaklaşık 90 bin dinlenme."
+        },
+        "evidence": [
+          {
+            "source": "spotify",
+            "metric": "rank",
+            "value": 147,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-19T14:12:45Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "plays",
+            "value": 89574,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-19T14:12:45Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "rankBefore",
+            "value": 145,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-19T14:12:45Z",
+            "before": "2026-12-18",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "daysOnChart",
+            "value": 24,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-19T14:12:45Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "usualPlays",
+            "value": 84959,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-19T14:12:45Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "surge",
+            "value": 1.05,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-19T14:12:45Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 15,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-19T14:12:45Z",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 38,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-19T14:12:45Z",
+            "before": "2026-12-18",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          }
+        ],
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/9b/d0/a69bd0ba-76af-bedd-9857-a6e2cb3087e0/cover.jpg/600x600bb.png",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/21/73/ca2173f6-c09f-db81-f8e4-3de3c49b8280/mzaf_18111604479645776959.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/track/0kDCA0hmbncfDhyoGzYbvM",
+          "appleMusic": "https://music.apple.com/tr/album/allah-allah/6773420726"
+        }
+      },
+      {
+        "id": "kavak-58",
+        "title": "58",
+        "artists": ["KAVAK", "BAKAN"],
+        "released": "2026-08-14",
+        "kind": "climbing",
+        "reason": {
+          "en": "KAVAK and BAKAN's joint single climbs from 41 to 34 on Apple Music Türkiye Hip-Hop/Rap.",
+          "tr": "KAVAK ile BAKAN'ın ortak teklisi Apple Music Türkiye Hip-Hop/Rap'te 41'den 34'e yükseliyor."
+        },
+        "evidence": [
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 34,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-19T14:12:45Z",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 41,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-19T14:12:45Z",
+            "before": "2026-12-12",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          }
+        ],
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/f7/9b/03f79b10-01f1-dca3-fae7-952b91f59dcb/885288181968.jpg/600x600bb.png",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/6f/0a/6e6f0ad2-2ea8-2705-d5db-ad6978333777/mzaf_5468527261804647314.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/KAVAK%2058",
+          "appleMusic": "https://music.apple.com/tr/album/58/6796714923"
+        }
+      },
+      {
+        "id": "norm-ender-yarem",
+        "title": "Yarem",
+        "artists": ["Norm Ender"],
+        "released": "2017-02-03",
+        "kind": "alltime",
+        "reason": {
+          "en": "Norm Ender's 2017 cut, a wound he raps through line by line.",
+          "tr": "Norm Ender'in 2017 parçası; yarasını satır satır anlatıyor."
+        },
+        "evidence": [],
+        "duration": 192,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b6/7e/d8/b67ed82e-891b-0580-b057-94a3b1678a74/00602557400557.rgb.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/65/43/9e6543cb-b149-d21f-e2cc-41fc6e923d75/mzaf_17062244990060088679.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Norm%20Ender%20Yarem",
+          "appleMusic": "https://music.apple.com/tr/album/yarem/1440877717?i=1440878597"
+        }
+      },
+      {
+        "id": "sagopa-kajmer-meftun",
+        "title": "Meftun",
+        "artists": ["Sagopa Kajmer"],
+        "released": "2013-06-25",
+        "kind": "alltime",
+        "reason": {
+          "en": "Sagopa Kajmer's 2013 song about being spellbound, dense rhymes in his brooding style.",
+          "tr": "Sagopa Kajmer'in 2013 tarihli büyülenme şarkısı; kendine has kara tarzında yoğun kafiyeler."
+        },
+        "evidence": [],
+        "duration": 274,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e8/e9/91/e8e991bd-5f54-4914-4f46-06bca7ef8870/889176629532.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/fb/86/83fb8654-4f9a-b7eb-c234-b85c9516129d/mzaf_4790427063073354707.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Sagopa%20Kajmer%20Meftun",
+          "appleMusic": "https://music.apple.com/tr/album/meftun/970467035?i=970467379"
+        }
+      }
+    ],
+    "indiedance": [
+      {
+        "id": "the-klinik-hours-and-hours",
+        "title": "Hours and Hours",
+        "artists": ["The Klinik"],
+        "released": "1987-01-01",
+        "kind": "alltime",
+        "reason": {
+          "en": "The Klinik's cold Belgian body music on Antler Records: a slow, stalking pulse and whispered vocals.",
+          "tr": "The Klinik'ten Antler Records'ta soğuk Belçika body music'i: yavaş, sinsi bir nabız ve fısıltı vokaller."
+        },
+        "evidence": [],
+        "label": "Antler Records",
+        "duration": 337,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5c/62/18/5c62180b-983f-7c1d-ce4c-7f3f826cb3d8/cover.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/28/d5/a3/28d5a31b-c83e-d27c-1d16-644b04771fd2/mzaf_9219404799647606369.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/The%20Klinik%20Hours%20and%20Hours",
+          "appleMusic": "https://music.apple.com/us/album/hours-and-hours/1675682900?i=1675682907"
+        }
+      },
+      {
+        "id": "anne-clark-our-darkness",
+        "title": "Our Darkness",
+        "artists": ["Anne Clark"],
+        "released": "1984-01-01",
+        "kind": "alltime",
+        "reason": {
+          "en": "Anne Clark's 1984 spoken-word synth driver on Ink Records, a dark-wave staple DJs still slip into EBM sets.",
+          "tr": "Anne Clark'ın Ink Records'taki 1984 tarihli spoken-word synth parçası; DJ'lerin hâlâ EBM setlerine kattığı bir dark-wave klasiği."
+        },
+        "evidence": [],
+        "label": "Ink Records",
+        "duration": 325,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2d/a6/96/2da6967a-2aa4-7f68-952f-133605bab5f8/00077778799955.tif/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/05/c9/e3/05c9e374-aa3e-c79e-4a7f-f7241895f644/mzaf_2719773544380953884.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Anne%20Clark%20Our%20Darkness",
+          "appleMusic": "https://music.apple.com/us/album/our-darkness/725823649?i=725823890"
+        }
+      },
+      {
+        "id": "skinny-puppy-glass-houses",
+        "title": "Glass Houses",
+        "artists": ["Skinny Puppy"],
+        "released": "1984-12-01",
+        "kind": "alltime",
+        "reason": {
+          "en": "Skinny Puppy's 1984 early Nettwerk cut, a raw drum machine and distorted voice before industrial got heavy.",
+          "tr": "Skinny Puppy'nin Nettwerk'teki 1984 tarihli erken parçası; industrial ağırlaşmadan önceki ham davul makinesi ve bozulmuş vokal."
+        },
+        "evidence": [],
+        "label": "Nettwerk",
+        "duration": 201,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d2/1c/47/d21c473a-1bf4-715f-26db-bd70124c93a1/067003021159.png/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/23/f4/6d/23f46d92-99b7-dd18-05b7-047c5893359a/mzaf_158772729037773067.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Skinny%20Puppy%20Glass%20Houses",
+          "appleMusic": "https://music.apple.com/us/album/glass-houses/306591443?i=306591563"
+        }
+      },
+      {
+        "id": "executive-slacks-30-years",
+        "title": "30 Years",
+        "artists": ["Executive Slacks"],
+        "released": "1984-01-01",
+        "kind": "alltime",
+        "reason": {
+          "en": "Philadelphia's Executive Slacks on Red Records: a tight, mechanical groove FACT counts among the best of EBM.",
+          "tr": "Philadelphia'lı Executive Slacks, Red Records'ta: FACT'in EBM'in en iyileri arasında saydığı sıkı, mekanik bir groove."
+        },
+        "evidence": [],
+        "label": "Red Records",
+        "duration": 209,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/13/37/a7/mzi.rxufnwpp.tif/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/99/d2/75/99d27537-b978-1ab0-5e4b-015e18d9a651/mzaf_9241530962600188059.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Executive%20Slacks%2030%20Years",
+          "appleMusic": "https://music.apple.com/us/album/30-years/370989749?i=370989863"
+        }
+      },
+      {
+        "id": "carol-breakdown",
+        "title": "Breakdown",
+        "artists": ["Carol & Snowy Red"],
+        "released": "2013-10-07",
+        "kind": "alltime",
+        "reason": {
+          "en": "Carol & Snowy Red's minimal synth stomp on Dirty Dance Records, a rarity from the first wave of body music.",
+          "tr": "Carol & Snowy Red'in Dirty Dance Records'taki minimal synth parçası; body music'in ilk dalgasından bir nadire."
+        },
+        "evidence": [],
+        "label": "Dirty Dance Records",
+        "duration": 242,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/ee/1e/93/ee1e934a-8d94-8f8e-10be-352dbbbb4b36/5414165061977.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f8/6b/6d/f86b6d63-6f62-0bcf-b974-de9161980f2c/mzaf_16303237100914101795.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Carol%20%26%20Snowy%20Red%20Breakdown",
+          "appleMusic": "https://music.apple.com/us/album/breakdown/717096135?i=717096152"
+        }
+      }
+    ]
+  }
+}
