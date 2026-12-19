@@ -470,7 +470,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b257c1f052c311acfb5f149.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b257c1f052c311acfb5f149.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/r4-e4-disisleri-bakanlari-toplantisi-sonrasi-ortak-bildirisi-yayimlandi-43419265"
@@ -772,13 +772,6 @@
               ]
             }
           ],
-          "keyNumber": {
-            "label": "CO2 in a sealed box of air, after six hours",
-            "unit": "ppm",
-            "before": 726,
-            "after": 180,
-            "source": "Science study, via Ars Technica"
-          },
           "facts": [
             {
               "label": "CO2 share of the plastic by weight",
@@ -801,6 +794,13 @@
               "source": "Ars Technica"
             }
           ],
+          "keyNumber": {
+            "label": "CO2 in a sealed box of air, after six hours",
+            "unit": "ppm",
+            "before": 726,
+            "after": 180,
+            "source": "Science study, via Ars Technica"
+          },
           "terms": [
             {
               "term": "salt bridge",
@@ -872,13 +872,6 @@
               ]
             }
           ],
-          "keyNumber": {
-            "label": "Kapalı hava kutusunda CO2, altı saat sonra",
-            "unit": "ppm",
-            "before": 726,
-            "after": 180,
-            "source": "Science çalışması, Ars Technica aracılığıyla"
-          },
           "facts": [
             {
               "label": "Plastikteki CO2 payı (ağırlıkça)",
@@ -901,6 +894,13 @@
               "source": "Ars Technica"
             }
           ],
+          "keyNumber": {
+            "label": "Kapalı hava kutusunda CO2, altı saat sonra",
+            "unit": "ppm",
+            "before": 726,
+            "after": 180,
+            "source": "Science çalışması, Ars Technica aracılığıyla"
+          },
           "terms": [
             {
               "term": "tuz köprüsü",
@@ -1486,6 +1486,217 @@
           "question": "Japonya 2030’a kadar yılda kaç ticari İHA üretebilmeyi hedefliyor?",
           "options": ["80 bin", "8 bin", "800 bin"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "euroleague-e2026-179",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["cedi-osman"],
+      "name": {
+        "en": "Cedi Osman",
+        "tr": "Cedi Osman"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "FC Bayern Munich",
+        "ours": false,
+        "team": "fc-bayern-munich"
+      },
+      "away": {
+        "name": "Panathinaikos AKTOR Athens",
+        "ours": true,
+        "team": "panathinaikos-aktor-athens"
+      },
+      "startsAt": "2026-12-18T19:00:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/179"
+      },
+      "result": {
+        "home": 70,
+        "away": 85
+      }
+    },
+    {
+      "id": "espn-401874996",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["hakan-calhanoglu"],
+      "name": {
+        "en": "Hakan Çalhanoğlu",
+        "tr": "Hakan Çalhanoğlu"
+      },
+      "competition": {
+        "en": "Serie A",
+        "tr": "Serie A"
+      },
+      "home": {
+        "name": "Lecce",
+        "ours": false,
+        "team": "lecce"
+      },
+      "away": {
+        "name": "Internazionale",
+        "short": "Inter Milan",
+        "ours": true,
+        "team": "internazionale"
+      },
+      "startsAt": "2026-12-18T19:45:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/ita.1/401874996"
+      },
+      "scorers": [
+        {
+          "side": "away",
+          "name": "Pio Esposito",
+          "minutes": ["15'"]
+        },
+        {
+          "side": "away",
+          "name": "Nicolò Barella",
+          "minutes": ["17'", "43'"]
+        },
+        {
+          "side": "home",
+          "name": "Willem Geubbels",
+          "minutes": ["55'"]
+        },
+        {
+          "side": "away",
+          "name": "Marcus Thuram",
+          "minutes": ["64'"]
+        },
+        {
+          "side": "away",
+          "name": "Ange-Yoan Bonny",
+          "minutes": ["83'"]
+        }
+      ],
+      "result": {
+        "home": 1,
+        "away": 5
+      },
+      "lines": [
+        {
+          "person": "hakan-calhanoglu",
+          "didNotPlay": "notInSquad"
+        }
+      ]
+    },
+    {
+      "id": "espn-401910140",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Memphis Grizzlies",
+        "short": "Grizzlies",
+        "ours": false,
+        "team": "memphis-grizzlies"
+      },
+      "away": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "startsAt": "2026-12-19T01:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910140"
+      },
+      "result": {
+        "home": 104,
+        "away": 131
+      },
+      "lines": [
+        {
+          "person": "alperen-sengun",
+          "points": 25,
+          "minutes": 34,
+          "rebounds": 5,
+          "assists": 7
+        }
+      ]
+    },
+    {
+      "id": "espn-401884698",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["can-uzun"],
+      "name": {
+        "en": "Can Uzun",
+        "tr": "Can Uzun"
+      },
+      "competition": {
+        "en": "Bundesliga",
+        "tr": "Bundesliga"
+      },
+      "home": {
+        "name": "Bayer Leverkusen",
+        "short": "Leverkusen",
+        "ours": false,
+        "team": "bayer-leverkusen"
+      },
+      "away": {
+        "name": "Eintracht Frankfurt",
+        "short": "Frankfurt",
+        "ours": true,
+        "team": "eintracht-frankfurt"
+      },
+      "startsAt": "2026-12-19T14:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/ger.1/401884698"
+      }
+    },
+    {
+      "id": "espn-401874813",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["kenan-yildiz"],
+      "name": {
+        "en": "Kenan Yıldız",
+        "tr": "Kenan Yıldız"
+      },
+      "competition": {
+        "en": "Serie A",
+        "tr": "Serie A"
+      },
+      "home": {
+        "name": "AS Roma",
+        "ours": false,
+        "team": "as-roma"
+      },
+      "away": {
+        "name": "Juventus",
+        "ours": true,
+        "team": "juventus"
+      },
+      "startsAt": "2026-12-19T19:45:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/ita.1/401874813"
       }
     }
   ]
