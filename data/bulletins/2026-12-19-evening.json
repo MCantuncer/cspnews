@@ -1637,14 +1637,35 @@
         {
           "side": "home",
           "name": "Afonso Moreira",
-          "minutes": ["11'"]
+          "minutes": ["11'", "88'"]
+        },
+        {
+          "side": "home",
+          "name": "Patrik Schick",
+          "minutes": ["83'"],
+          "penalty": true
+        },
+        {
+          "side": "away",
+          "name": "Malik Pimpong",
+          "minutes": ["90'"]
+        },
+        {
+          "side": "home",
+          "name": "Nathan Tella",
+          "minutes": ["90+2'"]
         }
       ],
+      "result": {
+        "home": 4,
+        "away": 1
+      },
       "lines": [
         {
           "person": "can-uzun",
           "goals": 0,
-          "assists": 0
+          "assists": 1,
+          "minutes": 90
         }
       ]
     },
@@ -1676,7 +1697,36 @@
       "live": {
         "source": "espn",
         "ref": "soccer/ita.1/401874813"
-      }
+      },
+      "scorers": [
+        {
+          "side": "away",
+          "name": "Randal Kolo Muani",
+          "minutes": ["18'"]
+        },
+        {
+          "side": "away",
+          "name": "Nick Woltemade",
+          "minutes": ["42'"],
+          "penalty": true
+        },
+        {
+          "side": "away",
+          "name": "Francisco Conceição",
+          "minutes": ["79'"],
+          "photo": "espn-312659"
+        }
+      ],
+      "result": {
+        "home": 0,
+        "away": 3
+      },
+      "lines": [
+        {
+          "person": "kenan-yildiz",
+          "didNotPlay": "notInSquad"
+        }
+      ]
     }
   ]
 }
