@@ -1383,5 +1383,39 @@
         }
       }
     }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401910159",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Charlotte Hornets",
+        "short": "Hornets",
+        "ours": false,
+        "team": "charlotte-hornets"
+      },
+      "away": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "startsAt": "2026-12-22T00:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910159"
+      }
+    }
   ]
 }
