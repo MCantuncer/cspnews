@@ -95,9 +95,9 @@
           ],
           "place": {
             "name": "Şişli",
-            "region": "Istanbul, Türkiye",
             "lat": 41.06,
-            "lon": 28.99
+            "lon": 28.99,
+            "region": "Istanbul, Türkiye"
           },
           "terms": [
             {
@@ -189,9 +189,9 @@
           ],
           "place": {
             "name": "Şişli",
-            "region": "İstanbul, Türkiye",
             "lat": 41.06,
-            "lon": 28.99
+            "lon": 28.99,
+            "region": "İstanbul, Türkiye"
           },
           "terms": [
             {
@@ -265,7 +265,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b28ca239a08a601f67d47a2.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b28ca239a08a601f67d47a2.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/dink-suikastinda-yeni-dosya-acildi-uluslararasi-analizdeki-ses-kaydi-savciligi-harekete-gecirdi-43421315"
@@ -344,7 +344,6 @@
       "continues": "cb449f2d5b248449",
       "versions": {
         "en": {
-          "news": "Carmakers’ group OSD says leaving Türkiye out of “Made in EU” breaches the Customs Union; EU states failed to agree on 18 December.",
           "shortTitle": "Carmakers fight “Made in EU” exclusion",
           "title": "Carmakers say leaving Türkiye out of “Made in EU” breaks Customs Union",
           "summary": {
@@ -420,6 +419,7 @@
               "source": "OSD, via Anadolu Agency"
             }
           ],
+          "news": "Carmakers’ group OSD says leaving Türkiye out of “Made in EU” breaches the Customs Union; EU states failed to agree on 18 December.",
           "terms": [
             {
               "term": "Customs Union",
@@ -432,7 +432,6 @@
           ]
         },
         "tr": {
-          "news": "OSD, Türkiye’nin “Made in EU” dışında bırakılmasının Gümrük Birliği’ne aykırı olduğunu açıkladı; AB ülkeleri 18 Aralık’ta uzlaşamadı.",
           "shortTitle": "OSD’den “Made in EU” itirazı",
           "title": "OSD: Türkiye’yi “Made in EU” dışında bırakmak Gümrük Birliği’ne aykırı",
           "summary": {
@@ -508,6 +507,7 @@
               "source": "OSD, Anadolu Ajansı"
             }
           ],
+          "news": "OSD, Türkiye’nin “Made in EU” dışında bırakılmasının Gümrük Birliği’ne aykırı olduğunu açıkladı; AB ülkeleri 18 Aralık’ta uzlaşamadı.",
           "terms": [
             {
               "term": "COREPER",
@@ -1558,6 +1558,40 @@
           "question": "Malezya’da bir sonraki genel seçim en geç ne zaman yapılmalı?",
           "options": ["Şubat 2028", "Haziran 2027", "Aralık 2029"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401910159",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Charlotte Hornets",
+        "short": "Hornets",
+        "ours": false,
+        "team": "charlotte-hornets"
+      },
+      "away": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "startsAt": "2026-12-22T00:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910159"
       }
     }
   ]
