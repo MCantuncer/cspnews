@@ -13,7 +13,6 @@
       "continues": "16eb59d88bd01d00",
       "versions": {
         "en": {
-          "news": "Konya’s collapse toll rose to two as rescuers reached a second body; 11 people were brought out of the rubble in all.",
           "shortTitle": "Konya collapse toll rises to two",
           "title": "Konya collapse toll rises to two as 11 are pulled out",
           "summary": {
@@ -95,6 +94,7 @@
             "lon": 32.5,
             "region": "Konya, Türkiye"
           },
+          "news": "Konya’s collapse toll rose to two as rescuers reached a second body; 11 people were brought out of the rubble in all.",
           "terms": [
             {
               "term": "occupancy permit",
@@ -103,7 +103,6 @@
           ]
         },
         "tr": {
-          "news": "Konya’da çöken binada ikinci kişinin cansız bedenine ulaşıldı; enkazdan toplam 11 kişi çıkarıldı.",
           "shortTitle": "Konya’da can kaybı ikiye çıktı",
           "title": "Konya’da kısmen çöken binada can kaybı 2’ye çıktı, 11 kişi çıkarıldı",
           "summary": {
@@ -184,6 +183,7 @@
             "lon": 32.5,
             "region": "Konya, Türkiye"
           },
+          "news": "Konya’da çöken binada ikinci kişinin cansız bedenine ulaşıldı; enkazdan toplam 11 kişi çıkarıldı.",
           "terms": [
             {
               "term": "iskan ruhsatı",
@@ -482,7 +482,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2a41e99a7be0d9c9fad908.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b2a41e99a7be0d9c9fad908.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/gazeteciler-cem-kucuk-ve-tahir-sarikaya-tahliye-edildi-43422743"
@@ -616,9 +616,9 @@
           ],
           "keyNumber": {
             "label": "Youth Index, ages 15–24",
+            "unit": "points",
             "before": 62.4,
             "after": 66.7,
-            "unit": "points",
             "source": "TÜİK"
           },
           "terms": [
@@ -700,9 +700,9 @@
           ],
           "keyNumber": {
             "label": "Gençlik Endeksi, 15-24 yaş",
+            "unit": "puan",
             "before": 62.4,
             "after": 66.7,
-            "unit": "puan",
             "source": "TÜİK"
           },
           "terms": [
@@ -1398,7 +1398,7 @@
           "place": {
             "name": "al-Batha",
             "lat": 31.05,
-            "lon": 46.0,
+            "lon": 46,
             "region": "Dhi Qar, Iraq"
           },
           "terms": [
@@ -1482,7 +1482,7 @@
           "place": {
             "name": "el-Batha",
             "lat": 31.05,
-            "lon": 46.0,
+            "lon": 46,
             "region": "Zi Kar, Irak"
           },
           "terms": [
@@ -2020,6 +2020,37 @@
           "question": "TechCrunch’a göre Hindistan’da WhatsApp’ın kaç kullanıcısı var?",
           "options": ["200 milyonu aşkın", "500 milyonu aşkın", "900 milyonu aşkın"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "euroleague-e2026-181",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "club",
+      "name": {
+        "en": "Fenerbahce Tarfin Istanbul",
+        "tr": "Fenerbahce Tarfin Istanbul"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Besiktas Fuzul Istanbul",
+        "ours": false,
+        "team": "besiktas-fuzul-istanbul"
+      },
+      "away": {
+        "name": "Fenerbahce Tarfin Istanbul",
+        "ours": true,
+        "team": "fenerbahce-tarfin-istanbul"
+      },
+      "startsAt": "2026-12-22T17:00:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/181"
       }
     }
   ]
