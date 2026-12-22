@@ -552,7 +552,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b299b83972beacfe6f4e37a.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b299b83972beacfe6f4e37a.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/son-dakika-konyada-5-katli-bina-coktu-43422258"
@@ -611,7 +611,6 @@
       "continues": "1fcb7b4eddb23879",
       "versions": {
         "en": {
-          "news": "A second quake, of magnitude 5.4, struck Muradiye on Monday, and schools there are now closed for the whole week.",
           "shortTitle": "Second 5.4 quake hits Van’s Muradiye",
           "title": "Second quake of 5.4 hits Van’s Muradiye, closing schools all week",
           "summary": {
@@ -690,6 +689,7 @@
             "lon": 43.76,
             "region": "Van, Türkiye"
           },
+          "news": "A second quake, of magnitude 5.4, struck Muradiye on Monday, and schools there are now closed for the whole week.",
           "terms": [
             {
               "term": "earthquake storm",
@@ -702,7 +702,6 @@
           ]
         },
         "tr": {
-          "news": "Muradiye’de pazartesi 5,4 büyüklüğünde ikinci bir deprem oldu; ilçede okullar bütün hafta tatil edildi.",
           "shortTitle": "Muradiye’de 5,4’lük ikinci deprem",
           "title": "Van Muradiye’de 5,4’lük ikinci deprem: okullar bütün hafta tatil",
           "summary": {
@@ -780,6 +779,7 @@
             "lon": 43.76,
             "region": "Van, Türkiye"
           },
+          "news": "Muradiye’de pazartesi 5,4 büyüklüğünde ikinci bir deprem oldu; ilçede okullar bütün hafta tatil edildi.",
           "terms": [
             {
               "term": "deprem fırtınası",
@@ -910,7 +910,6 @@
       "continues": "b5099625e890c0b9",
       "versions": {
         "en": {
-          "news": "The House passed the chip export package 331–0 on Monday, so it now goes to President Trump, who has not said whether he will sign.",
           "shortTitle": "House passes chip export curbs 331–0",
           "title": "House passes AI chip export curbs 331–0, sending them to Trump",
           "summary": {
@@ -992,6 +991,7 @@
             "after": 1200000,
             "source": "Wired"
           },
+          "news": "The House passed the chip export package 331–0 on Monday, so it now goes to President Trump, who has not said whether he will sign.",
           "terms": [
             {
               "term": "distillation",
@@ -1004,7 +1004,6 @@
           ]
         },
         "tr": {
-          "news": "Temsilciler Meclisi paketi pazartesi 331’e 0 oyla kabul etti; yasa şimdi imzalayıp imzalamayacağını söylemeyen Trump’ın masasında.",
           "shortTitle": "Çip ihracatı yasası 331’e 0 geçti",
           "title": "ABD Temsilciler Meclisi çip ihracatı kısıtlamalarını 331’e 0 oyla kabul etti",
           "summary": {
@@ -1087,6 +1086,7 @@
             "after": 1200000,
             "source": "Wired"
           },
+          "news": "Temsilciler Meclisi paketi pazartesi 331’e 0 oyla kabul etti; yasa şimdi imzalayıp imzalamayacağını söylemeyen Trump’ın masasında.",
           "terms": [
             {
               "term": "distillation",
@@ -2089,6 +2089,82 @@
           "question": "Starship’in üst aşaması bu uçuşta kaç Starlink uydusu bırakıyor?",
           "options": ["24", "12", "60"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401910159",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Charlotte Hornets",
+        "short": "Hornets",
+        "ours": false,
+        "team": "charlotte-hornets"
+      },
+      "away": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "startsAt": "2026-12-22T00:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910159"
+      },
+      "result": {
+        "home": 107,
+        "away": 96
+      },
+      "lines": [
+        {
+          "person": "adem-bona",
+          "points": 4,
+          "minutes": 25,
+          "rebounds": 3,
+          "assists": 0
+        }
+      ]
+    },
+    {
+      "id": "euroleague-e2026-181",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "club",
+      "name": {
+        "en": "Fenerbahce Tarfin Istanbul",
+        "tr": "Fenerbahce Tarfin Istanbul"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Besiktas Fuzul Istanbul",
+        "ours": false,
+        "team": "besiktas-fuzul-istanbul"
+      },
+      "away": {
+        "name": "Fenerbahce Tarfin Istanbul",
+        "ours": true,
+        "team": "fenerbahce-tarfin-istanbul"
+      },
+      "startsAt": "2026-12-22T17:00:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/181"
       }
     }
   ]
