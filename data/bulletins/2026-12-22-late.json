@@ -1540,7 +1540,25 @@
       "live": {
         "source": "euroleague",
         "ref": "E2026/181"
-      }
+      },
+      "result": {
+        "home": 71,
+        "away": 90
+      },
+      "scorers": [
+        {
+          "side": "home",
+          "name": "Jaylen Nowell",
+          "points": 14,
+          "photo": "euroleague-014786"
+        },
+        {
+          "side": "away",
+          "name": "Johnny Juzang",
+          "points": 16,
+          "photo": "euroleague-014733"
+        }
+      ]
     }
   ]
 }
