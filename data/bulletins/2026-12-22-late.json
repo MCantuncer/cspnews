@@ -401,9 +401,9 @@
           ],
           "place": {
             "name": "Riva",
-            "region": "Istanbul, Türkiye",
             "lat": 41.22,
-            "lon": 29.22
+            "lon": 29.22,
+            "region": "Istanbul, Türkiye"
           },
           "terms": [
             {
@@ -489,9 +489,9 @@
           ],
           "place": {
             "name": "Riva",
-            "region": "İstanbul, Türkiye",
             "lat": 41.22,
-            "lon": 29.22
+            "lon": 29.22,
+            "region": "İstanbul, Türkiye"
           },
           "terms": [
             {
@@ -535,7 +535,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2a6c0b640bbb504c80ecc5.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b2a6c0b640bbb504c80ecc5.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/sporarena/ibrahim-haciosmanoglu-goreve-devam-ediyoruz-43423058"
@@ -1521,6 +1521,37 @@
           "question": "Kızılhaç genel merkezi Trump’ın kütüphane vakfına kaça satılacak?",
           "options": ["25 milyon dolar", "111 milyon dolar", "250 milyon dolar"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "euroleague-e2026-181",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "club",
+      "name": {
+        "en": "Fenerbahce Tarfin Istanbul",
+        "tr": "Fenerbahce Tarfin Istanbul"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Besiktas Fuzul Istanbul",
+        "ours": false,
+        "team": "besiktas-fuzul-istanbul"
+      },
+      "away": {
+        "name": "Fenerbahce Tarfin Istanbul",
+        "ours": true,
+        "team": "fenerbahce-tarfin-istanbul"
+      },
+      "startsAt": "2026-12-22T17:00:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/181"
       }
     }
   ]
