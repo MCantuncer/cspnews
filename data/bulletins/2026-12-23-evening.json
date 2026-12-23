@@ -263,7 +263,6 @@
       "continues": "df53400de82a9397",
       "versions": {
         "en": {
-          "news": "Mehmet Ortabakır, 72, died in hospital, raising the Konya collapse toll to three; experts and crime scene teams began examining the building.",
           "shortTitle": "Konya collapse toll rises to three",
           "title": "Konya collapse toll rises to three as experts examine the building",
           "summary": {
@@ -345,6 +344,7 @@
             "lon": 32.51,
             "region": "Konya, Türkiye"
           },
+          "news": "Mehmet Ortabakır, 72, died in hospital, raising the Konya collapse toll to three; experts and crime scene teams began examining the building.",
           "terms": [
             {
               "term": "strengthening permit",
@@ -353,7 +353,6 @@
           ]
         },
         "tr": {
-          "news": "Enkazdan sağ çıkarılan 72 yaşındaki Mehmet Ortabakır hastanede öldü, can kaybı 3’e çıktı; bilirkişi heyeti binada incelemeye başladı.",
           "shortTitle": "Konya’da can kaybı 3’e çıktı",
           "title": "Konya’da çöken binada can kaybı 3’e çıktı, bilirkişi incelemesi başladı",
           "summary": {
@@ -434,6 +433,7 @@
             "lon": 32.51,
             "region": "Konya, Türkiye"
           },
+          "news": "Enkazdan sağ çıkarılan 72 yaşındaki Mehmet Ortabakır hastanede öldü, can kaybı 3’e çıktı; bilirkişi heyeti binada incelemeye başladı.",
           "terms": [
             {
               "term": "güçlendirme ruhsatı",
@@ -486,7 +486,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2b8312972beacfe6f4ebf8.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b2b8312972beacfe6f4ebf8.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/konyada-coken-binada-can-kaybi-3e-yukseldi-43423920"
@@ -1481,7 +1481,6 @@
       "continues": "48720299bbc08679",
       "versions": {
         "en": {
-          "news": "After their first meeting, Trump said he and Eisenkot have “no immediate plan” for new strikes on Iran.",
           "shortTitle": "Trump: ‘no immediate plan’ on Iran",
           "title": "Trump says ‘no immediate plan’ on Iran after first talks with Eisenkot",
           "summary": {
@@ -1556,10 +1555,10 @@
             "lat": 26.68,
             "lon": -80.04,
             "region": "Florida, United States"
-          }
+          },
+          "news": "After their first meeting, Trump said he and Eisenkot have “no immediate plan” for new strikes on Iran."
         },
         "tr": {
-          "news": "Trump, Eisenkot’la ilk görüşmesinin ardından İran’a yeni saldırı için “acil bir plan olmadığını” söyledi.",
           "shortTitle": "Trump: İran için acil plan yok",
           "title": "Trump, Eisenkot’la ilk görüşmesinin ardından İran için ‘acil plan yok’ dedi",
           "summary": {
@@ -1635,7 +1634,8 @@
             "lat": 26.68,
             "lon": -80.04,
             "region": "Florida, ABD"
-          }
+          },
+          "news": "Trump, Eisenkot’la ilk görüşmesinin ardından İran’a yeni saldırı için “acil bir plan olmadığını” söyledi."
         }
       },
       "timeline": [
@@ -2200,6 +2200,99 @@
           "question": "Sırbistan’ın başbakan adayı Dejan Šoškić daha önce hangi görevde bulundu?",
           "options": ["Merkez bankası başkanı", "Genelkurmay başkanı", "Belgrad belediye başkanı"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "euroleague-e2026-187",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["cedi-osman"],
+      "name": {
+        "en": "Cedi Osman",
+        "tr": "Cedi Osman"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Dubai Basketball",
+        "ours": false,
+        "team": "dubai-basketball"
+      },
+      "away": {
+        "name": "Panathinaikos AKTOR Athens",
+        "ours": true,
+        "team": "panathinaikos-aktor-athens"
+      },
+      "startsAt": "2026-12-23T16:00:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/187"
+      }
+    },
+    {
+      "id": "euroleague-e2026-189",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "club",
+      "name": {
+        "en": "Anadolu Efes Istanbul",
+        "tr": "Anadolu Efes Istanbul"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Maccabi Rapyd Tel Aviv",
+        "ours": false,
+        "team": "maccabi-rapyd-tel-aviv"
+      },
+      "away": {
+        "name": "Anadolu Efes Istanbul",
+        "ours": true,
+        "team": "anadolu-efes-istanbul"
+      },
+      "startsAt": "2026-12-23T19:05:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/189"
+      }
+    },
+    {
+      "id": "espn-401910179",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona", "alperen-sengun"],
+      "name": {
+        "en": "Adem Bona, Alperen Şengün",
+        "tr": "Adem Bona, Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "away": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "startsAt": "2026-12-24T00:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910179"
       }
     }
   ]
