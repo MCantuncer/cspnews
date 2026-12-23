@@ -348,9 +348,9 @@
           ],
           "place": {
             "name": "Pamukkale",
-            "region": "Denizli, Türkiye",
             "lat": 37.92,
-            "lon": 29.12
+            "lon": 29.12,
+            "region": "Denizli, Türkiye"
           },
           "terms": [
             {
@@ -426,9 +426,9 @@
           ],
           "place": {
             "name": "Pamukkale",
-            "region": "Denizli, Türkiye",
             "lat": 37.92,
-            "lon": 29.12
+            "lon": 29.12,
+            "region": "Denizli, Türkiye"
           },
           "terms": [
             {
@@ -598,9 +598,9 @@
           ],
           "place": {
             "name": "Muradiye",
-            "region": "Van, Türkiye",
             "lat": 39,
-            "lon": 43.76
+            "lon": 43.76,
+            "region": "Van, Türkiye"
           },
           "news": "The state sent ₺10m in emergency aid to Van, and aftershocks have reached 517; Erciş schools are also shut until 23 December."
         },
@@ -681,9 +681,9 @@
           ],
           "place": {
             "name": "Muradiye",
-            "region": "Van, Türkiye",
             "lat": 39,
-            "lon": 43.76
+            "lon": 43.76,
+            "region": "Van, Türkiye"
           },
           "news": "Van’a 10 milyon lira acil yardım aktarıldı, artçı sayısı 517’ye çıktı; Erciş’te de okullar 23 Aralık’a kadar kapalı.",
           "terms": [
@@ -728,7 +728,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2aa1889a7be0d9c9fada04.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b2aa1889a7be0d9c9fada04.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/bakan-ciftci-acikladi-vanda-517-artci-deprem-1-620-personel-ve-500-arac-sahada-43423368"
@@ -1675,9 +1675,9 @@
           ],
           "place": {
             "name": "Zaporizhzhia",
-            "region": "Ukraine",
             "lat": 47.84,
-            "lon": 35.14
+            "lon": 35.14,
+            "region": "Ukraine"
           }
         },
         "tr": {
@@ -1758,9 +1758,9 @@
           ],
           "place": {
             "name": "Zaporijya",
-            "region": "Ukrayna",
             "lat": 47.84,
-            "lon": 35.14
+            "lon": 35.14,
+            "region": "Ukrayna"
           }
         }
       },
@@ -1892,9 +1892,9 @@
           ],
           "place": {
             "name": "Carmel",
-            "region": "California, US",
             "lat": 36.56,
-            "lon": -121.92
+            "lon": -121.92,
+            "region": "California, US"
           }
         },
         "tr": {
@@ -1970,9 +1970,9 @@
           ],
           "place": {
             "name": "Carmel",
-            "region": "California, ABD",
             "lat": 36.56,
-            "lon": -121.92
+            "lon": -121.92,
+            "region": "California, ABD"
           }
         }
       },
@@ -2117,6 +2117,99 @@
           "question": "Çifte yakalamayla biten uçuşta Starship kaç Starlink uydusu bıraktı?",
           "options": ["12", "24", "60"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "euroleague-e2026-187",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["cedi-osman"],
+      "name": {
+        "en": "Cedi Osman",
+        "tr": "Cedi Osman"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Dubai Basketball",
+        "ours": false,
+        "team": "dubai-basketball"
+      },
+      "away": {
+        "name": "Panathinaikos AKTOR Athens",
+        "ours": true,
+        "team": "panathinaikos-aktor-athens"
+      },
+      "startsAt": "2026-12-23T16:00:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/187"
+      }
+    },
+    {
+      "id": "euroleague-e2026-189",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "club",
+      "name": {
+        "en": "Anadolu Efes Istanbul",
+        "tr": "Anadolu Efes Istanbul"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Maccabi Rapyd Tel Aviv",
+        "ours": false,
+        "team": "maccabi-rapyd-tel-aviv"
+      },
+      "away": {
+        "name": "Anadolu Efes Istanbul",
+        "ours": true,
+        "team": "anadolu-efes-istanbul"
+      },
+      "startsAt": "2026-12-23T19:05:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/189"
+      }
+    },
+    {
+      "id": "espn-401910179",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona", "alperen-sengun"],
+      "name": {
+        "en": "Adem Bona, Alperen Şengün",
+        "tr": "Adem Bona, Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "away": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "startsAt": "2026-12-24T00:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910179"
       }
     }
   ]
