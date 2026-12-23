@@ -15,7 +15,6 @@
         "en": {
           "shortTitle": "Yanardağ freed under house arrest",
           "title": "Court frees journalist Yanardağ under house arrest, keeps İmamoğlu in jail",
-          "news": "The court freed Merdan Yanardağ under house arrest and kept İmamoğlu, Özkan and Gün in custody until the next hearing on 16 March.",
           "summary": {
             "what": "At the espionage trial’s fourth hearing, the Istanbul 25th High Criminal Court released journalist Merdan Yanardağ under judicial control in the form of house arrest.",
             "why": "Yanardağ had been held since October 2025. İmamoğlu, Necati Özkan and Hüseyin Gün stay in custody, each facing 15 to 20 years in prison.",
@@ -84,6 +83,7 @@
               "source": "Diken"
             }
           ],
+          "news": "The court freed Merdan Yanardağ under house arrest and kept İmamoğlu, Özkan and Gün in custody until the next hearing on 16 March.",
           "terms": [
             {
               "term": "judicial control",
@@ -98,7 +98,6 @@
         "tr": {
           "shortTitle": "Yanardağ’a ev hapsiyle tahliye",
           "title": "Merdan Yanardağ ev hapsiyle tahliye edildi, İmamoğlu’nun tutukluluğu sürüyor",
-          "news": "Mahkeme Merdan Yanardağ’ı ev hapsiyle tahliye etti; İmamoğlu, Özkan ve Gün 16 Mart’taki duruşmaya kadar tutuklu kalacak.",
           "summary": {
             "what": "İstanbul 25. Ağır Ceza Mahkemesi, casusluk davasının dördüncü duruşmasında gazeteci Merdan Yanardağ’ı ev hapsi şeklinde adli kontrolle tahliye etti.",
             "why": "Yanardağ Ekim 2025’ten beri tutukluydu. İmamoğlu, Necati Özkan ve Hüseyin Gün tutuklu kalıyor; her biri için 15 ila 20 yıl hapis isteniyor.",
@@ -166,6 +165,7 @@
               "source": "Diken"
             }
           ],
+          "news": "Mahkeme Merdan Yanardağ’ı ev hapsiyle tahliye etti; İmamoğlu, Özkan ve Gün 16 Mart’taki duruşmaya kadar tutuklu kalacak.",
           "terms": [
             {
               "term": "adli kontrol",
@@ -237,7 +237,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2bf8909a7be0d9c9fae043.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b2bf8909a7be0d9c9fae043.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/gazeteci-merdan-yanardag-ev-hapsi-tedbiriyle-tahliye-edildi-43424652"
@@ -945,7 +945,6 @@
         "en": {
           "shortTitle": "Hezbollah roadblocks paralyse Beirut",
           "title": "Hezbollah supporters block Beirut’s roads and airport access as protests grow",
-          "news": "Hezbollah supporters blocked roads across Beirut, cutting off the airport road, and Prime Minister Salam ordered firmer action against rioters.",
           "summary": {
             "what": "Hezbollah supporters blocked roads across Beirut on Wednesday with concrete, sand and burning tyres, forcing airport travellers to walk, France 24, Euronews and the BBC reported.",
             "why": "The BBC calls it the worst confrontation between Hezbollah and the Lebanese state in almost two decades, as the government insists the group must disarm.",
@@ -1023,12 +1022,12 @@
             "lat": 33.89,
             "lon": 35.5,
             "region": "Lebanon"
-          }
+          },
+          "news": "Hezbollah supporters blocked roads across Beirut, cutting off the airport road, and Prime Minister Salam ordered firmer action against rioters."
         },
         "tr": {
           "shortTitle": "Hizbullah barikatları Beyrut’u felç etti",
           "title": "Hizbullah destekçileri Beyrut’ta yolları ve havalimanı yolunu kapattı",
-          "news": "Hizbullah destekçileri Beyrut’ta yolları kesip havalimanı yolunu kapattı; Başbakan Selam isyancılara karşı daha sert önlem emri verdi.",
           "summary": {
             "what": "France 24, Euronews ve BBC’ye göre Hizbullah destekçileri çarşamba günü beton blok, kum ve yanan lastiklerle Beyrut’ta yolları kapattı; havalimanına gidenler yürümek zorunda kaldı.",
             "why": "BBC bunu Hizbullah ile Lübnan devleti arasında yaklaşık yirmi yılın en sert karşı karşıya gelişi olarak niteliyor; hükümet örgütün silahsızlandırılmasında ısrarlı.",
@@ -1108,7 +1107,8 @@
             "lat": 33.89,
             "lon": 35.5,
             "region": "Lübnan"
-          }
+          },
+          "news": "Hizbullah destekçileri Beyrut’ta yolları kesip havalimanı yolunu kapattı; Başbakan Selam isyancılara karşı daha sert önlem emri verdi."
         }
       },
       "timeline": [
@@ -1430,6 +1430,103 @@
           "question": "Şili, Anglo American’ın Los Bronces madenini ne kadar süreyle durdurdu?",
           "options": ["3 gün", "10 gün", "30 gün"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "euroleague-e2026-187",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["cedi-osman"],
+      "name": {
+        "en": "Cedi Osman",
+        "tr": "Cedi Osman"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Dubai Basketball",
+        "ours": false,
+        "team": "dubai-basketball"
+      },
+      "away": {
+        "name": "Panathinaikos AKTOR Athens",
+        "ours": true,
+        "team": "panathinaikos-aktor-athens"
+      },
+      "startsAt": "2026-12-23T16:00:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/187"
+      },
+      "result": {
+        "home": 73,
+        "away": 70
+      }
+    },
+    {
+      "id": "euroleague-e2026-189",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "club",
+      "name": {
+        "en": "Anadolu Efes Istanbul",
+        "tr": "Anadolu Efes Istanbul"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Maccabi Rapyd Tel Aviv",
+        "ours": false,
+        "team": "maccabi-rapyd-tel-aviv"
+      },
+      "away": {
+        "name": "Anadolu Efes Istanbul",
+        "ours": true,
+        "team": "anadolu-efes-istanbul"
+      },
+      "startsAt": "2026-12-23T19:05:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/189"
+      }
+    },
+    {
+      "id": "espn-401910179",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona", "alperen-sengun"],
+      "name": {
+        "en": "Adem Bona, Alperen Şengün",
+        "tr": "Adem Bona, Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "away": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "startsAt": "2026-12-24T00:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910179"
       }
     }
   ]
