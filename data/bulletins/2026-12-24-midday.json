@@ -1345,5 +1345,59 @@
       "publishedAt": "2026-12-24T12:30:00+03:00",
       "updatedAt": "2026-12-24T12:30:00+03:00"
     }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401910179",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona", "alperen-sengun"],
+      "name": {
+        "en": "Adem Bona, Alperen Şengün",
+        "tr": "Adem Bona, Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "away": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "startsAt": "2026-12-24T00:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910179"
+      },
+      "result": {
+        "home": 97,
+        "away": 124
+      },
+      "lines": [
+        {
+          "person": "adem-bona",
+          "points": 8,
+          "minutes": 19,
+          "rebounds": 5,
+          "assists": 0
+        },
+        {
+          "person": "alperen-sengun",
+          "points": 27,
+          "minutes": 32,
+          "rebounds": 11,
+          "assists": 7
+        }
+      ]
+    }
   ]
 }
