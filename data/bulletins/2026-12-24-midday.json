@@ -1,0 +1,1397 @@
+{
+  "version": 2,
+  "slot": "midday",
+  "publishAt": "2026-12-24T12:30:00+03:00",
+  "writtenAt": "2026-12-24T08:57:52Z",
+  "quiz": [
+    {
+      "storyId": "598b36f60a46396d",
+      "answer": 2,
+      "versions": {
+        "en": {
+          "question": "How long is the planned Development Road corridor, according to NTV?",
+          "options": ["About 600 km", "About 900 km", "About 1,200 km"]
+        },
+        "tr": {
+          "question": "NTV’ye göre Kalkınma Yolu koridoru yaklaşık kaç kilometre?",
+          "options": ["Yaklaşık 600 km", "Yaklaşık 900 km", "Yaklaşık 1.200 km"]
+        }
+      }
+    },
+    {
+      "storyId": "ce667f884740cd60",
+      "answer": 0,
+      "versions": {
+        "en": {
+          "question": "On what date does OpenAI end ChatGPT and Codex support for Intel Macs?",
+          "options": ["15 January 2027", "18 December 2026", "30 March 2027"]
+        },
+        "tr": {
+          "question": "OpenAI, ChatGPT ve Codex’te Intel Mac desteğini hangi tarihte bitiriyor?",
+          "options": ["15 Ocak 2027", "18 Aralık 2026", "30 Mart 2027"]
+        }
+      }
+    },
+    {
+      "storyId": "713673236e6c5df6",
+      "answer": 1,
+      "versions": {
+        "en": {
+          "question": "How many of the 218 sitting MPs does Anwar say back him?",
+          "options": ["112", "126", "156"]
+        },
+        "tr": {
+          "question": "Enver İbrahim, görevdeki 218 milletvekilinden kaçının kendisini desteklediğini söylüyor?",
+          "options": ["112", "126", "156"]
+        }
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": "598b36f60a46396d",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": true,
+      "versions": {
+        "en": {
+          "shortTitle": "Iraq road deal signed in Ankara",
+          "title": "Türkiye and Iraq sign building and funding terms for the Development Road",
+          "summary": {
+            "what": "Transport Minister Abdulkadir Uraloğlu signed a memorandum with Iraq setting out how the Development Road will be built and paid for.",
+            "why": "Revenue from Iraqi crude allocated to the project will flow into an account in Türkiye, and Turkish contractors are to lead the work.",
+            "next": "The deal goes to the Turkish and Iraqi parliaments for approval; Uraloğlu said Erdoğan and Iraq’s prime minister will break ground."
+          },
+          "body": [
+            {
+              "subhead": "A memorandum in Ankara",
+              "blocks": [
+                {
+                  "text": "Türkiye and Iraq have signed a memorandum of understanding that sets out the construction and financing details of the Development Road, the corridor meant to link Iraq’s Gulf coast to the Turkish border, Anadolu Agency, NTV and Habertürk reported on Thursday. Transport and Infrastructure Minister Abdulkadir Uraloğlu met Iraqi Deputy Prime Minister Muhsin el-Mendelavi at the ministry in Ankara, where the delegations discussed how to finance transport investments in Iraq, led by the Development Road."
+                },
+                {
+                  "text": "Uraloğlu said he signed the memorandum with Iraqi Transport Minister Vehb Selman Muhammed el-Hasenî, and that the agreement will be submitted to the Turkish Grand National Assembly and the Iraqi parliament for approval. He said the first ground would be broken by President Recep Tayyip Erdoğan and Iraqi Prime Minister Ali Zeydi, according to Anadolu Agency."
+                }
+              ]
+            },
+            {
+              "subhead": "Paid for with Iraqi oil",
+              "blocks": [
+                {
+                  "text": "The core of the deal is money. Uraloğlu said the two sides had agreed on the final text of a mechanism that uses Iraq’s oil revenue to fund transport investments. Under the draft, income from selling oil supplied by Iraq would pay for the work, and the mechanism could cover roads, ports, airports and logistics infrastructure as well as railways, Sabah and Habertürk reported."
+                },
+                {
+                  "quote": "The revenue from selling the crude oil Iraq allocates to the project will be transferred to a project account to be opened in Türkiye. The financing of the investments and the payments to contractors will be made through this account.",
+                  "speaker": "Abdulkadir Uraloğlu, transport minister",
+                  "sourceId": "aa-ekonomi",
+                  "translated": true
+                },
+                {
+                  "text": "Uraloğlu said this gives Türkiye a central role in how the Development Road’s money is handled."
+                }
+              ]
+            },
+            {
+              "subhead": "Work for Turkish contractors",
+              "blocks": [
+                {
+                  "text": "The draft agreement lists the Development Road among Iraq’s priority transport investments, Uraloğlu said, and foresees that projects under the programme will be carried out by Turkish contractors or joint ventures led by Turkish firms. “We foresee Turkish contractors taking part in transport investments in Iraq, above all the Development Road Project,” he said, according to NTV."
+                },
+                {
+                  "text": "NTV described the corridor as a railway and motorway of about 1,200 kilometres, starting at the Grand Faw Port on the Gulf, running the length of Iraq to the Turkish border and on towards Europe. The project, pursued by Türkiye, Iraq, Qatar and the United Arab Emirates, also includes oil and gas pipelines and fibre-optic communication lines, the channel reported."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Planned length of the corridor",
+              "value": "1,200 km",
+              "source": "NTV"
+            },
+            {
+              "label": "Countries behind the project",
+              "value": "4",
+              "source": "NTV"
+            },
+            {
+              "label": "Parliaments that must approve",
+              "value": "2",
+              "source": "Uraloğlu, via Anadolu Agency"
+            }
+          ],
+          "terms": [
+            {
+              "term": "memorandum of understanding",
+              "note": "A signed agreement on how a deal will work; this one still needs approval from both parliaments before it binds anyone."
+            },
+            {
+              "term": "Development Road",
+              "note": "A planned rail and motorway corridor from Iraq’s Grand Faw Port to the Turkish border, meant to carry trade on to Europe."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Kalkınma Yolu’nda mutabakat imzalandı",
+          "title": "Kalkınma Yolu’nun inşaat ve finansman mutabakatı imzalandı",
+          "summary": {
+            "what": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Kalkınma Yolu’nun inşaat ve finansman ayrıntılarını içeren mutabakat zaptını Irak ile imzaladı.",
+            "why": "Irak’ın projeye ayıracağı petrolün geliri Türkiye’de açılacak bir hesaba aktarılacak; işleri Türk müteahhitlerin üstlenmesi öngörülüyor.",
+            "next": "Anlaşma TBMM ile Irak Parlamentosu’nun onayına sunulacak; Uraloğlu’na göre ilk kazmayı Erdoğan ve Irak Başbakanı vuracak."
+          },
+          "body": [
+            {
+              "subhead": "Ankara’da imza",
+              "blocks": [
+                {
+                  "text": "Türkiye ile Irak, Basra Körfezi’ni Türkiye sınırına bağlayacak Kalkınma Yolu Projesi’nin inşaat ve finansman ayrıntılarını içeren mutabakat zaptını imzaladı. Anadolu Ajansı, NTV ve Habertürk’ün aktardığına göre Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, Irak Başbakan Yardımcısı Muhsin el-Mendelavi ile bakanlıkta bir araya geldi. Heyetler arası görüşmede Kalkınma Yolu başta olmak üzere Irak’taki ulaştırma yatırımlarının finansmanı ele alındı."
+                },
+                {
+                  "text": "Uraloğlu, mutabakat zaptını Irak Ulaştırma Bakanı Vehb Selman Muhammed el-Hasenî ile imzaladıklarını, anlaşmanın Türkiye Büyük Millet Meclisi ve Irak Parlamentosu’nun onayına sunulacağını söyledi. Anadolu Ajansı’na göre Uraloğlu, ilk kazmanın Cumhurbaşkanı Recep Tayyip Erdoğan ve Irak Başbakanı Ali Zeydi tarafından vurulacağını belirtti."
+                }
+              ]
+            },
+            {
+              "subhead": "Finansman Irak petrolünden",
+              "blocks": [
+                {
+                  "text": "Anlaşmanın merkezinde para var. Uraloğlu, Irak’ın petrol gelirlerinin ulaştırma yatırımlarında kullanılmasına yönelik mekanizmanın nihai metninde uzlaştıklarını açıkladı. Sabah ve Habertürk’ün haberine göre taslakta, Irak’tan sağlanacak petrolün satış gelirinin yatırımları finanse etmesi planlanıyor; mekanizma demir yolunun yanı sıra kara yolu, liman, havalimanı ve lojistik altyapı projelerini de kapsayabilir."
+                },
+                {
+                  "quote": "Irak’ın projeye tahsis edeceği ham petrolün satışından elde edilecek gelirler, Türkiye’de açılacak proje hesabına aktarılacak. Proje kapsamındaki yatırımların finansmanı ve yüklenicilere yapılacak ödemeler, bu hesap üzerinden gerçekleştirilecek.",
+                  "speaker": "Abdulkadir Uraloğlu, Ulaştırma ve Altyapı Bakanı",
+                  "sourceId": "aa-ekonomi"
+                },
+                {
+                  "text": "Uraloğlu, böylece Türkiye’nin Kalkınma Yolu’nun finansal işleyişinde merkezi bir rol üstleneceğini söyledi."
+                }
+              ]
+            },
+            {
+              "subhead": "İşler Türk müteahhitlere",
+              "blocks": [
+                {
+                  "text": "Uraloğlu’na göre anlaşma taslağında Kalkınma Yolu, Irak’ın öncelikli ulaştırma yatırımları arasında yer alıyor ve program kapsamındaki projelerin Türk müteahhitler ya da Türk firmalarının öncülüğündeki ortak girişimlerce yapılması öngörülüyor. NTV’nin aktardığına göre Bakan, “Kalkınma Yolu Projesi başta olmak üzere Irak’taki ulaştırma yatırımlarında Türk müteahhitlerin görev almasını öngörüyoruz” dedi."
+                },
+                {
+                  "text": "NTV, Kalkınma Yolu’nu Irak’ın Basra Körfezi kıyısındaki Büyük Fav Limanı’ndan başlayıp Irak boyunca uzanan, yaklaşık 1.200 kilometrelik demir yolu ve otoyol hattıyla Türkiye sınırına, oradan da Avrupa’ya ulaşan bir ticaret koridoru olarak tanımladı. Türkiye, Irak, Katar ve Birleşik Arap Emirlikleri’nin birlikte yürüttüğü proje, petrol ve doğal gaz boru hatlarıyla fiber optik iletişim altyapısını da kapsıyor."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Koridorun planlanan uzunluğu",
+              "value": "1.200 km",
+              "source": "NTV"
+            },
+            {
+              "label": "Projedeki ülke sayısı",
+              "value": "4",
+              "source": "NTV"
+            },
+            {
+              "label": "Onay verecek parlamento",
+              "value": "2",
+              "source": "Uraloğlu, Anadolu Ajansı’na göre"
+            }
+          ],
+          "terms": [
+            {
+              "term": "mutabakat zaptı",
+              "note": "Tarafların bir işin nasıl yürüyeceğini yazıya döktüğü belge; bu zabıt iki parlamento onaylamadan bağlayıcı olmayacak."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-24T07:08:46.000Z",
+          "sourceId": "sabah"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T07:18:52.000Z",
+          "sourceId": "aa-ekonomi"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-24T07:18:52.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T07:32:44.000Z",
+          "sourceId": "ntv"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T07:34:35.000Z",
+          "sourceId": "haberturk"
+        }
+      ],
+      "image": {
+        "url": "https://images.ntv.com.tr/images/kalk%C4%B1nmayoluprojesiimzalarat%C4%B1ld%C4%B1-702881(2).jpg",
+        "sourceId": "ntv",
+        "sourceName": "NTV",
+        "articleUrl": "https://www.ntv.com.tr/turkiye/kalkinma-yolu-projesinde-imzalar-atildi-1757015"
+      },
+      "sources": [
+        {
+          "sourceId": "sabah",
+          "url": "https://www.sabah.com.tr/ekonomi/kalkinma-yolunda-tarihi-imza-insaat-ve-finansman-detaylarini-iceren-mutabakat-zapti-7728495",
+          "confirms": true
+        },
+        {
+          "sourceId": "aa-ekonomi",
+          "url": "https://www.aa.com.tr/tr/ekonomi/kalkinma-yolu-projesinin-insaat-ve-finansman-detaylarini-iceren-mutabakat-zapti-imzalandi/4169401",
+          "confirms": true
+        },
+        {
+          "sourceId": "ntv",
+          "url": "https://www.ntv.com.tr/turkiye/kalkinma-yolu-projesinde-imzalar-atildi-1757015",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/ekonomi/insaat-ve-finansman-detaylarini-iceren-mutabakat-zapti-imzalandi-3937438",
+          "confirms": true
+        },
+        {
+          "sourceId": "bloomberg-ht",
+          "url": "https://www.bloomberght.com/irak-ile-kalkinma-yolu-mutabakati-3798714",
+          "confirms": false
+        }
+      ],
+      "publishedAt": "2026-12-24T12:30:00+03:00",
+      "updatedAt": "2026-12-24T12:30:00+03:00"
+    },
+    {
+      "id": "be184ae90059a1f8",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Petrol up about ₺2.40 a litre",
+          "title": "Petrol rises about ₺2.40 a litre, two days after diesel",
+          "summary": {
+            "what": "The pump price of petrol rose by an average of ₺2.40 a litre from Thursday, pushing it past ₺80 in some cities, Habertürk and Bloomberg HT reported.",
+            "why": "Diesel went up about ₺3.20 on Tuesday, and a tax rise on 16 December wiped out the cuts drivers had been expecting.",
+            "next": "Prices keep moving with crude, the lira and taxes; diesel and LPG were left unchanged on Thursday, Sözcü reported."
+          },
+          "body": [
+            {
+              "subhead": "Second rise in three days",
+              "blocks": [
+                {
+                  "text": "Drivers in Türkiye paid more for petrol from Thursday, after a rise that Habertürk and Bloomberg HT put at an average of ₺2.40 a litre and Sözcü at ₺2.30. With the increase, the price of a litre of petrol passed ₺80 in some cities, Habertürk reported, while Sözcü said it went above ₺78 in Ankara and İzmir, with different prices on Istanbul’s European and Asian sides."
+                },
+                {
+                  "text": "The rise came two days after diesel. On Tuesday, 22 December, a litre of diesel went up by about ₺3.20, according to Habertürk and Diken; Sözcü gave the figure as ₺3.15. Since then diesel has cost more than ₺90 a litre in most cities, Habertürk said. Diesel and LPG prices were not changed on Thursday, Sözcü reported."
+                }
+              ]
+            },
+            {
+              "subhead": "The tax that cancelled a cut",
+              "blocks": [
+                {
+                  "text": "Drivers had been due some relief earlier this month. Diken reported that on 16 December petrol was expected to fall by ₺1.74 and diesel by ₺4.82 a litre, but a presidential decision raised the special consumption tax (ÖTV) on both fuels, which absorbed the cut."
+                },
+                {
+                  "text": "Since 16 December the state has taken ₺16.0166 in ÖTV on every litre of diesel, ₺16.2777 on 95-octane petrol and ₺16.9937 on 98-octane petrol, according to Diken. Sözcü explained that the pump price is built from the refinery price, which follows Mediterranean product prices and the daily dollar rate, then ÖTV and the energy regulator EPDK’s share, distribution and dealer margins, and finally VAT."
+                }
+              ]
+            },
+            {
+              "subhead": "Crude is falling, slightly",
+              "blocks": [
+                {
+                  "text": "The rise came even as oil eased on Thursday morning. Brent crude futures fell 0.85% to $89.88 a barrel by 08:00 Istanbul time, and US West Texas Intermediate fell 0.2% to $81.13, Habertürk reported."
+                },
+                {
+                  "quote": "The lack of a sudden escalation in the US–Iran conflict eased market worries, but the risk of future supply disruption, including continued Houthi attacks on Saudi Arabia, makes it hard to take big short positions.",
+                  "speaker": "Tetsu Emori, CEO of Emori Fund Management, via Reuters",
+                  "sourceId": "haberturk",
+                  "translated": true
+                },
+                {
+                  "text": "Prices set by distributors can differ slightly between companies and cities because of competition, Habertürk noted."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Average petrol rise per litre",
+              "value": "₺2.40",
+              "source": "Habertürk, Bloomberg HT"
+            },
+            {
+              "label": "Diesel rise on 22 December",
+              "value": "₺3.20",
+              "source": "Habertürk, Diken"
+            },
+            {
+              "label": "ÖTV on a litre of 95-octane",
+              "value": "₺16.28",
+              "source": "Diken"
+            },
+            {
+              "label": "Brent crude, Thursday 08:00",
+              "value": "$89.88",
+              "source": "Habertürk"
+            }
+          ],
+          "terms": [
+            {
+              "term": "special consumption tax",
+              "note": "A fixed tax per litre on fuel, known as ÖTV; the government can raise it by decree, as it did on 16 December."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Benzine ortalama 2,40 lira zam",
+          "title": "Motorinden iki gün sonra benzine de ortalama 2,40 lira zam",
+          "summary": {
+            "what": "Benzinin litre fiyatı perşembe itibarıyla ortalama 2 lira 40 kuruş arttı; Habertürk ve Bloomberg HT’ye göre bazı illerde 80 lirayı aştı.",
+            "why": "Motorine salı günü yaklaşık 3 lira 20 kuruş zam gelmişti; 16 Aralık’taki ÖTV artışı da beklenen indirimi götürmüştü.",
+            "next": "Fiyatlar petrol, kur ve vergilere göre değişmeye devam ediyor; Sözcü’ye göre motorin ve LPG’de perşembe günü değişiklik olmadı."
+          },
+          "body": [
+            {
+              "subhead": "Üç günde ikinci zam",
+              "blocks": [
+                {
+                  "text": "Benzinin litre fiyatına perşembe gününden geçerli zam geldi. Habertürk ve Bloomberg HT artışın ortalama 2 lira 40 kuruş, Sözcü ise 2 lira 30 kuruş olduğunu yazdı. Habertürk’e göre son zamla bazı illerde benzinin litresi 80 lirayı geçti; Sözcü, Ankara ve İzmir’de fiyatın 78 lirayı aştığını, İstanbul’un Avrupa ve Anadolu yakalarında ise farklı fiyatlar uygulandığını aktardı."
+                },
+                {
+                  "text": "Zam, motorinden iki gün sonra geldi. Habertürk ve Diken’e göre 22 Aralık Salı günü motorinin litresine yaklaşık 3 lira 20 kuruş zam yapılmıştı; Sözcü bu rakamı 3 lira 15 kuruş olarak verdi. Habertürk, o zamla çoğu ilde motorinin 90 lirayı geçtiğini yazdı. Sözcü’ye göre perşembe günü motorin ve LPG fiyatlarında değişiklik yapılmadı."
+                }
+              ]
+            },
+            {
+              "subhead": "İndirimi götüren vergi",
+              "blocks": [
+                {
+                  "text": "Sürücüler bu ayın ortasında indirim bekliyordu. Diken’in haberine göre 16 Aralık’ta benzine 1 lira 74 kuruş, motorine 4 lira 82 kuruş indirim gelmesi bekleniyordu; ancak Cumhurbaşkanı kararıyla iki yakıttan alınan özel tüketim vergisi (ÖTV) artırıldı ve indirim pompaya yansımadı."
+                },
+                {
+                  "text": "Diken’e göre 16 Aralık’tan bu yana motorinin litresinden 16,0166 lira, 95 oktan benzinden 16,2777 lira, 98 oktan benzinden 16,9937 lira ÖTV alınıyor. Sözcü, pompa fiyatının nasıl oluştuğunu da hatırlattı: Akdeniz ürün fiyatları ve günlük dolar kuruna göre hesaplanan rafineri fiyatına ÖTV ve EPDK gelir payı, ardından dağıtım şirketi ve bayi payları, en son da KDV ekleniyor."
+                }
+              ]
+            },
+            {
+              "subhead": "Petrol hafif geriliyor",
+              "blocks": [
+                {
+                  "text": "Zam, petrol fiyatlarının gerilediği bir sabaha denk geldi. Habertürk’e göre Brent petrolün varili TSİ 08.00 itibarıyla yüzde 0,85 düşüşle 89,88 dolara, ABD Batı Teksas ham petrolü yüzde 0,2 düşüşle 81,13 dolara indi."
+                },
+                {
+                  "quote": "ABD-İran çatışmasında ani bir tırmanmanın olmaması piyasa endişelerini hafifletti, ancak Suudi Arabistan’a yönelik Husi saldırılarının devam etmesi de dahil olmak üzere gelecekteki arz kesintisi riski, büyük kısa pozisyonlar almayı zorlaştırıyor.",
+                  "speaker": "Tetsu Emori, Emori Fon Yönetimi CEO’su (Reuters)",
+                  "sourceId": "haberturk",
+                  "translated": true
+                },
+                {
+                  "text": "Habertürk, dağıtım şirketlerinin fiyatlarının rekabet nedeniyle şirketten şirkete ve ilden ile küçük farklar gösterebildiğini hatırlattı."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Benzine ortalama litre zammı",
+              "value": "2,40 ₺",
+              "source": "Habertürk, Bloomberg HT"
+            },
+            {
+              "label": "Motorine 22 Aralık zammı",
+              "value": "3,20 ₺",
+              "source": "Habertürk, Diken"
+            },
+            {
+              "label": "95 oktan benzinde litre başı ÖTV",
+              "value": "16,28 ₺",
+              "source": "Diken"
+            },
+            {
+              "label": "Brent petrol, perşembe 08.00",
+              "value": "89,88 $",
+              "source": "Habertürk"
+            }
+          ],
+          "terms": [
+            {
+              "term": "ÖTV",
+              "note": "Akaryakıtın litresinden alınan sabit vergi; Cumhurbaşkanı kararıyla artırılabiliyor, 16 Aralık’ta da böyle oldu."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-23T22:18:20.000Z",
+          "sourceId": "sozcu"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T04:46:16.000Z",
+          "sourceId": "diken"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-24T04:46:16.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T05:12:15.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T06:11:00.000Z",
+          "sourceId": "cumhuriyet"
+        }
+      ],
+      "image": {
+        "url": "https://im.haberturk.com/l/2026/12/24/ver1798089123/3937408/jpg/1920x1080",
+        "sourceId": "haberturk",
+        "sourceName": "Habertürk",
+        "articleUrl": "https://www.haberturk.com/ekonomi/motorinin-ardindan-benzine-de-zam-geldi-bazi-illerde-litre-fiyati-80-tl-yi-asti-3937408"
+      },
+      "sources": [
+        {
+          "sourceId": "sozcu",
+          "url": "https://www.sozcu.com.tr/akaryakitta-tabelalar-bir-kez-daha-degisti-p393140",
+          "confirms": true
+        },
+        {
+          "sourceId": "diken",
+          "url": "https://www.diken.com.tr/benzine-zam-geldi-guncel-akaryakit-fiyatlari-15/",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/ekonomi/motorinin-ardindan-benzine-de-zam-geldi-bazi-illerde-litre-fiyati-80-tl-yi-asti-3937408",
+          "confirms": true
+        },
+        {
+          "sourceId": "bloomberg-ht",
+          "url": "https://www.bloomberght.com/benzine-zam-yapildi-3798695",
+          "confirms": false
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlari-ne-kadar-oldu-kac-tl-24-aralik-2026-persembe-istanbul-ankara-izmir-guncel-akaryakit-fiyatlari-2567666",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-24T12:30:00+03:00",
+      "updatedAt": "2026-12-24T12:30:00+03:00"
+    },
+    {
+      "id": "769478dc8c533c7e",
+      "section": "tech",
+      "sourceLanguage": "en",
+      "label": "single-source",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "AI scrapers knock UK archives offline",
+          "title": "AI scraper bots are knocking UK archives and museum sites offline",
+          "summary": {
+            "what": "Museums, libraries and archives across the UK say bots harvesting data for AI models are causing outages and rising costs, The Guardian reported.",
+            "why": "Requests to legislation.gov.uk have climbed from 500,000 a month two years ago to nearly 2bn, and some smaller sites are going dark.",
+            "next": "Institutions are blocking traffic, poisoning images and weighing a toll for bulk downloads; the National Archives says it may block whole countries."
+          },
+          "body": [
+            {
+              "subhead": "An attack that was not an attack",
+              "blocks": [
+                {
+                  "text": "When the Oxford University Research Archive website went down in 2022, it looked like a cyber-attack. It turned out to be an AI bot scraping the archive for data, The Guardian reported on Thursday. “It became an avalanche in 2024, and since then we’ve had to adopt some reasonably expensive security measures to stop it. We are in an arms race,” said Tom Wrobel, a tech lead at the archive."
+                },
+                {
+                  "text": "Wrobel said traffic to the archive has risen 900% in five years, and that in 2025 the library’s services collapsed after a single data harvester made 500,000 requests in seven minutes. Cultural heritage institutions, from the National Archives, the National Library of Wales and the Wellcome Collection to regional record offices, told the paper that bot traffic is straining cash-strapped services and threatening public access to their collections."
+                }
+              ]
+            },
+            {
+              "subhead": "Millions of requests",
+              "blocks": [
+                {
+                  "text": "Jonathan Cates, head of digital experience at Wellcome Collection in London, said a single crawler made more than 2.5m requests in four days this summer. At the National Archives, the Discovery catalogue had three times as many requests this November as a year earlier, and requests on legislation.gov.uk, which it also runs, rose from an average of 500,000 a month two years ago to nearly 2bn a month today, said John Sheridan, its chief digital and information officer."
+                },
+                {
+                  "quote": "If we see a massive influx of bot traffic, say from China or India or Brazil, we’re willing to block the whole country in the short term, because that’s the simplest intervention to get back to running a service.",
+                  "speaker": "John Sheridan, National Archives",
+                  "sourceId": "guardian-ai"
+                },
+                {
+                  "text": "According to cultural heritage groups, most of the traffic comes not from industry leaders such as OpenAI and Anthropic but from smaller outfits training countless models."
+                }
+              ]
+            },
+            {
+              "subhead": "Tolls, blocks and poisoned pixels",
+              "blocks": [
+                {
+                  "text": "Researchers at the University of Edinburgh found in an October white paper that even non-malicious scraping was “functionally indistinguishable from a coordinated cyber-attack”. Co-author Caitlin McDonald proposed charging a toll for bulk requests to cover infrastructure paid for by the public purse. At the University of Birmingham’s Stuart Hall Archive, researchers used Nightshade, software that makes pixel-sized changes to images so unauthorised AI models misread them."
+                },
+                {
+                  "text": "The Wiener Holocaust Library said its digitised archive has been unusable for days at a time. None of the organisations opposed bulk downloads or access through chatbots; the trouble starts when bots “don’t identify themselves and they make unreasonable requests”, Wellcome said. Sheridan called it as big a change as the move from paper catalogues to the web, but added: “I don’t think we need to be too despairing.”"
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Traffic rise at Oxford archive, 5 years",
+              "value": "900%",
+              "source": "Tom Wrobel, via The Guardian"
+            },
+            {
+              "label": "Requests from one harvester",
+              "value": "500,000 in 7 min",
+              "source": "Tom Wrobel, via The Guardian"
+            },
+            {
+              "label": "One crawler at Wellcome",
+              "value": "2.5m in 4 days",
+              "source": "Jonathan Cates, via The Guardian"
+            },
+            {
+              "label": "legislation.gov.uk requests a month",
+              "value": "nearly 2bn",
+              "source": "John Sheridan, via The Guardian"
+            }
+          ],
+          "place": {
+            "name": "Oxford",
+            "region": "England, United Kingdom",
+            "lat": 51.75,
+            "lon": -1.26
+          },
+          "terms": [
+            {
+              "term": "crawler",
+              "note": "A program that visits web pages one after another and copies what it finds; AI firms use them to gather training data."
+            },
+            {
+              "term": "Nightshade",
+              "note": "Free software that changes images in ways people can’t see, so AI models trained on them learn the wrong thing."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Yapay zekâ botları İngiliz arşivlerini çökertiyor",
+          "title": "Veri toplayan yapay zekâ botları İngiltere’de arşiv ve müze sitelerini çökertiyor",
+          "summary": {
+            "what": "The Guardian’a göre İngiltere’de müze, kütüphane ve arşivler, yapay zekâ için veri toplayan botlar yüzünden kesinti ve artan maliyetlerle boğuşuyor.",
+            "why": "legislation.gov.uk’ye gelen istekler iki yılda ayda 500 binden 2 milyara yaklaştı; bazı küçük siteler kapanıyor.",
+            "next": "Kurumlar trafiği engelliyor, görselleri “zehirliyor” ve toplu indirmeye ücret düşünüyor; Ulusal Arşiv gerekirse ülke engelleyeceğini söylüyor."
+          },
+          "body": [
+            {
+              "subhead": "Saldırı sanılan kazıma",
+              "blocks": [
+                {
+                  "text": "The Guardian’ın perşembe günkü haberine göre Oxford Üniversitesi Araştırma Arşivi’nin sitesi 2022’de çöktüğünde ilk akla gelen bir siber saldırıydı. Oysa trafiği yaratan, arşivden veri kazıyan bir yapay zekâ botuydu. Arşivin teknik sorumlularından Tom Wrobel, “2024’te bir çığa dönüştü; o zamandan beri bunu durdurmak için oldukça pahalı güvenlik önlemleri almak zorunda kaldık. Bir silahlanma yarışının içindeyiz” dedi."
+                },
+                {
+                  "text": "Wrobel’e göre arşivin trafiği beş yılda yüzde 900 arttı; 2025’te tek bir veri toplayıcı yedi dakikada 500 bin istek gönderince kütüphanenin hizmetleri çöktü. Ulusal Arşiv, Galler Ulusal Kütüphanesi ve Wellcome Collection’dan bölgesel kayıt ofislerine kadar pek çok kurum, bot trafiğinin zaten kısıtlı bütçelerini zorladığını ve koleksiyonlara halkın erişimini tehdit ettiğini anlattı."
+                }
+              ]
+            },
+            {
+              "subhead": "Milyonlarca istek",
+              "blocks": [
+                {
+                  "text": "Londra’daki Wellcome Collection’ın dijital deneyim sorumlusu Jonathan Cates, bu yaz tek bir tarayıcının dört günde 2,5 milyondan fazla istek gönderdiğini söyledi. Ulusal Arşiv’in dijital ve bilgi direktörü John Sheridan’a göre kurumun Discovery kataloğu bu kasımda geçen yılın aynı ayına göre üç kat fazla istek aldı; yine Ulusal Arşiv’in yönettiği legislation.gov.uk’ye gelen istekler iki yıl önce ayda ortalama 500 bindi, bugün 2 milyara yaklaşıyor."
+                },
+                {
+                  "quote": "Diyelim Çin, Hindistan ya da Brezilya’dan büyük bir bot trafiği akını görürsek, kısa vadede bütün ülkeyi engellemeye hazırız; çünkü hizmeti yeniden çalıştırmanın en basit yolu bu.",
+                  "speaker": "John Sheridan, Ulusal Arşiv",
+                  "sourceId": "guardian-ai",
+                  "translated": true
+                },
+                {
+                  "text": "Kültürel miras kuruluşlarına göre trafiğin çoğu OpenAI ve Anthropic gibi sektörün büyüklerinden değil, sayısız model eğiten küçük şirketlerden geliyor."
+                }
+              ]
+            },
+            {
+              "subhead": "Engel, ücret ve zehirli pikseller",
+              "blocks": [
+                {
+                  "text": "Edinburgh Üniversitesi araştırmacılarının ekimde yayımladığı rapora göre kötü niyet taşımayan kazıma bile “koordineli bir siber saldırıdan işlev olarak ayırt edilemiyor”. Raporun yazarlarından Caitlin McDonald, kamu bütçesinden karşılanan altyapı için toplu isteklere ücret alınmasını önerdi. Birmingham Üniversitesi’nin Stuart Hall Arşivi ise görsellerde gözle görülmeyen piksel değişiklikleri yaparak izinsiz yapay zekâ modellerini yanıltan Nightshade yazılımını kullandı."
+                },
+                {
+                  "text": "Wiener Holokost Kütüphanesi, dijital arşivinin zaman zaman günlerce kullanılamadığını söyledi. Görüşülen kurumların hiçbiri toplu indirmeye ya da sohbet botları üzerinden erişime karşı değil; Wellcome’a göre sorun, botların “kendini tanıtmadan makul olmayan istekler” göndermesiyle başlıyor. Sheridan, değişimi kâğıt kataloglardan internete geçiş kadar büyük buluyor ama “Fazla umutsuzluğa kapılmamıza gerek yok” diyor."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Oxford arşivinde 5 yılda trafik artışı",
+              "value": "%900",
+              "source": "Tom Wrobel, The Guardian’a"
+            },
+            {
+              "label": "Tek toplayıcının isteği",
+              "value": "7 dakikada 500 bin",
+              "source": "Tom Wrobel, The Guardian’a"
+            },
+            {
+              "label": "Wellcome’da tek tarayıcı",
+              "value": "4 günde 2,5 milyon",
+              "source": "Jonathan Cates, The Guardian’a"
+            },
+            {
+              "label": "legislation.gov.uk aylık istek",
+              "value": "2 milyara yakın",
+              "source": "John Sheridan, The Guardian’a"
+            }
+          ],
+          "place": {
+            "name": "Oxford",
+            "region": "İngiltere, Birleşik Krallık",
+            "lat": 51.75,
+            "lon": -1.26
+          },
+          "terms": [
+            {
+              "term": "Nightshade",
+              "note": "Görsellerde insanın fark edemeyeceği değişiklikler yapan ücretsiz yazılım; bu görsellerle eğitilen yapay zekâ modelleri yanlış öğreniyor."
+            },
+            {
+              "term": "kazıma",
+              "note": "İngilizcesiyle “scraping”: sitelerdeki içeriği programla toplu hâlde kopyalamak. Yapay zekâ şirketleri eğitim verisini çoğu zaman böyle topluyor."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-24T07:00:54.000Z",
+          "sourceId": "guardian-ai"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "guardian-ai",
+          "url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-24T12:30:00+03:00",
+      "updatedAt": "2026-12-24T12:30:00+03:00"
+    },
+    {
+      "id": "ce667f884740cd60",
+      "section": "tech",
+      "sourceLanguage": "tr",
+      "label": "single-source",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "ChatGPT drops Intel Macs in January",
+          "title": "OpenAI ends ChatGPT and Codex support for Intel Macs on 15 January",
+          "summary": {
+            "what": "OpenAI will stop supporting Intel-based Macs in the ChatGPT desktop app and Codex on 15 January 2027, Webrazzi reported.",
+            "why": "Existing installs keep working, but OpenAI will no longer guarantee compatibility or fixes, and a future update could make the Intel version unusable.",
+            "next": "Intel Mac users need an Apple Silicon machine to stay supported; ChatGPT classic users must move to the new app by 30 January."
+          },
+          "body": [
+            {
+              "subhead": "What is changing",
+              "blocks": [
+                {
+                  "text": "OpenAI will end support for Intel-based Macs in the ChatGPT desktop app and in Codex on 15 January 2027, Webrazzi and ShiftDelete.Net reported on Thursday. The company announced the decision in the ChatGPT release notes on 18 December, Webrazzi said. The change covers the ChatGPT desktop app, the Codex command-line tool including “codex exec”, and the Codex IDE extension, and it affects both individual and business customers."
+                },
+                {
+                  "text": "Webrazzi said the move follows Apple’s decision to end Intel Mac support in macOS Golden Gate. ShiftDelete.Net described it as OpenAI falling in line with the transition to Apple Silicon, the processors Apple designs itself."
+                }
+              ]
+            },
+            {
+              "subhead": "Installs keep running, for now",
+              "blocks": [
+                {
+                  "text": "Existing installations will not be switched off. OpenAI says it may keep publishing current builds after the cut-off date but will no longer guarantee compatibility or fixes, according to Webrazzi. Future updates that bring no patches or features could still make the Intel version unusable, the outlet added."
+                },
+                {
+                  "text": "People running the Intel version on an Apple Silicon Mac can install the native Apple Silicon version on the same computer. To check which one is installed, Webrazzi said, select the app in Finder, open File, then Get Info, and look at the Kind line: if it says “Application (Intel)”, the Apple Silicon version should be installed. Owners of Intel Macs will need to move to an Apple Silicon computer to stay supported."
+                }
+              ]
+            },
+            {
+              "subhead": "What developers should do",
+              "blocks": [
+                {
+                  "text": "For developers, Webrazzi said, the cut-off matters most in scripts and continuous integration. Teams should check which machine each codex exec job runs on, move Intel-based jobs to an Apple Silicon Mac or a compatible Linux runner, and confirm that every job finishes cleanly on the new machine before switching."
+                },
+                {
+                  "text": "On a new Mac, users are advised to sign in to the Apple Silicon app and confirm everything has synced before deleting the Intel app. Separately, users of “ChatGPT classic” have until 30 January 2027 to move to the new app, Webrazzi reported."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "End of Intel Mac support",
+              "value": "15 Jan 2027",
+              "source": "OpenAI, via Webrazzi"
+            },
+            {
+              "label": "Announced in release notes",
+              "value": "18 Dec",
+              "source": "Webrazzi"
+            },
+            {
+              "label": "Deadline for ChatGPT classic users",
+              "value": "30 Jan 2027",
+              "source": "Webrazzi"
+            }
+          ],
+          "terms": [
+            {
+              "term": "Apple Silicon",
+              "note": "The chips Apple designs itself for Macs in place of Intel processors; apps built for them run natively."
+            },
+            {
+              "term": "continuous integration",
+              "note": "Automated systems that build and test code on every change; jobs there may run on Intel machines nobody checks."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "ChatGPT, Intel Mac desteğini bitiriyor",
+          "title": "OpenAI, ChatGPT ve Codex’te Intel Mac desteğini 15 Ocak’ta bitiriyor",
+          "summary": {
+            "what": "Webrazzi’nin haberine göre OpenAI, ChatGPT masaüstü uygulaması ve Codex için Intel işlemcili Mac desteğini 15 Ocak 2027’de sonlandıracak.",
+            "why": "Mevcut kurulumlar çalışmaya devam edecek, ancak uyumluluk ve hata düzeltmesi garanti edilmeyecek; ileride bir güncelleme Intel sürümünü kullanılmaz hâle getirebilir.",
+            "next": "Intel Mac kullananların destek için Apple Silicon’lu bir bilgisayara geçmesi gerekiyor; “ChatGPT classic” kullanıcılarının son tarihi 30 Ocak."
+          },
+          "body": [
+            {
+              "subhead": "Ne değişiyor?",
+              "blocks": [
+                {
+                  "text": "Webrazzi ve ShiftDelete.Net’in perşembe günkü haberlerine göre OpenAI, ChatGPT masaüstü uygulaması ile Codex’te Intel tabanlı Mac desteğini 15 Ocak 2027’de sonlandıracak. Webrazzi, şirketin kararı 18 Aralık’ta ChatGPT sürüm notlarında duyurduğunu yazdı. Değişiklik ChatGPT masaüstü uygulamasını, “codex exec” dahil Codex komut satırı aracını (CLI) ve Codex IDE eklentisini kapsıyor; hem bireysel hem kurumsal müşteriler etkileniyor."
+                },
+                {
+                  "text": "Webrazzi’ye göre adım, Apple’ın macOS Golden Gate’te Intel Mac desteğini bitirmesinin ardından geldi. ShiftDelete.Net de kararı OpenAI’ın Apple Silicon’a, yani Apple’ın kendi tasarladığı işlemcilere geçişe uyması olarak değerlendirdi."
+                }
+              ]
+            },
+            {
+              "subhead": "Kurulumlar şimdilik çalışıyor",
+              "blocks": [
+                {
+                  "text": "Mevcut kurulumlar devre dışı bırakılmayacak. Webrazzi’nin aktardığına göre OpenAI, son tarihten sonra da güncel sürümler yayımlayabileceğini, ancak uyumluluğu ve düzeltmeleri artık garanti etmeyeceğini söylüyor. Yama ya da yeni özellik içermeyen gelecekteki güncellemeler bile Intel sürümünü kullanılamaz hâle getirebilir."
+                },
+                {
+                  "text": "Apple Silicon’lu bir Mac’te Intel sürümünü kullananlar, aynı bilgisayara yerel Apple Silicon sürümünü kurabiliyor. Hangi sürümün yüklü olduğunu görmek için Finder’da uygulamayı seçip Dosya menüsünden Bilgi Al’a tıklamak ve Tür satırına bakmak yeterli; orada “Application (Intel)” yazıyorsa Apple Silicon sürümü kurulmalı. Intel Mac sahiplerinin desteği sürdürmek için Apple Silicon’lu bir bilgisayara geçmesi gerekiyor."
+                }
+              ]
+            },
+            {
+              "subhead": "Geliştiriciler ne yapmalı?",
+              "blocks": [
+                {
+                  "text": "Webrazzi’ye göre değişiklik en çok geliştiricilerin betiklerini ve sürekli entegrasyon (CI) süreçlerini ilgilendiriyor. Ekiplerin her codex exec işinin hangi makinede çalıştığını kontrol etmesi, Intel tabanlı işleri Apple Silicon’lu bir Mac’e ya da uyumlu bir Linux çalıştırıcısına taşıması ve geçişten önce her işin yeni makinede sorunsuz tamamlandığını doğrulaması gerekiyor."
+                },
+                {
+                  "text": "Yeni bir Mac’e geçenlere, Intel uygulamasını silmeden önce Apple Silicon uygulamasında oturum açıp her şeyin senkronize olduğunu doğrulamaları öneriliyor. “ChatGPT classic” kullanıcıları ise 30 Ocak 2027’ye kadar yeni uygulamaya geçmek zorunda."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Intel Mac desteğinin bitişi",
+              "value": "15 Oca 2027",
+              "source": "OpenAI, Webrazzi’ye göre"
+            },
+            {
+              "label": "Sürüm notlarında duyuru",
+              "value": "18 Ara",
+              "source": "Webrazzi"
+            },
+            {
+              "label": "ChatGPT classic için son tarih",
+              "value": "30 Oca 2027",
+              "source": "Webrazzi"
+            }
+          ],
+          "terms": [
+            {
+              "term": "Apple Silicon",
+              "note": "Apple’ın Mac’ler için kendi tasarladığı, Intel’in yerini alan işlemciler; bunlar için yazılan uygulamalar yerel çalışıyor."
+            },
+            {
+              "term": "sürekli entegrasyon",
+              "note": "Kodda her değişiklikte derleme ve testleri otomatik çalıştıran sistemler (CI); buradaki işler fark edilmeden Intel makinelerde dönüyor olabilir."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-24T03:18:41.000Z",
+          "sourceId": "shiftdelete"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T07:00:00.000Z",
+          "sourceId": "webrazzi"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "shiftdelete",
+          "url": "https://shiftdelete.net/chatgpt-codex-intel-mac-destegi-bitiyor",
+          "confirms": false
+        },
+        {
+          "sourceId": "webrazzi",
+          "url": "https://webrazzi.com/2026/12/24/openai-chatgpt-ve-codex-icin-intel-mac-destegini-15-ocakta-sonlandiracak/",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-24T12:30:00+03:00",
+      "updatedAt": "2026-12-24T12:30:00+03:00"
+    },
+    {
+      "id": "468fdbeb95e410be",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Hasina plans Saturday return to Bangladesh",
+          "title": "Hasina plans to cross back into Bangladesh on Saturday despite death sentence",
+          "summary": {
+            "what": "Ousted Bangladeshi prime minister Sheikh Hasina will return from exile in India on Saturday by land, her aide told AFP.",
+            "why": "She was sentenced to death in absentia over the 2024 crackdown, Dhaka says she will be arrested, and at least 26 people have died in clashes since November.",
+            "next": "Her aide says she will cross at Benapole–Petrapole; the prime minister’s office says she cannot enter without valid travel documents."
+          },
+          "body": [
+            {
+              "subhead": "A homecoming by land",
+              "blocks": [
+                {
+                  "text": "Sheikh Hasina, Bangladesh’s ousted prime minister, will return home from exile on Saturday by crossing the land border from India, her political aide Abu Obaidha Arin told AFP, as reported by The Guardian and the South China Morning Post. Arin said the 79-year-old had “expressed her determination and outlined plans” for a homecoming through the Benapole–Petrapole crossing."
+                },
+                {
+                  "quote": "This time, we are prepared, and we believe that at least 20 million people will come forward to welcome her home.",
+                  "speaker": "Abu Obaidha Arin, Hasina’s aide",
+                  "sourceId": "guardian-world"
+                },
+                {
+                  "text": "Former home minister Asaduzzaman Khan Kamal and former lawmaker Md Saiful Islam have booked IndiGo flights from Kolkata to Dhaka on Sunday, according to tickets seen by AFP, and Indian media reported that more than 100 members of her Awami League are preparing to travel, The Guardian said."
+                }
+              ]
+            },
+            {
+              "subhead": "A death sentence waiting",
+              "blocks": [
+                {
+                  "text": "Hasina fled to India by helicopter in August 2024 as protesters stormed her palace, ending 15 years in power. A tribunal in Dhaka later tried her in absentia and sentenced her to death for crimes against humanity over the crackdown on the student-led uprising. The UN estimates up to 1,400 people were killed, most of them shot by security forces, the BBC reported. Hasina denies the charges and has called the trial a “jurisprudential joke”."
+                },
+                {
+                  "text": "Authorities have warned she will be arrested on arrival, the BBC said. Rashed Khan, political assistant to Prime Minister Tarique Rahman, said it was “not possible” for her to enter between 25 and 27 December or at any time, because a convicted fugitive cannot obtain travel documents, according to NDTV as cited by The Guardian. Bangladesh has refused her a passport and asked India to extradite her."
+                }
+              ]
+            },
+            {
+              "subhead": "Fears of fresh violence",
+              "blocks": [
+                {
+                  "text": "At least 26 people have been killed in clashes between rival factions since November, according to police and rights groups cited by The Guardian. The BBC reported that at least nine died last week in clashes between her supporters and security forces in Gopalganj and Madharipur, Awami League strongholds."
+                },
+                {
+                  "text": "The government has tightened security on the border with India and given border guards power to disperse protests and make arrests, the BBC said. Earlier this month Law Minister Md Asaduzzaman said that “through Sheikh Hasina’s execution, the politics of murder and enforced disappearance in Bangladesh will be buried”. Human Rights Watch and Amnesty International have raised fair-trial concerns about the sentence, and an execution could draw international condemnation, the BBC noted."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Planned return",
+              "value": "Sat 26 Dec",
+              "source": "Abu Obaidha Arin, via AFP"
+            },
+            {
+              "label": "Killed in the 2024 crackdown",
+              "value": "up to 1,400",
+              "source": "UN, via BBC"
+            },
+            {
+              "label": "Killed in clashes since November",
+              "value": "26+",
+              "source": "Police and rights groups, via The Guardian"
+            },
+            {
+              "label": "Hasina’s age",
+              "value": "79",
+              "source": "The Guardian, BBC"
+            }
+          ],
+          "place": {
+            "name": "Benapole",
+            "region": "Bangladesh",
+            "lat": 23.04,
+            "lon": 88.89
+          },
+          "terms": [
+            {
+              "term": "in absentia",
+              "note": "Tried and sentenced without being in court; Hasina was in India throughout her trial."
+            },
+            {
+              "term": "Awami League",
+              "note": "Hasina’s party, once led by her father; it is now banned and many of its members are in jail."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Hasina cumartesi Bangladeş’e dönmeyi planlıyor",
+          "title": "Hasina, idam cezasına rağmen cumartesi kara yoluyla Bangladeş’e dönmeyi planlıyor",
+          "summary": {
+            "what": "Devrik Bangladeş Başbakanı Şeyh Hasina’nın cumartesi günü Hindistan’daki sürgünden kara yoluyla döneceğini danışmanı AFP’ye söyledi.",
+            "why": "Hasina 2024’teki baskı nedeniyle gıyabında idama mahkûm edildi; Dakka tutuklanacağını söylüyor, kasımdan bu yana çatışmalarda en az 26 kişi öldü.",
+            "next": "Danışmanına göre Benapole-Petrapole kapısından geçecek; başbakanlık ise geçerli seyahat belgesi olmadan giremeyeceğini söylüyor."
+          },
+          "body": [
+            {
+              "subhead": "Kara yoluyla dönüş",
+              "blocks": [
+                {
+                  "text": "The Guardian ve South China Morning Post’un aktardığına göre devrik Bangladeş Başbakanı Şeyh Hasina’nın siyasi danışmanı Abu Obaidha Arin, AFP’ye Hasina’nın cumartesi günü Hindistan’dan kara sınırını geçerek sürgünden döneceğini söyledi. Arin, 79 yaşındaki Hasina’nın Benapole-Petrapole sınır kapısından “eve dönüş” için “kararlılığını ortaya koyduğunu ve planlarını anlattığını” belirtti."
+                },
+                {
+                  "quote": "Bu kez hazırız ve onu evine karşılamak için en az 20 milyon kişinin geleceğine inanıyoruz.",
+                  "speaker": "Abu Obaidha Arin, Hasina’nın danışmanı",
+                  "sourceId": "guardian-world",
+                  "translated": true
+                },
+                {
+                  "text": "The Guardian’a göre eski İçişleri Bakanı Asaduzzaman Khan Kamal ve eski milletvekili Md Saiful Islam, AFP’nin gördüğü biletlere göre pazar günü Kalküta’dan Dakka’ya IndiGo ile uçmak için yer ayırttı; Hint basını da Hasina’nın partisi Avami Ligi’nden 100’den fazla kişinin yola çıkmaya hazırlandığını yazdı."
+                }
+              ]
+            },
+            {
+              "subhead": "Bekleyen idam cezası",
+              "blocks": [
+                {
+                  "text": "Hasina, Ağustos 2024’te protestocular sarayını basınca helikopterle Hindistan’a kaçmış ve 15 yıllık iktidarı sona ermişti. Dakka’daki bir mahkeme daha sonra onu gıyabında yargılayarak öğrencilerin başlattığı ayaklanmaya yönelik baskı nedeniyle insanlığa karşı suçlardan idama mahkûm etti. BBC’ye göre BM, çoğu güvenlik güçlerince vurulan 1.400 kadar kişinin öldüğünü tahmin ediyor. Hasina suçlamaları reddediyor ve davayı “hukuki bir şaka” olarak nitelendiriyor."
+                },
+                {
+                  "text": "BBC’ye göre yetkililer Hasina’nın gelir gelmez tutuklanacağı uyarısında bulundu. The Guardian’ın NDTV’den aktardığına göre Başbakan Tarique Rahman’ın siyasi asistanı Rashed Khan, hükümlü bir firarinin seyahat belgesi alamayacağını, bu yüzden Hasina’nın 25-27 Aralık arasında ya da herhangi bir zamanda ülkeye girmesinin “mümkün olmadığını” söyledi. Bangladeş, Hasina’ya pasaport vermeyi reddediyor ve Hindistan’dan iadesini istiyor."
+                }
+              ]
+            },
+            {
+              "subhead": "Yeni şiddet korkusu",
+              "blocks": [
+                {
+                  "text": "The Guardian’ın aktardığı polis ve insan hakları kuruluşlarının verilerine göre kasımdan bu yana rakip gruplar arasındaki çatışmalarda en az 26 kişi öldü. BBC, geçen hafta Avami Ligi’nin kalesi sayılan Gopalganj ve Madharipur’da Hasina yanlıları ile güvenlik güçleri arasındaki çatışmalarda en az dokuz kişinin hayatını kaybettiğini yazdı."
+                },
+                {
+                  "text": "BBC’ye göre hükümet Hindistan sınırında güvenliği sıkılaştırdı ve sınır muhafızlarına protestoları dağıtma ve gözaltı yetkisi verdi. Adalet Bakanı Md Asaduzzaman bu ayın başında “Şeyh Hasina’nın idamıyla Bangladeş’teki cinayet ve zorla kaybetme siyaseti gömülecek” demişti. Human Rights Watch ve Uluslararası Af Örgütü, gıyabi idam kararında adil yargılanma kaygılarını dile getirmişti; BBC, olası bir infazın uluslararası tepki çekebileceğini hatırlattı."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Planlanan dönüş",
+              "value": "26 Ara Cmt",
+              "source": "Abu Obaidha Arin, AFP’ye"
+            },
+            {
+              "label": "2024’teki baskıda ölen",
+              "value": "1.400’e kadar",
+              "source": "BM, BBC’ye göre"
+            },
+            {
+              "label": "Kasımdan bu yana çatışmalarda ölen",
+              "value": "26+",
+              "source": "Polis ve hak örgütleri, The Guardian’a göre"
+            },
+            {
+              "label": "Hasina’nın yaşı",
+              "value": "79",
+              "source": "The Guardian, BBC"
+            }
+          ],
+          "place": {
+            "name": "Benapole",
+            "region": "Bangladeş",
+            "lat": 23.04,
+            "lon": 88.89
+          },
+          "terms": [
+            {
+              "term": "gıyabında",
+              "note": "Sanık duruşmada olmadan yargılanıp hüküm giymesi; Hasina yargılama boyunca Hindistan’daydı."
+            },
+            {
+              "term": "Avami Ligi",
+              "note": "Hasina’nın partisi; bugün yasaklı ve pek çok üyesi cezaevinde."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-23T19:34:49.000Z",
+          "sourceId": "scmp-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-23T23:00:48.000Z",
+          "sourceId": "bbc-world"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-23T23:00:48.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T02:00:38.000Z",
+          "sourceId": "guardian-world"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1b35/live/49e77fc0-feb5-11f1-9254-ef00a0bb8b1e.jpg",
+        "sourceId": "bbc-world",
+        "sourceName": "BBC News World",
+        "articleUrl": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3379177/ex-pm-hasina-return-bangladesh-saturday-aide-says",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-24T12:30:00+03:00",
+      "updatedAt": "2026-12-24T12:30:00+03:00"
+    },
+    {
+      "id": "713673236e6c5df6",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "continues": "0337ea509ef2b4fc",
+      "versions": {
+        "en": {
+          "news": "Malaysia’s king ordered the Barisan Nasional ministers who resigned this week to stay in Anwar’s cabinet until the government’s term ends.",
+          "shortTitle": "Malaysia’s king orders ministers to stay",
+          "title": "Malaysia’s king orders ministers who quit Anwar’s cabinet to stay",
+          "summary": {
+            "what": "King Sultan Ibrahim Iskandar ordered cabinet members who resigned when Barisan Nasional left Anwar Ibrahim’s government to remain in their posts.",
+            "why": "UMNO had threatened to expel ministers who defied its order to leave; Anwar says 126 of 218 sitting MPs back him, down from a supermajority of 156.",
+            "next": "Anwar has put new cabinet appointments on hold until he receives formal resignations; the next election is due by February 2028."
+          },
+          "body": [
+            {
+              "subhead": "A decree from the palace",
+              "blocks": [
+                {
+                  "text": "Malaysia’s King Sultan Ibrahim Iskandar has ordered the cabinet members who resigned this week to stay in their positions for the sake of stability, Al Jazeera and the South China Morning Post reported on Thursday. According to the National Palace, the king had received a list from Prime Minister Anwar Ibrahim of ministers wanting to resign, but he ordered them to stay on until the government serves its term, Al Jazeera said."
+                },
+                {
+                  "quote": "Every member of the administration must discharge the duties and responsibilities entrusted to them with the utmost commitment and integrity, while prioritising the welfare of the people for the wellbeing of the nation.",
+                  "speaker": "Sultan Ibrahim Iskandar, in a palace statement",
+                  "sourceId": "al-jazeera"
+                },
+                {
+                  "text": "The SCMP wrote that the decree ended days of political uncertainty and restored stability to Anwar’s cabinet."
+                }
+              ]
+            },
+            {
+              "subhead": "How the row began",
+              "blocks": [
+                {
+                  "text": "On Monday the Barisan Nasional (BN) coalition, which includes the United Malays National Organisation (UMNO), pulled its support from Anwar’s alliance and renewed calls for an election earlier than the one due in February 2028. BN chairman Ahmad Zahid Hamidi had accused Anwar of trying to replace him as deputy prime minister with another UMNO leader, Al Jazeera reported. The exit came days after Anwar said an attempt to topple his government had failed, without naming those responsible."
+                },
+                {
+                  "text": "Earlier this week Anwar said the king had accepted Zahid’s resignation as deputy premier and approved Defence Minister Mohamed Khaled Nordin, a senior UMNO official, to replace him, while keeping all other BN ministers and deputy ministers. UMNO rejected that, and a senior party leader said any member who defied the order to leave the government would be expelled."
+                }
+              ]
+            },
+            {
+              "subhead": "Anwar’s numbers",
+              "blocks": [
+                {
+                  "text": "Anwar said on Tuesday that 126 of the 218 sitting lawmakers had assured him of their support, 16 more than he needs for a simple majority. Before BN’s exit he had a supermajority of 156. His own Pakatan Harapan holds 75 seats, with smaller allies from states seeking autonomy promising to back him, Al Jazeera reported."
+                },
+                {
+                  "text": "Anwar said he would hold off appointing new cabinet members until he receives formal resignations from BN’s ministers. The row is his greatest test since taking office in 2022, when Pakatan Harapan joined BN to form a coalition. Malaysia’s monarchy is largely ceremonial but has played a prominent role in keeping political stability, Al Jazeera noted."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "MPs backing Anwar, by his count",
+              "value": "126 of 218",
+              "source": "Anwar Ibrahim, via Al Jazeera"
+            },
+            {
+              "label": "Margin over a simple majority",
+              "value": "16",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Pakatan Harapan’s own seats",
+              "value": "75",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Next election due by",
+              "value": "Feb 2028",
+              "source": "Al Jazeera"
+            }
+          ],
+          "keyNumber": {
+            "label": "MPs backing Anwar",
+            "unit": "MPs",
+            "before": 156,
+            "after": 126,
+            "source": "Al Jazeera"
+          },
+          "place": {
+            "name": "Kuala Lumpur",
+            "region": "Malaysia",
+            "lat": 3.14,
+            "lon": 101.69
+          },
+          "terms": [
+            {
+              "term": "supermajority",
+              "note": "Two-thirds of parliament, enough to change Malaysia’s constitution; Anwar lost it when BN walked out."
+            },
+            {
+              "term": "UMNO",
+              "note": "The party that ruled Malaysia from independence in 1957 until 2018, and the core of the Barisan Nasional coalition."
+            }
+          ]
+        },
+        "tr": {
+          "news": "Malezya Kralı, bu hafta istifa eden Barisan Nasional’li bakanlara hükümetin görev süresi bitene dek Enver’in kabinesinde kalmalarını emretti.",
+          "shortTitle": "Malezya Kralı istifa eden bakanları durdurdu",
+          "title": "Malezya Kralı, istifa eden Barisan Nasional’li bakanlara görevde kalmalarını emretti",
+          "summary": {
+            "what": "Kral Sultan İbrahim İskender, Barisan Nasional’in Enver İbrahim hükümetinden çekilmesiyle istifa eden kabine üyelerine görevde kalmalarını emretti.",
+            "why": "UMNO, ayrılma kararına uymayan bakanları ihraçla tehdit etmişti; Enver, 218 milletvekilinden 126’sının desteğini aldığını söylüyor, önceki üçte iki çoğunluğu 156’ydı.",
+            "next": "Enver, resmî istifalar gelene kadar yeni bakan atamalarını askıya aldı; sıradaki genel seçim en geç Şubat 2028’de."
+          },
+          "body": [
+            {
+              "subhead": "Saraydan gelen emir",
+              "blocks": [
+                {
+                  "text": "Al Jazeera ve South China Morning Post’un perşembe günkü haberine göre Malezya Kralı Sultan İbrahim İskender, bu hafta istifa eden kabine üyelerine istikrar için görevlerinde kalmalarını emretti. Al Jazeera’nın aktardığına göre Ulusal Saray, kralın Başbakan Enver İbrahim’den istifa etmek isteyen bakanların listesini aldığını, ancak onlara hükümet görev süresini tamamlayana kadar görevde kalmalarını emrettiğini açıkladı."
+                },
+                {
+                  "quote": "Yönetimin her üyesi, kendisine emanet edilen görev ve sorumlulukları azami bağlılık ve dürüstlükle yerine getirmeli, ulusun refahı için halkın iyiliğini ön planda tutmalıdır.",
+                  "speaker": "Sultan İbrahim İskender, saray açıklamasında",
+                  "sourceId": "al-jazeera",
+                  "translated": true
+                },
+                {
+                  "text": "SCMP, kararnamenin günlerdir süren siyasi belirsizliğe son verdiğini ve Enver’in kabinesine istikrarı geri getirdiğini yazdı."
+                }
+              ]
+            },
+            {
+              "subhead": "Kriz nasıl başladı?",
+              "blocks": [
+                {
+                  "text": "İçinde Birleşik Malay Ulusal Örgütü’nün (UMNO) da bulunduğu Barisan Nasional (BN) ittifakı pazartesi günü Enver’in koalisyonuna desteğini çekmiş ve Şubat 2028’deki seçimin öne alınması çağrısını yenilemişti. Al Jazeera’ya göre BN Başkanı Ahmad Zahid Hamidi, Enver’i kendisini başbakan yardımcılığından alıp yerine UMNO’dan başka bir ismi getirmeye çalışmakla suçlamıştı. Ayrılık, Enver’in hükümetini devirme girişiminin başarısız olduğunu sorumluların adını vermeden açıklamasından birkaç gün sonra geldi."
+                },
+                {
+                  "text": "Enver bu hafta başında kralın Zahid’in başbakan yardımcılığından istifasını kabul ettiğini, yerine kıdemli UMNO yöneticisi Savunma Bakanı Mohamed Khaled Nordin’in atanmasını onayladığını ve diğer BN’li bakan ve bakan yardımcılarının görevde kalmasına izin verdiğini söylemişti. UMNO buna karşı çıktı; partinin üst düzey bir yöneticisi hükümetten ayrılma kararına uymayan üyelerin ihraç edileceğini açıkladı."
+                }
+              ]
+            },
+            {
+              "subhead": "Enver’in sayıları",
+              "blocks": [
+                {
+                  "text": "Enver salı günü, görevdeki 218 milletvekilinden 126’sının kendisine destek sözü verdiğini söyledi; bu, salt çoğunluk için gerekenden 16 fazla. BN’nin ayrılmasından önce elinde 156 sandalyelik bir üçte iki çoğunluk vardı. Al Jazeera’ya göre Enver’in kendi Pakatan Harapan ittifakının 75 sandalyesi var; özerklik isteyen eyaletlerden küçük müttefikler de destek sözü verdi."
+                },
+                {
+                  "text": "Enver, BN’li bakanlardan resmî istifalar gelene kadar yeni kabine atamalarını bekleteceğini söyledi. Kriz, Pakatan Harapan’ın BN ile koalisyon kurduğu 2022’den bu yana Enver’in iktidarının karşılaştığı en büyük sınav. Al Jazeera, büyük ölçüde sembolik olan Malezya monarşisinin siyasi istikrarı korumada önemli bir rol oynadığını hatırlattı."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Enver’e göre destekçi milletvekili",
+              "value": "218’de 126",
+              "source": "Enver İbrahim, Al Jazeera’ya göre"
+            },
+            {
+              "label": "Salt çoğunluğun üstündeki fark",
+              "value": "16",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Pakatan Harapan’ın sandalyesi",
+              "value": "75",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Sıradaki seçimin son tarihi",
+              "value": "Şub 2028",
+              "source": "Al Jazeera"
+            }
+          ],
+          "keyNumber": {
+            "label": "Enver’i destekleyen milletvekili",
+            "unit": "vekil",
+            "before": 156,
+            "after": 126,
+            "source": "Al Jazeera"
+          },
+          "place": {
+            "name": "Kuala Lumpur",
+            "region": "Malezya",
+            "lat": 3.14,
+            "lon": 101.69
+          },
+          "terms": [
+            {
+              "term": "üçte iki çoğunluk",
+              "note": "Malezya’da anayasayı değiştirmeye yeten sandalye sayısı; Enver, BN ayrılınca bunu kaybetti."
+            },
+            {
+              "term": "UMNO",
+              "note": "Malezya’yı 1957’deki bağımsızlıktan 2018’e kadar yöneten parti; Barisan Nasional ittifakının çekirdeği."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-24T03:16:30.000Z",
+          "sourceId": "scmp-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T07:13:41.000Z",
+          "sourceId": "al-jazeera"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-24T07:13:41.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/week-asia/politics/article/3379196/malaysias-king-orders-resigned-umno-ministers-stay-anwars-government",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-24T12:30:00+03:00",
+      "updatedAt": "2026-12-24T12:30:00+03:00"
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401910179",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona", "alperen-sengun"],
+      "name": {
+        "en": "Adem Bona, Alperen Şengün",
+        "tr": "Adem Bona, Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "away": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "startsAt": "2026-12-24T00:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910179"
+      },
+      "result": {
+        "home": 97,
+        "away": 124
+      },
+      "lines": [
+        {
+          "person": "adem-bona",
+          "points": 8,
+          "minutes": 19,
+          "rebounds": 5,
+          "assists": 0
+        },
+        {
+          "person": "alperen-sengun",
+          "points": 27,
+          "minutes": 32,
+          "rebounds": 11,
+          "assists": 7
+        }
+      ]
+    }
+  ]
+}
