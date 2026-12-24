@@ -1,0 +1,1644 @@
+{
+  "version": 2,
+  "slot": "late",
+  "publishAt": "2026-12-24T22:30:00+03:00",
+  "writtenAt": "2026-12-24T18:56:40Z",
+  "quiz": [
+    {
+      "storyId": "f316dda5f9c36a5e",
+      "answer": 1,
+      "versions": {
+        "en": {
+          "question": "What is the most Meta can be fined in total under the Dutch ruling on its glasses?",
+          "options": ["€1m", "€10m", "€100m"]
+        },
+        "tr": {
+          "question": "Hollanda kararına göre Meta’ya gözlükler için toplamda en fazla ne kadar ceza kesilebilir?",
+          "options": ["1 milyon avro", "10 milyon avro", "100 milyon avro"]
+        }
+      }
+    },
+    {
+      "storyId": "76abd4d142924322",
+      "answer": 2,
+      "versions": {
+        "en": {
+          "question": "About how long did KAAN’s P1 prototype stay in the air on its first flight?",
+          "options": ["About 5 minutes", "About 13 minutes", "About 20 minutes"]
+        },
+        "tr": {
+          "question": "KAAN’ın P1 prototipi ilk uçuşunda yaklaşık ne kadar havada kaldı?",
+          "options": ["Yaklaşık 5 dakika", "Yaklaşık 13 dakika", "Yaklaşık 20 dakika"]
+        }
+      }
+    },
+    {
+      "storyId": "92efc213943d4d3a",
+      "answer": 0,
+      "versions": {
+        "en": {
+          "question": "How much a share in cash do Altria and Japan Tobacco now offer for Imperial Brands?",
+          "options": ["£40", "£36.40", "£52"]
+        },
+        "tr": {
+          "question": "Altria ve Japan Tobacco, Imperial Brands için hisse başına ne kadar nakit teklif ediyor?",
+          "options": ["40 sterlin", "36,40 sterlin", "52 sterlin"]
+        }
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": "cecb91082ca43348",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": false,
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-24T08:59:20.000Z",
+          "sourceId": "a-haber"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T09:07:10.000Z",
+          "sourceId": "bloomberg-ht"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-24T09:07:10.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T09:26:23.000Z",
+          "sourceId": "ntv"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T09:34:22.000Z",
+          "sourceId": "euronews-tr"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T09:59:21.000Z",
+          "sourceId": "bbc-turkce"
+        }
+      ],
+      "image": {
+        "url": "https://geoim.bloomberght.com/l/2026/12/24/ver1798103361/3798726/jpg/1280x720",
+        "sourceId": "bloomberg-ht",
+        "sourceName": "Bloomberg HT",
+        "articleUrl": "https://www.bloomberght.com/msb-s-400lerin-sahipliginden-cikma-surecini-baslattik-3798726"
+      },
+      "sources": [
+        {
+          "sourceId": "a-haber",
+          "url": "https://www.ahaber.com.tr/gundem/2026/12/24/msbden-s-400-aciklamasi-sahiplikten-cikma-sureci-resmen-basladi",
+          "confirms": true
+        },
+        {
+          "sourceId": "bloomberg-ht",
+          "url": "https://www.bloomberght.com/msb-s-400lerin-sahipliginden-cikma-surecini-baslattik-3798726",
+          "confirms": true
+        },
+        {
+          "sourceId": "onedio",
+          "url": "https://onedio.com/haber/msb-acikladi-s-400-lerin-sahipliginden-cikma-surecini-baslattik-1405133",
+          "confirms": false
+        },
+        {
+          "sourceId": "ntv",
+          "url": "https://www.ntv.com.tr/turkiye/msb-s-400den-cikma-sureci-basladi-1757051",
+          "confirms": true
+        },
+        {
+          "sourceId": "euronews-tr",
+          "url": "https://tr.euronews.com/2026/12/24/turkiye-s-400lerin-sahipliginden-cikiyor-f-35in-onundeki-engeller-kalkacak-mi",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-turkce",
+          "url": "https://www.bbc.com/turkce/articles/cr1554l0j4y8o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        }
+      ],
+      "versions": {
+        "en": {
+          "shortTitle": "S-400 handover process begins",
+          "title": "Türkiye has started giving up its S-400s, defence ministry says",
+          "summary": {
+            "what": "The defence ministry said Türkiye has begun the process of ending its ownership of the Russian-made S-400 air defence systems.",
+            "why": "Washington has said Ankara cannot buy F-35 fighter jets while the S-400s remain in Türkiye, and US sanctions followed their delivery in 2019.",
+            "next": "Once the handover is done, lifting CAATSA sanctions and clearing the legal hurdles to the F-35 can run side by side, the ministry said."
+          },
+          "body": [
+            {
+              "subhead": "“We have started the process”",
+              "blocks": [
+                {
+                  "text": "Türkiye has begun the process of ending its ownership of the S-400 air defence systems it bought from Russia, the Ministry of National Defence said on Thursday. The ministry gave the answer to reporters after its weekly press briefing in Ankara, when asked about the state of the S-400s and the purchase of US F-35 fighter jets, according to A Haber, Bloomberg HT, NTV and Euronews Türkçe."
+                },
+                {
+                  "quote": "As our minister said during his visit to the United States, we have started the process of giving up ownership of the S-400s. Once the handover of the S-400 air defence systems is complete, the process of lifting CAATSA sanctions and overcoming the legal obstacles to the F-35 purchase can be carried out at the same time.",
+                  "speaker": "Ministry of National Defence",
+                  "sourceId": "bloomberg-ht",
+                  "translated": true
+                },
+                {
+                  "text": "The ministry did not say which country the systems would go to or when the handover would be finished, Euronews Türkçe noted."
+                }
+              ]
+            },
+            {
+              "subhead": "A dispute since 2019",
+              "blocks": [
+                {
+                  "text": "Ankara and Moscow signed the S-400 deal in 2017, worth about $2.5 billion, and the first parts landed at Mürted air base near Ankara on 12 July 2019, Onedio and Euronews Türkçe reported. The delivery strained relations with Washington: the United States removed Türkiye from the F-35 programme in 2019 and in December 2020 imposed CAATSA sanctions on the Presidency of Defence Industries. Six F-35A jets built for Türkiye are still held in storage in the United States, Euronews Türkçe said."
+                },
+                {
+                  "text": "Defence Minister Yaşar Güler met US Secretary of War Pete Hegseth at the Pentagon on 30 November and said Türkiye was ready to give up the systems. According to Onedio, he told Hegseth that returning to the F-35 programme and fulfilling the original order for 100 aircraft were among Türkiye’s most important strategic goals. After meeting President Recep Tayyip Erdoğan in Miami on 14 December, President Donald Trump said, “We can say we have reached an agreement on the F-35s,” and that he knew where the S-400s would go but could not say, NTV reported."
+                }
+              ]
+            },
+            {
+              "subhead": "Indonesia and the legal steps",
+              "blocks": [
+                {
+                  "text": "Erdoğan said on his flight home from Miami that “our colleagues have also had contacts with Indonesia” and that Ankara was consulting closely with Russia. Onedio reported that an Indonesian defence ministry spokesman said on 15 December his country had no decision or plan to buy the S-400, and that Russia’s ambassador in Jakarta said Türkiye could not sell the systems without Moscow’s approval."
+                },
+                {
+                  "text": "Giving up the systems does not by itself clear the way for the jets, Euronews Türkçe wrote. Under US law, Türkiye must also give assurances that it will not acquire them again. Onedio said lifting the ban in the 2020 US defence budget law requires a joint written certification to Congress by the US secretaries of war and state, followed by at least 90 days, while CAATSA sanctions need a separate notification by the president and a review of 30 or 60 days."
+                }
+              ]
+            },
+            {
+              "subhead": "Warships for the US, a warning to the EU",
+              "blocks": [
+                {
+                  "text": "The ministry also said building warships needed by the United States in Turkish shipyards had been discussed during Güler’s visit to Washington, and that the work would be run between the ministry and the US Department of War. On Europe, it criticised Türkiye’s exclusion from some European Union mechanisms and said that “no project in the Eastern Mediterranean that does not include Türkiye has any chance of success”."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Value of the 2017 S-400 deal",
+              "value": "about $2.5bn",
+              "source": "Euronews Türkçe, Onedio"
+            },
+            {
+              "label": "F-35As built for Türkiye held in the US",
+              "value": "6",
+              "source": "Euronews Türkçe"
+            },
+            {
+              "label": "F-35s in Türkiye’s original order",
+              "value": "100",
+              "source": "Yaşar Güler, via Onedio"
+            },
+            {
+              "label": "Minimum wait after notice to Congress",
+              "value": "90 days",
+              "source": "Onedio"
+            }
+          ],
+          "terms": [
+            {
+              "term": "CAATSA",
+              "note": "A 2017 US law that punishes deals with Russia’s defence sector; the US used it in 2020 to sanction Türkiye’s defence procurement agency."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "S-400’lerden çıkış süreci başladı",
+          "title": "MSB: S-400’lerin sahipliğinden çıkma süreci başlatıldı",
+          "summary": {
+            "what": "Milli Savunma Bakanlığı, Rusya’dan alınan S-400 hava savunma sistemlerinin sahipliğinden çıkma sürecinin başlatıldığını açıkladı.",
+            "why": "Washington, S-400’ler Türkiye’de kaldıkça F-35 satışının mümkün olmadığını söylüyor; 2019’daki teslimatın ardından ABD yaptırım uygulamıştı.",
+            "next": "Bakanlığa göre devir tamamlanınca CAATSA yaptırımlarının kaldırılması ve F-35 önündeki hukuki engellerin aşılması eş zamanlı yürütülebilecek."
+          },
+          "body": [
+            {
+              "subhead": "“Süreci başlattık”",
+              "blocks": [
+                {
+                  "text": "Milli Savunma Bakanlığı (MSB), Rusya’dan satın alınan S-400 hava savunma sistemlerinin sahipliğinden çıkma sürecini başlattığını duyurdu. A Haber, Bloomberg HT, NTV ve Euronews Türkçe’nin aktardığına göre açıklama, perşembe günkü haftalık basın bilgilendirme toplantısının ardından S-400’lerin durumu ve F-35 tedarikiyle ilgili soruya yanıt olarak geldi."
+                },
+                {
+                  "quote": "Sayın Bakanımızın ABD ziyaretinde ifade ettiği üzere S-400’lerin sahipliğinden çıkma sürecini başlattık. S-400 hava savunma sistemlerinin devir işlemlerinin tamamlanmasının ardından, CAATSA yaptırımlarının kaldırılması ve F-35 tedarikinin önündeki hukuki engellerin aşılmasına yönelik süreç eş zamanlı olarak yürütülebilecektir.",
+                  "speaker": "Milli Savunma Bakanlığı",
+                  "sourceId": "bloomberg-ht"
+                },
+                {
+                  "text": "Euronews Türkçe, açıklamada sistemlerin hangi ülkeye devredileceğine ya da işlemlerin ne zaman tamamlanacağına dair ayrıntı verilmediğini belirtti."
+                }
+              ]
+            },
+            {
+              "subhead": "2019’dan beri süren kriz",
+              "blocks": [
+                {
+                  "text": "Onedio ve Euronews Türkçe’nin hatırlattığına göre Ankara ile Moskova yaklaşık 2,5 milyar dolarlık S-400 anlaşmasını 2017’de imzaladı; ilk parçalar 12 Temmuz 2019’da Mürted Hava Meydanı’na indi. Teslimat Washington’la ilişkileri gerdi: ABD, Türkiye’yi 2019’da F-35 programından çıkardı, Aralık 2020’de de Savunma Sanayii Başkanlığına CAATSA yaptırımı uyguladı. Euronews Türkçe’ye göre Türkiye için üretilen altı F-35A hâlâ ABD’de depoda tutuluyor."
+                },
+                {
+                  "text": "Milli Savunma Bakanı Yaşar Güler, 30 Kasım’da Pentagon’da ABD Savaş Bakanı Pete Hegseth ile görüşmüş ve S-400’lerin sahipliğinden çıkmaya hazır olduklarını söylemişti. Onedio’nun aktardığına göre Güler, F-35 programına dönüşü ve başlangıçta öngörülen 100 uçaklık siparişin yerine getirilmesini en önemli stratejik hedefler arasında saydı. NTV’ye göre ABD Başkanı Donald Trump da 14 Aralık’ta Miami’de Cumhurbaşkanı Recep Tayyip Erdoğan’la görüştükten sonra “F-35’ler konusunda anlaştık diyebiliriz” demiş, S-400’lerin gideceği ülkeyi bildiğini ama söyleyemeyeceğini eklemişti."
+                }
+              ]
+            },
+            {
+              "subhead": "Endonezya ve hukuki adımlar",
+              "blocks": [
+                {
+                  "text": "Erdoğan, Miami dönüşü uçakta “Endonezya’yla da arkadaşlarımızın temasları oldu” demiş, Rus tarafıyla yakın istişare hâlinde olduklarını söylemişti. Onedio’ya göre ise Endonezya Savunma Bakanlığı sözcüsü 15 Aralık’ta ülkesinin S-400 alımı için bir kararı ya da planı olmadığını açıkladı; Rusya’nın Cakarta Büyükelçisi de Türkiye’nin sistemleri Moskova’nın onayı olmadan satamayacağını söyledi."
+                },
+                {
+                  "text": "Euronews Türkçe, sahiplikten çıkmanın F-35 önündeki engelleri kendiliğinden kaldırmayacağını yazdı: ABD yasalarına göre Türkiye’nin sistemleri yeniden edinmeyeceğine dair güvence vermesi de gerekiyor. Onedio’ya göre 2020 tarihli ABD savunma bütçesi yasasındaki yasağın aşılması için Savaş ve Dışişleri bakanlarının Kongre’ye ortak yazılı onay sunması ve en az 90 gün beklenmesi, CAATSA için de başkanın bildirimi ve 30 ya da 60 günlük inceleme gerekiyor."
+                }
+              ]
+            },
+            {
+              "subhead": "ABD’ye savaş gemisi, AB’ye uyarı",
+              "blocks": [
+                {
+                  "text": "Bakanlık ayrıca Güler’in Washington temaslarında ABD’nin ihtiyaç duyduğu savaş gemilerinin Türk tersanelerinde inşa edilmesinin görüşüldüğünü, sürecin bakanlık ile ABD Savaş Bakanlığı arasında yürütüleceğini bildirdi. Türkiye’nin bazı Avrupa Birliği mekanizmalarının dışında bırakılmasını eleştiren MSB, “Doğu Akdeniz’de içerisinde Türkiye’nin olmadığı hiçbir projenin başarılı olma şansı yoktur” dedi."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "2017 S-400 anlaşmasının değeri",
+              "value": "yaklaşık 2,5 milyar $",
+              "source": "Euronews Türkçe, Onedio"
+            },
+            {
+              "label": "ABD’de bekleyen Türk F-35A’ları",
+              "value": "6",
+              "source": "Euronews Türkçe"
+            },
+            {
+              "label": "İlk F-35 siparişindeki uçak sayısı",
+              "value": "100",
+              "source": "Yaşar Güler, Onedio aracılığıyla"
+            },
+            {
+              "label": "Kongre bildiriminden sonra asgari bekleme",
+              "value": "90 gün",
+              "source": "Onedio"
+            }
+          ],
+          "terms": [
+            {
+              "term": "CAATSA",
+              "note": "Rusya’nın savunma sektörüyle iş yapanları cezalandıran 2017 tarihli ABD yasası; ABD 2020’de bu yasayla Savunma Sanayii Başkanlığına yaptırım uyguladı."
+            }
+          ]
+        }
+      },
+      "publishedAt": "2026-12-24T22:30:00+03:00",
+      "updatedAt": "2026-12-24T22:30:00+03:00"
+    },
+    {
+      "id": "2ab991a1c2fa0979",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": false,
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-24T11:31:38.000Z",
+          "sourceId": "bbc-turkce"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T15:04:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-24T15:04:00.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T18:22:47.000Z",
+          "sourceId": "sabah"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T18:30:26.000Z",
+          "sourceId": "sozcu"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T18:41:57.000Z",
+          "sourceId": "haberturk"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/2e8c/live/7d0b0fd0-ff8b-11f1-b462-6bbda1ac84cb.jpg",
+        "sourceId": "bbc-turkce",
+        "sourceName": "BBC Türkçe",
+        "articleUrl": "https://www.bbc.com/turkce/articles/cqz00m8ded18o?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "sourceId": "bbc-turkce",
+          "url": "https://www.bbc.com/turkce/articles/cqz00m8ded18o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/yeniden-refah-ta-istifa-sonrasi-dayak-iddiasi-genel-baskan-yardimcilarini-odaya-kapatip-dovdu-2567836",
+          "confirms": true
+        },
+        {
+          "sourceId": "sabah",
+          "url": "https://www.sabah.com.tr/gundem/2026/12/24/yeniden-refah-partisinde-istifa-depremi-suat-kilic-gorevinden-ve-parti-uyeliginden-ayrildigini-duyurdu",
+          "confirms": true
+        },
+        {
+          "sourceId": "a-haber",
+          "url": "https://www.ahaber.com.tr/gundem/2026/12/24/yeniden-refah-partisinde-bir-istifa-daha-ali-yukselin-ardindan-suat-kilic-da-ayrildi",
+          "confirms": false
+        },
+        {
+          "sourceId": "sozcu",
+          "url": "https://www.sozcu.com.tr/suat-kilic-istifa-etti-p393442",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/gundem/suat-kilic-yeniden-refah-partisi-nden-istifa-etti-3937650",
+          "confirms": true
+        }
+      ],
+      "versions": {
+        "en": {
+          "shortTitle": "Second resignation shakes New Welfare",
+          "title": "Suat Kılıç quits New Welfare Party a day after MP Ali Yüksel",
+          "summary": {
+            "what": "Suat Kılıç, the New Welfare Party’s head of political affairs, said he had left both his post and the party, a day after Konya MP Ali Yüksel resigned.",
+            "why": "The split grew out of a feud with Istanbul MP Doğan Bekin, which Yüksel escalated by claiming Bekin had beaten party officials; Bekin calls it slander.",
+            "next": "Yüksel said he would continue in the New Path parliamentary group; party sources told BBC Türkçe leader Fatih Erbakan wants to avoid a wider break."
+          },
+          "body": [
+            {
+              "subhead": "Two exits in two days",
+              "blocks": [
+                {
+                  "text": "Suat Kılıç announced on Thursday that he had resigned as head of political affairs of the New Welfare Party (Yeniden Refah Partisi, YRP) and given up his party membership, Cumhuriyet, Sabah, A Haber, Sözcü and Habertürk reported. His departure came a day after Konya MP Ali Yüksel, a founding member of the party and Kılıç’s father-in-law according to Cumhuriyet, said he was leaving over “serious differences of opinion” with the leadership."
+                },
+                {
+                  "quote": "Today I left my post as head of political affairs of the New Welfare Party, which I had taken on with devotion since 20 June 2023, and my membership of the party. I ask the brothers I met on my 129 visits to our 81 provinces over these three and a half years to give me their blessing.",
+                  "speaker": "Suat Kılıç, on social media",
+                  "sourceId": "sabah",
+                  "translated": true
+                },
+                {
+                  "text": "Yüksel told the newspaper Yeni Çağ, as quoted by Cumhuriyet, that he would continue his political life in the New Path (Yeni Yol) group in parliament."
+                }
+              ]
+            },
+            {
+              "subhead": "A book and a feud",
+              "blocks": [
+                {
+                  "text": "At the centre of the crisis is a long dispute between Kılıç and Istanbul MP Doğan Bekin, BBC Türkçe reported. One visible cause is Kılıç’s 2002 book Son Ispartalı, which says: “If the architect of 28 February was Erbakan, its engineer was Demirel.” Bekin asked Kılıç to correct the line and remove it from the book; Kılıç refused. Bekin left his posts as deputy chair and member of the Central Executive Board on 30 September and later returned, which Kılıç and Yüksel objected to."
+                },
+                {
+                  "text": "Party sources told BBC Türkçe the rift is about more than the book, pointing to disagreements over appointments in local branches, including one in Esenyurt, and over Kılıç’s way of working with the organisation."
+                }
+              ]
+            },
+            {
+              "subhead": "“Then I am leaving”",
+              "blocks": [
+                {
+                  "text": "The quarrel flared again at a meeting of the Central Executive Board and the Presidential Council on 22 December, according to journalist Nevzat Çiçek, as cited by BBC Türkçe and Cumhuriyet. Kılıç asked Bekin to apologise publicly for accusing him at a press conference; Bekin replied that Kılıç should first apologise for his words about Necmettin Erbakan. When party leader Fatih Erbakan said, “We cannot lose Doğan Bekin, he will stay in his post,” Kılıç answered, “Then I am leaving,” and emptied his office the next day, Cumhuriyet reported."
+                }
+              ]
+            },
+            {
+              "subhead": "Assault claim denied",
+              "blocks": [
+                {
+                  "text": "Yüksel also claimed that Bekin had locked deputy chairs in a room and beaten them, naming the party’s head of media, Muhammet Fatih Müjdeci, as one of them. Müjdeci denied it, telling Cumhuriyet that they had a verbal argument with some pushing and shoving in September 2023, “but beating is out of the question”. Bekin said: “If there was such a thing, why did they stay silent until now? They are trying to throw every kind of slander.”"
+                },
+                {
+                  "text": "The YRP was founded in 2018 under Fatih Erbakan. BBC Türkçe noted that it took about 2.8% of the vote in the 2023 general election and 6.19% in the 2024 local elections, when it came third nationwide."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Kılıç’s visits to provinces",
+              "value": "129",
+              "source": "Suat Kılıç, via Sabah"
+            },
+            {
+              "label": "Kılıç in the post since",
+              "value": "20 Jun 2023",
+              "source": "Suat Kılıç, via Cumhuriyet"
+            },
+            {
+              "label": "YRP vote, 2024 local elections",
+              "value": "6.19%",
+              "source": "BBC Türkçe"
+            },
+            {
+              "label": "YRP vote, 2023 general election",
+              "value": "about 2.8%",
+              "source": "BBC Türkçe"
+            }
+          ],
+          "terms": [
+            {
+              "term": "28 February",
+              "note": "The military’s 1997 intervention that pushed Necmettin Erbakan’s government from power; Fatih Erbakan, the YRP leader, is his son."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Yeniden Refah’ta ikinci istifa",
+          "title": "Ali Yüksel’in ardından Suat Kılıç da Yeniden Refah’tan istifa etti",
+          "summary": {
+            "what": "Yeniden Refah Partisi Siyasi İşler Başkanı Suat Kılıç, Konya Milletvekili Ali Yüksel’in istifasından bir gün sonra görevinden ve parti üyeliğinden ayrıldı.",
+            "why": "Ayrılık İstanbul Milletvekili Doğan Bekin’le süren anlaşmazlıktan doğdu; Yüksel, Bekin’in parti yöneticilerini dövdüğünü iddia etti, Bekin ise iftira diyor.",
+            "next": "Yüksel, Yeni Yol grubunda devam edeceğini söyledi; BBC Türkçe’ye konuşan parti kaynakları, Fatih Erbakan’ın daha büyük bir kopuşu önlemeye çalıştığını belirtiyor."
+          },
+          "body": [
+            {
+              "subhead": "İki günde iki istifa",
+              "blocks": [
+                {
+                  "text": "Yeniden Refah Partisi (YRP) Siyasi İşler Başkanı Suat Kılıç, perşembe günü görevinden ve parti üyeliğinden istifa ettiğini açıkladı. Cumhuriyet, Sabah, A Haber, Sözcü ve Habertürk’ün aktardığı istifa, partinin kurucular kurulu üyesi Konya Milletvekili Ali Yüksel’in yönetimle “ciddi görüş ayrılıkları” gerekçesiyle partiden ayrılmasından bir gün sonra geldi. Cumhuriyet’e göre Yüksel, Kılıç’ın kayınpederi."
+                },
+                {
+                  "quote": "20 Haziran 2023 tarihinden bu yana Yeniden Refah Partisi Siyasi İşler Başkanı olarak özveriyle üstlendiğim görevimden ve Yeniden Refah Partisi üyeliğinden bugün ayrıldım. Bu 3,5 yılda, 81 ilimize yaptığım 129 ziyarette tanıştığım, partiye üye yaptığım, misafiri olduğum, çayını çorbasını içtiğim kardeşlerimden haklarını helal etmelerini diliyorum.",
+                  "speaker": "Suat Kılıç, sosyal medya paylaşımı",
+                  "sourceId": "sabah"
+                },
+                {
+                  "text": "Cumhuriyet’in aktardığına göre Yüksel, Yeni Çağ gazetesine siyasi hayatına Meclis’te Yeni Yol Partisi Grubu’nda devam edeceğini söyledi."
+                }
+              ]
+            },
+            {
+              "subhead": "Bir kitap ve bir küslük",
+              "blocks": [
+                {
+                  "text": "BBC Türkçe’ye göre krizin merkezinde Kılıç ile İstanbul Milletvekili Doğan Bekin arasındaki eski anlaşmazlık var. Görünen nedenlerden biri Kılıç’ın 2002’de yayımlanan “Son Ispartalı” kitabındaki “28 Şubat’ın mimarı Erbakan ise mühendisi de Demirel’dir” cümlesi. Bekin bu ifadenin düzeltilip kitaptan çıkarılmasını istedi, Kılıç kabul etmedi. Bekin 30 Eylül’de genel başkan yardımcılığı ve MYK üyeliğinden istifa etmiş, ardından görevine dönmüştü; Kılıç ve Yüksel bu dönüşe tepki gösterdi."
+                },
+                {
+                  "text": "Parti kaynakları BBC Türkçe’ye anlaşmazlığın kitaptan ibaret olmadığını, Esenyurt başta olmak üzere teşkilattaki görevlendirmeler ve Kılıç’ın çalışma tarzı konusunda da görüş ayrılıkları bulunduğunu söyledi."
+                }
+              ]
+            },
+            {
+              "subhead": "“O zaman ben bırakıyorum”",
+              "blocks": [
+                {
+                  "text": "Gazeteci Nevzat Çiçek’in BBC Türkçe ve Cumhuriyet’in aktardığı bilgilerine göre tartışma, 22 Aralık’taki MYK ve Başkanlık Divanı toplantısında yeniden alevlendi. Kılıç, kendisini basın toplantısında suçlayan Bekin’den kamuoyu önünde özür istedi; Bekin ise önce Kılıç’ın kitabında Necmettin Erbakan’a yönelik sözleri için özür dilemesi gerektiğini söyledi. Genel Başkan Fatih Erbakan’ın “Doğan Bekin’i kaybedemeyiz, görevine devam edecektir” demesi üzerine Kılıç “O zaman ben bırakıyorum” dedi ve Cumhuriyet’e göre ertesi gün odasını boşalttı."
+                }
+              ]
+            },
+            {
+              "subhead": "Darp iddiasına yalanlama",
+              "blocks": [
+                {
+                  "text": "Yüksel ayrıca Bekin’in genel başkan yardımcılarını odaya kapatıp dövdüğünü, Tanıtım ve Medya Başkanı Muhammet Fatih Müjdeci’nin de bunlardan biri olduğunu öne sürdü. Müjdeci, Cumhuriyet’e Eylül 2023’te sözlü tartışma ve itiş kakma yaşandığını, “ama dövme, dayak filan söz konusu değil” dediğini söyledi. Bekin ise “Böyle bir şey varsa neden şimdiye kadar suskun kaldılar. Bunlar her türlü iftirayı atmaya çalışıyorlar” dedi."
+                },
+                {
+                  "text": "BBC Türkçe’nin hatırlattığına göre 2018’de Fatih Erbakan liderliğinde kurulan YRP, 2023 genel seçiminde yaklaşık %2,8, 2024 yerel seçimlerinde ise %6,19 oy alarak Türkiye genelinde üçüncü parti olmuştu."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Kılıç’ın il ziyaretleri",
+              "value": "129",
+              "source": "Suat Kılıç, Sabah aracılığıyla"
+            },
+            {
+              "label": "Kılıç’ın göreve başladığı tarih",
+              "value": "20 Haziran 2023",
+              "source": "Suat Kılıç, Cumhuriyet aracılığıyla"
+            },
+            {
+              "label": "YRP’nin 2024 yerel seçim oyu",
+              "value": "%6,19",
+              "source": "BBC Türkçe"
+            },
+            {
+              "label": "YRP’nin 2023 genel seçim oyu",
+              "value": "yaklaşık %2,8",
+              "source": "BBC Türkçe"
+            }
+          ],
+          "terms": [
+            {
+              "term": "MYK",
+              "note": "Merkez Yürütme Kurulu: partinin günlük işlerini yürüten, genel başkanın yanındaki dar yönetim kadrosu."
+            }
+          ]
+        }
+      },
+      "publishedAt": "2026-12-24T22:30:00+03:00",
+      "updatedAt": "2026-12-24T22:30:00+03:00"
+    },
+    {
+      "id": "f316dda5f9c36a5e",
+      "section": "tech",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-24T12:34:55.000Z",
+          "sourceId": "the-verge"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T12:49:18.000Z",
+          "sourceId": "scmp-world"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-24T12:49:18.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T13:45:26.000Z",
+          "sourceId": "techcrunch"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T14:01:14.000Z",
+          "sourceId": "guardian-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T16:40:54.000Z",
+          "sourceId": "bbc-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T17:00:29.000Z",
+          "sourceId": "al-jazeera"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
+        "sourceId": "bbc-world",
+        "sourceName": "BBC News World",
+        "articleUrl": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "sourceId": "the-verge",
+          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+          "confirms": true
+        },
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears",
+          "confirms": true
+        },
+        {
+          "sourceId": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+          "confirms": true
+        },
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
+          "confirms": true
+        }
+      ],
+      "versions": {
+        "en": {
+          "shortTitle": "Dutch court halts Meta glasses",
+          "title": "Dutch court bans sales of Meta’s smart glasses over privacy",
+          "summary": {
+            "what": "An Amsterdam court ordered Meta to stop selling its camera-equipped smart glasses in the Netherlands at once and to stop using Dutch residents’ recordings to train AI.",
+            "why": "It is one of the toughest restrictions yet on a product Meta sees as the future of computing; the court said the glasses enable large-scale covert filming.",
+            "next": "Meta says it will appeal; from 18 January it faces fines of €100,000 a day for not complying, up to €10m."
+          },
+          "body": [
+            {
+              "subhead": "An immediate ban",
+              "blocks": [
+                {
+                  "text": "A Dutch court on Thursday ordered Meta to immediately halt sales of its smart glasses across the Netherlands, ruling that the devices pose an unacceptable threat to the privacy of people around the wearer, The Verge, TechCrunch, The Guardian, the BBC, SCMP and Al Jazeera reported. Neither Meta nor businesses in the country may sell them, TechCrunch said. The interim ruling also bars Meta from processing or using recordings of people living in the Netherlands to train AI models."
+                },
+                {
+                  "text": "Meta was “responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others,” Amsterdam District Court said, according to the BBC. The Verge reported that the judge also found Meta in breach of Europe’s GDPR in the way it processes footage from the cameras. From 18 January, Meta faces fines of €100,000 a day for not complying, up to a maximum of €10m. The penalties apply to Meta but not to its manufacturing partner Luxottica, The Verge said. The BBC said owning or using a pair bought earlier is not thought to have been made illegal."
+                }
+              ]
+            },
+            {
+              "subhead": "“Struck at its core”",
+              "blocks": [
+                {
+                  "text": "The court found it “sufficiently plausible that the glasses are also used to record others unnoticed” and that this can lead to “large-scale and structural unlawful infringement of personal privacy”. Because some people wear them, others must assume that any normal-looking pair might be Meta glasses, the court said, as quoted by The Guardian."
+                },
+                {
+                  "quote": "People can no longer be themselves without inhibition. The spontaneity that is central to protecting personal privacy is thereby struck at its core.",
+                  "speaker": "Amsterdam District Court",
+                  "sourceId": "guardian-world",
+                  "translated": true
+                },
+                {
+                  "text": "The judge questioned how well the recording light on the frames actually warns people, The Verge reported. TechCrunch said the ruling cited evidence that hundreds of women had been secretly filmed with the glasses and the images shared with thousands of people in a Telegram group, and that the court rejected Meta’s argument that users bear the responsibility for how they use the product."
+                }
+              ]
+            },
+            {
+              "subhead": "Meta will appeal",
+              "blocks": [
+                {
+                  "text": "The case was brought by the consumer association Consumentenbond and the rights groups Offlimits and The Firewall. Consumentenbond spokeswoman Mirjam de Witte called the ruling “fantastic news”, telling Reuters, as quoted by the BBC, that “the camera glasses are a threat to society”."
+                },
+                {
+                  "quote": "based on an incorrect assessment of how our products and privacy protections work",
+                  "speaker": "Meta",
+                  "sourceId": "bbc-world"
+                },
+                {
+                  "text": "Meta added that its glasses “were built with privacy safeguards that go way beyond what any smartphone offers and comply with applicable regulations, including GDPR”, the BBC and The Guardian reported."
+                }
+              ]
+            },
+            {
+              "subhead": "A popular product under pressure",
+              "blocks": [
+                {
+                  "text": "Meta’s Ray-Ban glasses, launched in 2021, sold more than 7 million units last year, The Guardian said. In November the Dutch privacy watchdog told people not to buy smart glasses, without naming Meta, the BBC reported, and the Dutch eyewear chain Hans Anders had already stopped selling the Ray-Ban Meta glasses earlier this year. Norway’s government has proposed a narrower ban in places such as changing rooms and schools, while in California Governor Gavin Newsom vetoed a bill that would have penalised recording people with smart glasses in private spaces."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Daily fine if Meta does not comply",
+              "value": "€100,000",
+              "source": "Amsterdam District Court, via the BBC"
+            },
+            {
+              "label": "Maximum total fine",
+              "value": "€10m",
+              "source": "The Verge, the BBC"
+            },
+            {
+              "label": "Fines can start from",
+              "value": "18 Jan",
+              "source": "The Guardian, the BBC"
+            },
+            {
+              "label": "Meta glasses sold last year",
+              "value": "7m+",
+              "source": "The Guardian"
+            }
+          ],
+          "terms": [
+            {
+              "term": "GDPR",
+              "note": "The EU’s data protection law, which sets how companies may collect and use people’s personal data, including video of them."
+            },
+            {
+              "term": "interim ruling",
+              "note": "A temporary court order that applies straight away while the full case continues; it can be appealed."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Hollanda’da Meta gözlüğüne satış yasağı",
+          "title": "Hollanda mahkemesi Meta’nın akıllı gözlüklerinin satışını yasakladı",
+          "summary": {
+            "what": "Amsterdam’daki mahkeme, Meta’ya kameralı akıllı gözlüklerinin Hollanda’daki satışını derhâl durdurmasını ve Hollandalıların kayıtlarıyla yapay zekâ eğitmemesini emretti.",
+            "why": "Meta’nın geleceğin bilgisayarı saydığı ürüne getirilen en sert kısıtlamalardan biri; mahkeme gözlüklerin geniş çaplı gizli çekime yol açtığına hükmetti.",
+            "next": "Meta karara itiraz edeceğini söyledi; 18 Ocak’tan itibaren uymazsa günde 100 bin avro, toplamda en fazla 10 milyon avro ceza ödeyecek."
+          },
+          "body": [
+            {
+              "subhead": "Derhâl satış yasağı",
+              "blocks": [
+                {
+                  "text": "The Verge, TechCrunch, The Guardian, BBC, SCMP ve Al Jazeera’nin aktardığına göre bir Hollanda mahkemesi perşembe günü Meta’ya akıllı gözlüklerinin ülke genelindeki satışını derhâl durdurma emri verdi. Mahkeme, cihazların gözlüğü takan kişinin çevresindekilerin mahremiyeti için kabul edilemez bir tehdit oluşturduğuna hükmetti. TechCrunch’a göre artık ne Meta ne de ülkedeki işletmeler bu gözlükleri satabilecek. Ara karar, Meta’nın Hollanda’da yaşayanların kayıtlarını yapay zekâ modellerini eğitmek için işlemesini ya da kullanmasını da yasaklıyor."
+                },
+                {
+                  "text": "BBC’ye göre Amsterdam Bölge Mahkemesi, Meta’nın “başkalarının mahremiyetini koruyacak yeterince etkili önlemler olmadan gözlükleri satışa sunmaktan sorumlu” olduğunu belirtti. The Verge, hâkimin kameraların görüntülerinin işlenme biçiminde Avrupa’nın GDPR kurallarının da ihlal edildiğini tespit ettiğini yazdı. Meta, 18 Ocak’tan itibaren karara uymazsa günde 100 bin avro, toplamda en fazla 10 milyon avro ceza ödeyecek. The Verge’e göre cezalar Meta’yı bağlıyor, üretim ortağı Luxottica’yı değil. BBC, daha önce alınmış gözlükleri kullanmanın yasaklanmadığını aktardı."
+                }
+              ]
+            },
+            {
+              "subhead": "“Mahremiyetin özüne darbe”",
+              "blocks": [
+                {
+                  "text": "Mahkeme, gözlüklerin “başkalarını fark ettirmeden kaydetmek için de kullanılmasını yeterince olası” buldu ve bunun “kişisel mahremiyetin geniş çaplı ve yapısal biçimde hukuka aykırı ihlaline” yol açabileceğini belirtti. The Guardian’ın aktardığına göre mahkeme, bazı insanlar bu gözlükleri taktığı için diğerlerinin her sıradan gözlüğün Meta gözlüğü olabileceğini düşünmek zorunda kaldığını söyledi."
+                },
+                {
+                  "quote": "İnsanlar artık çekinmeden kendileri olamıyor. Kişisel mahremiyetin korunmasının merkezindeki kendiliğindenlik böylece özünden vurulmuş oluyor.",
+                  "speaker": "Amsterdam Bölge Mahkemesi",
+                  "sourceId": "guardian-world",
+                  "translated": true
+                },
+                {
+                  "text": "The Verge’e göre hâkim, çerçevedeki kayıt ışığının insanları gerçekten ne kadar uyardığını sorguladı. TechCrunch ise kararda yüzlerce kadının bu gözlüklerle gizlice çekildiğine ve görüntülerin bir Telegram grubunda binlerce kişiyle paylaşıldığına dair kanıtlara yer verildiğini, mahkemenin ürünün nasıl kullanıldığından kullanıcıların sorumlu olduğu savunmasını reddettiğini yazdı."
+                }
+              ]
+            },
+            {
+              "subhead": "Meta itiraz edecek",
+              "blocks": [
+                {
+                  "text": "Davayı tüketici derneği Consumentenbond ile hak örgütleri Offlimits ve The Firewall açtı. BBC’nin aktardığına göre Consumentenbond sözcüsü Mirjam de Witte, Reuters’a kararı “harika bir haber” olarak nitelendirdi ve “kameralı gözlükler topluma yönelik bir tehdit” dedi."
+                },
+                {
+                  "quote": "ürünlerimizin ve mahremiyet korumalarımızın nasıl çalıştığına dair yanlış bir değerlendirmeye dayanıyor",
+                  "speaker": "Meta",
+                  "sourceId": "bbc-world",
+                  "translated": true
+                },
+                {
+                  "text": "BBC ve The Guardian’a göre Meta, gözlüklerin “herhangi bir akıllı telefonun sunduğunun çok ötesinde mahremiyet önlemleriyle” üretildiğini ve GDPR dahil yürürlükteki kurallara uyduğunu da savundu."
+                }
+              ]
+            },
+            {
+              "subhead": "Baskı altındaki popüler ürün",
+              "blocks": [
+                {
+                  "text": "The Guardian’a göre 2021’de piyasaya çıkan Ray-Ban Meta gözlüklerinden geçen yıl 7 milyondan fazla satıldı. BBC’nin aktardığına göre Hollanda’nın veri koruma kurumu kasımda, Meta’nın adını anmadan, akıllı gözlük alınmamasını tavsiye etmişti; gözlükçü zinciri Hans Anders de Ray-Ban Meta satışlarını bu yılın başlarında durdurmuştu. Norveç hükümeti soyunma odaları ve okullar gibi yerlerle sınırlı bir yasak önerirken, Kaliforniya Valisi Gavin Newsom özel alanlarda akıllı gözlükle izinsiz kaydı cezalandıracak bir yasayı veto etmişti."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Uyulmazsa günlük ceza",
+              "value": "100.000 €",
+              "source": "Amsterdam Bölge Mahkemesi, BBC aracılığıyla"
+            },
+            {
+              "label": "Azami toplam ceza",
+              "value": "10 milyon €",
+              "source": "The Verge, BBC"
+            },
+            {
+              "label": "Cezaların başlayabileceği tarih",
+              "value": "18 Ocak",
+              "source": "The Guardian, BBC"
+            },
+            {
+              "label": "Geçen yıl satılan Meta gözlüğü",
+              "value": "7 milyon+",
+              "source": "The Guardian"
+            }
+          ],
+          "terms": [
+            {
+              "term": "GDPR",
+              "note": "AB’nin veri koruma yasası; şirketlerin insanların kişisel verilerini, görüntüleri dahil, nasıl toplayıp kullanabileceğini belirler."
+            },
+            {
+              "term": "Ara karar",
+              "note": "Dava sürerken hemen uygulanan geçici mahkeme kararı; itiraz edilebilir."
+            }
+          ]
+        }
+      },
+      "publishedAt": "2026-12-24T22:30:00+03:00",
+      "updatedAt": "2026-12-24T22:30:00+03:00"
+    },
+    {
+      "id": "76abd4d142924322",
+      "section": "tech",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": true,
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-24T14:26:00.000Z",
+          "sourceId": "hurriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T17:19:58.000Z",
+          "sourceId": "aa-tr"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-24T17:19:58.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T17:25:27.000Z",
+          "sourceId": "sozcu"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T17:55:29.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T18:11:06.000Z",
+          "sourceId": "ntv"
+        }
+      ],
+      "image": {
+        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2d32bb052c311acfb60971.jpg",
+        "sourceId": "hurriyet",
+        "sourceName": "Hürriyet",
+        "articleUrl": "https://www.hurriyet.com.tr/gundem/gok-vatanda-gurur-kaan-p1-ilk-ucusunu-basariyla-gerceklestirdi-43425828"
+      },
+      "sources": [
+        {
+          "sourceId": "hurriyet",
+          "url": "https://www.hurriyet.com.tr/gundem/gok-vatanda-gurur-kaan-p1-ilk-ucusunu-basariyla-gerceklestirdi-43425828",
+          "confirms": true
+        },
+        {
+          "sourceId": "shiftdelete",
+          "url": "https://shiftdelete.net/kaan-ilk-test-ucusunu-basariyla-gerceklestirdi",
+          "confirms": false
+        },
+        {
+          "sourceId": "onedio",
+          "url": "https://onedio.com/haber/milli-savas-ucagi-kaan-in-yeni-prototipi-p1-ankara-da-ilk-kez-havalandi-1405299",
+          "confirms": false
+        },
+        {
+          "sourceId": "aa-tr",
+          "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-milli-muharip-ucak-kaanin-seri-uretime-esas-prototipi-ilk-ucusunu-gerceklestirdi/4170282",
+          "confirms": true
+        },
+        {
+          "sourceId": "sozcu",
+          "url": "https://www.sozcu.com.tr/gokyuzunde-milli-gurur-milli-savas-ucagi-kaan-ilk-ucusunu-yapti-p393398",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/ekonomi/milli-muharip-ucak-kaan-in-p1-prototipi-ilk-ucusunu-gerceklestirdi-3937635",
+          "confirms": true
+        },
+        {
+          "sourceId": "ntv",
+          "url": "https://www.ntv.com.tr/turkiye/kaanin-p1-prototipi-ilk-ucusunu-gerceklestirdi-1757105",
+          "confirms": true
+        }
+      ],
+      "versions": {
+        "en": {
+          "shortTitle": "KAAN P1 makes first flight",
+          "title": "KAAN’s first production-standard prototype, P1, makes its maiden flight",
+          "summary": {
+            "what": "P1, the first prototype of Türkiye’s KAAN fighter built to the standard of the production jet, flew for the first time on Thursday from TUSAŞ’s site in Ankara.",
+            "why": "It is the second KAAN to fly, after P0 in 2024, and is much closer to the series aircraft, with a nose redesigned to carry an AESA radar.",
+            "next": "Six prototypes are planned; P2 is due to join testing in early 2027, and the jet is to be delivered to the air force at the end of 2028."
+          },
+          "body": [
+            {
+              "subhead": "Second KAAN in the air",
+              "blocks": [
+                {
+                  "text": "The P1 prototype of KAAN, the fifth-generation fighter developed by Turkish Aerospace (TUSAŞ), made its first flight on Thursday, Hürriyet, Onedio, Anadolu Agency, Sözcü, NTV and Habertürk reported. Onedio said the twin-engine jet took off from TUSAŞ’s facilities in Ankara, stayed in the air for about 20 minutes, flew alongside chase aircraft and returned to the runway without problems. According to an Anadolu Agency headline, it reached an altitude of 10,000 feet and a speed of 230 knots."
+                },
+                {
+                  "text": "P1 is the second KAAN prototype to fly, after P0, which first took off on 21 February 2024 with test pilot Barbaros Demirbaş at the controls. That 13-minute flight reached 8,000 feet and 230 knots, and P0 flew a second time on 6 May 2024 for 14 minutes, Onedio recalled."
+                },
+                {
+                  "quote": "The first prototype of our national combat aircraft KAAN, which will form the basis of series production, made its first flight in our skies today. I wholeheartedly congratulate our engineers, technicians, workers and the team that carried out the flight.",
+                  "speaker": "Recep Tayyip Erdoğan, president",
+                  "sourceId": "aa-tr",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Closer to the series jet",
+              "blocks": [
+                {
+                  "text": "P1 has significant design changes compared with P0, Onedio reported. Its nose was redesigned to carry an AESA radar and its air intakes were moved back, making it a prototype much closer to the production model. KAAN is 20.3 metres long with a wingspan of 13.4 metres, a top speed of Mach 1.8 and a service ceiling of 55,000 feet. TUSAŞ general manager Mehmet Demiroğlu had promised that P1 would fly before the end of 2026, and told Aviation Week shortly before the flight that the company was counting days rather than weeks or months, Onedio said."
+                },
+                {
+                  "text": "The aircraft is meant to replace the F-16s in the Turkish Air Force, Hürriyet and Onedio reported, combining low radar visibility, advanced radar and electronic warfare systems and high manoeuvrability."
+                }
+              ]
+            },
+            {
+              "subhead": "Engines and imports",
+              "blocks": [
+                {
+                  "text": "Among the few imported parts in KAAN are its US-made F110 engines and a Martin-Baker Mk 18 ejection seat, Onedio said. The first production aircraft will use the F110-GE-129, and the US State Department notified Congress of an engine package worth about $705 million on 24 June 2026. The TF35000 engine developed by TEI is to be fitted to KAAN after 2030."
+                }
+              ]
+            },
+            {
+              "subhead": "What comes next",
+              "blocks": [
+                {
+                  "text": "Six prototypes will be built in total, according to Onedio. P2 is planned to join the test programme at the start of 2027, with three prototypes being tested at the same time by the middle of that year. Hürriyet said test flights are to be completed by 2028 and the jet handed to the Air Force Command at the end of 2028. KAAN’s first export deal was signed with Indonesia on 1 August 2025 and covers 48 aircraft, and the jet is planned to fly missions together with the ANKA III and KIZILELMA unmanned combat aircraft, Onedio reported."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "P1’s first flight",
+              "value": "about 20 min",
+              "source": "Onedio"
+            },
+            {
+              "label": "Altitude and speed reached",
+              "value": "10,000 ft, 230 kt",
+              "source": "Anadolu Agency"
+            },
+            {
+              "label": "Prototypes planned",
+              "value": "6",
+              "source": "Onedio"
+            },
+            {
+              "label": "KAANs ordered by Indonesia",
+              "value": "48",
+              "source": "Onedio"
+            },
+            {
+              "label": "Delivery to the air force",
+              "value": "end of 2028",
+              "source": "Hürriyet"
+            }
+          ],
+          "series": [
+            {
+              "date": "2024-02-21",
+              "value": "13 min",
+              "label": "P0’s first flight"
+            },
+            {
+              "date": "2024-05-06",
+              "value": "14 min",
+              "label": "P0’s second flight"
+            },
+            {
+              "date": "2026-12-24",
+              "value": "about 20 min",
+              "label": "P1’s first flight"
+            }
+          ],
+          "terms": [
+            {
+              "term": "AESA radar",
+              "note": "A radar that steers its beam electronically instead of moving the antenna, so it can track many targets at once; standard on modern fighters."
+            },
+            {
+              "term": "fifth-generation",
+              "note": "The newest class of fighter jets, built to be hard to spot on radar and to fuse data from many sensors, like the F-35."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "KAAN P1 ilk uçuşunu yaptı",
+          "title": "KAAN’ın seri üretime esas ilk prototipi P1 ilk uçuşunu yaptı",
+          "summary": {
+            "what": "Milli muharip uçak KAAN’ın seri üretime esas ilk prototipi P1, perşembe günü Ankara’daki TUSAŞ tesislerinden havalanarak ilk uçuşunu gerçekleştirdi.",
+            "why": "P1, 2024’te uçan P0’ın ardından havalanan ikinci KAAN; burnu AESA radarını taşıyacak şekilde yeniden tasarlandığı için seri üretim modeline çok daha yakın.",
+            "next": "Toplam altı prototip üretilecek; P2’nin 2027 başında testlere katılması, uçağın 2028 sonunda Hava Kuvvetleri’ne teslim edilmesi planlanıyor."
+          },
+          "body": [
+            {
+              "subhead": "Havada ikinci KAAN",
+              "blocks": [
+                {
+                  "text": "Türk Havacılık ve Uzay Sanayii (TUSAŞ) tarafından geliştirilen beşinci nesil savaş uçağı KAAN’ın P1 prototipi perşembe günü ilk uçuşunu yaptı. Hürriyet, Onedio, Anadolu Ajansı, Sözcü, NTV ve Habertürk’ün aktardığına göre test başarıyla tamamlandı. Onedio’ya göre çift motorlu uçak Ankara’daki TUSAŞ tesislerinden havalandı, eşlik eden uçaklarla birlikte yaklaşık 20 dakika havada kaldı ve sorunsuz biçimde piste döndü. Anadolu Ajansı’nın başlığına göre P1 ilk uçuşunda 10 bin feet irtifaya ve 230 knot sürate ulaştı."
+                },
+                {
+                  "text": "Onedio’nun hatırlattığına göre P1, 21 Şubat 2024’te test pilotu Barbaros Demirbaş’ın kumandasında havalanan P0’dan sonra uçan ikinci KAAN prototipi. P0 o gün 13 dakika süren uçuşta 8 bin feet irtifaya ve 230 knot hıza ulaşmış, 6 Mayıs 2024’teki ikinci uçuşunda 14 dakika havada kalmıştı."
+                },
+                {
+                  "quote": "Milli muharip uçağımız KAAN’ın seri üretime esas teşkil edecek ilk prototipi Gök Vatanımızda bugün ilk uçuşunu gerçekleştirdi. Projenin her bir safhasında emeği olan mühendislerimizi, teknisyenlerimizi, işçilerimizi ve uçuşu gerçekleştiren ekibimizi gönülden tebrik ediyorum.",
+                  "speaker": "Recep Tayyip Erdoğan, Cumhurbaşkanı",
+                  "sourceId": "aa-tr"
+                }
+              ]
+            },
+            {
+              "subhead": "Seri üretime daha yakın",
+              "blocks": [
+                {
+                  "text": "Onedio’ya göre P1’de P0’a kıyasla önemli tasarım değişiklikleri var: Uçağın burnu AESA radarını taşıyacak şekilde yeniden tasarlandı, hava alıkları geriye alındı. Bu yönüyle P1, seri üretim modeline P0’dan çok daha yakın. KAAN’ın uzunluğu 20,3 metre, kanat açıklığı 13,4 metre; azami hızı 1,8 Mach, servis tavanı 55 bin feet. TUSAŞ Genel Müdürü Mehmet Demiroğlu, P1’in 2026 bitmeden uçacağını daha önce duyurmuş, uçuştan kısa süre önce Aviation Week’e haftaları ya da ayları değil günleri saydıklarını söylemişti."
+                },
+                {
+                  "text": "Hürriyet ve Onedio’ya göre düşük radar görünürlüğü, gelişmiş radar ve elektronik harp sistemleri ve yüksek manevra kabiliyetiyle öne çıkan KAAN’ın, Hava Kuvvetleri envanterindeki F-16’ların yerini alması hedefleniyor."
+                }
+              ]
+            },
+            {
+              "subhead": "Motor ve ithal parçalar",
+              "blocks": [
+                {
+                  "text": "Onedio’ya göre KAAN’daki az sayıdaki ithal parça arasında ABD üretimi F110 motorları ve Martin-Baker Mk 18 fırlatma koltuğu bulunuyor. İlk üretim uçaklarında F110-GE-129 motoru kullanılacak; ABD Dışişleri Bakanlığı yaklaşık 705 milyon dolarlık motor paketini 24 Haziran 2026’da Kongre’ye bildirmişti. TEI’nin geliştirdiği yerli TF35000 motorunun ise 2030 sonrasında KAAN’a takılması hedefleniyor."
+                }
+              ]
+            },
+            {
+              "subhead": "Sırada ne var",
+              "blocks": [
+                {
+                  "text": "Onedio’ya göre proje kapsamında toplam altı prototip üretilecek. P2’nin 2027 başında test programına katılması, 2027 ortasına kadar da üç prototipin aynı anda test edilmesi planlanıyor. Hürriyet’e göre test uçuşlarının 2028’e kadar tamamlanması, uçağın 2028 sonunda Hava Kuvvetleri Komutanlığı’na teslim edilmesi öngörülüyor. KAAN’ın ilk ihracat anlaşması 1 Ağustos 2025’te Endonezya ile imzalandı ve 48 uçağı kapsıyor; uçağın insansız savaş uçakları ANKA III ve KIZILELMA ile birlikte görev yapması da planlanıyor."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "P1’in ilk uçuşu",
+              "value": "yaklaşık 20 dk",
+              "source": "Onedio"
+            },
+            {
+              "label": "Ulaşılan irtifa ve sürat",
+              "value": "10 bin ft, 230 knot",
+              "source": "Anadolu Ajansı"
+            },
+            {
+              "label": "Planlanan prototip sayısı",
+              "value": "6",
+              "source": "Onedio"
+            },
+            {
+              "label": "Endonezya’nın sipariş ettiği KAAN",
+              "value": "48",
+              "source": "Onedio"
+            },
+            {
+              "label": "Hava Kuvvetleri’ne teslim",
+              "value": "2028 sonu",
+              "source": "Hürriyet"
+            }
+          ],
+          "series": [
+            {
+              "date": "2024-02-21",
+              "value": "13 dk",
+              "label": "P0’ın ilk uçuşu"
+            },
+            {
+              "date": "2024-05-06",
+              "value": "14 dk",
+              "label": "P0’ın ikinci uçuşu"
+            },
+            {
+              "date": "2026-12-24",
+              "value": "yaklaşık 20 dk",
+              "label": "P1’in ilk uçuşu"
+            }
+          ],
+          "terms": [
+            {
+              "term": "AESA radar",
+              "note": "Anteni hareket ettirmek yerine ışını elektronik olarak yönlendiren radar; aynı anda çok sayıda hedefi izleyebilir, modern savaş uçaklarında standart."
+            },
+            {
+              "term": "beşinci nesil",
+              "note": "F-35 gibi radarda zor görülecek şekilde tasarlanan ve birçok sensörün verisini birleştiren en yeni savaş uçağı sınıfı."
+            }
+          ]
+        }
+      },
+      "publishedAt": "2026-12-24T22:30:00+03:00",
+      "updatedAt": "2026-12-24T22:30:00+03:00"
+    },
+    {
+      "id": "a6acb8ee93b2b713",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-24T09:50:30.000Z",
+          "sourceId": "scmp-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T10:07:41.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-24T10:07:41.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T14:02:08.000Z",
+          "sourceId": "euronews-en"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T15:31:12.000Z",
+          "sourceId": "bbc-world"
+        }
+      ],
+      "image": {
+        "url": "https://s.france24.com/media/display/0724b90e-ff8d-11f1-a43c-dda51d11c6f2/w:1024/p:16x9/79f163dec492bbe2ca6060d0e559796bdaf8ed1b.jpg",
+        "sourceId": "france-24",
+        "sourceName": "France 24",
+        "articleUrl": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan"
+      },
+      "sources": [
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
+          "confirms": true
+        },
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
+          "confirms": true
+        },
+        {
+          "sourceId": "npr-world",
+          "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+          "confirms": false
+        },
+        {
+          "sourceId": "euronews-en",
+          "url": "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        }
+      ],
+      "versions": {
+        "en": {
+          "shortTitle": "Funeral bombing kills 27 in Pakistan",
+          "title": "Suicide bomber kills at least 27 at a funeral in northwest Pakistan",
+          "summary": {
+            "what": "A suicide bomber blew himself up among mourners at a funeral in Khyber Pakhtunkhwa on Thursday, killing at least 27 people and wounding 37, the provincial government said.",
+            "why": "It is one of the deadliest attacks in Pakistan in recent years, in a border province where security forces are fighting a rising insurgency.",
+            "next": "Police blamed the Pakistani Taliban, which denied involvement; the BBC said no group had claimed the attack."
+          },
+          "body": [
+            {
+              "subhead": "An attack on mourners",
+              "blocks": [
+                {
+                  "text": "A suicide bomber detonated an explosive vest among mourners at a funeral in Pakistan’s northwestern Khyber Pakhtunkhwa province on Thursday, killing at least 27 people, police and rescue officials said, according to France 24, Euronews, NPR and SCMP. Samar Bilour, a spokeswoman for the provincial government, said the toll had risen to 27 after officials earlier put it at 18, and that another 37 people were injured. The BBC, reporting earlier figures, put the toll at 19 dead and more than 50 wounded."
+                },
+                {
+                  "text": "The funeral prayers in the Bara area were for a member of a local peace committee, a group that negotiates with militants, a police official told AFP, as reported by France 24 and Euronews. Gunmen had killed the committee member and his police guard on Wednesday night."
+                },
+                {
+                  "quote": "Just as we finished the funeral prayer ... there was a sudden explosion, causing widespread devastation.",
+                  "speaker": "Inam Khan Afradi, witness, to AFP",
+                  "sourceId": "france-24"
+                }
+              ]
+            },
+            {
+              "subhead": "“Bodies everywhere”",
+              "blocks": [
+                {
+                  "text": "“Bodies and injured people lay everywhere,” Afradi said, according to France 24. Umar Khan, a 25-year-old from the nearby town of Bara, told Euronews from his hospital bed in Peshawar that he was standing in the front row when the bomb went off at around 11 in the morning and was thrown several metres. Emergency services sent eight ambulances to the scene and four more from Peshawar, where the critical cases were taken, France 24 said."
+                },
+                {
+                  "text": "Interior Minister Mohsin Naqvi condemned the attack, his office saying that “brutal elements demonstrated barbarity by carrying out an explosion during a funeral prayer”. President Asif Ali Zardari said those who target people at funerals deserve no leniency, the BBC reported. Türkiye’s foreign ministry condemned the “heinous terrorist attack” in the strongest terms and said it stood in full solidarity with Pakistan, Anadolu Agency reported."
+                }
+              ]
+            },
+            {
+              "subhead": "Police blame the Pakistani Taliban",
+              "blocks": [
+                {
+                  "text": "Provincial police blamed the Pakistani Taliban, or Tehreek-e-Taliban Pakistan (TTP), and other militant groups, Euronews said. The TTP denied any involvement and said in a statement that it was against attacks on public places including mosques, hospitals and funerals. The BBC said no group had claimed responsibility, and that police used the term Fitna al Khawarij, the authorities’ name for the Pakistani Taliban."
+                }
+              ]
+            },
+            {
+              "subhead": "A province under emergency rule",
+              "blocks": [
+                {
+                  "text": "Khyber Pakhtunkhwa, which borders Afghanistan, was placed under emergency rule in October, France 24 reported, and gunmen killed 10 police officers in its Kohat district last month. Islamabad accuses Afghanistan’s Taliban government of sheltering militants, which Kabul denies. The conflict between the two countries grew into full-scale war in late February, killing hundreds of people according to the United Nations, and Pakistani strikes on Wednesday killed several people in Afghanistan’s Paktika province, France 24 said."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Killed",
+              "value": "27",
+              "source": "Provincial government, via France 24"
+            },
+            {
+              "label": "Injured",
+              "value": "37",
+              "source": "Provincial government, via Euronews"
+            },
+            {
+              "label": "Earlier official toll",
+              "value": "18",
+              "source": "France 24"
+            },
+            {
+              "label": "Ambulances sent",
+              "value": "8 + 4",
+              "source": "Emergency services, via France 24"
+            }
+          ],
+          "place": {
+            "name": "Bara",
+            "lat": 33.91,
+            "lon": 71.46,
+            "region": "Khyber Pakhtunkhwa, Pakistan"
+          },
+          "terms": [
+            {
+              "term": "peace committee",
+              "note": "A local body of elders and residents in Pakistan’s northwest that talks with militants on the community’s behalf, which makes its members targets."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Pakistan’da cenazeye saldırı: 27 ölü",
+          "title": "Pakistan’ın kuzeybatısında cenaze törenine intihar saldırısı: en az 27 ölü",
+          "summary": {
+            "what": "Hayber Pahtunhva’da perşembe günü bir intihar bombacısı cenazeye katılanların arasında kendini patlattı; eyalet hükümetine göre en az 27 kişi öldü, 37 kişi yaralandı.",
+            "why": "Saldırı, güvenlik güçlerinin artan militan şiddetiyle mücadele ettiği sınır eyaletinde, Pakistan’da son yılların en kanlı saldırılarından biri.",
+            "next": "Polis saldırıdan Pakistan Talibanı’nı sorumlu tuttu, örgüt ise ilgisi olmadığını açıkladı; BBC’ye göre saldırıyı üstlenen olmadı."
+          },
+          "body": [
+            {
+              "subhead": "Cenaze namazında patlama",
+              "blocks": [
+                {
+                  "text": "France 24, Euronews, NPR ve SCMP’nin polis ve kurtarma yetkililerine dayandırdığı habere göre Pakistan’ın kuzeybatısındaki Hayber Pahtunhva eyaletinde perşembe günü bir intihar bombacısı, bir cenaze töreninde kalabalığın arasında bomba yüklü yeleğini patlattı. Eyalet hükümeti sözcüsü Samar Bilour, daha önce 18 olarak açıklanan ölü sayısının 27’ye yükseldiğini, 37 kişinin de yaralandığını söyledi. Daha erken rakamları aktaran BBC ise 19 ölü ve 50’den fazla yaralıdan söz etti."
+                },
+                {
+                  "text": "France 24 ve Euronews’in aktardığına göre bir polis yetkilisi AFP’ye, Bara bölgesinde kılınan cenaze namazının, militanlarla müzakere eden yerel barış komitesinin bir üyesi için olduğunu söyledi. Komite üyesi ve onu koruyan polis, çarşamba gecesi silahlı kişilerce öldürülmüştü."
+                },
+                {
+                  "quote": "Cenaze namazını tam bitirmiştik ki ani bir patlama oldu ve her yer yerle bir oldu.",
+                  "speaker": "Görgü tanığı Inam Khan Afradi, AFP’ye",
+                  "sourceId": "france-24",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "“Her yerde cesetler vardı”",
+              "blocks": [
+                {
+                  "text": "France 24’e göre Afradi, “Her yerde cesetler ve yaralılar vardı” dedi. Yakındaki Bara kasabasından 25 yaşındaki Umar Khan, Peşaver’deki hastane yatağından Euronews’e, saat 11 sularında patlama olduğunda ön safta durduğunu ve metrelerce savrulduğunu anlattı. France 24’e göre acil servisler olay yerine sekiz ambulans gönderdi, eyalet merkezi Peşaver’den de dört ambulans yola çıktı; ağır yaralılar Peşaver’e götürüldü."
+                },
+                {
+                  "text": "İçişleri Bakanı Mohsin Naqvi’nin ofisi, “Vahşi unsurlar cenaze namazı sırasında patlama düzenleyerek barbarlık sergiledi” açıklamasını yaptı. BBC’ye göre Cumhurbaşkanı Asıf Ali Zerdari de cenazedeki insanları hedef alanların hiçbir hoşgörüyü hak etmediğini söyledi. Anadolu Ajansı’nın aktardığına göre Dışişleri Bakanlığı, “menfur terör saldırısını en güçlü biçimde kınıyoruz” açıklamasıyla Pakistan’la tam dayanışma içinde olunduğunu vurguladı."
+                }
+              ]
+            },
+            {
+              "subhead": "Polis Pakistan Talibanı’nı suçluyor",
+              "blocks": [
+                {
+                  "text": "Euronews’e göre eyalet polisi saldırıdan Pakistan Talibanı’nı (TTP) ve diğer militan grupları sorumlu tuttu. TTP ise saldırıyla ilgisi olmadığını, camiler, hastaneler ve cenazeler gibi kamusal alanların hedef alınmasına karşı olduğunu açıkladı. BBC, saldırıyı üstlenen bir grup olmadığını ve polisin, yetkililerin Pakistan Talibanı için kullandığı “Fitna al Khawarij” ifadesini kullandığını aktardı."
+                }
+              ]
+            },
+            {
+              "subhead": "Olağanüstü yönetim altındaki eyalet",
+              "blocks": [
+                {
+                  "text": "France 24’e göre Afganistan sınırındaki Hayber Pahtunhva ekimde olağanüstü yönetim altına alındı; geçen ay eyaletin Kohat bölgesinde silahlı kişiler 10 polisi öldürmüştü. İslamabad, Afganistan’daki Taliban yönetimini militanları barındırmakla suçluyor, Kabil bunu reddediyor. BM’ye göre iki ülke arasındaki çatışma şubat sonunda topyekûn savaşa dönüşmüş ve yüzlerce kişinin ölümüne yol açmıştı; Pakistan’ın çarşamba günkü saldırılarında Afganistan’ın Paktika vilayetinde birkaç kişi öldü."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Ölü",
+              "value": "27",
+              "source": "Eyalet hükümeti, France 24 aracılığıyla"
+            },
+            {
+              "label": "Yaralı",
+              "value": "37",
+              "source": "Eyalet hükümeti, Euronews aracılığıyla"
+            },
+            {
+              "label": "İlk açıklanan ölü sayısı",
+              "value": "18",
+              "source": "France 24"
+            },
+            {
+              "label": "Gönderilen ambulans",
+              "value": "8 + 4",
+              "source": "Acil servisler, France 24 aracılığıyla"
+            }
+          ],
+          "place": {
+            "name": "Bara",
+            "lat": 33.91,
+            "lon": 71.46,
+            "region": "Hayber Pahtunhva, Pakistan"
+          },
+          "terms": [
+            {
+              "term": "barış komitesi",
+              "note": "Pakistan’ın kuzeybatısında militanlarla halk adına konuşan yerel ileri gelenlerden oluşan kurul; bu yüzden üyeleri hedef oluyor."
+            }
+          ]
+        }
+      },
+      "publishedAt": "2026-12-24T22:30:00+03:00",
+      "updatedAt": "2026-12-24T22:30:00+03:00"
+    },
+    {
+      "id": "92efc213943d4d3a",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-24T07:55:50.000Z",
+          "sourceId": "guardian-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T15:28:06.000Z",
+          "sourceId": "bbc-business"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-24T15:28:06.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg",
+        "sourceId": "bbc-business",
+        "sourceName": "BBC News Business",
+        "articleUrl": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-business",
+          "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        }
+      ],
+      "versions": {
+        "en": {
+          "shortTitle": "Imperial Brands backs £30bn bid",
+          "title": "Imperial Brands minded to back £30bn takeover by Altria and Japan Tobacco",
+          "summary": {
+            "what": "Imperial Brands’ board said it would be minded to recommend a £40-a-share offer from Altria and Japan Tobacco that values the cigarette maker at £30.2bn.",
+            "why": "If agreed, one of the founder members of the FTSE 100 would leave London, the latest in a string of big UK companies sold abroad this year.",
+            "next": "The deadline for a firm offer has been moved from 24 December to 15 January to allow time for talks."
+          },
+          "body": [
+            {
+              "subhead": "Fifth time lucky",
+              "blocks": [
+                {
+                  "text": "The board of Imperial Brands, the Bristol-based owner of Davidoff cigarettes and Blu vapes, said on Thursday it would be minded to recommend a joint takeover offer from Altria and Japan Tobacco that values the company at £30.2bn, The Guardian and the BBC reported. It had rejected four earlier offers from the two rivals."
+                },
+                {
+                  "text": "The “best and final” proposal, made on Wednesday, is worth £40 a share in cash, up from £38.50 offered earlier in the week and from an initial £36.40, The Guardian said. Altria and Japan Tobacco also added further dividend payments for Imperial shareholders until 2028. Imperial’s shares rose by around 5% on Thursday, the BBC reported."
+                },
+                {
+                  "quote": "The board will look closely at deliverability and other criteria, and will need to be satisfied on these, before making any recommendation.",
+                  "speaker": "John Rishton, chair of Imperial Brands",
+                  "sourceId": "guardian-world"
+                }
+              ]
+            },
+            {
+              "subhead": "“Thin gruel for Christmas”",
+              "blocks": [
+                {
+                  "text": "Not everyone is convinced the price is right. Dan Juran of the investor Framtiden Holdings told BBC Radio 4 that the offer “far undervalued” the business and that £52 a share would be the “minimum reasonable value”, The Guardian reported. Rae Maile of the broker Peel Hunt called it “thin gruel for Christmas” and “a deeply disappointing outcome for Imperial’s shareholders”. Analysts at Jefferies, however, expect shareholders to accept the deal if a firm offer is made."
+                },
+                {
+                  "text": "The BBC said Rishton’s conditions include what happens to Imperial’s roughly 25,000 employees worldwide. Last month the company announced it would cut as many as 4,600 jobs as it used more AI and other technologies, The Guardian said."
+                }
+              ]
+            },
+            {
+              "subhead": "A shrinking London market",
+              "blocks": [
+                {
+                  "text": "Imperial was one of the founder members of the FTSE 100, launched in January 1984, and the deal would mark the latest exit from the UK’s shrinking stock market, The Guardian wrote. Takeovers this year include the £5.7bn buyout of easyJet by a US private equity company and the £9.9bn sale of Schroders to a US rival, the BBC said."
+                },
+                {
+                  "quote": "Losing it would leave another hole in the market at a time when London desperately needs to attract and retain big, successful businesses.",
+                  "speaker": "Susannah Streeter, Wealth Club",
+                  "sourceId": "bbc-business"
+                }
+              ]
+            },
+            {
+              "subhead": "Fewer smokers",
+              "blocks": [
+                {
+                  "text": "The merger is meant to create a bigger company better able to compete as smoking rates fall and tobacco firms turn to vapes and nicotine pouches, the BBC reported. The World Health Organisation counts 1.2 billion tobacco users worldwide, down from 1.32 billion in 2015. The deal would take Altria, which makes Marlboro and so far sells only in the US, into more than 100 other countries, the BBC said."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Value of the offer",
+              "value": "£30.2bn",
+              "source": "The Guardian"
+            },
+            {
+              "label": "Offer per share, in cash",
+              "value": "£40",
+              "source": "The Guardian, the BBC"
+            },
+            {
+              "label": "New deadline for a firm offer",
+              "value": "15 Jan",
+              "source": "Imperial Brands, via The Guardian"
+            },
+            {
+              "label": "Imperial’s employees worldwide",
+              "value": "about 25,000",
+              "source": "The Guardian, the BBC"
+            },
+            {
+              "label": "Share price rise on Thursday",
+              "value": "about 5%",
+              "source": "The BBC"
+            }
+          ],
+          "keyNumber": {
+            "label": "Offer per share",
+            "unit": "£",
+            "before": 36.4,
+            "after": 40,
+            "source": "The Guardian"
+          },
+          "terms": [
+            {
+              "term": "firm offer",
+              "note": "A legally binding bid under UK takeover rules; until one is made, the bidders can still walk away."
+            },
+            {
+              "term": "FTSE 100",
+              "note": "The index of the 100 largest companies listed on the London Stock Exchange."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Imperial Brands teklife sıcak bakıyor",
+          "title": "Imperial Brands, Altria ve Japan Tobacco’nun 30 milyar sterlinlik teklifine sıcak bakıyor",
+          "summary": {
+            "what": "Imperial Brands yönetimi, Altria ile Japan Tobacco’nun şirketi 30,2 milyar sterlin değerleyen hisse başı 40 sterlinlik teklifini hissedarlara önermeye sıcak baktığını açıkladı.",
+            "why": "Anlaşma olursa FTSE 100’ün kurucu üyelerinden biri Londra borsasından ayrılacak; bu yıl yabancılara satılan büyük İngiliz şirketlerine bir yenisi eklenecek.",
+            "next": "Bağlayıcı teklif için son tarih, görüşmelere zaman tanımak amacıyla 24 Aralık’tan 15 Ocak’a uzatıldı."
+          },
+          "body": [
+            {
+              "subhead": "Beşinci teklifte uzlaşı",
+              "blocks": [
+                {
+                  "text": "The Guardian ve BBC’nin aktardığına göre Davidoff sigaralarının ve Blu elektronik sigaralarının sahibi, merkezi Bristol’daki Imperial Brands’in yönetim kurulu, Altria ile Japan Tobacco’nun şirketi 30,2 milyar sterlin değerleyen ortak devralma teklifini hissedarlara önermeye sıcak baktığını açıkladı. Şirket, iki rakibin önceki dört teklifini reddetmişti."
+                },
+                {
+                  "text": "The Guardian’a göre çarşamba günü yapılan “en iyi ve son” teklif hisse başına 40 sterlin nakit; bu, hafta başındaki 38,50 sterlinlik ve ilk baştaki 36,40 sterlinlik tekliflerin üzerinde. Altria ve Japan Tobacco, Imperial hissedarlarına 2028’e kadar ek temettü ödemesini de teklife ekledi. BBC’ye göre Imperial’in hisseleri perşembe günü yaklaşık %5 yükseldi."
+                },
+                {
+                  "quote": "Yönetim kurulu, herhangi bir tavsiyede bulunmadan önce anlaşmanın hayata geçirilebilirliğini ve diğer kriterleri yakından inceleyecek ve bunlardan emin olmak isteyecek.",
+                  "speaker": "John Rishton, Imperial Brands yönetim kurulu başkanı",
+                  "sourceId": "guardian-world",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "“Noel için sulu çorba”",
+              "blocks": [
+                {
+                  "text": "Fiyatı herkes yeterli bulmuyor. The Guardian’a göre yatırımcı Framtiden Holdings’ten Dan Juran, BBC Radio 4’e teklifin şirketi “çok düşük değerlediğini”, “makul asgari değerin” hisse başı 52 sterlin olacağını söyledi. Aracı kurum Peel Hunt’tan Rae Maile teklifi “Noel için sulu çorba” ve “Imperial hissedarları için derin bir hayal kırıklığı” olarak nitelendirdi. Jefferies analistleri ise bağlayıcı teklif gelirse hissedarların anlaşmayı kabul edeceğini öngörüyor."
+                },
+                {
+                  "text": "BBC’ye göre Rishton’ın koşulları arasında Imperial’in dünya genelindeki yaklaşık 25 bin çalışanının ne olacağı da var. The Guardian’ın hatırlattığına göre şirket geçen ay yapay zekâ ve diğer teknolojileri daha çok kullanarak 4.600’e kadar işi kaldıracağını duyurmuştu."
+                }
+              ]
+            },
+            {
+              "subhead": "Küçülen Londra borsası",
+              "blocks": [
+                {
+                  "text": "The Guardian’a göre Imperial, Ocak 1984’te kurulan FTSE 100 endeksinin kurucu üyelerinden biri ve anlaşma, küçülen İngiltere borsasından son ayrılık olacak. BBC’ye göre bu yılki devralmalar arasında easyJet’in bir ABD’li özel sermaye şirketine 5,7 milyar sterline ve yatırım devi Schroders’ın ABD’li bir rakibine 9,9 milyar sterline satışı var."
+                },
+                {
+                  "quote": "Onu kaybetmek, Londra’nın büyük ve başarılı şirketleri çekmeye ve elde tutmaya en çok ihtiyaç duyduğu bir dönemde piyasada bir boşluk daha bırakır.",
+                  "speaker": "Susannah Streeter, Wealth Club",
+                  "sourceId": "bbc-business",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Azalan tiryakiler",
+              "blocks": [
+                {
+                  "text": "BBC’ye göre birleşmenin amacı, sigara içme oranları düşerken ve tütün şirketleri elektronik sigara ile nikotin kesesine yönelirken daha rekabetçi, daha büyük bir şirket kurmak. Dünya Sağlık Örgütü’ne göre dünyada tütün kullanan kişi sayısı 2015’teki 1,32 milyardan 1,2 milyara indi. Marlboro’nun üreticisi olan ve şu anda yalnızca ABD’de satış yapan Altria, anlaşmayla 100’den fazla ülkeye açılacak."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Teklifin değeri",
+              "value": "30,2 milyar £",
+              "source": "The Guardian"
+            },
+            {
+              "label": "Hisse başı nakit teklif",
+              "value": "40 £",
+              "source": "The Guardian, BBC"
+            },
+            {
+              "label": "Bağlayıcı teklif için yeni son tarih",
+              "value": "15 Ocak",
+              "source": "Imperial Brands, The Guardian aracılığıyla"
+            },
+            {
+              "label": "Imperial’in dünyadaki çalışanı",
+              "value": "yaklaşık 25 bin",
+              "source": "The Guardian, BBC"
+            },
+            {
+              "label": "Perşembe günkü hisse artışı",
+              "value": "yaklaşık %5",
+              "source": "BBC"
+            }
+          ],
+          "keyNumber": {
+            "label": "Hisse başı teklif",
+            "unit": "£",
+            "before": 36.4,
+            "after": 40,
+            "source": "The Guardian"
+          },
+          "terms": [
+            {
+              "term": "bağlayıcı teklif",
+              "note": "İngiltere devralma kurallarına göre hukuken bağlayan teklif (\"firm offer\"); yapılana kadar alıcılar geri çekilebilir."
+            },
+            {
+              "term": "FTSE 100",
+              "note": "Londra Borsası’nda işlem gören en büyük 100 şirketin endeksi."
+            }
+          ]
+        }
+      },
+      "publishedAt": "2026-12-24T22:30:00+03:00",
+      "updatedAt": "2026-12-24T22:30:00+03:00"
+    }
+  ]
+}
