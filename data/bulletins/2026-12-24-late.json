@@ -3,50 +3,6 @@
   "slot": "late",
   "publishAt": "2026-12-24T22:30:00+03:00",
   "writtenAt": "2026-12-24T18:56:40Z",
-  "quiz": [
-    {
-      "storyId": "f316dda5f9c36a5e",
-      "answer": 1,
-      "versions": {
-        "en": {
-          "question": "What is the most Meta can be fined in total under the Dutch ruling on its glasses?",
-          "options": ["€1m", "€10m", "€100m"]
-        },
-        "tr": {
-          "question": "Hollanda kararına göre Meta’ya gözlükler için toplamda en fazla ne kadar ceza kesilebilir?",
-          "options": ["1 milyon avro", "10 milyon avro", "100 milyon avro"]
-        }
-      }
-    },
-    {
-      "storyId": "76abd4d142924322",
-      "answer": 2,
-      "versions": {
-        "en": {
-          "question": "About how long did KAAN’s P1 prototype stay in the air on its first flight?",
-          "options": ["About 5 minutes", "About 13 minutes", "About 20 minutes"]
-        },
-        "tr": {
-          "question": "KAAN’ın P1 prototipi ilk uçuşunda yaklaşık ne kadar havada kaldı?",
-          "options": ["Yaklaşık 5 dakika", "Yaklaşık 13 dakika", "Yaklaşık 20 dakika"]
-        }
-      }
-    },
-    {
-      "storyId": "92efc213943d4d3a",
-      "answer": 0,
-      "versions": {
-        "en": {
-          "question": "How much a share in cash do Altria and Japan Tobacco now offer for Imperial Brands?",
-          "options": ["£40", "£36.40", "£52"]
-        },
-        "tr": {
-          "question": "Altria ve Japan Tobacco, Imperial Brands için hisse başına ne kadar nakit teklif ediyor?",
-          "options": ["40 sterlin", "36,40 sterlin", "52 sterlin"]
-        }
-      }
-    }
-  ],
   "stories": [
     {
       "id": "cecb91082ca43348",
@@ -54,77 +10,6 @@
       "sourceLanguage": "tr",
       "label": "confirmed",
       "developing": false,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-24T08:59:20.000Z",
-          "sourceId": "a-haber"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-24T09:07:10.000Z",
-          "sourceId": "bloomberg-ht"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-24T09:07:10.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-24T09:26:23.000Z",
-          "sourceId": "ntv"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-24T09:34:22.000Z",
-          "sourceId": "euronews-tr"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-24T09:59:21.000Z",
-          "sourceId": "bbc-turkce"
-        }
-      ],
-      "image": {
-        "url": "https://geoim.bloomberght.com/l/2026/12/24/ver1798103361/3798726/jpg/1280x720",
-        "sourceId": "bloomberg-ht",
-        "sourceName": "Bloomberg HT",
-        "articleUrl": "https://www.bloomberght.com/msb-s-400lerin-sahipliginden-cikma-surecini-baslattik-3798726"
-      },
-      "sources": [
-        {
-          "sourceId": "a-haber",
-          "url": "https://www.ahaber.com.tr/gundem/2026/12/24/msbden-s-400-aciklamasi-sahiplikten-cikma-sureci-resmen-basladi",
-          "confirms": true
-        },
-        {
-          "sourceId": "bloomberg-ht",
-          "url": "https://www.bloomberght.com/msb-s-400lerin-sahipliginden-cikma-surecini-baslattik-3798726",
-          "confirms": true
-        },
-        {
-          "sourceId": "onedio",
-          "url": "https://onedio.com/haber/msb-acikladi-s-400-lerin-sahipliginden-cikma-surecini-baslattik-1405133",
-          "confirms": false
-        },
-        {
-          "sourceId": "ntv",
-          "url": "https://www.ntv.com.tr/turkiye/msb-s-400den-cikma-sureci-basladi-1757051",
-          "confirms": true
-        },
-        {
-          "sourceId": "euronews-tr",
-          "url": "https://tr.euronews.com/2026/12/24/turkiye-s-400lerin-sahipliginden-cikiyor-f-35in-onundeki-engeller-kalkacak-mi",
-          "confirms": true
-        },
-        {
-          "sourceId": "bbc-turkce",
-          "url": "https://www.bbc.com/turkce/articles/cr1554l0j4y8o?at_medium=RSS&at_campaign=rss",
-          "confirms": true
-        }
-      ],
       "versions": {
         "en": {
           "shortTitle": "S-400 handover process begins",
@@ -298,6 +183,77 @@
           ]
         }
       },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-24T08:59:20.000Z",
+          "sourceId": "a-haber"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T09:07:10.000Z",
+          "sourceId": "bloomberg-ht"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-24T09:07:10.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T09:26:23.000Z",
+          "sourceId": "ntv"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T09:34:22.000Z",
+          "sourceId": "euronews-tr"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T09:59:21.000Z",
+          "sourceId": "bbc-turkce"
+        }
+      ],
+      "image": {
+        "url": "https://geoim.bloomberght.com/l/2026/12/24/ver1798103361/3798726/jpg/1280x720",
+        "sourceId": "bloomberg-ht",
+        "sourceName": "Bloomberg HT",
+        "articleUrl": "https://www.bloomberght.com/msb-s-400lerin-sahipliginden-cikma-surecini-baslattik-3798726"
+      },
+      "sources": [
+        {
+          "sourceId": "a-haber",
+          "url": "https://www.ahaber.com.tr/gundem/2026/12/24/msbden-s-400-aciklamasi-sahiplikten-cikma-sureci-resmen-basladi",
+          "confirms": true
+        },
+        {
+          "sourceId": "bloomberg-ht",
+          "url": "https://www.bloomberght.com/msb-s-400lerin-sahipliginden-cikma-surecini-baslattik-3798726",
+          "confirms": true
+        },
+        {
+          "sourceId": "onedio",
+          "url": "https://onedio.com/haber/msb-acikladi-s-400-lerin-sahipliginden-cikma-surecini-baslattik-1405133",
+          "confirms": false
+        },
+        {
+          "sourceId": "ntv",
+          "url": "https://www.ntv.com.tr/turkiye/msb-s-400den-cikma-sureci-basladi-1757051",
+          "confirms": true
+        },
+        {
+          "sourceId": "euronews-tr",
+          "url": "https://tr.euronews.com/2026/12/24/turkiye-s-400lerin-sahipliginden-cikiyor-f-35in-onundeki-engeller-kalkacak-mi",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-turkce",
+          "url": "https://www.bbc.com/turkce/articles/cr1554l0j4y8o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        }
+      ],
       "publishedAt": "2026-12-24T22:30:00+03:00",
       "updatedAt": "2026-12-24T22:30:00+03:00"
     },
@@ -307,77 +263,6 @@
       "sourceLanguage": "tr",
       "label": "confirmed",
       "developing": false,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-24T11:31:38.000Z",
-          "sourceId": "bbc-turkce"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-24T15:04:00.000Z",
-          "sourceId": "cumhuriyet"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-24T15:04:00.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-24T18:22:47.000Z",
-          "sourceId": "sabah"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-24T18:30:26.000Z",
-          "sourceId": "sozcu"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-24T18:41:57.000Z",
-          "sourceId": "haberturk"
-        }
-      ],
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/2e8c/live/7d0b0fd0-ff8b-11f1-b462-6bbda1ac84cb.jpg",
-        "sourceId": "bbc-turkce",
-        "sourceName": "BBC Türkçe",
-        "articleUrl": "https://www.bbc.com/turkce/articles/cqz00m8ded18o?at_medium=RSS&at_campaign=rss"
-      },
-      "sources": [
-        {
-          "sourceId": "bbc-turkce",
-          "url": "https://www.bbc.com/turkce/articles/cqz00m8ded18o?at_medium=RSS&at_campaign=rss",
-          "confirms": true
-        },
-        {
-          "sourceId": "cumhuriyet",
-          "url": "https://www.cumhuriyet.com.tr/turkiye/yeniden-refah-ta-istifa-sonrasi-dayak-iddiasi-genel-baskan-yardimcilarini-odaya-kapatip-dovdu-2567836",
-          "confirms": true
-        },
-        {
-          "sourceId": "sabah",
-          "url": "https://www.sabah.com.tr/gundem/2026/12/24/yeniden-refah-partisinde-istifa-depremi-suat-kilic-gorevinden-ve-parti-uyeliginden-ayrildigini-duyurdu",
-          "confirms": true
-        },
-        {
-          "sourceId": "a-haber",
-          "url": "https://www.ahaber.com.tr/gundem/2026/12/24/yeniden-refah-partisinde-bir-istifa-daha-ali-yukselin-ardindan-suat-kilic-da-ayrildi",
-          "confirms": false
-        },
-        {
-          "sourceId": "sozcu",
-          "url": "https://www.sozcu.com.tr/suat-kilic-istifa-etti-p393442",
-          "confirms": true
-        },
-        {
-          "sourceId": "haberturk",
-          "url": "https://www.haberturk.com/gundem/suat-kilic-yeniden-refah-partisi-nden-istifa-etti-3937650",
-          "confirms": true
-        }
-      ],
       "versions": {
         "en": {
           "shortTitle": "Second resignation shakes New Welfare",
@@ -551,6 +436,77 @@
           ]
         }
       },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-24T11:31:38.000Z",
+          "sourceId": "bbc-turkce"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T15:04:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-24T15:04:00.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T18:22:47.000Z",
+          "sourceId": "sabah"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T18:30:26.000Z",
+          "sourceId": "sozcu"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T18:41:57.000Z",
+          "sourceId": "haberturk"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/2e8c/live/7d0b0fd0-ff8b-11f1-b462-6bbda1ac84cb.jpg",
+        "sourceId": "bbc-turkce",
+        "sourceName": "BBC Türkçe",
+        "articleUrl": "https://www.bbc.com/turkce/articles/cqz00m8ded18o?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "sourceId": "bbc-turkce",
+          "url": "https://www.bbc.com/turkce/articles/cqz00m8ded18o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/yeniden-refah-ta-istifa-sonrasi-dayak-iddiasi-genel-baskan-yardimcilarini-odaya-kapatip-dovdu-2567836",
+          "confirms": true
+        },
+        {
+          "sourceId": "sabah",
+          "url": "https://www.sabah.com.tr/gundem/2026/12/24/yeniden-refah-partisinde-istifa-depremi-suat-kilic-gorevinden-ve-parti-uyeliginden-ayrildigini-duyurdu",
+          "confirms": true
+        },
+        {
+          "sourceId": "a-haber",
+          "url": "https://www.ahaber.com.tr/gundem/2026/12/24/yeniden-refah-partisinde-bir-istifa-daha-ali-yukselin-ardindan-suat-kilic-da-ayrildi",
+          "confirms": false
+        },
+        {
+          "sourceId": "sozcu",
+          "url": "https://www.sozcu.com.tr/suat-kilic-istifa-etti-p393442",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/gundem/suat-kilic-yeniden-refah-partisi-nden-istifa-etti-3937650",
+          "confirms": true
+        }
+      ],
       "publishedAt": "2026-12-24T22:30:00+03:00",
       "updatedAt": "2026-12-24T22:30:00+03:00"
     },
@@ -560,82 +516,6 @@
       "sourceLanguage": "en",
       "label": "confirmed",
       "developing": false,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-24T12:34:55.000Z",
-          "sourceId": "the-verge"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-24T12:49:18.000Z",
-          "sourceId": "scmp-world"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-24T12:49:18.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-24T13:45:26.000Z",
-          "sourceId": "techcrunch"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-24T14:01:14.000Z",
-          "sourceId": "guardian-world"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-24T16:40:54.000Z",
-          "sourceId": "bbc-world"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-24T17:00:29.000Z",
-          "sourceId": "al-jazeera"
-        }
-      ],
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
-        "sourceId": "bbc-world",
-        "sourceName": "BBC News World",
-        "articleUrl": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
-      },
-      "sources": [
-        {
-          "sourceId": "the-verge",
-          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-          "confirms": true
-        },
-        {
-          "sourceId": "scmp-world",
-          "url": "https://www.scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears",
-          "confirms": true
-        },
-        {
-          "sourceId": "techcrunch",
-          "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-          "confirms": true
-        },
-        {
-          "sourceId": "guardian-world",
-          "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
-          "confirms": true
-        },
-        {
-          "sourceId": "bbc-world",
-          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-          "confirms": true
-        },
-        {
-          "sourceId": "al-jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
-          "confirms": true
-        }
-      ],
       "versions": {
         "en": {
           "shortTitle": "Dutch court halts Meta glasses",
@@ -829,6 +709,82 @@
           ]
         }
       },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-24T12:34:55.000Z",
+          "sourceId": "the-verge"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T12:49:18.000Z",
+          "sourceId": "scmp-world"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-24T12:49:18.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T13:45:26.000Z",
+          "sourceId": "techcrunch"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T14:01:14.000Z",
+          "sourceId": "guardian-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T16:40:54.000Z",
+          "sourceId": "bbc-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T17:00:29.000Z",
+          "sourceId": "al-jazeera"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
+        "sourceId": "bbc-world",
+        "sourceName": "BBC News World",
+        "articleUrl": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "sourceId": "the-verge",
+          "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+          "confirms": true
+        },
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears",
+          "confirms": true
+        },
+        {
+          "sourceId": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+          "confirms": true
+        },
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
+          "confirms": true
+        }
+      ],
       "publishedAt": "2026-12-24T22:30:00+03:00",
       "updatedAt": "2026-12-24T22:30:00+03:00"
     },
@@ -838,82 +794,6 @@
       "sourceLanguage": "tr",
       "label": "confirmed",
       "developing": true,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-24T14:26:00.000Z",
-          "sourceId": "hurriyet"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-24T17:19:58.000Z",
-          "sourceId": "aa-tr"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-24T17:19:58.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-24T17:25:27.000Z",
-          "sourceId": "sozcu"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-24T17:55:29.000Z",
-          "sourceId": "haberturk"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-24T18:11:06.000Z",
-          "sourceId": "ntv"
-        }
-      ],
-      "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2d32bb052c311acfb60971.jpg",
-        "sourceId": "hurriyet",
-        "sourceName": "Hürriyet",
-        "articleUrl": "https://www.hurriyet.com.tr/gundem/gok-vatanda-gurur-kaan-p1-ilk-ucusunu-basariyla-gerceklestirdi-43425828"
-      },
-      "sources": [
-        {
-          "sourceId": "hurriyet",
-          "url": "https://www.hurriyet.com.tr/gundem/gok-vatanda-gurur-kaan-p1-ilk-ucusunu-basariyla-gerceklestirdi-43425828",
-          "confirms": true
-        },
-        {
-          "sourceId": "shiftdelete",
-          "url": "https://shiftdelete.net/kaan-ilk-test-ucusunu-basariyla-gerceklestirdi",
-          "confirms": false
-        },
-        {
-          "sourceId": "onedio",
-          "url": "https://onedio.com/haber/milli-savas-ucagi-kaan-in-yeni-prototipi-p1-ankara-da-ilk-kez-havalandi-1405299",
-          "confirms": false
-        },
-        {
-          "sourceId": "aa-tr",
-          "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-milli-muharip-ucak-kaanin-seri-uretime-esas-prototipi-ilk-ucusunu-gerceklestirdi/4170282",
-          "confirms": true
-        },
-        {
-          "sourceId": "sozcu",
-          "url": "https://www.sozcu.com.tr/gokyuzunde-milli-gurur-milli-savas-ucagi-kaan-ilk-ucusunu-yapti-p393398",
-          "confirms": true
-        },
-        {
-          "sourceId": "haberturk",
-          "url": "https://www.haberturk.com/ekonomi/milli-muharip-ucak-kaan-in-p1-prototipi-ilk-ucusunu-gerceklestirdi-3937635",
-          "confirms": true
-        },
-        {
-          "sourceId": "ntv",
-          "url": "https://www.ntv.com.tr/turkiye/kaanin-p1-prototipi-ilk-ucusunu-gerceklestirdi-1757105",
-          "confirms": true
-        }
-      ],
       "versions": {
         "en": {
           "shortTitle": "KAAN P1 makes first flight",
@@ -1133,6 +1013,82 @@
           ]
         }
       },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-24T14:26:00.000Z",
+          "sourceId": "hurriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T17:19:58.000Z",
+          "sourceId": "aa-tr"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-24T17:19:58.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T17:25:27.000Z",
+          "sourceId": "sozcu"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T17:55:29.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T18:11:06.000Z",
+          "sourceId": "ntv"
+        }
+      ],
+      "image": {
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b2d34ff052c311acfb6098f.jpg",
+        "sourceId": "hurriyet",
+        "sourceName": "Hürriyet",
+        "articleUrl": "https://www.hurriyet.com.tr/gundem/gok-vatanda-gurur-kaan-p1-ilk-ucusunu-basariyla-gerceklestirdi-43425828"
+      },
+      "sources": [
+        {
+          "sourceId": "hurriyet",
+          "url": "https://www.hurriyet.com.tr/gundem/gok-vatanda-gurur-kaan-p1-ilk-ucusunu-basariyla-gerceklestirdi-43425828",
+          "confirms": true
+        },
+        {
+          "sourceId": "shiftdelete",
+          "url": "https://shiftdelete.net/kaan-ilk-test-ucusunu-basariyla-gerceklestirdi",
+          "confirms": false
+        },
+        {
+          "sourceId": "onedio",
+          "url": "https://onedio.com/haber/milli-savas-ucagi-kaan-in-yeni-prototipi-p1-ankara-da-ilk-kez-havalandi-1405299",
+          "confirms": false
+        },
+        {
+          "sourceId": "aa-tr",
+          "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskani-erdogan-milli-muharip-ucak-kaanin-seri-uretime-esas-prototipi-ilk-ucusunu-gerceklestirdi/4170282",
+          "confirms": true
+        },
+        {
+          "sourceId": "sozcu",
+          "url": "https://www.sozcu.com.tr/gokyuzunde-milli-gurur-milli-savas-ucagi-kaan-ilk-ucusunu-yapti-p393398",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/ekonomi/milli-muharip-ucak-kaan-in-p1-prototipi-ilk-ucusunu-gerceklestirdi-3937635",
+          "confirms": true
+        },
+        {
+          "sourceId": "ntv",
+          "url": "https://www.ntv.com.tr/turkiye/kaanin-p1-prototipi-ilk-ucusunu-gerceklestirdi-1757105",
+          "confirms": true
+        }
+      ],
       "publishedAt": "2026-12-24T22:30:00+03:00",
       "updatedAt": "2026-12-24T22:30:00+03:00"
     },
@@ -1142,67 +1098,6 @@
       "sourceLanguage": "en",
       "label": "confirmed",
       "developing": false,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-24T09:50:30.000Z",
-          "sourceId": "scmp-world"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-24T10:07:41.000Z",
-          "sourceId": "france-24"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-24T10:07:41.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-24T14:02:08.000Z",
-          "sourceId": "euronews-en"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-24T15:31:12.000Z",
-          "sourceId": "bbc-world"
-        }
-      ],
-      "image": {
-        "url": "https://s.france24.com/media/display/0724b90e-ff8d-11f1-a43c-dda51d11c6f2/w:1024/p:16x9/79f163dec492bbe2ca6060d0e559796bdaf8ed1b.jpg",
-        "sourceId": "france-24",
-        "sourceName": "France 24",
-        "articleUrl": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan"
-      },
-      "sources": [
-        {
-          "sourceId": "scmp-world",
-          "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
-          "confirms": true
-        },
-        {
-          "sourceId": "france-24",
-          "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
-          "confirms": true
-        },
-        {
-          "sourceId": "npr-world",
-          "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
-          "confirms": false
-        },
-        {
-          "sourceId": "euronews-en",
-          "url": "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan",
-          "confirms": true
-        },
-        {
-          "sourceId": "bbc-world",
-          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-          "confirms": true
-        }
-      ],
       "versions": {
         "en": {
           "shortTitle": "Funeral bombing kills 27 in Pakistan",
@@ -1382,6 +1277,67 @@
           ]
         }
       },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-24T09:50:30.000Z",
+          "sourceId": "scmp-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T10:07:41.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-24T10:07:41.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T14:02:08.000Z",
+          "sourceId": "euronews-en"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T15:31:12.000Z",
+          "sourceId": "bbc-world"
+        }
+      ],
+      "image": {
+        "url": "https://s.france24.com/media/display/0724b90e-ff8d-11f1-a43c-dda51d11c6f2/w:1024/p:16x9/79f163dec492bbe2ca6060d0e559796bdaf8ed1b.jpg",
+        "sourceId": "france-24",
+        "sourceName": "France 24",
+        "articleUrl": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan"
+      },
+      "sources": [
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3379268/suicide-bomber-kills-14-wounds-32-funeral-northwestern-pakistan",
+          "confirms": true
+        },
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan",
+          "confirms": true
+        },
+        {
+          "sourceId": "npr-world",
+          "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+          "confirms": false
+        },
+        {
+          "sourceId": "euronews-en",
+          "url": "https://www.euronews.com/2026/12/24/suicide-bomber-kills-at-least-27-wounds-dozens-at-funeral-in-northwestern-pakistan",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        }
+      ],
       "publishedAt": "2026-12-24T22:30:00+03:00",
       "updatedAt": "2026-12-24T22:30:00+03:00"
     },
@@ -1391,42 +1347,6 @@
       "sourceLanguage": "en",
       "label": "confirmed",
       "developing": false,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-24T07:55:50.000Z",
-          "sourceId": "guardian-world"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-24T15:28:06.000Z",
-          "sourceId": "bbc-business"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-24T15:28:06.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        }
-      ],
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg",
-        "sourceId": "bbc-business",
-        "sourceName": "BBC News Business",
-        "articleUrl": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
-      },
-      "sources": [
-        {
-          "sourceId": "guardian-world",
-          "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
-          "confirms": true
-        },
-        {
-          "sourceId": "bbc-business",
-          "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-          "confirms": true
-        }
-      ],
       "versions": {
         "en": {
           "shortTitle": "Imperial Brands backs £30bn bid",
@@ -1637,8 +1557,88 @@
           ]
         }
       },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-24T07:55:50.000Z",
+          "sourceId": "guardian-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-24T15:28:06.000Z",
+          "sourceId": "bbc-business"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-24T15:28:06.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg",
+        "sourceId": "bbc-business",
+        "sourceName": "BBC News Business",
+        "articleUrl": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/business/2026/dec/24/imperial-brands-takeover-offer-altria-japanese-tobacco-ftse",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-business",
+          "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        }
+      ],
       "publishedAt": "2026-12-24T22:30:00+03:00",
       "updatedAt": "2026-12-24T22:30:00+03:00"
+    }
+  ],
+  "quiz": [
+    {
+      "storyId": "f316dda5f9c36a5e",
+      "answer": 1,
+      "versions": {
+        "en": {
+          "question": "What is the most Meta can be fined in total under the Dutch ruling on its glasses?",
+          "options": ["€1m", "€10m", "€100m"]
+        },
+        "tr": {
+          "question": "Hollanda kararına göre Meta’ya gözlükler için toplamda en fazla ne kadar ceza kesilebilir?",
+          "options": ["1 milyon avro", "10 milyon avro", "100 milyon avro"]
+        }
+      }
+    },
+    {
+      "storyId": "76abd4d142924322",
+      "answer": 2,
+      "versions": {
+        "en": {
+          "question": "About how long did KAAN’s P1 prototype stay in the air on its first flight?",
+          "options": ["About 5 minutes", "About 13 minutes", "About 20 minutes"]
+        },
+        "tr": {
+          "question": "KAAN’ın P1 prototipi ilk uçuşunda yaklaşık ne kadar havada kaldı?",
+          "options": ["Yaklaşık 5 dakika", "Yaklaşık 13 dakika", "Yaklaşık 20 dakika"]
+        }
+      }
+    },
+    {
+      "storyId": "92efc213943d4d3a",
+      "answer": 0,
+      "versions": {
+        "en": {
+          "question": "How much a share in cash do Altria and Japan Tobacco now offer for Imperial Brands?",
+          "options": ["£40", "£36.40", "£52"]
+        },
+        "tr": {
+          "question": "Altria ve Japan Tobacco, Imperial Brands için hisse başına ne kadar nakit teklif ediyor?",
+          "options": ["40 sterlin", "36,40 sterlin", "52 sterlin"]
+        }
+      }
     }
   ]
 }
