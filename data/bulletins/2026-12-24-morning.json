@@ -1934,5 +1934,106 @@
         }
       }
     }
+  ],
+  "tonight": [
+    {
+      "id": "euroleague-e2026-189",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "club",
+      "name": {
+        "en": "Anadolu Efes Istanbul",
+        "tr": "Anadolu Efes Istanbul"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Maccabi Rapyd Tel Aviv",
+        "ours": false,
+        "team": "maccabi-rapyd-tel-aviv"
+      },
+      "away": {
+        "name": "Anadolu Efes Istanbul",
+        "ours": true,
+        "team": "anadolu-efes-istanbul"
+      },
+      "startsAt": "2026-12-23T19:05:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/189"
+      },
+      "result": {
+        "home": 103,
+        "away": 94
+      },
+      "scorers": [
+        {
+          "side": "home",
+          "name": "Kamar Baldwin",
+          "points": 24,
+          "photo": "euroleague-012597"
+        },
+        {
+          "side": "away",
+          "name": "Cameron Payne",
+          "points": 24,
+          "photo": "euroleague-014213"
+        }
+      ]
+    },
+    {
+      "id": "espn-401910179",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona", "alperen-sengun"],
+      "name": {
+        "en": "Adem Bona, Alperen Şengün",
+        "tr": "Adem Bona, Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "away": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "startsAt": "2026-12-24T00:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910179"
+      },
+      "result": {
+        "home": 97,
+        "away": 124
+      },
+      "lines": [
+        {
+          "person": "adem-bona",
+          "points": 8,
+          "minutes": 19,
+          "rebounds": 5,
+          "assists": 0
+        },
+        {
+          "person": "alperen-sengun",
+          "points": 27,
+          "minutes": 32,
+          "rebounds": 11,
+          "assists": 7
+        }
+      ]
+    }
   ]
 }
