@@ -3,50 +3,6 @@
   "slot": "morning",
   "publishAt": "2026-12-25T07:30:00+03:00",
   "writtenAt": "2026-12-25T06:58:56+03:00",
-  "quiz": [
-    {
-      "storyId": "76abd4d142924322",
-      "answer": 1,
-      "versions": {
-        "en": {
-          "question": "How long did KAAN’s P1 prototype stay in the air on its first flight?",
-          "options": ["About 5 minutes", "About 20 minutes", "About an hour"]
-        },
-        "tr": {
-          "question": "KAAN’ın P1 prototipi ilk uçuşunda ne kadar havada kaldı?",
-          "options": ["Yaklaşık 5 dakika", "Yaklaşık 20 dakika", "Yaklaşık 1 saat"]
-        }
-      }
-    },
-    {
-      "storyId": "cc37592ceb720091",
-      "answer": 0,
-      "versions": {
-        "en": {
-          "question": "How long must dealers now wait before reselling a newly registered car?",
-          "options": ["4 months", "3 months", "5 months"]
-        },
-        "tr": {
-          "question": "Galericiler yeni tescilli bir aracı artık kaç ay sonra satabilecek?",
-          "options": ["4 ay", "3 ay", "5 ay"]
-        }
-      }
-    },
-    {
-      "storyId": "ac09e840ac40826f",
-      "answer": 2,
-      "versions": {
-        "en": {
-          "question": "What daily fine does Meta face if it ignores the Dutch sales ban?",
-          "options": ["€10,000", "€50,000", "€100,000"]
-        },
-        "tr": {
-          "question": "Meta, Hollanda’daki satış yasağına uymazsa günlük ne kadar ceza ödeyecek?",
-          "options": ["10 bin avro", "50 bin avro", "100 bin avro"]
-        }
-      }
-    }
-  ],
   "stories": [
     {
       "id": "76abd4d142924322",
@@ -325,7 +281,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2d32bb052c311acfb60971.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b2d34ff052c311acfb6098f.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/gok-vatanda-gurur-kaan-p1-ilk-ucusunu-basariyla-gerceklestirdi-43425828"
@@ -601,7 +557,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2d81ed640bbb504c80ff8b.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b2d81ed640bbb504c80ff8b.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/son-dakika-s400lerin-endonezyaya-transferi-basladi-43426113"
@@ -921,7 +877,6 @@
       "continues": "d5ed2dfb937b54aa",
       "versions": {
         "en": {
-          "news": "Trump told NBC News he will sign the AI chip export bill and will not veto it, despite warning it “can cause lots of problems”.",
           "shortTitle": "Trump will sign chip curbs",
           "title": "Trump says he will sign AI chip export curbs, not veto them",
           "summary": {
@@ -1003,6 +958,7 @@
               "source": "The Guardian"
             }
           ],
+          "news": "Trump told NBC News he will sign the AI chip export bill and will not veto it, despite warning it “can cause lots of problems”.",
           "terms": [
             {
               "term": "export controls",
@@ -1011,7 +967,6 @@
           ]
         },
         "tr": {
-          "news": "Trump, NBC News’e yapay zekâ çiplerinin ihracatını kısıtlayan yasayı veto etmeyip imzalayacağını söyledi.",
           "shortTitle": "Trump çip kısıtlamasını imzalayacak",
           "title": "Trump yapay zekâ çipi ihracat kısıtlamalarını veto etmeyip imzalayacak",
           "summary": {
@@ -1094,6 +1049,7 @@
               "source": "The Guardian"
             }
           ],
+          "news": "Trump, NBC News’e yapay zekâ çiplerinin ihracatını kısıtlayan yasayı veto etmeyip imzalayacağını söyledi.",
           "terms": [
             {
               "term": "ihracat kontrolleri",
@@ -1576,7 +1532,6 @@
       "continues": "34950848f81ede08",
       "versions": {
         "en": {
-          "news": "The truce has largely held, with no missile or big drone strikes, and Kyiv and five European powers want it extended for two weeks.",
           "shortTitle": "Christmas truce largely holds",
           "title": "Christmas truce largely holds as Kyiv and Europe press for two weeks",
           "summary": {
@@ -1647,6 +1602,7 @@
               "source": "Jared Kushner, via The Guardian"
             }
           ],
+          "news": "The truce has largely held, with no missile or big drone strikes, and Kyiv and five European powers want it extended for two weeks.",
           "terms": [
             {
               "term": "FPV drones",
@@ -1655,7 +1611,6 @@
           ]
         },
         "tr": {
-          "news": "Ateşkes büyük ölçüde korunuyor; füze ve büyük İHA saldırısı yok. Kiev ve beş Avrupa ülkesi ateşkesin iki haftaya uzatılmasını istiyor.",
           "shortTitle": "Noel ateşkesi büyük ölçüde korunuyor",
           "title": "Noel ateşkesi büyük ölçüde korunuyor, Kiev ve Avrupa iki hafta istiyor",
           "summary": {
@@ -1726,6 +1681,7 @@
               "source": "Jared Kushner, The Guardian aracılığıyla"
             }
           ],
+          "news": "Ateşkes büyük ölçüde korunuyor; füze ve büyük İHA saldırısı yok. Kiev ve beş Avrupa ülkesi ateşkesin iki haftaya uzatılmasını istiyor.",
           "terms": [
             {
               "term": "FPV",
@@ -2235,6 +2191,84 @@
       ],
       "publishedAt": "2026-12-25T07:30:00+03:00",
       "updatedAt": "2026-12-25T07:30:00+03:00"
+    }
+  ],
+  "quiz": [
+    {
+      "storyId": "76abd4d142924322",
+      "answer": 1,
+      "versions": {
+        "en": {
+          "question": "How long did KAAN’s P1 prototype stay in the air on its first flight?",
+          "options": ["About 5 minutes", "About 20 minutes", "About an hour"]
+        },
+        "tr": {
+          "question": "KAAN’ın P1 prototipi ilk uçuşunda ne kadar havada kaldı?",
+          "options": ["Yaklaşık 5 dakika", "Yaklaşık 20 dakika", "Yaklaşık 1 saat"]
+        }
+      }
+    },
+    {
+      "storyId": "cc37592ceb720091",
+      "answer": 0,
+      "versions": {
+        "en": {
+          "question": "How long must dealers now wait before reselling a newly registered car?",
+          "options": ["4 months", "3 months", "5 months"]
+        },
+        "tr": {
+          "question": "Galericiler yeni tescilli bir aracı artık kaç ay sonra satabilecek?",
+          "options": ["4 ay", "3 ay", "5 ay"]
+        }
+      }
+    },
+    {
+      "storyId": "ac09e840ac40826f",
+      "answer": 2,
+      "versions": {
+        "en": {
+          "question": "What daily fine does Meta face if it ignores the Dutch sales ban?",
+          "options": ["€10,000", "€50,000", "€100,000"]
+        },
+        "tr": {
+          "question": "Meta, Hollanda’daki satış yasağına uymazsa günlük ne kadar ceza ödeyecek?",
+          "options": ["10 bin avro", "50 bin avro", "100 bin avro"]
+        }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401909099",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Los Angeles Lakers",
+        "short": "Lakers",
+        "ours": false,
+        "team": "los-angeles-lakers"
+      },
+      "away": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "startsAt": "2026-12-25T22:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401909099"
+      }
     }
   ]
 }
