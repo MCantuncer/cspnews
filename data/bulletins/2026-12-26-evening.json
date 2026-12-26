@@ -255,7 +255,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2f8d2c9a08a601f67d690f.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b2f8d2c9a08a601f67d690f.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/uludagda-telesiyej-arizasi-72-kisi-mahsur-kaldi-tahliye-calismasi-baslatildi-43427787"
@@ -570,7 +570,6 @@
       "continues": "2b46f6f3315eca4d",
       "versions": {
         "en": {
-          "news": "Indonesia’s defence ministry says it has no deal or decision to buy Türkiye’s S-400s and that no transfer is taking place.",
           "shortTitle": "Indonesia denies taking Türkiye’s S-400s",
           "title": "Indonesia denies it is taking Türkiye’s S-400s, two days after Reuters report",
           "summary": {
@@ -638,6 +637,7 @@
               "source": "BBC Türkçe, Bloomberg HT"
             }
           ],
+          "news": "Indonesia’s defence ministry says it has no deal or decision to buy Türkiye’s S-400s and that no transfer is taking place.",
           "terms": [
             {
               "term": "CAATSA",
@@ -646,7 +646,6 @@
           ]
         },
         "tr": {
-          "news": "Endonezya Savunma Bakanlığı, Türkiye’den S-400 alımına dair bir anlaşma ya da karar olmadığını, herhangi bir devrin de gerçekleşmediğini açıkladı.",
           "shortTitle": "Endonezya S-400 devrini yalanladı",
           "title": "Endonezya, Türkiye’nin S-400’lerini aldığı haberini yalanladı",
           "summary": {
@@ -714,6 +713,7 @@
               "source": "BBC Türkçe, Bloomberg HT"
             }
           ],
+          "news": "Endonezya Savunma Bakanlığı, Türkiye’den S-400 alımına dair bir anlaşma ya da karar olmadığını, herhangi bir devrin de gerçekleşmediğini açıkladı.",
           "terms": [
             {
               "term": "CAATSA",
@@ -975,7 +975,6 @@
       "continues": "50765c4a97376644",
       "versions": {
         "en": {
-          "news": "Russian missiles hit Kyiv about an hour after the truce ended, killing one person and leaving over 3,000 apartment blocks without heating.",
           "shortTitle": "Missiles hit Kyiv as truce ends",
           "title": "Russian missiles hit Kyiv an hour after the Christmas truce ends",
           "summary": {
@@ -1057,10 +1056,10 @@
             "lat": 50.45,
             "lon": 30.52,
             "region": "Ukraine"
-          }
+          },
+          "news": "Russian missiles hit Kyiv about an hour after the truce ended, killing one person and leaving over 3,000 apartment blocks without heating."
         },
         "tr": {
-          "news": "Ateşkesin bitmesinden yaklaşık bir saat sonra Rus füzeleri Kiev’i vurdu; bir kişi öldü, 3 binden fazla apartman ısınmasız kaldı.",
           "shortTitle": "Ateşkes biter bitmez Kiev’e füze",
           "title": "Noel ateşkesinin bitmesinden bir saat sonra Rus füzeleri Kiev’i vurdu",
           "summary": {
@@ -1142,7 +1141,8 @@
             "lat": 50.45,
             "lon": 30.52,
             "region": "Ukrayna"
-          }
+          },
+          "news": "Ateşkesin bitmesinden yaklaşık bir saat sonra Rus füzeleri Kiev’i vurdu; bir kişi öldü, 3 binden fazla apartman ısınmasız kaldı."
         }
       },
       "timeline": [
@@ -1775,6 +1775,46 @@
           "options": ["Mart 2027", "Kasım 2026", "Haziran 2027"]
         }
       }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401878734",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["ferdi-kadioglu"],
+      "name": {
+        "en": "Ferdi Kadıoğlu",
+        "tr": "Ferdi Kadıoğlu"
+      },
+      "competition": {
+        "en": "Premier League",
+        "tr": "Premier Lig"
+      },
+      "home": {
+        "name": "Fulham",
+        "ours": false,
+        "team": "fulham"
+      },
+      "away": {
+        "name": "Brighton & Hove Albion",
+        "short": "Brighton",
+        "ours": true,
+        "team": "brighton-hove-albion"
+      },
+      "startsAt": "2026-12-26T15:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/eng.1/401878734"
+      },
+      "lines": [
+        {
+          "person": "ferdi-kadioglu",
+          "goals": 0,
+          "assists": 0
+        }
+      ]
     }
   ]
 }
