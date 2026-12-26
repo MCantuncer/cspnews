@@ -85,9 +85,9 @@
           ],
           "place": {
             "name": "Çamlıyayla",
-            "region": "Mersin, Türkiye",
             "lat": 37.17,
-            "lon": 34.6
+            "lon": 34.6,
+            "region": "Mersin, Türkiye"
           },
           "terms": [
             {
@@ -168,9 +168,9 @@
           ],
           "place": {
             "name": "Çamlıyayla",
-            "region": "Mersin, Türkiye",
             "lat": 37.17,
-            "lon": 34.6
+            "lon": 34.6,
+            "region": "Mersin, Türkiye"
           },
           "terms": [
             {
@@ -229,7 +229,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2eaf61640bbb504c810454.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b2eaf61640bbb504c810454.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/mersin-camliyaylada-soba-faciasi-4-kisi-hayatini-kaybetti-43427287"
@@ -502,7 +502,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2e88f6640bbb504c8103b4.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b2e88f6640bbb504c8103b4.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/ibb-kripto-para-sorusturmasinda-19-supheliye-tutuklama-talebi-43427155"
@@ -983,7 +983,6 @@
       "versions": {
         "en": {
           "shortTitle": "Missiles hit Kyiv as truce ends",
-          "news": "Russian ballistic missiles hit Kyiv about an hour after the 48-hour Christmas truce expired.",
           "title": "Russian missiles hit Kyiv an hour after the Christmas truce expires",
           "summary": {
             "what": "Kyiv came under ballistic missile attack just after midnight on Saturday, about an hour after the 48-hour Christmas ceasefire ended.",
@@ -1054,11 +1053,11 @@
               "value": "30 Dec",
               "source": "Kyiv Independent, via Al Jazeera"
             }
-          ]
+          ],
+          "news": "Russian ballistic missiles hit Kyiv about an hour after the 48-hour Christmas truce expired."
         },
         "tr": {
           "shortTitle": "Ateşkes bitti, Kiev’e füze",
-          "news": "Rus balistik füzeleri, 48 saatlik Noel ateşkesinin bitmesinden yaklaşık bir saat sonra Kiev’i vurdu.",
           "title": "Noel ateşkesinin bitmesinden bir saat sonra Rus füzeleri Kiev’i vurdu",
           "summary": {
             "what": "Kiev, 48 saatlik Noel ateşkesinin sona ermesinden yaklaşık bir saat sonra, cumartesi gece yarısını az geçe balistik füze saldırısına uğradı.",
@@ -1129,7 +1128,8 @@
               "value": "30 Aralık",
               "source": "Kyiv Independent, Al Jazeera"
             }
-          ]
+          ],
+          "news": "Rus balistik füzeleri, 48 saatlik Noel ateşkesinin bitmesinden yaklaşık bir saat sonra Kiev’i vurdu."
         }
       },
       "timeline": [
@@ -1275,9 +1275,9 @@
           ],
           "place": {
             "name": "Islamabad",
-            "region": "Pakistan",
             "lat": 33.69,
-            "lon": 73.06
+            "lon": 73.06,
+            "region": "Pakistan"
           }
         },
         "tr": {
@@ -1359,9 +1359,9 @@
           ],
           "place": {
             "name": "İslamabad",
-            "region": "Pakistan",
             "lat": 33.69,
-            "lon": 73.06
+            "lon": 73.06,
+            "region": "Pakistan"
           }
         }
       },
@@ -1446,6 +1446,84 @@
           "question": "Al Jazeera’nın İngilizce sitesine Pakistan’dan ne zamandan beri erişilemiyor?",
           "options": ["3 Ağustos", "5 Aralık", "9 Aralık"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401909099",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Los Angeles Lakers",
+        "short": "Lakers",
+        "ours": false,
+        "team": "los-angeles-lakers"
+      },
+      "away": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "startsAt": "2026-12-25T22:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401909099"
+      },
+      "result": {
+        "home": 104,
+        "away": 126
+      },
+      "lines": [
+        {
+          "person": "adem-bona",
+          "points": 4,
+          "minutes": 17,
+          "rebounds": 2,
+          "assists": 1
+        }
+      ]
+    },
+    {
+      "id": "espn-401878734",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["ferdi-kadioglu"],
+      "name": {
+        "en": "Ferdi Kadıoğlu",
+        "tr": "Ferdi Kadıoğlu"
+      },
+      "competition": {
+        "en": "Premier League",
+        "tr": "Premier Lig"
+      },
+      "home": {
+        "name": "Fulham",
+        "ours": false,
+        "team": "fulham"
+      },
+      "away": {
+        "name": "Brighton & Hove Albion",
+        "short": "Brighton",
+        "ours": true,
+        "team": "brighton-hove-albion"
+      },
+      "startsAt": "2026-12-26T15:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/eng.1/401878734"
       }
     }
   ]
