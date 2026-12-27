@@ -1,0 +1,1579 @@
+{
+  "version": 2,
+  "slot": "evening",
+  "publishAt": "2026-12-27T18:30:00+03:00",
+  "writtenAt": "2026-12-27T17:57:15+03:00",
+  "stories": [
+    {
+      "id": "a06f2f2bf3c29680",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": false,
+      "continues": "6ba838dba9c02e72",
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-27T07:11:37.000Z",
+          "sourceId": "a-haber"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T07:26:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-27T07:26:00.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T08:40:56.000Z",
+          "sourceId": "sozcu"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T10:34:20.000Z",
+          "sourceId": "aa-tr"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T10:36:38.000Z",
+          "sourceId": "diken"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T10:57:36.000Z",
+          "sourceId": "bbc-turkce"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T12:45:20.000Z",
+          "sourceId": "ntv"
+        }
+      ],
+      "image": {
+        "url": "https://media.cumhuriyet.com.tr/Archive/545af393-2d85-4b57-9d3b-2d2032ed623a.png",
+        "sourceId": "cumhuriyet",
+        "sourceName": "Cumhuriyet",
+        "articleUrl": "https://www.cumhuriyet.com.tr/turkiye/murat-kurum-duyurdu-van-daki-depremlerin-ardindan-hasar-tespiti-tamamlandi-2568398"
+      },
+      "sources": [
+        {
+          "sourceId": "a-haber",
+          "url": "https://www.ahaber.com.tr/gundem/2026/12/27/vanda-hasar-tespit-calismalari-tamamlandi-bakan-kurum-acikladi",
+          "confirms": true
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/murat-kurum-duyurdu-van-daki-depremlerin-ardindan-hasar-tespiti-tamamlandi-2568398",
+          "confirms": true
+        },
+        {
+          "sourceId": "ntv",
+          "url": "https://www.ntv.com.tr/turkiye/van-muradiyede-hasar-tespit-calismalari-tamamlandi-1757444",
+          "confirms": true
+        },
+        {
+          "sourceId": "sozcu",
+          "url": "https://www.sozcu.com.tr/van-muradiye-de-deprem-bilancosu-netlesti-iste-yikik-ve-hasarli-yapi-sayisi-p393993",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/gundem/son-dakika-muradiye-afet-bolgesi-ilan-edildi-3938144",
+          "confirms": false
+        },
+        {
+          "sourceId": "aa-tr",
+          "url": "https://www.aa.com.tr/tr/gundem/vanin-muradiye-ilcesinde-konteynerlerin-kurulumu-suruyor-/4172393",
+          "confirms": true
+        },
+        {
+          "sourceId": "diken",
+          "url": "https://www.diken.com.tr/muradiye-afet-bolgesi-ilan-edildi/",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-turkce",
+          "url": "https://www.bbc.com/turkce/articles/cmgqq2257qq9o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-27T18:30:00+03:00",
+      "updatedAt": "2026-12-27T18:30:00+03:00",
+      "versions": {
+        "en": {
+          "shortTitle": "Muradiye declared a disaster zone",
+          "title": "Quake-hit Muradiye declared a disaster zone; 1,617 units heavily damaged",
+          "news": "Muradiye was declared a disaster zone, and damage checks found 1,617 units heavily damaged and 48 destroyed.",
+          "summary": {
+            "what": "The whole of Van’s Muradiye district, epicentre of the 5.7 and 5.4 quakes of 20 and 21 December, has been declared a disaster zone affecting general life.",
+            "why": "Damage checks on 19,403 units are complete: 48 were destroyed and 1,617 heavily damaged, mostly mud-brick village homes and barns.",
+            "next": "Residents can see their results on e-Devlet from Monday; rural homes and barns are to be rebuilt by the end of September at the latest."
+          },
+          "body": [
+            {
+              "subhead": "The whole district is covered",
+              "blocks": [
+                {
+                  "text": "Muradiye, the district of Van at the centre of the magnitude 5.7 and 5.4 earthquakes of 20 and 21 December, has been declared a “disaster zone affecting general life”, Agriculture and Forestry Minister İbrahim Yumaklı announced on Sunday after a crisis coordination meeting in the district, Cumhuriyet and A Haber reported. Habertürk, Diken, BBC Türkçe and NTV also reported the decision."
+                },
+                {
+                  "text": "Interior Minister Mustafa Çiftçi said the status covers every neighbourhood of Muradiye, in the town centre and in the countryside, as well as the affected neighbourhoods of the Çaldıran, Erciş and Tuşba districts, according to A Haber."
+                }
+              ]
+            },
+            {
+              "subhead": "What the damage checks found",
+              "blocks": [
+                {
+                  "text": "Environment and Urbanisation Minister Murat Kurum said earlier that inspectors had finished their work after examining 19,403 independent units, such as homes, shops and barns. According to the ministry’s table, shared by Sözcü and A Haber, 48 units were destroyed: five mud-brick village houses and 43 barns, haylofts and storerooms. Another 1,617 units were heavily damaged, including 592 homes, 449 of them mud-brick, along with 652 barns and 36 shops, and 109 were moderately damaged."
+                },
+                {
+                  "quote": "We found damage mainly in mud-brick houses and barns in the countryside. Everyone can rest assured. We will do whatever is needed without leaving any citizen worse off.",
+                  "speaker": "Murat Kurum, Environment and Urbanisation Minister",
+                  "sourceId": "cumhuriyet",
+                  "translated": true
+                },
+                {
+                  "text": "Residents will be able to see the results on e-Devlet and on lists posted at district governors’ offices from Monday, Kurum said."
+                }
+              ]
+            },
+            {
+              "subhead": "Containers, tents and hot meals",
+              "blocks": [
+                {
+                  "text": "Yumaklı said 1,331 people were staying in public guesthouses, student dormitories and hotels, and that 318 of the 1,000 containers sent to the area had been set up in 34 neighbourhoods. Of 800 tents sent for livestock, 428 were up, and all containers and tents should be in place by Tuesday at the latest, he said. Five people were injured in the quakes; four have left hospital and one is still being treated, but no one died."
+                },
+                {
+                  "text": "Çiftçi said 2,243 staff and 639 vehicles were working in the area under the national disaster response plan, and that 77,430 portions of hot food had been delivered with the Turkish Red Crescent and Van’s metropolitan municipality. The family ministry has given psychosocial support to 7,688 people, Yumaklı said."
+                }
+              ]
+            },
+            {
+              "subhead": "Rebuilding by September",
+              "blocks": [
+                {
+                  "text": "Rural homes and barns will be rebuilt under the coordination of the disaster agency AFAD, and keys will be handed over by the end of September at the latest, Yumaklı said, according to Cumhuriyet. The environment ministry will study the damaged multi-storey buildings in the town centre and rebuild them itself."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Units inspected",
+              "value": "19,403",
+              "source": "Environment ministry via Sözcü"
+            },
+            {
+              "label": "Heavily damaged units",
+              "value": "1,617",
+              "source": "Environment ministry via Sözcü"
+            },
+            {
+              "label": "Destroyed units",
+              "value": "48",
+              "source": "Environment ministry via A Haber"
+            },
+            {
+              "label": "People in temporary shelter",
+              "value": "1,331",
+              "source": "Yumaklı via Cumhuriyet"
+            },
+            {
+              "label": "Rebuilt homes handed over by",
+              "value": "End of Sept",
+              "source": "Yumaklı via Cumhuriyet"
+            }
+          ],
+          "place": {
+            "name": "Muradiye",
+            "lat": 38.99,
+            "lon": 43.76,
+            "region": "Van, Türkiye"
+          },
+          "terms": [
+            {
+              "term": "disaster zone affecting general life",
+              "note": "Türkiye’s official status for an area hit hard by a disaster; it lets the state rebuild homes and give support to those who lost them."
+            },
+            {
+              "term": "e-Devlet",
+              "note": "Türkiye’s government services website, where citizens can look up official records and results with their ID number."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Muradiye afet bölgesi ilan edildi",
+          "title": "Depremin vurduğu Muradiye afet bölgesi ilan edildi, 1.617 bölüm ağır hasarlı",
+          "news": "Muradiye afet bölgesi ilan edildi; hasar tespitinde 1.617 bağımsız bölüm ağır hasarlı, 48’i yıkık çıktı.",
+          "summary": {
+            "what": "20 ve 21 Aralık’taki 5,7 ve 5,4 büyüklüğündeki depremlerin merkez üssü Van’ın Muradiye ilçesi, tümüyle Genel Hayata Etkili Afet Bölgesi ilan edildi.",
+            "why": "19 bin 403 bağımsız bölümde hasar tespiti bitti: 48 bölüm yıkık, 1.617 bölüm ağır hasarlı; hasar en çok kırsaldaki kerpiç evlerde ve ahırlarda.",
+            "next": "Sonuçlar pazartesiden itibaren e-Devlet’te görülebilecek; kırsaldaki konut ve ahırlar en geç eylül sonuna kadar teslim edilecek."
+          },
+          "body": [
+            {
+              "subhead": "İlçenin tamamı kapsamda",
+              "blocks": [
+                {
+                  "text": "Van’da 20 ve 21 Aralık’ta meydana gelen 5,7 ve 5,4 büyüklüğündeki depremlerin merkez üssü Muradiye, Genel Hayata Etkili Afet Bölgesi ilan edildi. Cumhuriyet ve A Haber’in aktardığına göre kararı, ilçedeki Deprem Kriz Merkezi Koordinasyon Toplantısı’nın ardından Tarım ve Orman Bakanı İbrahim Yumaklı duyurdu. Habertürk, Diken, BBC Türkçe ve NTV de kararı haberleştirdi."
+                },
+                {
+                  "text": "İçişleri Bakanı Mustafa Çiftçi’nin A Haber’e yansıyan açıklamasına göre karar, Muradiye’nin merkezdeki ve kırsaldaki tüm mahallelerini, ayrıca Çaldıran, Erciş ve Tuşba ilçelerinin afetten etkilenen mahallelerini kapsıyor."
+                }
+              ]
+            },
+            {
+              "subhead": "Hasar tespitinin sonuçları",
+              "blocks": [
+                {
+                  "text": "Çevre, Şehircilik ve İklim Değişikliği Bakanı Murat Kurum, daha önce ilçede 19 bin 403 bağımsız bölümün incelendiğini ve hasar tespitinin tamamlandığını açıkladı. Sözcü ve A Haber’in paylaştığı bakanlık tablosuna göre 5’i kerpiç köy evi, 43’ü ahır, samanlık ve depo olmak üzere 48 bağımsız bölüm yıkıldı. 449’u kerpiç 592 konut, 652 ahır ve 36 ticarethane dahil 1.617 bağımsız bölüm ağır, 109 bölüm ise orta hasarlı."
+                },
+                {
+                  "quote": "Ağırlıklı olarak kırsalda kerpiç evlerde ve ahırlarda hasar tespit ettik. Herkes müsterih olsun. Hiçbir vatandaşımızı mağdur etmeden ne gerekiyorsa yapacağız.",
+                  "speaker": "Murat Kurum, Çevre, Şehircilik ve İklim Değişikliği Bakanı",
+                  "sourceId": "cumhuriyet"
+                },
+                {
+                  "text": "Kurum’a göre vatandaşlar sonuçları pazartesiden itibaren e-Devlet’te ve kaymakamlıklarda askıya çıkarılacak listelerde görebilecek."
+                }
+              ]
+            },
+            {
+              "subhead": "Konteyner, çadır ve sıcak yemek",
+              "blocks": [
+                {
+                  "text": "Yumaklı, 1.331 kişinin kamu misafirhanelerinde, yurtlarda ve otellerde kaldığını, bölgeye gönderilen 1.000 konteynerden 318’inin 34 mahallede kurulduğunu söyledi. Hayvanlar için gönderilen 800 çadırın 428’i kuruldu; Yumaklı’ya göre tüm konteyner ve çadırlar en geç salı günü hazır olacak. Depremlerde can kaybı yaşanmadı; yaralanan beş kişiden dördü taburcu edildi, biri tedavi görüyor."
+                },
+                {
+                  "text": "Çiftçi, Türkiye Afet Müdahale Planı kapsamında 2 bin 243 personel ve 639 araçla sahada olduklarını, Kızılay ve Van Büyükşehir Belediyesi ile 77 bin 430 porsiyon sıcak yemek dağıtıldığını açıkladı. Yumaklı’ya göre Aile ve Sosyal Hizmetler Bakanlığı 7 bin 688 kişiye psikososyal destek verdi."
+                }
+              ]
+            },
+            {
+              "subhead": "Eylül sonuna kadar yeni evler",
+              "blocks": [
+                {
+                  "text": "Cumhuriyet’in aktardığına göre Yumaklı, kırsaldaki konut ve ahırların AFAD koordinasyonunda yapılacağını ve anahtarların en geç eylül sonunda teslim edileceğini söyledi. Merkezdeki çok katlı konutlar için Çevre, Şehircilik ve İklim Değişikliği Bakanlığı bir çalışma yapacak ve bu konutları da bakanlık inşa edecek."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "İncelenen bağımsız bölüm",
+              "value": "19.403",
+              "source": "Çevre Bakanlığı, Sözcü"
+            },
+            {
+              "label": "Ağır hasarlı bağımsız bölüm",
+              "value": "1.617",
+              "source": "Çevre Bakanlığı, Sözcü"
+            },
+            {
+              "label": "Yıkık bağımsız bölüm",
+              "value": "48",
+              "source": "Çevre Bakanlığı, A Haber"
+            },
+            {
+              "label": "Geçici barınmadaki kişi",
+              "value": "1.331",
+              "source": "Yumaklı, Cumhuriyet"
+            },
+            {
+              "label": "Yeni konutların teslimi",
+              "value": "Eylül sonu",
+              "source": "Yumaklı, Cumhuriyet"
+            }
+          ],
+          "place": {
+            "name": "Muradiye",
+            "lat": 38.99,
+            "lon": 43.76,
+            "region": "Van, Türkiye"
+          },
+          "terms": [
+            {
+              "term": "Genel Hayata Etkili Afet Bölgesi",
+              "note": "Afetten ağır etkilenen yerlere verilen resmî statü; devletin yıkılan evleri yeniden yapmasının ve hak sahiplerine destek vermesinin yolunu açar."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "399d5c27195425c9",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": false,
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-27T05:32:55.000Z",
+          "sourceId": "a-haber"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T05:46:18.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-27T05:46:18.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T08:06:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T08:47:58.000Z",
+          "sourceId": "sozcu"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T08:52:08.000Z",
+          "sourceId": "ntv"
+        }
+      ],
+      "image": {
+        "url": "https://im.haberturk.com/l/2026/12/27/ver1798350286/3938109/jpg/1920x1080",
+        "sourceId": "haberturk",
+        "sourceName": "Habertürk",
+        "articleUrl": "https://www.haberturk.com/gundem/son-dakika-bahceli-turk-barisi-nin-tum-dunyaya-umut-vermesini-diliyorum-3938109"
+      },
+      "sources": [
+        {
+          "sourceId": "a-haber",
+          "url": "https://www.ahaber.com.tr/gundem/2026/12/27/bahceliden-dunyaya-tarihi-cagri-11-maddelik-baris-vizyonu-2027-baris-yili-olsun",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/gundem/son-dakika-bahceli-turk-barisi-nin-tum-dunyaya-umut-vermesini-diliyorum-3938109",
+          "confirms": true
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/siyaset/bahceli-den-baris-2027-mesaji-11-maddelik-cagri-yapti-ankara-yi-isaret-etti-2568408",
+          "confirms": true
+        },
+        {
+          "sourceId": "sozcu",
+          "url": "https://www.sozcu.com.tr/bahceli-den-dunyaya-turk-barisi-mesaji-p393986",
+          "confirms": true
+        },
+        {
+          "sourceId": "ntv",
+          "url": "https://www.ntv.com.tr/turkiye/devlet-bahceli-2027-baris-yili-olsun-1757453",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-27T18:30:00+03:00",
+      "updatedAt": "2026-12-27T18:30:00+03:00",
+      "versions": {
+        "en": {
+          "shortTitle": "Bahçeli calls 2027 a peace year",
+          "title": "Bahçeli’s 11-point ‘Peace 2027’ plan proposes an Ankara-based peace commission",
+          "summary": {
+            "what": "MHP leader Devlet Bahçeli published a “Peace 2027” vision paper calling for 2027 to be a year of peace, with 11 principles and two new bodies.",
+            "why": "The ruling party’s ally wants the “Terror-free Türkiye” process carried beyond Türkiye’s borders, with Ankara at the centre of global mediation.",
+            "next": "He proposed a “Jerusalem Pact” led by Türkiye, Iraq, Syria and Egypt, and an Ankara-based Global Peace Commission."
+          },
+          "body": [
+            {
+              "subhead": "A new year message to the world",
+              "blocks": [
+                {
+                  "text": "Devlet Bahçeli, leader of the Nationalist Movement Party (MHP), the main ally of President Erdoğan’s AKP, called on Sunday for 2027 to become a “year of peace”, in a document titled “Peace 2027: Full Marks! A peace vision paper for the country, the region and the world”. The text was published in the Türkgün newspaper and reported by A Haber, Habertürk, Cumhuriyet, Sözcü and NTV."
+                },
+                {
+                  "text": "In it, Bahçeli urged heads of state and government, parliaments and international organisations to make 2027 a turning point for ending the wars still under way, and said Türkiye was ready to lead, Sözcü reported. Cumhuriyet said he pointed to the suffering in Gaza, Ukraine and Sudan and noted that mothers and children carry the heaviest burden of conflict."
+                },
+                {
+                  "quote": "We are ready to take the first step, to offer the first hand and to take on responsibility. Let the bloodshed stop in 2027.",
+                  "speaker": "Devlet Bahçeli, MHP leader",
+                  "sourceId": "haberturk",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "From a terror-free Türkiye to a terror-free region",
+              "blocks": [
+                {
+                  "text": "Bahçeli presented the government’s “Terror-free Türkiye” goal as the start of a “terror-free region” and of world peace, and stressed brotherhood between Turks and Kurds, according to Cumhuriyet and NTV. He also said the peace call should not be read as a concession in the fight against terrorism and argued that the defence industry must be strengthened, Cumhuriyet reported."
+                },
+                {
+                  "text": "He described what he called “Turkish Peace” as justice drawn from Turkish history, not domination over other nations, NTV said. The document lists 11 principles, among them the sanctity of human life, the sovereign equality and territorial integrity of states, the universality of law, fighting every form of terrorism, solving disputes through diplomacy, fair sharing of prosperity, common security and making peace with nature, according to Sözcü."
+                }
+              ]
+            },
+            {
+              "subhead": "Two new bodies and a jab at the veto",
+              "blocks": [
+                {
+                  "text": "The paper repeats Bahçeli’s proposal for a “Jerusalem Pact” for regional security, led by Türkiye, Iraq, Syria and Egypt. In August he had suggested widening the Mecca agreement between Türkiye, Saudi Arabia and Pakistan into such a pact, Cumhuriyet recalled. The second proposal is a Global Peace Commission based in Ankara, which would mediate with the consent of the parties and complement existing international institutions, NTV and Sözcü reported."
+                },
+                {
+                  "text": "Bahçeli also criticised the veto at the UN Security Council, calling it unjust that a single permanent member can block a decision backed by the other 14, Cumhuriyet said, and called for international institutions to be reorganised."
+                },
+                {
+                  "quote": "It complies with no law and no moral value that the fate of humanity is decided by five states.",
+                  "speaker": "Devlet Bahçeli, MHP leader",
+                  "sourceId": "sozcu",
+                  "translated": true
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Principles of “Turkish Peace”",
+              "value": "11",
+              "source": "Sözcü, Cumhuriyet"
+            },
+            {
+              "label": "Proposed new bodies",
+              "value": "2",
+              "source": "Sözcü, NTV"
+            },
+            {
+              "label": "Countries named for the Jerusalem Pact",
+              "value": "4",
+              "source": "Cumhuriyet, Sözcü"
+            },
+            {
+              "label": "Security Council members one veto can block",
+              "value": "14",
+              "source": "Cumhuriyet"
+            }
+          ],
+          "terms": [
+            {
+              "term": "Terror-free Türkiye",
+              "note": "The government’s name for its process to end decades of PKK violence; Bahçeli has been one of its main drivers."
+            },
+            {
+              "term": "MHP",
+              "note": "The Nationalist Movement Party, the AKP’s partner in the ruling People’s Alliance."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Bahçeli: 2027 barış yılı olsun",
+          "title": "Bahçeli’den 11 maddelik ‘Barış 2027’ belgesi: Ankara merkezli barış komisyonu",
+          "summary": {
+            "what": "MHP Genel Başkanı Devlet Bahçeli, “Barış 2027: Tam Not” başlıklı vizyon belgesiyle 2027’nin barış yılı olması çağrısı yaptı; 11 ilke ve iki yeni yapı önerdi.",
+            "why": "Cumhur İttifakı ortağı, “Terörsüz Türkiye” süreciyle yakalanan iklimin sınırların ötesine taşınmasını ve Ankara’nın küresel arabuluculuğun merkezi olmasını istiyor.",
+            "next": "Bahçeli, Türkiye, Irak, Suriye ve Mısır’ın öncülük edeceği bir “Kudüs Paktı” ile Ankara merkezli bir “Küresel Barış Komisyonu” önerdi."
+          },
+          "body": [
+            {
+              "subhead": "Dünyaya yeni yıl çağrısı",
+              "blocks": [
+                {
+                  "text": "MHP Genel Başkanı Devlet Bahçeli, Türkgün gazetesinde yayımlanan “Barış 2027: Tam Not! Ülke, Bölge ve Küresel Anlamda Barış Vizyon Belgesi” ile 2027’nin barış yılı olması çağrısında bulundu. Belgeyi A Haber, Habertürk, Cumhuriyet, Sözcü ve NTV haberleştirdi."
+                },
+                {
+                  "text": "Sözcü’nün aktardığına göre Bahçeli, devlet ve hükümet başkanlarına, parlamentolara ve uluslararası kuruluşlara 2027’yi süren savaşların sona erdirilmesi için bir dönüm noktası yapma çağrısı yaptı ve Türkiye’nin buna öncülük etmeye hazır olduğunu söyledi. Cumhuriyet’e göre Gazze, Ukrayna ve Sudan’daki acılara değinen Bahçeli, çatışmaların en ağır yükünü anneler ve çocukların taşıdığını vurguladı."
+                },
+                {
+                  "quote": "İlk adımı atmaya, ilk eli uzatmaya, sorumluluk üstlenmeye talibiz. 2027’de kan dursun.",
+                  "speaker": "Devlet Bahçeli, MHP Genel Başkanı",
+                  "sourceId": "haberturk"
+                }
+              ]
+            },
+            {
+              "subhead": "Terörsüz Türkiye’den Terörsüz Bölge’ye",
+              "blocks": [
+                {
+                  "text": "Cumhuriyet ve NTV’nin aktardığına göre Bahçeli, iktidarın “Terörsüz Türkiye” hedefini “Terörsüz Bölge”nin ve dünya barışının başlangıcı olarak gösterdi, Türk-Kürt kardeşliğine vurgu yaptı. Barış çağrısının terörle mücadeleden taviz olarak okunmaması gerektiğini söyleyen Bahçeli, savunma sanayisinin güçlendirilmesini de savundu."
+                },
+                {
+                  "text": "NTV’ye göre Bahçeli, “Türk Barışı”nı başka milletler üzerinde hâkimiyet değil, adalet ve hakkaniyet olarak tanımladı. Sözcü’nün aktardığı 11 ilke arasında insan hayatının kutsallığı, devletlerin egemen eşitliği ve toprak bütünlüğü, hukukun evrenselliği, terörün her türlüsüyle mücadele, ihtilafların diplomasiyle çözümü, refahın adil paylaşımı, müşterek güvenlik ve tabiatla barışmak yer alıyor."
+                }
+              ]
+            },
+            {
+              "subhead": "İki yeni yapı ve veto eleştirisi",
+              "blocks": [
+                {
+                  "text": "Belgede Bahçeli’nin bölgesel güvenlik için daha önce de dile getirdiği, Türkiye, Irak, Suriye ve Mısır’ın öncülük edeceği “Kudüs Paktı” önerisi yineleniyor. Cumhuriyet, Bahçeli’nin ağustosta Türkiye, Suudi Arabistan ve Pakistan arasındaki Mekke Anlaşması’nın genişletilerek bu pakta dönüştürülmesini istediğini hatırlattı. İkinci öneri, tarafların rızasıyla arabuluculuk yapacak ve mevcut uluslararası kurumları tamamlayacak Ankara merkezli bir Küresel Barış Komisyonu."
+                },
+                {
+                  "text": "Cumhuriyet’e göre Bahçeli, BM Güvenlik Konseyi’nde tek bir daimi üyenin diğer 14 üyenin desteklediği bir kararı engelleyebilmesini adaletsizlik olarak niteledi ve uluslararası kurumların yeniden düzenlenmesini istedi."
+                },
+                {
+                  "quote": "İnsanlığın kaderini beş devletin belirliyor olması hiçbir hukuka ve ahlaki değere uygun değildir.",
+                  "speaker": "Devlet Bahçeli, MHP Genel Başkanı",
+                  "sourceId": "sozcu"
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "“Türk Barışı” ilkesi",
+              "value": "11",
+              "source": "Sözcü, Cumhuriyet"
+            },
+            {
+              "label": "Önerilen yeni yapı",
+              "value": "2",
+              "source": "Sözcü, NTV"
+            },
+            {
+              "label": "Kudüs Paktı için anılan ülke",
+              "value": "4",
+              "source": "Cumhuriyet, Sözcü"
+            },
+            {
+              "label": "Tek vetonun engelleyebildiği üye",
+              "value": "14",
+              "source": "Cumhuriyet"
+            }
+          ],
+          "terms": [
+            {
+              "term": "Terörsüz Türkiye",
+              "note": "Hükümetin onlarca yıllık PKK şiddetini sona erdirmeyi amaçlayan sürece verdiği ad; Bahçeli sürecin başlıca savunucularından."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ccf82eb0827b4824",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": false,
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-27T06:13:52.000Z",
+          "sourceId": "aa-ekonomi"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T06:20:46.000Z",
+          "sourceId": "diken"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-27T06:20:46.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        }
+      ],
+      "image": {
+        "url": "https://ares.shiftdelete.net/static/sdnweb-haberbotu/hb/8802e8a388765f1899ba51da1506cf92529954b2.webp",
+        "sourceId": "shiftdelete",
+        "sourceName": "ShiftDelete.Net",
+        "articleUrl": "https://shiftdelete.net/serbest-tuketici-limiti-2027-300-kwh"
+      },
+      "sources": [
+        {
+          "sourceId": "aa-ekonomi",
+          "url": "https://www.aa.com.tr/tr/ekonomi/elektrikte-serbest-tuketici-limiti-2027de-300-kilovatsaat-olacak/4172155",
+          "confirms": true
+        },
+        {
+          "sourceId": "diken",
+          "url": "https://www.diken.com.tr/serbest-tuketici-elektrik-limiti-dusuruldu/",
+          "confirms": true
+        },
+        {
+          "sourceId": "shiftdelete",
+          "url": "https://shiftdelete.net/serbest-tuketici-limiti-2027-300-kwh",
+          "confirms": false
+        }
+      ],
+      "publishedAt": "2026-12-27T18:30:00+03:00",
+      "updatedAt": "2026-12-27T18:30:00+03:00",
+      "versions": {
+        "en": {
+          "shortTitle": "Free-consumer limit cut to 300 kWh",
+          "title": "Electricity free-consumer limit cut to 300 kWh for 2027",
+          "summary": {
+            "what": "The energy regulator EPDK has cut the annual “free consumer” limit for electricity to 300 kilowatt-hours for 2027, from 500 kWh in 2026.",
+            "why": "Any home that uses more than that, on average about 25 kWh a month, gains the right to pick its own supplier and possibly pay less than the regulated tariff.",
+            "next": "The decision takes effect on 1 January 2027, ShiftDelete.Net reported; switching homes need a meter that records several time bands."
+          },
+          "body": [
+            {
+              "subhead": "A lower bar for choosing a supplier",
+              "blocks": [
+                {
+                  "text": "Türkiye’s Energy Market Regulatory Authority (EPDK) has set the eligibility limit for “free consumers” of electricity at 300 kilowatt-hours (kWh) for 2027, down from 500 kWh this year, according to a board decision published in the Official Gazette, Anadolu Ajansı and Diken reported."
+                },
+                {
+                  "text": "The decision takes effect on 1 January 2027, ShiftDelete.Net reported, and means that households using more than about 25 kWh of electricity a month on average will be able to choose which company they buy their power from."
+                }
+              ]
+            },
+            {
+              "subhead": "What a free consumer is",
+              "blocks": [
+                {
+                  "text": "A free consumer is a person or company that uses more electricity than the amount EPDK sets, or is connected directly to the transmission system, and therefore has the right to choose its supplier, Diken reported, citing an explanation by Trakya Elektrik Perakende Satış (TREPAŞ), a retail electricity company."
+                },
+                {
+                  "quote": "When you become a free consumer, you can use electricity at a discount on the unit price of the tariff applied by the company you currently buy from.",
+                  "speaker": "TREPAŞ, via Diken",
+                  "sourceId": "diken",
+                  "translated": true
+                },
+                {
+                  "text": "Only supply companies licensed by EPDK can offer such deals, according to the explanation. Residential subscribers whose use in the previous calendar year, or in the current one, exceeded the limit can use the right."
+                }
+              ]
+            },
+            {
+              "subhead": "Meters and a fallback supplier",
+              "blocks": [
+                {
+                  "text": "A consumer who uses the right to choose must have an electronic meter that can measure several time bands, as EPDK’s rules require. Meters that are not suitable are replaced by the distribution company within the same month, and an unsuitable meter does not stop anyone from switching, Diken reported. If a free consumer’s bilateral deal ends for any reason, or if they ask, they can buy electricity from the designated supplier in their region under what is called last-resort supply."
+                }
+              ]
+            },
+            {
+              "subhead": "A second decision for producers",
+              "blocks": [
+                {
+                  "text": "In another board decision published in the Official Gazette on 23 December, EPDK set at 50% the share of its annual registered electricity output that a licensed company covered by provisional article 7 of the Electricity Market Law may sell on the market in 2027, Anadolu Ajansı and Diken reported."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Free-consumer limit, 2027",
+              "value": "300 kWh",
+              "source": "EPDK via Anadolu Ajansı"
+            },
+            {
+              "label": "Limit in 2026",
+              "value": "500 kWh",
+              "source": "Anadolu Ajansı"
+            },
+            {
+              "label": "Rough monthly use above the limit",
+              "value": "25 kWh",
+              "source": "ShiftDelete.Net"
+            },
+            {
+              "label": "Takes effect",
+              "value": "1 Jan 2027",
+              "source": "ShiftDelete.Net"
+            },
+            {
+              "label": "Output share some producers may sell",
+              "value": "50%",
+              "source": "EPDK via Anadolu Ajansı"
+            }
+          ],
+          "keyNumber": {
+            "label": "Annual free-consumer limit",
+            "unit": "kWh",
+            "before": 500,
+            "after": 300,
+            "source": "EPDK via Anadolu Ajansı"
+          },
+          "terms": [
+            {
+              "term": "EPDK",
+              "note": "Türkiye’s Energy Market Regulatory Authority, which licenses energy companies and sets electricity and gas tariffs."
+            },
+            {
+              "term": "last-resort supply",
+              "note": "Power sold at the regulated tariff by the region’s designated supplier to customers left without a deal of their own."
+            },
+            {
+              "term": "Official Gazette",
+              "note": "Türkiye’s official journal; laws and regulators’ decisions take effect once they are published in it."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Serbest tüketici limiti 300 kWh",
+          "title": "Elektrikte serbest tüketici limiti 2027’de 500’den 300 kilovatsaate indi",
+          "summary": {
+            "what": "EPDK, elektrikte serbest tüketici limitini 2027 için 300 kilovatsaat olarak belirledi; limit 2026’da 500 kilovatsaatti.",
+            "why": "Yılda bu miktarın, ayda ortalama yaklaşık 25 kWh’in üzerinde elektrik kullanan haneler tedarikçisini seçip tarifenin altında fiyatla elektrik alabilecek.",
+            "next": "ShiftDelete.Net’e göre karar 1 Ocak 2027’de yürürlüğe giriyor; tedarikçi değiştirenler için çok zamanlı sayaç gerekiyor."
+          },
+          "body": [
+            {
+              "subhead": "Tedarikçi seçmenin eşiği düştü",
+              "blocks": [
+                {
+                  "text": "Enerji Piyasası Düzenleme Kurumu’nun (EPDK) Resmî Gazete’de yayımlanan Kurul kararına göre elektrikte serbest tüketici limiti 2027 için 300 kilovatsaat (kWh) olarak belirlendi. Anadolu Ajansı ve Diken’in aktardığına göre limit 2026’da 500 kilovatsaat olarak uygulanmıştı."
+                },
+                {
+                  "text": "ShiftDelete.Net’in haberine göre karar 1 Ocak 2027’de yürürlüğe giriyor. Böylece ayda ortalama 25 kWh’ten fazla elektrik kullanan haneler, elektriği hangi şirketten alacağını kendisi seçebilecek. Yeni eşik, bu yıl uygulanan 500 kilovatsaatlik limitin 200 kilovatsaat altında."
+                }
+              ]
+            },
+            {
+              "subhead": "Serbest tüketici kimdir?",
+              "blocks": [
+                {
+                  "text": "Diken’in aktardığı Trakya Elektrik Perakende Satış A.Ş.’nin (TREPAŞ) açıklamasına göre EPDK’nin belirlediği miktardan fazla elektrik tüketen ya da iletim sistemine doğrudan bağlı olduğu için tedarikçisini seçme hakkı bulunan gerçek veya tüzel kişilere serbest tüketici deniyor."
+                },
+                {
+                  "quote": "Serbest Tüketici olduğunuzda halihazırda elektrik aldığınız şirketin uyguladığı tarife birim fiyatı üzerinden indirim yapılarak elektrik kullanmanıza olanak sağlanmaktadır.",
+                  "speaker": "TREPAŞ, Diken’in aktardığı açıklama",
+                  "sourceId": "diken"
+                },
+                {
+                  "text": "Açıklamaya göre bu hizmeti yalnızca EPDK’dan lisans almış tedarik şirketleri verebiliyor. Bir önceki takvim yılında ya da içinde bulunulan yılda limiti aşan mesken aboneleri de bu hakkı kullanabiliyor."
+                }
+              ]
+            },
+            {
+              "subhead": "Sayaç ve son kaynak tedariği",
+              "blocks": [
+                {
+                  "text": "Tedarikçisini seçme hakkını kullananların, EPDK düzenlemelerine uygun, çok zaman dilimli ölçüm yapabilen elektronik sayaç taktırması zorunlu. Diken’e göre uygun olmayan sayaçlar dağıtım şirketi tarafından aynı ay içinde değiştiriliyor ve sayacın uygun olmaması tedarikçi seçmeye engel değil. İkili anlaşması herhangi bir nedenle sona eren ya da talep eden serbest tüketiciler, bölgelerindeki görevli tedarik şirketinden son kaynak tedariği kapsamında elektrik alabiliyor."
+                }
+              ]
+            },
+            {
+              "subhead": "Üreticiler için ikinci karar",
+              "blocks": [
+                {
+                  "text": "Anadolu Ajansı ve Diken’in aktardığına göre EPDK’nin 23 Aralık’ta Resmî Gazete’de yayımlanan bir başka kararıyla, Elektrik Piyasası Kanunu’nun geçici 7’nci maddesi kapsamındaki lisans sahibi bir şirketin lisansına kayıtlı yıllık üretiminin piyasada satabileceği oran 2027 için yüzde 50 olarak belirlendi."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "2027 serbest tüketici limiti",
+              "value": "300 kWh",
+              "source": "EPDK, Anadolu Ajansı"
+            },
+            {
+              "label": "2026’daki limit",
+              "value": "500 kWh",
+              "source": "Anadolu Ajansı"
+            },
+            {
+              "label": "Aylık ortalama eşik",
+              "value": "25 kWh",
+              "source": "ShiftDelete.Net"
+            },
+            {
+              "label": "Yürürlük",
+              "value": "1 Ocak 2027",
+              "source": "ShiftDelete.Net"
+            },
+            {
+              "label": "Bazı üreticilerin satabileceği pay",
+              "value": "%50",
+              "source": "EPDK, Anadolu Ajansı"
+            }
+          ],
+          "keyNumber": {
+            "label": "Yıllık serbest tüketici limiti",
+            "unit": "kWh",
+            "before": 500,
+            "after": 300,
+            "source": "EPDK, Anadolu Ajansı"
+          },
+          "terms": [
+            {
+              "term": "son kaynak tedariği",
+              "note": "Kendi anlaşması olmayan ya da anlaşması biten tüketiciye, bölgedeki görevli şirketin onaylı tarifeden elektrik satması."
+            },
+            {
+              "term": "EPDK",
+              "note": "Enerji Piyasası Düzenleme Kurumu; enerji şirketlerine lisans veren, elektrik ve doğal gaz tarifelerini onaylayan kurum."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "e31d59641e03b1ba",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "continues": "06e391760a9fc8b3",
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-27T05:40:00.000Z",
+          "sourceId": "guardian-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T07:00:36.000Z",
+          "sourceId": "euronews-en"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-27T07:00:36.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T09:15:20.000Z",
+          "sourceId": "al-jazeera"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T09:31:58.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T10:53:00.000Z",
+          "sourceId": "dw-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T12:53:59.000Z",
+          "sourceId": "bbc-world"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
+        "sourceId": "bbc-world",
+        "sourceName": "BBC News World",
+        "articleUrl": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+          "confirms": true
+        },
+        {
+          "sourceId": "euronews-en",
+          "url": "https://www.euronews.com/2026/12/27/senior-hezbollah-commander-killed-in-israeli-strike-on-lebanon",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike",
+          "confirms": true
+        },
+        {
+          "sourceId": "dw-world",
+          "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-27T18:30:00+03:00",
+      "updatedAt": "2026-12-27T18:30:00+03:00",
+      "versions": {
+        "en": {
+          "shortTitle": "Hezbollah confirms military chief killed",
+          "title": "Hezbollah confirms its military chief was killed; Israel strikes the Bekaa",
+          "news": "Hezbollah confirmed its military chief Abu Issa was killed, and Israel struck the Bekaa Valley after an evacuation warning.",
+          "summary": {
+            "what": "Hezbollah said its chief of staff, Abu Issa, was killed in Saturday’s Israeli strike near Beirut; Lebanon’s health ministry said three people died.",
+            "why": "It is the first such strike on a senior Hezbollah figure under Prime Minister Gadi Eisenkot, and Israel followed it with strikes in the Bekaa Valley on Sunday.",
+            "next": "Hezbollah paused its airport road sit-in for the funeral; Lebanon’s president called the strikes a dangerous escalation."
+          },
+          "body": [
+            {
+              "subhead": "The group confirms his death",
+              "blocks": [
+                {
+                  "text": "Hezbollah said on Sunday that its military commander, Abu Issa, whose full name was Mohammad Ali Sharaf, was killed in an Israeli strike on Dawhat al-Hoss in the Mount Lebanon area, south of Beirut, the Guardian and Al Jazeera reported. On Saturday an Israeli military official had said it was not yet clear whether the strike had killed the man Israel calls Bilal Abu Issa. Euronews, France 24, DW and the BBC also reported his death."
+                },
+                {
+                  "text": "Lebanon’s health ministry said three people were killed in the strike and two were wounded, Euronews reported. The Israeli military said Abu Issa had been chief of staff since November 2025 and was a key figure in rebuilding Hezbollah’s forces; Al Jazeera said he was born in 1971, joined the group in the mid-1980s and once led its elite Radwan Force."
+                }
+              ]
+            },
+            {
+              "subhead": "Strikes in the Bekaa",
+              "blocks": [
+                {
+                  "text": "On Sunday Israel carried out airstrikes in Nabi Chit, in the eastern Bekaa Valley, after telling residents to evacuate, its first such warning since September, Lebanese state media said, according to DW. Further strikes were reported in the Shaara Heights, outside the area named in the warning."
+                },
+                {
+                  "quote": "Lebanon will not relent in defending its sovereignty and national rights.",
+                  "speaker": "Lebanese presidency statement",
+                  "sourceId": "dw-world"
+                },
+                {
+                  "text": "President Joseph Aoun called the weekend’s attacks “a dangerous escalation and a flagrant violation of Lebanon’s sovereignty and territorial integrity”, Euronews and DW reported. Israel’s new defence minister, Avigdor Lieberman, said Israel would “continue to strike its enemies with an iron fist”, and Eisenkot said Israel would act “forcefully and resolutely” against threats to its citizens."
+                }
+              ]
+            },
+            {
+              "subhead": "A pause in the Beirut protests",
+              "blocks": [
+                {
+                  "text": "Hezbollah suspended its sit-in on the roads to Beirut’s airport on Sunday so supporters could attend the funeral, Euronews and Al Jazeera reported. The protests, which began on 1 December against the government’s push to disarm the group, have blocked the roads for weeks; Middle East Airlines cancelled 36 flights scheduled for Sunday."
+                },
+                {
+                  "text": "Beirut analyst Joe Macaron told Al Jazeera the killing could indirectly help the government but would also make disarming Hezbollah harder."
+                },
+                {
+                  "quote": "Now, Israel is becoming a player in this crisis.",
+                  "speaker": "Joe Macaron, analyst",
+                  "sourceId": "al-jazeera"
+                }
+              ]
+            },
+            {
+              "subhead": "A strained ceasefire",
+              "blocks": [
+                {
+                  "text": "The strike was the closest to Beirut since Israel and Lebanon agreed a US-brokered ceasefire on 3 June, the Guardian reported. Israel still occupies 7% of Lebanon’s territory and carries out near-daily strikes, mostly in the south, the paper said."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Killed in the strike",
+              "value": "3",
+              "source": "Lebanese health ministry via Euronews"
+            },
+            {
+              "label": "Flights cancelled on Sunday",
+              "value": "36",
+              "source": "Middle East Airlines via Al Jazeera"
+            },
+            {
+              "label": "Ceasefire agreed",
+              "value": "3 June",
+              "source": "The Guardian"
+            },
+            {
+              "label": "Lebanese territory Israel occupies",
+              "value": "7%",
+              "source": "The Guardian"
+            }
+          ],
+          "terms": [
+            {
+              "term": "Radwan Force",
+              "note": "Hezbollah’s elite special forces unit, trained for raids and front-line combat."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Hizbullah, komutanının öldüğünü doğruladı",
+          "title": "Hizbullah askeri komutanının öldüğünü doğruladı, İsrail Bekaa’yı vurdu",
+          "news": "Hizbullah, askeri komutanı Ebu İsa’nın öldürüldüğünü doğruladı; İsrail tahliye uyarısının ardından Bekaa Vadisi’ni vurdu.",
+          "summary": {
+            "what": "Hizbullah, genelkurmay başkanı Ebu İsa’nın cumartesi Beyrut yakınlarındaki İsrail saldırısında öldüğünü açıkladı; Lübnan Sağlık Bakanlığı üç kişinin öldüğünü bildirdi.",
+            "why": "Başbakan Gadi Eisenkot döneminde üst düzey bir Hizbullah isminin hedef alındığı ilk saldırı bu; İsrail pazar günü Bekaa Vadisi’ni de vurdu.",
+            "next": "Hizbullah cenaze için havalimanı yolundaki oturma eylemine ara verdi; Lübnan Cumhurbaşkanı saldırıları tehlikeli bir tırmanma olarak niteledi."
+          },
+          "body": [
+            {
+              "subhead": "Hizbullah ölümü doğruladı",
+              "blocks": [
+                {
+                  "text": "The Guardian ve Al Jazeera’nin haberine göre Hizbullah, asıl adı Mohammad Ali Sharaf olan askeri komutanı Ebu İsa’nın, Beyrut’un güneyindeki Lübnan Dağı bölgesinde Dawhat al-Hoss’a düzenlenen İsrail saldırısında öldüğünü pazar günü açıkladı. Bir İsrailli askeri yetkili cumartesi günü, İsrail’in Bilal Ebu İsa olarak andığı ismin saldırıda ölüp ölmediğinin henüz belli olmadığını söylemişti. Euronews, France 24, DW ve BBC de ölümü haberleştirdi."
+                },
+                {
+                  "text": "Euronews’e göre Lübnan Sağlık Bakanlığı saldırıda üç kişinin öldüğünü, iki kişinin yaralandığını açıkladı. İsrail ordusu Ebu İsa’nın Kasım 2025’ten beri genelkurmay başkanı olduğunu ve Hizbullah’ın yeniden yapılanmasında kilit rol oynadığını söyledi. Al Jazeera’ye göre 1971 doğumlu Ebu İsa, örgüte 1980’lerin ortasında katılmış ve seçkin Radwan Gücü’nün komutanlığını yapmıştı."
+                }
+              ]
+            },
+            {
+              "subhead": "Bekaa’ya saldırı",
+              "blocks": [
+                {
+                  "text": "DW’nin aktardığına göre Lübnan devlet medyası, İsrail’in pazar günü doğudaki Bekaa Vadisi’nde yer alan Nebi Şit’te, eylülden bu yana ilk kez bölge sakinlerine tahliye uyarısı yaptıktan sonra hava saldırıları düzenlediğini bildirdi. Uyarıda belirtilen alanın dışındaki Şaara Tepeleri’nde de saldırılar olduğu bildirildi."
+                },
+                {
+                  "quote": "Lübnan, egemenliğini ve ulusal haklarını savunmaktan vazgeçmeyecek.",
+                  "speaker": "Lübnan Cumhurbaşkanlığı açıklaması",
+                  "sourceId": "dw-world",
+                  "translated": true
+                },
+                {
+                  "text": "Euronews ve DW’ye göre Cumhurbaşkanı Joseph Aoun hafta sonundaki saldırıları “tehlikeli bir tırmanma ve Lübnan’ın egemenliğinin ve toprak bütünlüğünün açık bir ihlali” olarak niteledi. İsrail’in yeni Savunma Bakanı Avigdor Lieberman ise ülkesinin “düşmanlarını demir yumrukla vurmaya devam edeceğini” söyledi; Eisenkot da vatandaşlarına yönelik tehditlere karşı “güçlü ve kararlı” davranacaklarını belirtti."
+                }
+              ]
+            },
+            {
+              "subhead": "Beyrut’taki eylemlere ara",
+              "blocks": [
+                {
+                  "text": "Euronews ve Al Jazeera’nin aktardığına göre Hizbullah, destekçilerinin cenazeye katılabilmesi için Beyrut havalimanına giden yollardaki oturma eylemini pazar günü askıya aldı. Hükümetin örgütü silahsızlandırma adımlarına karşı 1 Aralık’ta başlayan eylemler haftalardır yolları kapatıyor; Middle East Airlines pazar günkü 36 seferini iptal etti."
+                },
+                {
+                  "text": "Beyrutlu analist Joe Macaron, Al Jazeera’ye suikastın dolaylı olarak hükümetin işine yarayabileceğini, ama Hizbullah’ın silahsızlandırılmasını da zorlaştıracağını söyledi."
+                },
+                {
+                  "quote": "Artık İsrail de bu krizin bir aktörü hâline geliyor.",
+                  "speaker": "Joe Macaron, analist",
+                  "sourceId": "al-jazeera",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Zorlanan ateşkes",
+              "blocks": [
+                {
+                  "text": "The Guardian’a göre saldırı, İsrail ile Lübnan’ın 3 Haziran’da ABD arabuluculuğunda ateşkes imzalamasından bu yana Beyrut’a en yakın saldırı oldu. Gazeteye göre İsrail, Lübnan topraklarının yüzde 7’sini işgal altında tutuyor ve çoğu güneyde olmak üzere neredeyse her gün saldırı düzenliyor."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Saldırıda ölen",
+              "value": "3",
+              "source": "Lübnan Sağlık Bakanlığı, Euronews"
+            },
+            {
+              "label": "Pazar günü iptal edilen sefer",
+              "value": "36",
+              "source": "Middle East Airlines, Al Jazeera"
+            },
+            {
+              "label": "Ateşkes tarihi",
+              "value": "3 Haziran",
+              "source": "The Guardian"
+            },
+            {
+              "label": "İsrail’in işgal ettiği Lübnan toprağı",
+              "value": "%7",
+              "source": "The Guardian"
+            }
+          ],
+          "terms": [
+            {
+              "term": "Radwan Gücü",
+              "note": "Hizbullah’ın baskın ve cephe çatışmaları için eğitilmiş seçkin özel kuvvet birliği."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "470ead3d9014b0cc",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-27T07:31:29.000Z",
+          "sourceId": "npr-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T07:54:49.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-27T07:54:49.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T09:46:00.000Z",
+          "sourceId": "dw-world"
+        }
+      ],
+      "image": {
+        "url": "https://s.france24.com/media/display/ef5a9406-0126-11f2-9600-b345180e84f4/w:1024/p:16x9/6941b6a99daff854993b6d14ed9ec30e89a59a3e.jpg",
+        "sourceId": "france-24",
+        "sourceName": "France 24",
+        "articleUrl": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
+      },
+      "sources": [
+        {
+          "sourceId": "npr-world",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+          "confirms": true
+        },
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
+          "confirms": true
+        },
+        {
+          "sourceId": "dw-world",
+          "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-world-4025-rdf",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-27T18:30:00+03:00",
+      "updatedAt": "2026-12-27T18:30:00+03:00",
+      "versions": {
+        "en": {
+          "shortTitle": "Serbia votes for a president",
+          "title": "Serbia votes for president, with the students’ candidate Saičić the front-runner",
+          "summary": {
+            "what": "Serbians voted on Sunday in a three-way presidential race in which chemistry professor Radomir Saičić, backed by the student movement, is seen as the favourite.",
+            "why": "The students, who ended 14 years of Aleksandar Vučić’s party in power in October, want the head of state too; Vučić’s party is not taking part.",
+            "next": "Polls close at 8 pm local time (22:00 in Istanbul); if no one tops 50%, the two leaders meet in a run-off."
+          },
+          "body": [
+            {
+              "subhead": "Three names on the ballot",
+              "blocks": [
+                {
+                  "text": "Voting was under way in Serbia’s presidential election on Sunday, with Radomir Saičić, a 65-year-old chemistry professor and political newcomer running for the Students List, widely seen as the front-runner, NPR, France 24 and DW reported. His rivals are Ivica Dačić, the outgoing interior minister and Socialist Party leader, a coalition partner of Aleksandar Vučić for 14 years who is running without his backing, and businessman Bogoljub Karić. It is the smallest field in nearly 25 years."
+                },
+                {
+                  "quote": "I hope turnout will be solid, that everyone will express their electoral will, and that tonight we will take another step towards building a better, happier Serbia.",
+                  "speaker": "Radomir Saičić, Students List candidate",
+                  "sourceId": "france-24"
+                },
+                {
+                  "text": "“The president should be someone who embodies state and national unity and represents Serbia,” Dačić said, according to France 24."
+                }
+              ]
+            },
+            {
+              "subhead": "Low turnout, no Vučić",
+              "blocks": [
+                {
+                  "text": "Turnout stood at 5% by 09:00 GMT, the election commission said, nearly a quarter of the figure in October’s parliamentary vote, France 24 reported. More than 6.4 million people can vote at about 8,300 polling stations, DW said. Vučić’s Serbian Progressive Party (SNS) is neither fielding nor backing a candidate; NPR said it is boycotting the vote after a spate of detentions and investigations into alleged abuses of power."
+                },
+                {
+                  "text": "The students’ movement grew out of protests over a deadly railway station collapse in Novi Sad in 2024 and won a clear parliamentary majority on 25 October. It named former central bank governor Dejan Šoškić as its choice for prime minister last week and has until 15 February to form a cabinet, DW reported."
+                }
+              ]
+            },
+            {
+              "subhead": "In the shadow of the Barić blasts",
+              "blocks": [
+                {
+                  "text": "The campaign was muted after explosions on 12 December at the Prva Iskra explosives factory in Barić killed at least 20 people, injured nearly 1,800 and left hundreds homeless; all three candidates suspended campaigning, France 24 reported. A Western official told the Associated Press that US and allied intelligence agencies suspect Russian sabotage, NPR reported. The Kremlin has called such reports “entirely empty accusations”, and Serbian prosecutors, helped by experts from the EU agency Eurojust, have not made any findings public."
+                },
+                {
+                  "text": "Saičić told Reuters it was “irresponsible and superficial” to speculate about the cause, DW said. The president serves a five-year, largely ceremonial term but nominates prime ministers and commands the armed forces. First results are expected after 9 pm local time."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Candidates",
+              "value": "3",
+              "source": "France 24, DW"
+            },
+            {
+              "label": "Eligible voters",
+              "value": "6.4m+",
+              "source": "DW"
+            },
+            {
+              "label": "Turnout by 09:00 GMT",
+              "value": "5%",
+              "source": "Election commission via France 24"
+            },
+            {
+              "label": "Polls close (Istanbul time)",
+              "value": "22:00",
+              "source": "DW"
+            },
+            {
+              "label": "Killed in the Barić blasts",
+              "value": "20+",
+              "source": "France 24, DW"
+            }
+          ],
+          "terms": [
+            {
+              "term": "Eurojust",
+              "note": "The EU agency that helps national prosecutors work together on serious cross-border crime."
+            },
+            {
+              "term": "run-off",
+              "note": "A second round between the top two candidates, held when no one wins more than half the votes."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Sırbistan cumhurbaşkanını seçiyor",
+          "title": "Sırbistan sandıkta: Öğrencilerin adayı Saičić cumhurbaşkanlığında favori",
+          "summary": {
+            "what": "Sırbistan’da pazar günü üç adaylı cumhurbaşkanlığı seçimi yapıldı; öğrenci hareketinin desteklediği kimya profesörü Radomir Saičić favori görülüyor.",
+            "why": "Ekimde Aleksandar Vučić’in partisinin 14 yıllık iktidarını bitiren öğrenciler cumhurbaşkanlığını da istiyor; Vučić’in partisi seçime katılmıyor.",
+            "next": "Sandıklar yerel saatle 20.00’de (TSİ 22.00) kapanıyor; hiçbir aday yüzde 50’yi geçemezse ilk iki aday ikinci tura kalacak."
+          },
+          "body": [
+            {
+              "subhead": "Oy pusulasında üç isim",
+              "blocks": [
+                {
+                  "text": "NPR, France 24 ve DW’nin haberlerine göre Sırbistan’da pazar günü cumhurbaşkanlığı seçimi için oy verme işlemi başladı. Öğrenci Listesi’nin adayı, 65 yaşındaki kimya profesörü ve siyasete yeni giren Radomir Saičić favori olarak görülüyor. Rakipleri, görevden ayrılan İçişleri Bakanı ve Sosyalist Parti lideri, Aleksandar Vučić’in 14 yıllık koalisyon ortağı olan ama onun desteği olmadan yarışan Ivica Dačić ile iş insanı Bogoljub Karić. Aday sayısı son 25 yılın en düşüğü."
+                },
+                {
+                  "quote": "Umarım katılım iyi olur, herkes seçim iradesini ortaya koyar ve bu gece daha iyi, daha mutlu bir Sırbistan’ı inşa etme yolunda bir adım daha atarız.",
+                  "speaker": "Radomir Saičić, Öğrenci Listesi adayı",
+                  "sourceId": "france-24",
+                  "translated": true
+                },
+                {
+                  "text": "France 24’e göre Dačić ise “Cumhurbaşkanı, devletin ve milletin birliğini temsil eden ve Sırbistan’ı temsil eden biri olmalı” dedi."
+                }
+              ]
+            },
+            {
+              "subhead": "Düşük katılım, Vučić yok",
+              "blocks": [
+                {
+                  "text": "France 24’ün aktardığına göre seçim komisyonu, katılımın GMT 09.00 itibarıyla yüzde 5 olduğunu açıkladı; bu, ekimdeki genel seçimdeki oranın yaklaşık dörtte biri. DW’ye göre 6,4 milyondan fazla seçmen yaklaşık 8 bin 300 sandıkta oy kullanabiliyor. Vučić’in Sırp İlerici Partisi (SNS) aday çıkarmadı ve kimseyi desteklemiyor; NPR, partinin bir dizi gözaltı ve görevi kötüye kullanma soruşturmasının ardından seçimi boykot ettiğini yazdı."
+                },
+                {
+                  "text": "Öğrenci hareketi, 2024’te Novi Sad’da ölümcül tren istasyonu çöküşünün ardından başlayan protestolardan doğdu ve 25 Ekim’de mecliste açık çoğunluk kazandı. DW’ye göre hareket geçen hafta eski merkez bankası başkanı Dejan Šoškić’i başbakan adayı olarak belirledi ve hükümeti kurmak için 15 Şubat’a kadar süresi var."
+                }
+              ]
+            },
+            {
+              "subhead": "Barić patlamalarının gölgesinde",
+              "blocks": [
+                {
+                  "text": "France 24’e göre 12 Aralık’ta Barić’teki Prva Iskra patlayıcı fabrikasında meydana gelen ve en az 20 kişinin ölümüne, yaklaşık 1.800 kişinin yaralanmasına yol açan, yüzlerce kişiyi evsiz bırakan patlamalar kampanyayı gölgeledi; üç aday da kampanyasını askıya aldı. NPR’ın aktardığına göre Batılı bir yetkili Associated Press’e, ABD ve müttefik istihbarat servislerinin Rus sabotajından şüphelendiğini söyledi. Kremlin bu haberleri “tamamen boş suçlamalar” olarak niteledi; AB ajansı Eurojust’tan uzmanların desteklediği Sırp savcılar ise henüz bir bulgu açıklamadı."
+                },
+                {
+                  "text": "DW’ye göre Saičić, Reuters’a patlamaların nedeni hakkında spekülasyon yapmanın “sorumsuzca ve yüzeysel” olduğunu söyledi. Cumhurbaşkanı beş yıllığına seçiliyor; görev büyük ölçüde sembolik olsa da başbakanı aday gösteriyor ve silahlı kuvvetlere komuta ediyor. İlk sonuçların yerel saatle 21.00’den sonra gelmesi bekleniyor."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Aday sayısı",
+              "value": "3",
+              "source": "France 24, DW"
+            },
+            {
+              "label": "Seçmen sayısı",
+              "value": "6,4 milyon+",
+              "source": "DW"
+            },
+            {
+              "label": "GMT 09.00 itibarıyla katılım",
+              "value": "%5",
+              "source": "Seçim komisyonu, France 24"
+            },
+            {
+              "label": "Sandıkların kapanışı (TSİ)",
+              "value": "22.00",
+              "source": "DW"
+            },
+            {
+              "label": "Barić patlamalarında ölen",
+              "value": "20+",
+              "source": "France 24, DW"
+            }
+          ],
+          "terms": [
+            {
+              "term": "Eurojust",
+              "note": "AB ülkelerinin savcılarının sınır ötesi ağır suçlarda birlikte çalışmasını sağlayan AB ajansı."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "3506967a6216a9c5",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "continues": "468fdbeb95e410be",
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-27T06:49:40.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T07:15:17.000Z",
+          "sourceId": "guardian-world"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-27T07:15:17.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T07:17:03.000Z",
+          "sourceId": "al-jazeera"
+        }
+      ],
+      "image": {
+        "url": "https://s.france24.com/media/display/94f87f94-01b9-11f2-beed-b345180e84f4/w:1024/p:16x9/c67ec5b35f01b99b6cb517782d8490432f100ff1.jpg",
+        "sourceId": "france-24",
+        "sourceName": "France 24",
+        "articleUrl": "https://www.france24.com/en/asia-pacific/20261227-ousted-pm-hasina-faces-arrest-if-she-returns-bangladesh-prosecutor-says"
+      },
+      "sources": [
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/asia-pacific/20261227-ousted-pm-hasina-faces-arrest-if-she-returns-bangladesh-prosecutor-says",
+          "confirms": true
+        },
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-27T18:30:00+03:00",
+      "updatedAt": "2026-12-27T18:30:00+03:00",
+      "versions": {
+        "en": {
+          "shortTitle": "Hasina faces arrest at the border",
+          "title": "Bangladesh vows to arrest Hasina at once if she returns on Monday",
+          "news": "Hasina now plans to cross on Monday, and Bangladesh’s chief prosecutor says she will be arrested at the border.",
+          "summary": {
+            "what": "Bangladesh’s chief prosecutor said ousted prime minister Sheikh Hasina will be arrested immediately if she returns from India on Monday, as her party plans.",
+            "why": "Hasina was sentenced to death in absentia over the 2024 crackdown; at least 26 people have been killed in clashes since November.",
+            "next": "Her Awami League says she will cross at Benapole on the morning of 28 December and has called supporters to the border."
+          },
+          "body": [
+            {
+              "subhead": "A warning from the prosecutor",
+              "blocks": [
+                {
+                  "text": "Sheikh Hasina, Bangladesh’s ousted prime minister, faces immediate arrest if she returns from exile in India, the country’s chief prosecutor, Aminul Islam, warned on Sunday, a day before her planned homecoming, France 24 and the Guardian reported. Her Awami League party says she will try to enter Bangladesh on Monday through the Benapole crossing; earlier in the week an aide had said she would return on Saturday."
+                },
+                {
+                  "quote": "They will be arrested immediately and sent to Dhaka. The law requires us to arrest them, whatever means they may resort to.",
+                  "speaker": "Aminul Islam, chief prosecutor",
+                  "sourceId": "guardian-world"
+                },
+                {
+                  "text": "Hasina, 79, was sentenced to death in absentia last year for crimes against humanity over the crackdown on the 2024 uprising, in which an estimated 1,400 people were killed, according to the UN. She rejects the charges and calls her trial a “jurisprudential joke”. On Saturday she said: “A death warrant does not frighten me.”"
+                }
+              ]
+            },
+            {
+              "subhead": "Dhaka dismisses the plan",
+              "blocks": [
+                {
+                  "text": "Saidur Rahman, press minister at Bangladesh’s high commission in New Delhi, said Hasina could not get around court proceedings, arrest warrants and travel rules, the Guardian reported. “No one is paying serious attention to her return announcements,” he said. State minister for foreign affairs Humaiun Kobir has said she can only return “by extradition treaty, in handcuffs, and under strict surveillance”, according to Al Jazeera."
+                },
+                {
+                  "text": "Islam said Dhaka had repeatedly asked India to extradite “fugitive offenders”. New Delhi says the request is under legal review but has made no commitment, France 24 reported."
+                }
+              ]
+            },
+            {
+              "subhead": "Armour and banners at the border",
+              "blocks": [
+                {
+                  "text": "AFP teams saw armed guards on both sides of the heavily fortified Benapole–Petrapole crossing and armoured personnel carriers on the roads to it, France 24 reported. A senior police officer in Jessore said they were ready to deal with any situation “with an iron fist”. In India’s West Bengal, welcome banners lined a two-kilometre stretch, and in Dhaka several hundred members of the National Citizen Party marched against Hasina and India."
+                },
+                {
+                  "text": "Thousands of Awami League supporters have been arrested in recent months, and at least 26 people have died in clashes between rival factions since November, police and rights groups say. The party is banned, and the government led by the Bangladesh Nationalist Party refused Hasina a new passport last month, Al Jazeera reported. Her daughter, Saima Wazed, told the Indian Express her mother was “risking her life”."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Planned crossing",
+              "value": "28 Dec",
+              "source": "Awami League via Al Jazeera"
+            },
+            {
+              "label": "Killed in the 2024 crackdown",
+              "value": "About 1,400",
+              "source": "UN via France 24"
+            },
+            {
+              "label": "Killed in clashes since November",
+              "value": "26+",
+              "source": "Police, rights groups via France 24"
+            },
+            {
+              "label": "Hasina’s age",
+              "value": "79",
+              "source": "The Guardian"
+            }
+          ],
+          "place": {
+            "name": "Benapole",
+            "lat": 23.04,
+            "lon": 88.89,
+            "region": "Jashore, Bangladesh"
+          },
+          "terms": [
+            {
+              "term": "in absentia",
+              "note": "Tried and sentenced without being present in court; Hasina was in India throughout her trial."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Hasina’ya sınırda tutuklama uyarısı",
+          "title": "Bangladeş, pazartesi dönmeye hazırlanan Hasina’yı sınırda tutuklayacağını açıkladı",
+          "news": "Hasina artık pazartesi sınırı geçmeyi planlıyor; Bangladeş başsavcısı onun sınırda tutuklanacağını söyledi.",
+          "summary": {
+            "what": "Bangladeş başsavcısı, devrik Başbakan Şeyh Hasina’nın partisinin planladığı gibi pazartesi Hindistan’dan dönerse derhal tutuklanacağını söyledi.",
+            "why": "Hasina, 2024’teki baskı nedeniyle gıyabında idama mahkûm edildi; kasımdan bu yana çatışmalarda en az 26 kişi öldü.",
+            "next": "Avami Birliği, Hasina’nın 28 Aralık sabahı Benapole’den geçeceğini açıkladı ve destekçilerini sınıra çağırdı."
+          },
+          "body": [
+            {
+              "subhead": "Başsavcıdan uyarı",
+              "blocks": [
+                {
+                  "text": "France 24 ve The Guardian’ın haberine göre Bangladeş Başsavcısı Aminul Islam, devrik Başbakan Şeyh Hasina’nın Hindistan’daki sürgünden dönmesi hâlinde derhal tutuklanacağını, planlanan dönüşten bir gün önce pazar günü açıkladı. Avami Birliği, Hasina’nın pazartesi günü Benapole sınır kapısından ülkeye girmeye çalışacağını söylüyor; hafta başında bir danışmanı dönüşün cumartesi olacağını açıklamıştı."
+                },
+                {
+                  "quote": "Derhal tutuklanıp Dakka’ya gönderilecekler. Hangi yola başvururlarsa başvursunlar, yasa onları tutuklamamızı gerektiriyor.",
+                  "speaker": "Aminul Islam, başsavcı",
+                  "sourceId": "guardian-world",
+                  "translated": true
+                },
+                {
+                  "text": "79 yaşındaki Hasina, BM’ye göre yaklaşık 1.400 kişinin öldüğü 2024 ayaklanmasına yönelik baskı nedeniyle geçen yıl insanlığa karşı suçlardan gıyabında idama mahkûm edildi. Suçlamaları reddeden Hasina, yargılamayı “hukuki bir şaka” olarak niteliyor. Cumartesi günü “Ölüm fermanı beni korkutmuyor” dedi."
+                }
+              ]
+            },
+            {
+              "subhead": "Dakka planı ciddiye almıyor",
+              "blocks": [
+                {
+                  "text": "The Guardian’a göre Bangladeş’in Yeni Delhi Yüksek Komiserliği’nin basın müşaviri Saidur Rahman, Hasina’nın yargı süreçlerini, tutuklama kararlarını ve seyahat kurallarını aşamayacağını söyledi: “Kimse onun dönüş açıklamalarını ciddiye almıyor.” Al Jazeera’ye göre Dışişlerinden Sorumlu Devlet Bakanı Humaiun Kobir de Hasina’nın ancak “iade anlaşmasıyla, kelepçeli ve sıkı gözetim altında” dönebileceğini söylemişti."
+                },
+                {
+                  "text": "Islam, Dakka’nın Hindistan’dan “firari suçluların” iadesini defalarca istediğini söyledi. France 24’e göre Yeni Delhi talebin hukuki incelemede olduğunu söylüyor, ama bir taahhütte bulunmadı."
+                }
+              ]
+            },
+            {
+              "subhead": "Sınırda zırhlılar ve pankartlar",
+              "blocks": [
+                {
+                  "text": "France 24’ün aktardığına göre AFP ekipleri, sıkı korunan Benapole–Petrapole sınır kapısının iki yanında silahlı muhafızlar ve kapıya giden yollarda zırhlı personel taşıyıcılar gördü. Jessore’daki üst düzey bir polis yetkilisi her duruma “demir yumrukla” müdahaleye hazır olduklarını söyledi. Hindistan’ın Batı Bengal eyaletinde iki kilometrelik bir yol boyunca karşılama pankartları asılırken, Dakka’da Ulusal Yurttaş Partisi’nden birkaç yüz kişi Hasina ve Hindistan aleyhine yürüdü."
+                },
+                {
+                  "text": "Polis ve insan hakları gruplarına göre son aylarda binlerce Avami Birliği destekçisi tutuklandı, kasımdan bu yana rakip gruplar arasındaki çatışmalarda en az 26 kişi öldü. Al Jazeera’ye göre parti yasaklı; Bangladeş Milliyetçi Partisi liderliğindeki hükümet geçen ay Hasina’nın yeni pasaport talebini reddetti. Kızı Saima Wazed, Indian Express’e annesinin “hayatını riske attığını” söyledi."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Planlanan geçiş",
+              "value": "28 Aralık",
+              "source": "Avami Birliği, Al Jazeera"
+            },
+            {
+              "label": "2024 baskısında ölen",
+              "value": "Yaklaşık 1.400",
+              "source": "BM, France 24"
+            },
+            {
+              "label": "Kasımdan beri çatışmalarda ölen",
+              "value": "26+",
+              "source": "Polis ve insan hakları grupları, France 24"
+            },
+            {
+              "label": "Hasina’nın yaşı",
+              "value": "79",
+              "source": "The Guardian"
+            }
+          ],
+          "place": {
+            "name": "Benapole",
+            "lat": 23.04,
+            "lon": 88.89,
+            "region": "Jashore, Bangladesh"
+          },
+          "terms": [
+            {
+              "term": "gıyabında",
+              "note": "Sanık duruşmada bulunmadan yargılanıp karar verilmesi; Hasina yargılama boyunca Hindistan’daydı."
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "storyId": "ccf82eb0827b4824",
+      "answer": 1,
+      "versions": {
+        "en": {
+          "question": "What is Türkiye’s annual free-consumer electricity limit for 2027?",
+          "options": ["500 kWh", "300 kWh", "1,000 kWh"]
+        },
+        "tr": {
+          "question": "Elektrikte 2027 yılı serbest tüketici limiti kaç kilovatsaat?",
+          "options": ["500 kWh", "300 kWh", "1.000 kWh"]
+        }
+      }
+    },
+    {
+      "storyId": "399d5c27195425c9",
+      "answer": 2,
+      "versions": {
+        "en": {
+          "question": "Where would the Global Peace Commission proposed by Bahçeli be based?",
+          "options": ["Istanbul", "Jerusalem", "Ankara"]
+        },
+        "tr": {
+          "question": "Bahçeli’nin önerdiği Küresel Barış Komisyonu’nun merkezi nerede olacak?",
+          "options": ["İstanbul", "Kudüs", "Ankara"]
+        }
+      }
+    },
+    {
+      "storyId": "470ead3d9014b0cc",
+      "answer": 0,
+      "versions": {
+        "en": {
+          "question": "What is Radomir Saičić, the Students List’s presidential candidate in Serbia, by profession?",
+          "options": ["Chemistry professor", "Former central bank governor", "Businessman"]
+        },
+        "tr": {
+          "question": "Sırbistan’da Öğrenci Listesi’nin cumhurbaşkanı adayı Radomir Saičić’in mesleği ne?",
+          "options": ["Kimya profesörü", "Eski merkez bankası başkanı", "İş insanı"]
+        }
+      }
+    }
+  ]
+}
