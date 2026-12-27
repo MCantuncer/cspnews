@@ -1,0 +1,410 @@
+{
+  "date": "2026-12-27",
+  "publishAt": "2026-12-27T18:00:00+03:00",
+  "genres": {
+    "global": [
+      {
+        "id": "drake-janice-stfu",
+        "title": "Janice STFU",
+        "artists": ["Drake"],
+        "released": "2026-05-15",
+        "kind": "climbing",
+        "reason": {
+          "en": "Up from 73 to 20 on Apple Music US most played in a day, and 6th on Deezer's Rap/Hip Hop chart.",
+          "tr": "Apple Music ABD en çok çalınanlar listesinde bir günde 73'ten 20'ye fırladı; Deezer Rap/Hip Hop listesinde de 6. sırada."
+        },
+        "evidence": [
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 20,
+            "chart": "Apple Music US most played",
+            "at": "2026-12-27T14:12:59Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 73,
+            "chart": "Apple Music US most played",
+            "at": "2026-12-27T14:12:59Z",
+            "before": "2026-12-26",
+            "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "daysOnChart",
+            "value": 25,
+            "chart": "Apple Music US most played",
+            "at": "2026-12-27T14:12:59Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/songs.json"
+          },
+          {
+            "source": "deezer",
+            "metric": "rank",
+            "value": 6,
+            "chart": "Deezer Rap/Hip Hop chart",
+            "at": "2026-12-27T14:12:59Z",
+            "url": "https://api.deezer.com/chart/116/tracks?limit=100"
+          },
+          {
+            "source": "deezer",
+            "metric": "rankBefore",
+            "value": 3,
+            "chart": "Deezer Rap/Hip Hop chart",
+            "at": "2026-12-27T14:12:59Z",
+            "before": "2026-12-26",
+            "url": "https://api.deezer.com/chart/116/tracks?limit=100"
+          },
+          {
+            "source": "deezer",
+            "metric": "daysOnChart",
+            "value": 32,
+            "chart": "Deezer Rap/Hip Hop chart",
+            "at": "2026-12-27T14:12:59Z",
+            "url": "https://api.deezer.com/chart/116/tracks?limit=100"
+          }
+        ],
+        "duration": 237,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/d7/d1/c6d7d1ec-84e6-ef8a-e02a-70d0ebb556be/mzaf_12941739828801829931.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Drake%20Janice%20STFU",
+          "appleMusic": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596"
+        }
+      },
+      {
+        "id": "the-game-hate-it-or-love-it",
+        "title": "Hate It or Love It",
+        "artists": ["The Game", "50 Cent"],
+        "released": "2005-01-18",
+        "kind": "alltime",
+        "reason": {
+          "en": "The Game and the G-Unit boss in 2005, trading rags-to-riches verses over a soul loop: the record that put Compton back on top.",
+          "tr": "The Game ve G-Unit patronu 2005'te, bir soul loop'unun üstünde sıfırdan zirveye hikâyelerini paslaşıyor; Compton'ı yeniden tepeye taşıyan şarkı."
+        },
+        "evidence": [],
+        "duration": 206,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/fe/d1/3b/fed13b47-091c-a793-56ad-b2bbc677e92a/00602498641453.rgb.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/c1/eb/a8c1eb01-7e3f-f8d1-129b-4a4b5d4e87f0/mzaf_7111147334557969033.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/The%20Game%20Hate%20It%20or%20Love%20It",
+          "appleMusic": "https://music.apple.com/us/album/hate-it-or-love-it-feat-50-cent/1443202876?i=1443202892"
+        }
+      },
+      {
+        "id": "jay-z-99-problems",
+        "title": "99 Problems",
+        "artists": ["JAY-Z"],
+        "released": "2003-11-14",
+        "kind": "alltime",
+        "reason": {
+          "en": "JAY-Z in 2003 over Rick Rubin's guitar riffs and crashing drums, the traffic-stop verse still quoted word for word.",
+          "tr": "JAY-Z 2003'te, Rick Rubin'in gitar riff'leri ve sert davullarının üstünde; trafik çevirmesi verse'ü hâlâ kelimesi kelimesine ezberden okunuyor."
+        },
+        "evidence": [],
+        "duration": 235,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/37/52/4a/37524afd-9ebf-2ff7-086c-845bd199aaa6/00602498611197.rgb.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/1b/8f/511b8fec-a046-935f-203c-ad1432069fac/mzaf_4532894864537422430.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/JAY-Z%2099%20Problems",
+          "appleMusic": "https://music.apple.com/us/album/99-problems/1440632265?i=1440632660"
+        }
+      },
+      {
+        "id": "dmx-x-gon-give-it-to-ya",
+        "title": "X Gon' Give It to Ya",
+        "artists": ["DMX"],
+        "released": "2003-01-20",
+        "kind": "alltime",
+        "reason": {
+          "en": "DMX in 2003, barking over a siren-like beat: pure energy, the kind of flex that fills arenas.",
+          "tr": "DMX 2003'te, siren gibi öten bir beat'te havlarcasına rap yapıyor; saf enerji, stadyum dolduran cinsten bir caka."
+        },
+        "evidence": [],
+        "duration": 218,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/7f/03/95/7f039588-d333-8dcb-cfe3-85d4646047e3/07UMGIM08038.rgb.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/7f/34/657f345f-7f41-4ccd-876a-c13d945e09c9/mzaf_13417787810965725607.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/DMX%20X%20Gon%27%20Give%20It%20to%20Ya",
+          "appleMusic": "https://music.apple.com/us/album/x-gon-give-it-to-ya/1434900518?i=1434900967"
+        }
+      },
+      {
+        "id": "a-tribe-called-quest-can-i-kick-it",
+        "title": "Can I Kick It?",
+        "artists": ["A Tribe Called Quest"],
+        "released": "1990-04-10",
+        "kind": "alltime",
+        "reason": {
+          "en": "A Tribe Called Quest in 1990, Q-Tip and Phife riding a Lou Reed bassline with call-and-response ease.",
+          "tr": "A Tribe Called Quest 1990'da; Q-Tip ve Phife bir Lou Reed bas hattının üstünde soru-cevap rahatlığında akıyor."
+        },
+        "evidence": [],
+        "duration": 252,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/05/21/b605217c-42ee-8c1e-238b-0fc18570b10d/196873025063.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/0d/ae/040daef9-ee90-cb16-9913-fe057ca584c9/mzaf_1871516679999556308.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/A%20Tribe%20Called%20Quest%20Can%20I%20Kick%20It%3F",
+          "appleMusic": "https://music.apple.com/us/album/can-i-kick-it/1806751228?i=1806751241"
+        }
+      }
+    ],
+    "turkey": [
+      {
+        "id": "blok3-sakin-ol-champ",
+        "title": "Sakin Ol Champ",
+        "artists": ["BLOK3"],
+        "released": "2026-06-04",
+        "kind": "climbing",
+        "reason": {
+          "en": "Up from 112 to 105 on Spotify Türkiye daily, and in at 19 on Apple Music Türkiye Hip-Hop/Rap today.",
+          "tr": "Spotify Türkiye günlük listesinde 112'den 105'e çıktı; bugün Apple Music Türkiye Hip-Hop/Rap listesine 19. sıradan girdi."
+        },
+        "evidence": [
+          {
+            "source": "spotify",
+            "metric": "rank",
+            "value": 105,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-27T14:12:59Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "plays",
+            "value": 107528,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-27T14:12:59Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "rankBefore",
+            "value": 112,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-27T14:12:59Z",
+            "before": "2026-12-26",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "daysOnChart",
+            "value": 32,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-27T14:12:59Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "usualPlays",
+            "value": 136072,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-27T14:12:59Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "surge",
+            "value": 0.79,
+            "chart": "Spotify Türkiye daily",
+            "at": "2026-12-27T14:12:59Z",
+            "url": "https://kworb.net/spotify/country/tr_daily.html"
+          },
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 19,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-27T14:12:59Z",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          }
+        ],
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/9b/d0/a69bd0ba-76af-bedd-9857-a6e2cb3087e0/cover.jpg/600x600bb.png",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/52/bb/1d52bbf2-41c6-f14e-7050-78ac4f3442e5/mzaf_421754964816683044.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/track/3USULTYXtx9vdFAgG6KfnY",
+          "appleMusic": "https://music.apple.com/tr/album/sakin-ol-champ/6773420726"
+        }
+      },
+      {
+        "id": "ati242-degismene-ragmen",
+        "title": "Değişmene Rağmen",
+        "artists": ["Ati242"],
+        "released": "2024-07-05",
+        "kind": "alltime",
+        "reason": {
+          "en": "Ati242 in 2024, fast, cocky bars from a rapper who made flexing his trademark.",
+          "tr": "Ati242 2024'te; cakayı imzası hâline getiren rapçiden hızlı, kendinden emin barlar."
+        },
+        "evidence": [],
+        "duration": 186,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/4c/46/1b4c4600-a7d4-0d7d-6bff-c595a538927f/198588473528.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/4b/57/e14b57ad-c8d7-f2f8-3bee-717d2cf2308b/mzaf_15205396798969309658.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Ati242%20De%C4%9Fi%C5%9Fmene%20Ra%C4%9Fmen",
+          "appleMusic": "https://music.apple.com/tr/album/de%C4%9Fi%C5%9Fmene-ra%C4%9Fmen/1753964797?i=1753964803"
+        }
+      },
+      {
+        "id": "ezhel-kazidik-tirnaklarla",
+        "title": "Kazıdık Tırnaklarla",
+        "artists": ["Ezhel"],
+        "released": "2018-06-15",
+        "kind": "alltime",
+        "reason": {
+          "en": "Ezhel from the Müptezhel era, an easy flow about clawing your way up from nothing.",
+          "tr": "Müptezhel döneminden Ezhel; sıfırdan tırnaklarla kazıya kazıya yükselmeyi anlatan rahat bir akış."
+        },
+        "evidence": [],
+        "duration": 173,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/f9/93/9af993be-3269-a766-fb22-6765551d5f8d/192562671696.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/f7/49/62f749c9-e63e-7fd3-21d9-d797741919e0/mzaf_8914071438191523688.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Ezhel%20Kaz%C4%B1d%C4%B1k%20T%C4%B1rnaklarla",
+          "appleMusic": "https://music.apple.com/tr/album/kaz%C4%B1d%C4%B1k-t%C4%B1rnaklarla/1397922340?i=1397922592"
+        }
+      },
+      {
+        "id": "sagopa-kajmer-avutsun-bahaneler",
+        "title": "Avutsun Bahaneler",
+        "artists": ["Sagopa Kajmer"],
+        "released": "2019-08-17",
+        "kind": "alltime",
+        "reason": {
+          "en": "Sagopa Kajmer in 2019, long and dense: the melancholy storyteller at his most wordy.",
+          "tr": "Sagopa Kajmer 2019'da, uzun ve yoğun; melankolik hikâye anlatıcısı en kelime dolu hâlinde."
+        },
+        "evidence": [],
+        "duration": 344,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/5e/d9/8b/5ed98b9b-fe30-8267-deda-4e499cb3c2a1/194491205997.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/cb/66/c7cb664a-48d4-bb43-bc03-d812454da16c/mzaf_11604075412396325533.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Sagopa%20Kajmer%20Avutsun%20Bahaneler",
+          "appleMusic": "https://music.apple.com/tr/album/avutsun-bahaneler/1475941154?i=1475941157"
+        }
+      },
+      {
+        "id": "gazapizm-bir-gun-her-sey",
+        "title": "Bir Gün Her Şey",
+        "artists": ["Gazapizm"],
+        "released": "2016-02-25",
+        "kind": "alltime",
+        "reason": {
+          "en": "Gazapizm in 2016, hard Izmir rhymes about the day everything turns.",
+          "tr": "Gazapizm 2016'da; her şeyin bir gün döneceğini anlatan sert İzmir kafiyeleri."
+        },
+        "evidence": [],
+        "duration": 208,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/2b/ea/8d/2bea8d8d-1c42-d31d-f828-6d7061ea6ec4/195081073460.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/36/cf/b036cfd1-0f59-cbf4-61a8-49326032f5a4/mzaf_5607903653965191971.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Gazapizm%20Bir%20G%C3%BCn%20Her%20%C5%9Eey",
+          "appleMusic": "https://music.apple.com/tr/album/bir-g%C3%BCn-her-%C5%9Fey/1500463941?i=1500463946"
+        }
+      }
+    ],
+    "indiedance": [
+      {
+        "id": "cardinal-freak-and-weak",
+        "title": "Freak And Weak",
+        "artists": ["Cardinal & Nun"],
+        "released": "2023-09-29",
+        "kind": "alltime",
+        "reason": {
+          "en": "Cardinal & Nun in 2023, a dark club track Curses picked for Next Wave Acid Punx: DEUX.",
+          "tr": "Cardinal & Nun 2023'te; Curses'ın Next Wave Acid Punx: DEUX derlemesine seçtiği karanlık bir kulüp parçası."
+        },
+        "evidence": [],
+        "label": "Eskimo Recordings",
+        "duration": 303,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/91/a6/f991a67f-f4dd-8339-3936-110d7210a699/5414166673377.png/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/f1/98/9a/f1989a2c-8b42-6d71-65db-cebbd3809462/mzaf_14239746084051060200.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Cardinal%20%26%20Nun%20Freak%20And%20Weak",
+          "appleMusic": "https://music.apple.com/us/album/freak-and-weak/1712849371?i=1712849661"
+        }
+      },
+      {
+        "id": "maelstrom-hate-machine",
+        "title": "Hate Machine",
+        "artists": ["Maelstrom", "Louisahhh"],
+        "released": "2023-10-13",
+        "kind": "alltime",
+        "reason": {
+          "en": "Maelstrom and Louisahhh in 2023: a distorted bassline, punk vocals and an industrial stomp.",
+          "tr": "Maelstrom ve Louisahhh 2023'te; distorsiyonlu bas hattı, punk vokaller ve endüstriyel bir tepinme."
+        },
+        "evidence": [],
+        "label": "Eskimo Recordings",
+        "duration": 201,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/58/aa/6058aa0c-3264-1d30-3f3a-3eba8a9f512b/5414166671618.png/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/1c/59/74/1c59744e-d3d7-13b9-2bb9-48746a954888/mzaf_9821914706290453311.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Maelstrom%20Hate%20Machine",
+          "appleMusic": "https://music.apple.com/us/album/hate-machine/1705392421?i=1705392423"
+        }
+      },
+      {
+        "id": "paradox-obscur-evo-devo",
+        "title": "Evo-Devo",
+        "artists": ["Paradox Obscur"],
+        "released": "2022-05-06",
+        "kind": "alltime",
+        "reason": {
+          "en": "Paradox Obscur in 2022, the Greek duo's cold synths and drum-machine pulse straight out of the minimal-wave tradition.",
+          "tr": "Paradox Obscur 2022'de; Yunan ikilinin soğuk synth'leri ve davul makinesi nabzı doğrudan minimal wave geleneğinden."
+        },
+        "evidence": [],
+        "label": "Eskimo Recordings",
+        "duration": 230,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/00/20/1e/00201ea4-75e0-4297-f24f-bde87211a310/782388127769_Cover.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a4/3b/1c/a43b1c53-bb74-3de7-5dfe-f826fa904e12/mzaf_15580254504670742357.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Paradox%20Obscur%20Evo-Devo",
+          "appleMusic": "https://music.apple.com/us/album/evo-devo/1617566700?i=1617566840"
+        }
+      },
+      {
+        "id": "silent-servant-non-fiction",
+        "title": "Non Fiction",
+        "artists": ["Silent Servant"],
+        "released": "2023-10-06",
+        "kind": "alltime",
+        "reason": {
+          "en": "Silent Servant on the Eskimo compilation: a dark, rolling body-music track from the late LA producer.",
+          "tr": "Eskimo derlemesinden Silent Servant; aramızdan ayrılan LA'li prodüktörün karanlık, yuvarlanan bir body music parçası."
+        },
+        "evidence": [],
+        "label": "Eskimo Recordings",
+        "duration": 239,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6d/4c/b4/6d4cb41f-435f-20d7-2a81-901604091478/5414166670383.png/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/36/8d/bc/368dbc6e-b7d7-db53-bea4-6aac19232145/mzaf_833094541042798044.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Silent%20Servant%20Non%20Fiction",
+          "appleMusic": "https://music.apple.com/us/album/non-fiction/1707356214?i=1707356219"
+        }
+      },
+      {
+        "id": "zanias-tryptamine-palace",
+        "title": "Tryptamine Palace",
+        "artists": ["Zanias"],
+        "released": "2023-09-29",
+        "kind": "alltime",
+        "reason": {
+          "en": "Zanias in 2023, a long, hypnotic build of icy synths and a driving kick from the Berlin-based singer and producer.",
+          "tr": "Zanias 2023'te; Berlin merkezli şarkıcı ve prodüktörden buz gibi synth'ler ve iten bir kick ile uzun, hipnotik bir yükseliş."
+        },
+        "evidence": [],
+        "label": "Eskimo Recordings",
+        "duration": 374,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c4/66/05/c46605aa-da45-6178-0fb2-5b2ed498c8dc/5414166671571.png/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d6/ce/03/d6ce03ed-39b0-694a-befc-77cfbfabacb9/mzaf_11807820291756433608.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Zanias%20Tryptamine%20Palace",
+          "appleMusic": "https://music.apple.com/us/album/tryptamine-palace/1702836997?i=1702836998"
+        }
+      }
+    ]
+  }
+}
