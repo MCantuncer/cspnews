@@ -213,7 +213,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2fd0ba9a08a601f67d6ae9.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b2fd0ba9a08a601f67d6ae9.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/mitten-siber-suclulara-operasyon-2-supheli-yakalandi-18-internet-sitesi-devre-disi-birakildi-43428038"
@@ -479,7 +479,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b2fc4c69a08a601f67d6ac4.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b2fc4c69a08a601f67d6ac4.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/cumhurbaskani-erdogan-cemil-tugayi-kabul-etti-43428022"
@@ -1168,7 +1168,6 @@
         "en": {
           "shortTitle": "Beirut airport halts all flights",
           "title": "Beirut halts flights as Hezbollah supporters keep airport roads blocked",
-          "news": "Beirut airport suspended all flights from 06:00 on Sunday because staff could not get through the roadblocks.",
           "summary": {
             "what": "Lebanese authorities suspended all flights at Beirut airport from 06:00 on Sunday after Hezbollah supporters staged their longest sit-in yet on the roads leading to it.",
             "why": "The protests, now in their fourth week, hit the busy holiday season; Middle East Airlines cancelled 36 flights and Lufthansa, Swiss and Qatar Airways cancelled others.",
@@ -1235,12 +1234,12 @@
               "value": "Half a tonne",
               "source": "France 24, BBC"
             }
-          ]
+          ],
+          "news": "Beirut airport suspended all flights from 06:00 on Sunday because staff could not get through the roadblocks."
         },
         "tr": {
           "shortTitle": "Beyrut Havalimanı uçuşları durdurdu",
           "title": "Hizbullah yanlıları yolları kapatınca Beyrut Havalimanı’nda uçuşlar durduruldu",
-          "news": "Personel yol barikatlarını aşamadığı için Beyrut Havalimanı’nda pazar 06.00’dan itibaren tüm uçuşlar durduruldu.",
           "summary": {
             "what": "Hizbullah yanlıları havalimanı yollarında şimdiye kadarki en uzun oturma eylemini yapınca Lübnan makamları Beyrut’taki tüm uçuşları pazar 06.00’dan itibaren durdurdu.",
             "why": "Dördüncü haftasındaki eylemler yoğun tatil sezonuna denk geldi; Middle East Airlines 36 seferi iptal etti, Lufthansa, Swiss ve Qatar Airways de seferlerini iptal etti.",
@@ -1308,7 +1307,8 @@
               "value": "Yarım ton",
               "source": "France 24, BBC"
             }
-          ]
+          ],
+          "news": "Personel yol barikatlarını aşamadığı için Beyrut Havalimanı’nda pazar 06.00’dan itibaren tüm uçuşlar durduruldu."
         }
       },
       "timeline": [
@@ -1624,6 +1624,104 @@
           "question": "İsrail ordusu cumartesi günü Beyrut’un güneyindeki saldırıda kimi hedef aldığını açıkladı?",
           "options": ["Naim Kasım", "Ali Ammar", "Bilal Ebu İsa"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401879195",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["altay-bayindir"],
+      "name": {
+        "en": "Altay Bayındır",
+        "tr": "Altay Bayındır"
+      },
+      "competition": {
+        "en": "Premier League",
+        "tr": "Premier Lig"
+      },
+      "home": {
+        "name": "Manchester United",
+        "short": "Man Utd",
+        "ours": true,
+        "team": "manchester-united"
+      },
+      "away": {
+        "name": "Nottingham Forest",
+        "short": "Nottm Forest",
+        "ours": false,
+        "team": "nottingham-forest"
+      },
+      "startsAt": "2026-12-27T16:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/eng.1/401879195"
+      }
+    },
+    {
+      "id": "espn-401910195",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "away": {
+        "name": "Oklahoma City Thunder",
+        "short": "Thunder",
+        "ours": false,
+        "team": "oklahoma-city-thunder"
+      },
+      "startsAt": "2026-12-27T20:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910195"
+      }
+    },
+    {
+      "id": "espn-401910205",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "LA Clippers",
+        "short": "Clippers",
+        "ours": false,
+        "team": "la-clippers"
+      },
+      "away": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "startsAt": "2026-12-28T02:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910205"
       }
     }
   ]
