@@ -3,50 +3,6 @@
   "slot": "midday",
   "publishAt": "2026-12-28T12:30:00+03:00",
   "writtenAt": "2026-12-28T11:56:03+03:00",
-  "quiz": [
-    {
-      "storyId": "cbc624e419ed78b7",
-      "answer": 2,
-      "versions": {
-        "en": {
-          "question": "How much has been paid out so far to investors in Türkiye’s wound-up funds?",
-          "options": ["₺78.4 billion", "₺121.1 billion", "₺199.5 billion"]
-        },
-        "tr": {
-          "question": "Tasfiye edilen fonlarda yatırımcılara şimdiye kadar toplam ne kadar ödendi?",
-          "options": ["78,4 milyar lira", "121,1 milyar lira", "199,5 milyar lira"]
-        }
-      }
-    },
-    {
-      "storyId": "a9fca5aaf34e3a5d",
-      "answer": 1,
-      "versions": {
-        "en": {
-          "question": "How many Nvidia-chip servers is Megaspeed accused of illegally transferring?",
-          "options": ["176", "576", "1,576"]
-        },
-        "tr": {
-          "question": "Megaspeed, Nvidia çipli kaç sunucuyu yasa dışı aktarmakla suçlanıyor?",
-          "options": ["176", "576", "1.576"]
-        }
-      }
-    },
-    {
-      "storyId": "594c9c136cbbc684",
-      "answer": 0,
-      "versions": {
-        "en": {
-          "question": "Which aircraft carried out the US strike on Cuba, according to Pete Hegseth?",
-          "options": ["F-35 fighter jets", "B-2 bombers", "Reaper drones"]
-        },
-        "tr": {
-          "question": "Pete Hegseth’e göre ABD’nin Küba saldırısını hangi uçaklar gerçekleştirdi?",
-          "options": ["F-35 savaş uçakları", "B-2 bombardıman uçakları", "Reaper İHA’ları"]
-        }
-      }
-    }
-  ],
   "stories": [
     {
       "id": "cbc624e419ed78b7",
@@ -54,74 +10,6 @@
       "sourceLanguage": "tr",
       "label": "confirmed",
       "developing": true,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-28T07:44:26.000Z",
-          "sourceId": "bloomberg-ht"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-28T08:01:17.000Z",
-          "sourceId": "sabah"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-28T08:01:17.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-28T08:06:14.000Z",
-          "sourceId": "haberturk"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-28T08:08:46.000Z",
-          "sourceId": "diken"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-28T08:26:00.000Z",
-          "sourceId": "cumhuriyet"
-        }
-      ],
-      "sources": [
-        {
-          "sourceId": "bloomberg-ht",
-          "url": "https://www.bloomberght.com/spk-tasfiye-edilen-yatirim-fonlarinda-199-5-milyar-tl-odeme-yapildi-3799033",
-          "confirms": true
-        },
-        {
-          "sourceId": "sabah",
-          "url": "https://www.sabah.com.tr/ekonomi/son-dakika-spk-acikladi-444-bin-yatirimciya-1995-milyar-lira-odeme-yapildi-7731234",
-          "confirms": true
-        },
-        {
-          "sourceId": "haberturk",
-          "url": "https://www.haberturk.com/ekonomi/spk-dan-fon-aciklamasi-199-5-milyar-tl-odeme-yapildi-3938326",
-          "confirms": true
-        },
-        {
-          "sourceId": "diken",
-          "url": "https://www.diken.com.tr/fon-vurgunu-1995-milyar-lira-odendi-34-fonun-tasfiyesi-suruyor/",
-          "confirms": true
-        },
-        {
-          "sourceId": "cumhuriyet",
-          "url": "https://www.cumhuriyet.com.tr/ekonomi/spk-den-fon-yatirimcilarina-yeni-odeme-karari-son-tarih-belli-oldu-2568617",
-          "confirms": true
-        }
-      ],
-      "image": {
-        "url": "https://geoim.bloomberght.com/l/2026/12/28/ver1798443893/3799033/jpg/1280x720",
-        "sourceId": "bloomberg-ht",
-        "sourceName": "Bloomberg HT",
-        "articleUrl": "https://www.bloomberght.com/spk-tasfiye-edilen-yatirim-fonlarinda-199-5-milyar-tl-odeme-yapildi-3799033"
-      },
-      "publishedAt": "2026-12-28T12:30:00+03:00",
-      "updatedAt": "2026-12-28T12:30:00+03:00",
       "versions": {
         "en": {
           "shortTitle": "Wound-up funds have paid ₺199.5bn",
@@ -291,7 +179,69 @@
             }
           ]
         }
-      }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-28T07:44:26.000Z",
+          "sourceId": "bloomberg-ht"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T08:01:17.000Z",
+          "sourceId": "sabah"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-28T08:01:17.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T08:06:14.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T08:08:46.000Z",
+          "sourceId": "diken"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T08:26:00.000Z",
+          "sourceId": "cumhuriyet"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "bloomberg-ht",
+          "url": "https://www.bloomberght.com/spk-tasfiye-edilen-yatirim-fonlarinda-199-5-milyar-tl-odeme-yapildi-3799033",
+          "confirms": true
+        },
+        {
+          "sourceId": "sabah",
+          "url": "https://www.sabah.com.tr/ekonomi/son-dakika-spk-acikladi-444-bin-yatirimciya-1995-milyar-lira-odeme-yapildi-7731234",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/ekonomi/spk-dan-fon-aciklamasi-199-5-milyar-tl-odeme-yapildi-3938326",
+          "confirms": true
+        },
+        {
+          "sourceId": "diken",
+          "url": "https://www.diken.com.tr/fon-vurgunu-1995-milyar-lira-odendi-34-fonun-tasfiyesi-suruyor/",
+          "confirms": true
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/ekonomi/spk-den-fon-yatirimcilarina-yeni-odeme-karari-son-tarih-belli-oldu-2568617",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-28T12:30:00+03:00",
+      "updatedAt": "2026-12-28T12:30:00+03:00"
     },
     {
       "id": "2b2a57505a7807a5",
@@ -299,74 +249,6 @@
       "sourceLanguage": "tr",
       "label": "confirmed",
       "developing": true,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-28T05:50:17.000Z",
-          "sourceId": "a-haber"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-28T06:33:01.000Z",
-          "sourceId": "diken"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-28T06:33:01.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-28T06:36:42.000Z",
-          "sourceId": "haberturk"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-28T06:46:00.000Z",
-          "sourceId": "cumhuriyet"
-        }
-      ],
-      "sources": [
-        {
-          "sourceId": "a-haber",
-          "url": "https://www.ahaber.com.tr/gundem/2026/12/28/avmlere-cuma-namazi-genelgesi-engelleyenlere-para-cezasi-uygulanacak",
-          "confirms": true
-        },
-        {
-          "sourceId": "sabah",
-          "url": "https://www.sabah.com.tr/gundem/2026/12/28/son-dakika-ticaret-bakanligi-sikayetler-sonrasi-harekete-gecti-avmlere-cuma-namazi-genelgesi",
-          "confirms": false
-        },
-        {
-          "sourceId": "diken",
-          "url": "https://www.diken.com.tr/alisveris-merkezlerine-cuma-namazi-genelgesi/",
-          "confirms": true
-        },
-        {
-          "sourceId": "haberturk",
-          "url": "https://www.haberturk.com/ekonomi/avm-lere-cuma-namazi-genelgesi-3938299",
-          "confirms": true
-        },
-        {
-          "sourceId": "cumhuriyet",
-          "url": "https://www.cumhuriyet.com.tr/ekonomi/ticaret-bakanligi-ndan-avm-lere-cuma-namazi-genelgesi-para-cezasi-uygulanacak-2568578",
-          "confirms": true
-        },
-        {
-          "sourceId": "onedio",
-          "url": "https://onedio.com/haber/avm-lerde-cuma-namazi-karari-1406118",
-          "confirms": false
-        }
-      ],
-      "image": {
-        "url": "https://im.haberturk.com/l/2026/12/28/ver1798439760/3938299/jpg/1920x1080",
-        "sourceId": "haberturk",
-        "sourceName": "Habertürk",
-        "articleUrl": "https://www.haberturk.com/ekonomi/avm-lere-cuma-namazi-genelgesi-3938299"
-      },
-      "publishedAt": "2026-12-28T12:30:00+03:00",
-      "updatedAt": "2026-12-28T12:30:00+03:00",
       "versions": {
         "en": {
           "shortTitle": "Malls face fines over Friday prayers",
@@ -514,7 +396,75 @@
             }
           ]
         }
-      }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-28T05:50:17.000Z",
+          "sourceId": "a-haber"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T06:33:01.000Z",
+          "sourceId": "diken"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-28T06:33:01.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T06:36:42.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T06:46:00.000Z",
+          "sourceId": "cumhuriyet"
+        }
+      ],
+      "image": {
+        "url": "https://im.haberturk.com/l/2026/12/28/ver1798439760/3938299/jpg/1920x1080",
+        "sourceId": "haberturk",
+        "sourceName": "Habertürk",
+        "articleUrl": "https://www.haberturk.com/ekonomi/avm-lere-cuma-namazi-genelgesi-3938299"
+      },
+      "sources": [
+        {
+          "sourceId": "a-haber",
+          "url": "https://www.ahaber.com.tr/gundem/2026/12/28/avmlere-cuma-namazi-genelgesi-engelleyenlere-para-cezasi-uygulanacak",
+          "confirms": true
+        },
+        {
+          "sourceId": "sabah",
+          "url": "https://www.sabah.com.tr/gundem/2026/12/28/son-dakika-ticaret-bakanligi-sikayetler-sonrasi-harekete-gecti-avmlere-cuma-namazi-genelgesi",
+          "confirms": false
+        },
+        {
+          "sourceId": "diken",
+          "url": "https://www.diken.com.tr/alisveris-merkezlerine-cuma-namazi-genelgesi/",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/ekonomi/avm-lere-cuma-namazi-genelgesi-3938299",
+          "confirms": true
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/ekonomi/ticaret-bakanligi-ndan-avm-lere-cuma-namazi-genelgesi-para-cezasi-uygulanacak-2568578",
+          "confirms": true
+        },
+        {
+          "sourceId": "onedio",
+          "url": "https://onedio.com/haber/avm-lerde-cuma-namazi-karari-1406118",
+          "confirms": false
+        }
+      ],
+      "publishedAt": "2026-12-28T12:30:00+03:00",
+      "updatedAt": "2026-12-28T12:30:00+03:00"
     },
     {
       "id": "a9fca5aaf34e3a5d",
@@ -522,54 +472,6 @@
       "sourceLanguage": "en",
       "label": "confirmed",
       "developing": false,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-28T03:36:30.000Z",
-          "sourceId": "al-jazeera"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-28T03:37:58.000Z",
-          "sourceId": "bbc-world"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-28T03:37:58.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-28T06:31:56.000Z",
-          "sourceId": "npr-world"
-        }
-      ],
-      "sources": [
-        {
-          "sourceId": "al-jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
-          "confirms": true
-        },
-        {
-          "sourceId": "bbc-world",
-          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-          "confirms": true
-        },
-        {
-          "sourceId": "npr-world",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
-          "confirms": true
-        }
-      ],
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
-        "sourceId": "bbc-world",
-        "sourceName": "BBC News World",
-        "articleUrl": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
-      },
-      "publishedAt": "2026-12-28T12:30:00+03:00",
-      "updatedAt": "2026-12-28T12:30:00+03:00",
       "versions": {
         "en": {
           "shortTitle": "Singapore charges Megaspeed over Nvidia servers",
@@ -730,7 +632,55 @@
             }
           ]
         }
-      }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-28T03:36:30.000Z",
+          "sourceId": "al-jazeera"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T03:37:58.000Z",
+          "sourceId": "bbc-world"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-28T03:37:58.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T06:31:56.000Z",
+          "sourceId": "npr-world"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
+        "sourceId": "bbc-world",
+        "sourceName": "BBC News World",
+        "articleUrl": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "npr-world",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-28T12:30:00+03:00",
+      "updatedAt": "2026-12-28T12:30:00+03:00"
     },
     {
       "id": "c08766b00119b84f",
@@ -738,22 +688,6 @@
       "sourceLanguage": "tr",
       "label": "single-source",
       "developing": false,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-28T07:00:00.000Z",
-          "sourceId": "webrazzi"
-        }
-      ],
-      "sources": [
-        {
-          "sourceId": "webrazzi",
-          "url": "https://webrazzi.com/2026/12/28/turkce-odakli-343-milyar-parametreli-yapay-zeka-modeli-gelistiren-yerli-girisim-magibu-ai/",
-          "confirms": true
-        }
-      ],
-      "publishedAt": "2026-12-28T12:30:00+03:00",
-      "updatedAt": "2026-12-28T12:30:00+03:00",
       "versions": {
         "en": {
           "shortTitle": "Magibu releases 34.3bn-parameter Turkish model",
@@ -917,7 +851,23 @@
             }
           ]
         }
-      }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-28T07:00:00.000Z",
+          "sourceId": "webrazzi"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "webrazzi",
+          "url": "https://webrazzi.com/2026/12/28/turkce-odakli-343-milyar-parametreli-yapay-zeka-modeli-gelistiren-yerli-girisim-magibu-ai/",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-28T12:30:00+03:00",
+      "updatedAt": "2026-12-28T12:30:00+03:00"
     },
     {
       "id": "594c9c136cbbc684",
@@ -925,78 +875,9 @@
       "sourceLanguage": "en",
       "label": "confirmed",
       "developing": false,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-27T21:47:29.000Z",
-          "sourceId": "guardian-world"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-28T00:31:23.000Z",
-          "sourceId": "france-24"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-28T00:31:23.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-28T07:14:26.000Z",
-          "sourceId": "al-jazeera"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-28T07:24:35.000Z",
-          "sourceId": "scmp-world"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-28T08:20:42.000Z",
-          "sourceId": "npr-world"
-        }
-      ],
-      "sources": [
-        {
-          "sourceId": "guardian-world",
-          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
-          "confirms": true
-        },
-        {
-          "sourceId": "france-24",
-          "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
-          "confirms": true
-        },
-        {
-          "sourceId": "al-jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
-          "confirms": true
-        },
-        {
-          "sourceId": "scmp-world",
-          "url": "https://www.scmp.com/news/china/diplomacy/article/3379531/us-carries-out-precision-strike-against-cuba-targeting-drone-missile-programme-trump",
-          "confirms": true
-        },
-        {
-          "sourceId": "npr-world",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
-          "confirms": true
-        }
-      ],
       "continues": "be25dc8937c89794",
-      "image": {
-        "url": "https://s.france24.com/media/display/7fd79522-fe3b-11f1-bf15-93f4f5b28d02/w:1024/p:16x9/9b93f4ae8a6c8063e1074fc0f4dd03a74fc7ae37.jpg",
-        "sourceId": "france-24",
-        "sourceName": "France 24",
-        "articleUrl": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action"
-      },
-      "publishedAt": "2026-12-28T12:30:00+03:00",
-      "updatedAt": "2026-12-28T12:30:00+03:00",
       "versions": {
         "en": {
-          "news": "The US struck Cuba on Monday: Trump says F-35s destroyed a military facility and naval shipyard in the Port of Havana.",
           "shortTitle": "US strikes Havana port facilities",
           "title": "US strikes Cuba, hitting a military facility and shipyard in Havana",
           "summary": {
@@ -1066,10 +947,10 @@
             "lat": 23.14,
             "lon": -82.35,
             "region": "Havana, Cuba"
-          }
+          },
+          "news": "The US struck Cuba on Monday: Trump says F-35s destroyed a military facility and naval shipyard in the Port of Havana."
         },
         "tr": {
-          "news": "ABD pazartesi günü Küba’yı vurdu: Trump’a göre F-35’ler Havana Limanı’ndaki bir askeri tesisi ve tersaneyi yok etti.",
           "shortTitle": "ABD Havana Limanı’nı vurdu",
           "title": "ABD Küba’yı vurdu: Havana’da askeri tesis ve tersane hedef alındı",
           "summary": {
@@ -1140,9 +1021,78 @@
             "lat": 23.14,
             "lon": -82.35,
             "region": "Havana, Küba"
-          }
+          },
+          "news": "ABD pazartesi günü Küba’yı vurdu: Trump’a göre F-35’ler Havana Limanı’ndaki bir askeri tesisi ve tersaneyi yok etti."
         }
-      }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-27T21:47:29.000Z",
+          "sourceId": "guardian-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T00:31:23.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-28T00:31:23.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T07:14:26.000Z",
+          "sourceId": "al-jazeera"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T07:24:35.000Z",
+          "sourceId": "scmp-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T08:20:42.000Z",
+          "sourceId": "npr-world"
+        }
+      ],
+      "image": {
+        "url": "https://s.france24.com/media/display/7fd79522-fe3b-11f1-bf15-93f4f5b28d02/w:1024/p:16x9/9b93f4ae8a6c8063e1074fc0f4dd03a74fc7ae37.jpg",
+        "sourceId": "france-24",
+        "sourceName": "France 24",
+        "articleUrl": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action"
+      },
+      "sources": [
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+          "confirms": true
+        },
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3379531/us-carries-out-precision-strike-against-cuba-targeting-drone-missile-programme-trump",
+          "confirms": true
+        },
+        {
+          "sourceId": "npr-world",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-28T12:30:00+03:00",
+      "updatedAt": "2026-12-28T12:30:00+03:00"
     },
     {
       "id": "a76bc5f2620f6c2d",
@@ -1150,68 +1100,9 @@
       "sourceLanguage": "en",
       "label": "confirmed",
       "developing": false,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-27T23:43:00.000Z",
-          "sourceId": "france-24"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-28T02:00:39.000Z",
-          "sourceId": "al-jazeera"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-28T02:00:39.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-28T05:44:18.000Z",
-          "sourceId": "scmp-world"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-28T06:27:01.000Z",
-          "sourceId": "guardian-world"
-        }
-      ],
-      "sources": [
-        {
-          "sourceId": "france-24",
-          "url": "https://www.france24.com/en/asia-pacific/20261228-ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-planned-return-home",
-          "confirms": true
-        },
-        {
-          "sourceId": "al-jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
-          "confirms": true
-        },
-        {
-          "sourceId": "scmp-world",
-          "url": "https://www.scmp.com/week-asia/people/article/3379506/bangladeshs-ousted-pm-hasina-heads-home-clashes-kill-1-injure-20",
-          "confirms": true
-        },
-        {
-          "sourceId": "guardian-world",
-          "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
-          "confirms": true
-        }
-      ],
       "continues": "3506967a6216a9c5",
-      "image": {
-        "url": "https://s.france24.com/media/display/2f799cec-01ec-11f2-b0a5-dda51d11c6f2/w:1024/p:16x9/f1cc57c4824541b104b1c60509fae4ab157566a1.jpg",
-        "sourceId": "france-24",
-        "sourceName": "France 24",
-        "articleUrl": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence"
-      },
-      "publishedAt": "2026-12-28T12:30:00+03:00",
-      "updatedAt": "2026-12-28T12:30:00+03:00",
       "versions": {
         "en": {
-          "news": "Hasina reached the border on Monday but says Bangladesh refused her entry, locking the gate and blocking it with trucks.",
           "shortTitle": "Hasina turned back at border",
           "title": "Hasina says Bangladesh shut the border gate on her return",
           "summary": {
@@ -1282,6 +1173,7 @@
             "lon": 88.89,
             "region": "India–Bangladesh border"
           },
+          "news": "Hasina reached the border on Monday but says Bangladesh refused her entry, locking the gate and blocking it with trucks.",
           "terms": [
             {
               "term": "in absentia",
@@ -1290,7 +1182,6 @@
           ]
         },
         "tr": {
-          "news": "Hasina pazartesi sınıra geldi, ancak Bangladeş’in kapıyı kilitleyip kamyonlarla kapatarak girişine izin vermediğini söyledi.",
           "shortTitle": "Hasina sınırdan geri çevrildi",
           "title": "Hasina, ülkesine dönmek isterken sınır kapısının yüzüne kapatıldığını söyledi",
           "summary": {
@@ -1362,6 +1253,7 @@
             "lon": 88.89,
             "region": "Hindistan-Bangladeş sınırı"
           },
+          "news": "Hasina pazartesi sınıra geldi, ancak Bangladeş’in kapıyı kilitleyip kamyonlarla kapatarak girişine izin vermediğini söyledi.",
           "terms": [
             {
               "term": "gıyabında",
@@ -1369,7 +1261,156 @@
             }
           ]
         }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-27T23:43:00.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T02:00:39.000Z",
+          "sourceId": "al-jazeera"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-28T02:00:39.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T05:44:18.000Z",
+          "sourceId": "scmp-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T06:27:01.000Z",
+          "sourceId": "guardian-world"
+        }
+      ],
+      "image": {
+        "url": "https://s.france24.com/media/display/2f799cec-01ec-11f2-b0a5-dda51d11c6f2/w:1024/p:16x9/f1cc57c4824541b104b1c60509fae4ab157566a1.jpg",
+        "sourceId": "france-24",
+        "sourceName": "France 24",
+        "articleUrl": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence"
+      },
+      "sources": [
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/asia-pacific/20261228-ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-planned-return-home",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/week-asia/people/article/3379506/bangladeshs-ousted-pm-hasina-heads-home-clashes-kill-1-injure-20",
+          "confirms": true
+        },
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-28T12:30:00+03:00",
+      "updatedAt": "2026-12-28T12:30:00+03:00"
+    }
+  ],
+  "quiz": [
+    {
+      "storyId": "cbc624e419ed78b7",
+      "answer": 2,
+      "versions": {
+        "en": {
+          "question": "How much has been paid out so far to investors in Türkiye’s wound-up funds?",
+          "options": ["₺78.4 billion", "₺121.1 billion", "₺199.5 billion"]
+        },
+        "tr": {
+          "question": "Tasfiye edilen fonlarda yatırımcılara şimdiye kadar toplam ne kadar ödendi?",
+          "options": ["78,4 milyar lira", "121,1 milyar lira", "199,5 milyar lira"]
+        }
       }
+    },
+    {
+      "storyId": "a9fca5aaf34e3a5d",
+      "answer": 1,
+      "versions": {
+        "en": {
+          "question": "How many Nvidia-chip servers is Megaspeed accused of illegally transferring?",
+          "options": ["176", "576", "1,576"]
+        },
+        "tr": {
+          "question": "Megaspeed, Nvidia çipli kaç sunucuyu yasa dışı aktarmakla suçlanıyor?",
+          "options": ["176", "576", "1.576"]
+        }
+      }
+    },
+    {
+      "storyId": "594c9c136cbbc684",
+      "answer": 0,
+      "versions": {
+        "en": {
+          "question": "Which aircraft carried out the US strike on Cuba, according to Pete Hegseth?",
+          "options": ["F-35 fighter jets", "B-2 bombers", "Reaper drones"]
+        },
+        "tr": {
+          "question": "Pete Hegseth’e göre ABD’nin Küba saldırısını hangi uçaklar gerçekleştirdi?",
+          "options": ["F-35 savaş uçakları", "B-2 bombardıman uçakları", "Reaper İHA’ları"]
+        }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401910205",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "LA Clippers",
+        "short": "Clippers",
+        "ours": false,
+        "team": "la-clippers"
+      },
+      "away": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "startsAt": "2026-12-28T02:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910205"
+      },
+      "result": {
+        "home": 117,
+        "away": 119
+      },
+      "lines": [
+        {
+          "person": "adem-bona",
+          "points": 2,
+          "minutes": 14,
+          "rebounds": 5,
+          "assists": 0
+        }
+      ]
     }
   ]
 }
