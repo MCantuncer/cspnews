@@ -1,0 +1,1375 @@
+{
+  "version": 2,
+  "slot": "midday",
+  "publishAt": "2026-12-28T12:30:00+03:00",
+  "writtenAt": "2026-12-28T11:56:03+03:00",
+  "quiz": [
+    {
+      "storyId": "cbc624e419ed78b7",
+      "answer": 2,
+      "versions": {
+        "en": {
+          "question": "How much has been paid out so far to investors in Türkiye’s wound-up funds?",
+          "options": ["₺78.4 billion", "₺121.1 billion", "₺199.5 billion"]
+        },
+        "tr": {
+          "question": "Tasfiye edilen fonlarda yatırımcılara şimdiye kadar toplam ne kadar ödendi?",
+          "options": ["78,4 milyar lira", "121,1 milyar lira", "199,5 milyar lira"]
+        }
+      }
+    },
+    {
+      "storyId": "a9fca5aaf34e3a5d",
+      "answer": 1,
+      "versions": {
+        "en": {
+          "question": "How many Nvidia-chip servers is Megaspeed accused of illegally transferring?",
+          "options": ["176", "576", "1,576"]
+        },
+        "tr": {
+          "question": "Megaspeed, Nvidia çipli kaç sunucuyu yasa dışı aktarmakla suçlanıyor?",
+          "options": ["176", "576", "1.576"]
+        }
+      }
+    },
+    {
+      "storyId": "594c9c136cbbc684",
+      "answer": 0,
+      "versions": {
+        "en": {
+          "question": "Which aircraft carried out the US strike on Cuba, according to Pete Hegseth?",
+          "options": ["F-35 fighter jets", "B-2 bombers", "Reaper drones"]
+        },
+        "tr": {
+          "question": "Pete Hegseth’e göre ABD’nin Küba saldırısını hangi uçaklar gerçekleştirdi?",
+          "options": ["F-35 savaş uçakları", "B-2 bombardıman uçakları", "Reaper İHA’ları"]
+        }
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": "cbc624e419ed78b7",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": true,
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-28T07:44:26.000Z",
+          "sourceId": "bloomberg-ht"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T08:01:17.000Z",
+          "sourceId": "sabah"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-28T08:01:17.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T08:06:14.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T08:08:46.000Z",
+          "sourceId": "diken"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T08:26:00.000Z",
+          "sourceId": "cumhuriyet"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "bloomberg-ht",
+          "url": "https://www.bloomberght.com/spk-tasfiye-edilen-yatirim-fonlarinda-199-5-milyar-tl-odeme-yapildi-3799033",
+          "confirms": true
+        },
+        {
+          "sourceId": "sabah",
+          "url": "https://www.sabah.com.tr/ekonomi/son-dakika-spk-acikladi-444-bin-yatirimciya-1995-milyar-lira-odeme-yapildi-7731234",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/ekonomi/spk-dan-fon-aciklamasi-199-5-milyar-tl-odeme-yapildi-3938326",
+          "confirms": true
+        },
+        {
+          "sourceId": "diken",
+          "url": "https://www.diken.com.tr/fon-vurgunu-1995-milyar-lira-odendi-34-fonun-tasfiyesi-suruyor/",
+          "confirms": true
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/ekonomi/spk-den-fon-yatirimcilarina-yeni-odeme-karari-son-tarih-belli-oldu-2568617",
+          "confirms": true
+        }
+      ],
+      "image": {
+        "url": "https://geoim.bloomberght.com/l/2026/12/28/ver1798443893/3799033/jpg/1280x720",
+        "sourceId": "bloomberg-ht",
+        "sourceName": "Bloomberg HT",
+        "articleUrl": "https://www.bloomberght.com/spk-tasfiye-edilen-yatirim-fonlarinda-199-5-milyar-tl-odeme-yapildi-3799033"
+      },
+      "publishedAt": "2026-12-28T12:30:00+03:00",
+      "updatedAt": "2026-12-28T12:30:00+03:00",
+      "versions": {
+        "en": {
+          "shortTitle": "Wound-up funds have paid ₺199.5bn",
+          "title": "₺199.5 billion paid to investors in Türkiye’s wound-up funds",
+          "summary": {
+            "what": "The markets regulator SPK says 444,995 investors in 123 of the 131 funds it ordered shut in September had been paid ₺199.5 billion by 25 December.",
+            "why": "The funds were closed after the fund fraud that broke in mid-September; 401,747 investors have now had their whole stake back.",
+            "next": "Nine more funds must finish their payouts by 31 December, and some holders in four others will get up to ₺250,000 by the same date."
+          },
+          "body": [
+            {
+              "subhead": "Where the payouts stand",
+              "blocks": [
+                {
+                  "text": "Türkiye’s Capital Markets Board (SPK), the markets regulator, said on Monday that ₺199.5 billion had been paid to 444,995 individual investors in 123 of the 131 investment funds it ordered wound up on 17 September, Bloomberg HT, Sabah, Habertürk, Diken and Cumhuriyet reported. The figures run to 25 December."
+                },
+                {
+                  "text": "The 131 funds were set up by A1 Capital, Atlas, Bulls, Hedef, Pardus, Pusula and Tera portfolio management companies and had 455,758 individual unit holders. The SPK said 401,747 investors had now received the whole of their unindexed net investment or portfolio value."
+                },
+                {
+                  "text": "The 97 funds of A1 Capital, Bulls, Hedef and Pardus went through an ordinary liquidation, which is now complete after ₺78.4 billion was paid out. The 34 funds of Atlas, Tera and Pusula are being wound up under Law 7596, a special law for these funds; 26 of them have paid out ₺121.1 billion so far."
+                }
+              ]
+            },
+            {
+              "subhead": "Deadlines for the rest",
+              "blocks": [
+                {
+                  "text": "Under a decision dated 22 December, three of the 34 funds, Pusula’s PBH and PDG funds and Atlas’s GCD, have paid out everything their assets allow and move to the final stage. Nine more, eight Atlas funds including BAC, LAI and UHS plus Pusula’s PHB, must finish their payouts in cash or in kind by 31 December."
+                },
+                {
+                  "text": "In four other funds, Tera’s THF and DOH, Pusula’s PKM and Atlas’s KLH, unit holders who are still owed ₺250,000 or less of their indexed net investment after earlier payments will be paid up to ₺250,000 by 31 December, the regulator said."
+                }
+              ]
+            },
+            {
+              "subhead": "The second group of funds",
+              "blocks": [
+                {
+                  "text": "A separate SPK decision of 26 October ordered the closure of the other securities, real estate and venture capital funds of Pusula and Tera. Pusula’s nine funds have 56,288 investors, and six of them had paid ₺657 million by 25 December. Tera’s 17 funds have 25,552 investors; their reconciliation is complete and payouts are about to start."
+                },
+                {
+                  "text": "The SPK said the work is being done with the deposit insurance fund TMSF, the clearing house Takasbank, the Central Registry Agency, İş Bankası and Ziraat Bankası, and that it will keep publishing each step. Diken noted that 137 people are under arrest in the Istanbul chief prosecutor’s investigation into the fraud, and that former minister Fatma Betül Sayan Kaya, arrested on 6 November, was released under judicial control on 24 November."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Paid out so far",
+              "value": "₺199.5bn",
+              "source": "SPK"
+            },
+            {
+              "label": "Investors paid",
+              "value": "444,995",
+              "source": "SPK"
+            },
+            {
+              "label": "Funds that have paid",
+              "value": "123 of 131",
+              "source": "SPK"
+            },
+            {
+              "label": "Paid back in full",
+              "value": "401,747",
+              "source": "SPK"
+            },
+            {
+              "label": "Next payout deadline",
+              "value": "31 Dec",
+              "source": "SPK"
+            }
+          ],
+          "terms": [
+            {
+              "term": "in kind",
+              "note": "Paying investors with the fund’s actual holdings, such as shares, instead of cash."
+            },
+            {
+              "term": "unit holders",
+              "note": "People who own shares, or units, of an investment fund."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Fonlarda 199,5 milyar lira ödendi",
+          "title": "Tasfiye edilen fonlarda yatırımcılara 199,5 milyar lira ödendi",
+          "summary": {
+            "what": "SPK, eylülde tasfiyesine karar verdiği 131 fondan 123’ünde 25 Aralık itibarıyla 444 bin 995 yatırımcıya 199,5 milyar lira ödendiğini açıkladı.",
+            "why": "Fonlar eylül ortasında patlak veren fon vurgunu üzerine kapatıldı; parasının tamamını geri alan yatırımcı sayısı 401 bin 747’ye ulaştı.",
+            "next": "Dokuz fonun ödemeleri 31 Aralık’a kadar bitecek; dört fonda da bazı yatırımcılara aynı tarihe kadar en fazla 250 bin lira ödenecek."
+          },
+          "body": [
+            {
+              "subhead": "Ödemelerde son durum",
+              "blocks": [
+                {
+                  "text": "Sermaye Piyasası Kurulu (SPK), 17 Eylül’de tasfiyesine karar verdiği 131 yatırım fonundan 123’ünde, 25 Aralık itibarıyla 444 bin 995 tekil yatırımcıya toplam 199,5 milyar lira ödeme yapıldığını duyurdu. Açıklamayı Bloomberg HT, Sabah, Habertürk, Diken ve Cumhuriyet haberleştirdi."
+                },
+                {
+                  "text": "A1 Capital, Atlas, Bulls, Hedef, Pardus, Pusula ve Tera portföy yönetim şirketlerinin kurduğu 131 fonda 455 bin 758 tekil yatırımcı bulunuyordu. SPK’ya göre endekslenmemiş net yatırım tutarının ya da portföy değerinin tamamı ödenen yatırımcı sayısı 401 bin 747 oldu."
+                },
+                {
+                  "text": "A1 Capital, Bulls, Hedef ve Pardus’un 97 fonunda olağan tasfiye, 78,4 milyar lira ödenerek tamamlandı. Atlas, Tera ve Pusula’nın 34 fonunun tasfiyesi ise bu fonlar için çıkarılan 7596 sayılı Kanun kapsamında sürüyor; bunların 26’sında şimdiye kadar 121,1 milyar lira ödendi."
+                }
+              ]
+            },
+            {
+              "subhead": "Kalan fonlar için takvim",
+              "blocks": [
+                {
+                  "text": "SPK’nın 22 Aralık tarihli kararıyla 34 fondan üçünde, Pusula’nın PBH ve PDG fonları ile Atlas’ın GCD fonunda, fon varlıklarından yapılabilecek tüm ödemeler bittiği için nihai aşamaya geçiliyor. Aralarında BAC, LAI ve UHS’nin de bulunduğu sekiz Atlas fonu ile Pusula’nın PHB fonunda ödemeler, nakdi ya da ayni iadeyle en geç 31 Aralık’ta tamamlanacak."
+                },
+                {
+                  "text": "Tera’nın THF ve DOH, Pusula’nın PKM ve Atlas’ın KLH fonlarında ise önceki ödemeler düşüldükten sonra endekslenmiş net yatırım tutarından alacağı 250 bin lira ve altında kalan katılma payı sahiplerine 31 Aralık’a kadar en fazla 250 bin lira ödenecek."
+                }
+              ]
+            },
+            {
+              "subhead": "İkinci grup fonlar",
+              "blocks": [
+                {
+                  "text": "SPK, 26 Ekim tarihli ayrı bir kararla Pusula ve Tera’nın diğer menkul kıymet, gayrimenkul ve girişim sermayesi fonlarının da tasfiyesine hükmetmişti. Pusula’nın 56 bin 288 yatırımcısı olan dokuz fonunun altısında 25 Aralık’a kadar 657 milyon lira ödendi. Tera’nın 25 bin 552 yatırımcılı 17 fonunda mutabakat bitti, ödemeler başlamak üzere."
+                },
+                {
+                  "text": "Kurul, çalışmaların TMSF, Takasbank, Merkezi Kayıt Kuruluşu, İş Bankası ve Ziraat Bankası ile birlikte yürütüldüğünü ve gelişmeleri açıklamaya devam edeceğini bildirdi. Diken, İstanbul Cumhuriyet Başsavcılığı’nın vurgun soruşturmasında 137 kişinin tutuklu olduğunu, 6 Kasım’da tutuklanan eski bakan Fatma Betül Sayan Kaya’nın ise 24 Kasım’da adli kontrolle serbest bırakıldığını hatırlattı."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Şimdiye kadar ödenen",
+              "value": "199,5 milyar ₺",
+              "source": "SPK"
+            },
+            {
+              "label": "Ödeme alan yatırımcı",
+              "value": "444.995",
+              "source": "SPK"
+            },
+            {
+              "label": "Ödeme yapan fon",
+              "value": "131 fondan 123’ü",
+              "source": "SPK"
+            },
+            {
+              "label": "Parasının tamamını alan",
+              "value": "401.747",
+              "source": "SPK"
+            },
+            {
+              "label": "Sıradaki ödeme tarihi",
+              "value": "31 Aralık",
+              "source": "SPK"
+            }
+          ],
+          "terms": [
+            {
+              "term": "ayni iade",
+              "note": "Yatırımcıya nakit yerine fonun elindeki hisse gibi varlıkların kendisinin verilmesi."
+            },
+            {
+              "term": "katılma payı",
+              "note": "Bir yatırım fonunun payı; fona yatırım yapan herkes katılma payı sahibidir."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2b2a57505a7807a5",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": true,
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-28T05:50:17.000Z",
+          "sourceId": "a-haber"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T06:33:01.000Z",
+          "sourceId": "diken"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-28T06:33:01.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T06:36:42.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T06:46:00.000Z",
+          "sourceId": "cumhuriyet"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "a-haber",
+          "url": "https://www.ahaber.com.tr/gundem/2026/12/28/avmlere-cuma-namazi-genelgesi-engelleyenlere-para-cezasi-uygulanacak",
+          "confirms": true
+        },
+        {
+          "sourceId": "sabah",
+          "url": "https://www.sabah.com.tr/gundem/2026/12/28/son-dakika-ticaret-bakanligi-sikayetler-sonrasi-harekete-gecti-avmlere-cuma-namazi-genelgesi",
+          "confirms": false
+        },
+        {
+          "sourceId": "diken",
+          "url": "https://www.diken.com.tr/alisveris-merkezlerine-cuma-namazi-genelgesi/",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/ekonomi/avm-lere-cuma-namazi-genelgesi-3938299",
+          "confirms": true
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/ekonomi/ticaret-bakanligi-ndan-avm-lere-cuma-namazi-genelgesi-para-cezasi-uygulanacak-2568578",
+          "confirms": true
+        },
+        {
+          "sourceId": "onedio",
+          "url": "https://onedio.com/haber/avm-lerde-cuma-namazi-karari-1406118",
+          "confirms": false
+        }
+      ],
+      "image": {
+        "url": "https://im.haberturk.com/l/2026/12/28/ver1798439760/3938299/jpg/1920x1080",
+        "sourceId": "haberturk",
+        "sourceName": "Habertürk",
+        "articleUrl": "https://www.haberturk.com/ekonomi/avm-lere-cuma-namazi-genelgesi-3938299"
+      },
+      "publishedAt": "2026-12-28T12:30:00+03:00",
+      "updatedAt": "2026-12-28T12:30:00+03:00",
+      "versions": {
+        "en": {
+          "shortTitle": "Malls face fines over Friday prayers",
+          "title": "Malls that stop shops closing for Friday prayers face fines",
+          "summary": {
+            "what": "The trade ministry has sent a circular telling shopping centre managements that blocking shops from closing briefly for Friday prayers will be fined.",
+            "why": "The ministry says complaints have grown that malls threaten tenants with lease penalties, which it calls a breach of retail law and religious freedom.",
+            "next": "Inspectors will check malls under Law 6585 on retail trade; the ministry did not say which article covers the prayer closures."
+          },
+          "body": [
+            {
+              "subhead": "What the ministry decided",
+              "blocks": [
+                {
+                  "text": "Türkiye’s trade ministry said on Monday that it had sent a circular to shopping centre managements warning that they will face administrative fines if they stop shop owners from closing for a short time during Friday prayers, A Haber, Sabah, Diken, Habertürk and Cumhuriyet reported."
+                },
+                {
+                  "text": "The circular says such practices will be inspected under Law 6585 on the Regulation of Retail Trade, and that fines will be imposed for acts that break the rules, according to the ministry statement quoted by the outlets."
+                },
+                {
+                  "quote": "A circular has been prepared and sent to shopping centre managements stating that practices aimed at blocking requests for a short closure at Friday prayer time will be inspected under Law 6585 and that administrative fines will be imposed for acts contrary to the legislation.",
+                  "speaker": "Trade ministry",
+                  "sourceId": "sabah",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "The complaints behind it",
+              "blocks": [
+                {
+                  "text": "The ministry said complaints had grown recently that mall managements were blocking requests by shop owners and staff to close their premises briefly so they could pray at Friday prayer time. Managements had cited lease contracts and internal rules and threatened contractual penalties or other sanctions, the statement said."
+                },
+                {
+                  "quote": "Complaints that threats are being made to apply penalty clauses or sanctions, citing lease contracts and internal management rules, are frequently reflected in the public and are reaching our ministry.",
+                  "speaker": "Trade ministry",
+                  "sourceId": "diken",
+                  "translated": true
+                },
+                {
+                  "text": "Habertürk wrote that some malls had relied on a clause in the lease to stop tenants who wanted to let their employees pray."
+                }
+              ]
+            },
+            {
+              "subhead": "The legal argument",
+              "blocks": [
+                {
+                  "text": "In the ministry’s assessment, stopping a shop from closing temporarily for worship in malls under its supervision makes it harder to exercise the freedom of religion and conscience guaranteed by the constitution, limits the use of the prayer rooms inside shopping centres for their purpose, and breaches Law 6585."
+                },
+                {
+                  "text": "Diken noted that the ministry announced the circular on its X account and did not say which article of the retail law would be used to inspect the prayer closures. Onedio reported that the move came after complaints reached the ministry. The statement did not say how large the fines would be or when inspections would begin."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Law used for inspections",
+              "value": "6585",
+              "source": "Trade ministry"
+            },
+            {
+              "label": "Circular sent",
+              "value": "28 Dec",
+              "source": "Diken"
+            }
+          ],
+          "terms": [
+            {
+              "term": "circular",
+              "note": "An official instruction a ministry sends to the bodies it oversees, telling them how a law will be applied."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "AVM’lere cuma namazı genelgesi",
+          "title": "Cuma namazında dükkân kapatmayı engelleyen AVM’lere para cezası",
+          "summary": {
+            "what": "Ticaret Bakanlığı, cuma namazı vaktinde kısa süre kapanmak isteyen işletmeleri engelleyen AVM yönetimlerine idari para cezası verileceğini bildirdi.",
+            "why": "Bakanlığa göre kira sözleşmesiyle esnafı tehdit eden AVM’lere dair şikâyetler arttı; bakanlık bunu din ve vicdan hürriyetine ve kanuna aykırı buluyor.",
+            "next": "AVM’ler 6585 sayılı Kanun kapsamında denetlenecek; bakanlık, kanunun hangi maddesinin uygulanacağını belirtmedi."
+          },
+          "body": [
+            {
+              "subhead": "Bakanlık ne karar verdi",
+              "blocks": [
+                {
+                  "text": "Ticaret Bakanlığı, cuma namazı vaktinde iş yerini kısa süreliğine kapatmak isteyen işletme sahiplerine engel olan alışveriş merkezi (AVM) yönetimlerine idari para cezası uygulanacağını bildiren bir genelge gönderdi. Kararı A Haber, Sabah, Diken, Habertürk ve Cumhuriyet haberleştirdi."
+                },
+                {
+                  "text": "Genelgeye göre bu tür uygulamalar 6585 sayılı Perakende Ticaretin Düzenlenmesi Hakkında Kanun kapsamında denetlenecek, mevzuata aykırı fiillere idari para cezası verilecek."
+                },
+                {
+                  "quote": "Bu doğrultuda, cuma namazı vaktinde kısa süreli kapanma taleplerinin engellenmesine yönelik uygulamaların 6585 sayılı Kanun kapsamında denetleneceği ve mevzuata aykırı fiiller hakkında idari para cezası uygulanacağı hususlarını içeren bir genelge hazırlanarak, alışveriş merkezi yönetimlerine gönderilmiştir.",
+                  "speaker": "Ticaret Bakanlığı",
+                  "sourceId": "sabah"
+                }
+              ]
+            },
+            {
+              "subhead": "Şikâyetler",
+              "blocks": [
+                {
+                  "text": "Bakanlık açıklamasında, son dönemde AVM’lerdeki işletme sahiplerinin ve çalışanların cuma namazını kılabilmek için iş yerlerini kısa süre kapatma taleplerinin yönetimlerce engellendiğine dair şikâyetlerin arttığını belirtti. Yönetimlerin kira sözleşmelerini ve iç yönetim kurallarını gerekçe göstererek cezai şart ya da yaptırım tehdidinde bulunduğu kaydedildi."
+                },
+                {
+                  "quote": "Kira sözleşmeleri ve iç yönetim kuralları gerekçe gösterilerek cezai şart veya yaptırım uygulanacağı yönünde tehditlerde bulunulduğu yönündeki şikâyetler sıkça kamuoyuna yansımakta ve Ticaret Bakanlığımıza ulaşmaktadır.",
+                  "speaker": "Ticaret Bakanlığı",
+                  "sourceId": "diken"
+                },
+                {
+                  "text": "Habertürk, bazı AVM’lerin çalışanlarının ibadet etmesine imkân tanımak isteyen kiracıları kira sözleşmesindeki bir hükme dayanarak engellediğini yazdı."
+                }
+              ]
+            },
+            {
+              "subhead": "Hukuki gerekçe",
+              "blocks": [
+                {
+                  "text": "Bakanlığa göre denetimindeki AVM’lerde ibadet amacıyla iş yerini geçici olarak kapatmanın engellenmesi, Anayasa’nın güvence altına aldığı din ve vicdan hürriyetinin kullanımını güçleştiriyor, AVM’lerdeki ibadet alanlarının amacına uygun kullanımını sınırlıyor ve 6585 sayılı Kanun’a aykırı düşüyor."
+                },
+                {
+                  "text": "Diken, bakanlığın genelgeyi X hesabından duyurduğunu ve cuma namazına ilişkin denetimin kanunun hangi maddesine göre yapılacağını belirtmediğini aktardı. Onedio da kararın bakanlığa ulaşan şikâyetlerin ardından geldiğini yazdı. Açıklamada cezaların tutarı ve denetimlerin ne zaman başlayacağı yer almadı."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Denetimde esas alınacak kanun",
+              "value": "6585",
+              "source": "Ticaret Bakanlığı"
+            },
+            {
+              "label": "Genelgenin gönderildiği gün",
+              "value": "28 Aralık",
+              "source": "Diken"
+            }
+          ],
+          "terms": [
+            {
+              "term": "cezai şart",
+              "note": "Sözleşmeye uymayan tarafın ödemeyi baştan kabul ettiği ceza; burada kiracıya kesilecek bedel."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "a9fca5aaf34e3a5d",
+      "section": "tech",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-28T03:36:30.000Z",
+          "sourceId": "al-jazeera"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T03:37:58.000Z",
+          "sourceId": "bbc-world"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-28T03:37:58.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T06:31:56.000Z",
+          "sourceId": "npr-world"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "npr-world",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+          "confirms": true
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg",
+        "sourceId": "bbc-world",
+        "sourceName": "BBC News World",
+        "articleUrl": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+      },
+      "publishedAt": "2026-12-28T12:30:00+03:00",
+      "updatedAt": "2026-12-28T12:30:00+03:00",
+      "versions": {
+        "en": {
+          "shortTitle": "Singapore charges Megaspeed over Nvidia servers",
+          "title": "Singapore charges Megaspeed over $161.8m of Nvidia servers",
+          "summary": {
+            "what": "Singapore charged Megaspeed International with illegally transferring 576 servers with Nvidia chips worth $161.8m, the first charges against it anywhere.",
+            "why": "The firm is at the centre of the Nvidia chip-smuggling scandal and a US probe into chips diverted to China; its ex-CEO had an affair with Jensen Huang.",
+            "next": "The case was adjourned to 22 February; a convicted company faces a fine of up to S$1m or twice the criminal proceeds."
+          },
+          "body": [
+            {
+              "subhead": "The charges",
+              "blocks": [
+                {
+                  "text": "Singapore police charged Megaspeed International on Monday with two offences under a law on the proceeds of crime, the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act, Al Jazeera, the BBC and NPR reported. Megaspeed is accused of conspiring in 2024 with cloud company Aperia International to transfer 576 servers containing Nvidia chips, worth $161.8m, to another Singapore firm, Superphi."
+                },
+                {
+                  "text": "Singapore is the first jurisdiction to bring criminal charges against Megaspeed. Police said it is the seventh company charged in the probe, alongside five individuals, and called the cases “complex and transnational”. Aperia and a related company were charged earlier this year with fraud by false representation over the purchase of the servers, and Superphi was charged last month."
+                },
+                {
+                  "quote": "Charges have been brought against parties where sufficient evidence was obtained.",
+                  "speaker": "Singapore Police Force",
+                  "sourceId": "al-jazeera"
+                }
+              ]
+            },
+            {
+              "subhead": "In court",
+              "blocks": [
+                {
+                  "text": "Prosecutors agreed to an eight-week adjournment after Megaspeed’s lawyers said they had a “short period of time” to understand the charges, the BBC reported; NPR said the case returns on 22 February. Lawyer Sreenivasan Narayanan told reporters that no charges were attached to the summons served on the company. A convicted company can be fined up to 1m Singapore dollars, about $770,000, or twice the value of the criminal proceeds if that is higher."
+                }
+              ]
+            },
+            {
+              "subhead": "The wider scandal",
+              "blocks": [
+                {
+                  "text": "Megaspeed was once the biggest buyer of Nvidia chips in South East Asia, the BBC said. It became widely known in October when it emerged that Nvidia chief executive Jensen Huang had an affair with former Megaspeed CEO Alice Huang, whom US officials suspect of being a Chinese intelligence asset; Beijing denies the claim. NPR reported that Jensen Huang resigned in November and was reinstated less than two weeks later after President Donald Trump intervened."
+                },
+                {
+                  "text": "Earlier this month the US Justice Department charged Chinese national Shuwei “Sam” Shao and two others with conspiring to divert restricted servers on behalf of Megaspeed and customers in China. Megaspeed has not been charged in the US and denies links to Shao. NPR noted that the Singapore case does not involve US export controls; Senior Minister K. Shanmugam has said Singapore will not be used as a conduit to get around them."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Servers allegedly transferred",
+              "value": "576",
+              "source": "Singapore Police Force"
+            },
+            {
+              "label": "Value of the servers",
+              "value": "$161.8m",
+              "source": "Singapore Police Force"
+            },
+            {
+              "label": "Companies charged so far",
+              "value": "7",
+              "source": "Singapore Police Force"
+            },
+            {
+              "label": "Next hearing",
+              "value": "22 Feb",
+              "source": "NPR"
+            },
+            {
+              "label": "Maximum fine",
+              "value": "S$1m",
+              "source": "BBC"
+            }
+          ],
+          "terms": [
+            {
+              "term": "export controls",
+              "note": "Rules that stop certain goods, here advanced AI chips, being sold to some countries without a licence."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Singapur’dan Megaspeed’e Nvidia suçlaması",
+          "title": "Singapur, 161,8 milyon dolarlık Nvidia sunucuları için Megaspeed’i suçladı",
+          "summary": {
+            "what": "Singapur, Megaspeed International’ı Nvidia çipli 576 sunucuyu yasa dışı yollarla aktarmakla suçladı; sunucuların değeri 161,8 milyon dolar.",
+            "why": "Şirket, Nvidia çip kaçakçılığı skandalının ve ABD’nin Çin’e çip aktarımı soruşturmasının merkezinde; eski CEO’su Jensen Huang ile ilişki yaşamıştı.",
+            "next": "Dava 22 Şubat’a ertelendi; mahkûm olan şirkete 1 milyon Singapur dolarına ya da suç gelirinin iki katına kadar ceza verilebiliyor."
+          },
+          "body": [
+            {
+              "subhead": "Suçlamalar",
+              "blocks": [
+                {
+                  "text": "Al Jazeera, BBC ve NPR’ın haberine göre Singapur polisi pazartesi günü Megaspeed International hakkında suç gelirlerine ilişkin yasa kapsamında iki suçlama yöneltti. Şirket, 2024’te bulut hizmetleri şirketi Aperia International ile birlikte, Nvidia çipleri taşıyan ve değeri 161,8 milyon dolar olan 576 sunucuyu Singapurlu Superphi şirketine aktarmak için anlaşmakla suçlanıyor."
+                },
+                {
+                  "text": "Megaspeed hakkında dünyada ilk kez Singapur’da ceza davası açıldı. Polis, soruşturmada suçlanan yedinci şirketin Megaspeed olduğunu, beş kişinin de suçlandığını açıkladı ve davaları “karmaşık ve ulus aşırı” diye tanımladı. Aperia ve bağlantılı bir şirkete bu yıl sunucuların alımında yanıltıcı beyanla dolandırıcılık suçlaması yöneltilmiş, Superphi de geçen ay suçlanmıştı."
+                },
+                {
+                  "quote": "Yeterli delil elde edilen taraflar hakkında suçlama yöneltildi.",
+                  "speaker": "Singapur Polisi",
+                  "sourceId": "al-jazeera",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Mahkemede",
+              "blocks": [
+                {
+                  "text": "BBC’ye göre savcılar, Megaspeed’in avukatlarının suçlamaları anlamak için “kısa bir süreleri” olduğunu söylemesi üzerine duruşmanın sekiz hafta ertelenmesini kabul etti; NPR davanın 22 Şubat’ta süreceğini yazdı. Avukat Sreenivasan Narayanan, şirkete gönderilen celpnameye hiçbir suçlamanın eklenmediğini söyledi. Mahkûm olan bir şirkete 1 milyon Singapur doları, yani yaklaşık 770 bin dolar, ya da suç gelirinin iki katı hangisi yüksekse o kadar para cezası verilebiliyor."
+                }
+              ]
+            },
+            {
+              "subhead": "Skandalın arka planı",
+              "blocks": [
+                {
+                  "text": "BBC’ye göre Megaspeed bir zamanlar Güneydoğu Asya’nın en büyük Nvidia çipi alıcısıydı. Şirket ekimde, Nvidia CEO’su Jensen Huang’ın ABD’li yetkililerin Çin istihbaratıyla bağlantılı olduğundan şüphelendiği eski Megaspeed CEO’su Alice Huang ile ilişki yaşadığının ortaya çıkmasıyla tanındı; Pekin bu iddiayı reddediyor. NPR, Jensen Huang’ın kasımda istifa ettiğini ve Başkan Donald Trump’ın devreye girmesiyle iki haftadan kısa sürede göreve döndüğünü yazdı."
+                },
+                {
+                  "text": "ABD Adalet Bakanlığı bu ay Çin vatandaşı Shuwei “Sam” Shao ile iki kişiyi, Megaspeed ve Çin’deki müşteriler adına kısıtlı sunucuları başka yöne aktarmak için anlaşmakla suçladı. Megaspeed ABD’de suçlanmadı ve Shao ile bağı olduğunu reddediyor. NPR, Singapur davasının ABD ihracat kontrollerini kapsamadığını hatırlattı; Kıdemli Bakan K. Shanmugam ise Singapur’un bu kontrolleri delmek için aracı olarak kullanılmasına izin vermeyeceklerini söylemişti."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Aktarıldığı iddia edilen sunucu",
+              "value": "576",
+              "source": "Singapur Polisi"
+            },
+            {
+              "label": "Sunucuların değeri",
+              "value": "161,8 milyon $",
+              "source": "Singapur Polisi"
+            },
+            {
+              "label": "Şimdiye kadar suçlanan şirket",
+              "value": "7",
+              "source": "Singapur Polisi"
+            },
+            {
+              "label": "Sonraki duruşma",
+              "value": "22 Şubat",
+              "source": "NPR"
+            },
+            {
+              "label": "Azami para cezası",
+              "value": "1 milyon S$",
+              "source": "BBC"
+            }
+          ],
+          "terms": [
+            {
+              "term": "ihracat kontrolleri",
+              "note": "Gelişmiş yapay zekâ çipleri gibi bazı ürünlerin belirli ülkelere izinsiz satılmasını yasaklayan kurallar."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "c08766b00119b84f",
+      "section": "tech",
+      "sourceLanguage": "tr",
+      "label": "single-source",
+      "developing": false,
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-28T07:00:00.000Z",
+          "sourceId": "webrazzi"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "webrazzi",
+          "url": "https://webrazzi.com/2026/12/28/turkce-odakli-343-milyar-parametreli-yapay-zeka-modeli-gelistiren-yerli-girisim-magibu-ai/",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-28T12:30:00+03:00",
+      "updatedAt": "2026-12-28T12:30:00+03:00",
+      "versions": {
+        "en": {
+          "shortTitle": "Magibu releases 34.3bn-parameter Turkish model",
+          "title": "Istanbul start-up Magibu releases a 34.3bn-parameter Turkish-first AI model",
+          "summary": {
+            "what": "Magibu AI has released Magibu Melez, a 34.3-billion-parameter multimodal model built for Turkish and English, with open weights on Hugging Face.",
+            "why": "Instead of adapting a foreign model, the start-up built its own architecture and a tokenizer that it says handles Turkish text with 18% fewer tokens.",
+            "next": "Its benchmark scores are the company’s own; a 4-bit version runs on a 32 GB Mac or a single Nvidia GPU."
+          },
+          "body": [
+            {
+              "subhead": "A model built for Turkish",
+              "blocks": [
+                {
+                  "text": "Istanbul-based Magibu AI, founded by Dr Mehmet Ali Bayram and grown out of his doctoral research, has released a new model called Magibu Melez with 34.3 billion parameters, Webrazzi reported on Monday. The company works on Turkish language models, text processing and AI tools for businesses."
+                },
+                {
+                  "text": "The model was published on Hugging Face on 15 December. It focuses on Turkish and English, supports more than 40 languages directly and is multimodal, meaning it can read images as well as text. It can write text and code, analyse pictures and call outside tools, and developers can switch on a thinking mode that lets it reason before it answers. Its weights are released under the Apache 2.0 licence."
+                }
+              ]
+            },
+            {
+              "subhead": "Its own architecture",
+              "blocks": [
+                {
+                  "text": "What sets Melez apart from other Turkish-focused models, Webrazzi wrote, is that Magibu did not adapt an existing model to Turkish but wrote its own architecture, code, tokenizer and evaluation tools. The model has 60 layers: 50 use Mamba-3 and 10 use global attention, a hybrid meant to use memory more efficiently on long texts."
+                },
+                {
+                  "text": "Its tokenizer, Magibu4, has a vocabulary of 204,800 tokens, including 19,800 merged tokens made for Turkish. According to the company, this lets the same Turkish text be processed with 18% fewer tokens, which can lower computing costs."
+                }
+              ]
+            },
+            {
+              "subhead": "How it scores",
+              "blocks": [
+                {
+                  "text": "Magibu says Melez scored 77.5% on the Turkish MMLU test of 6,200 questions in 62 categories, 90.9% on the Belebele Turkish reading test and 95.7% on HumanEval, which measures Python coding. Across seven Turkish tasks it averaged 76.4 points, against 69 for Qwen4-35B-A3B and 64.9 for Mistral Small 3.2, in the company’s comparisons, which also include Google’s Gemma, DeepSeek, Moonshot AI’s Kimi and the Turkish model BİLGE."
+                },
+                {
+                  "text": "The start-up acknowledges that the model trails some rivals of a similar size on image analysis. Webrazzi stressed that the results come from Magibu’s own tests and are not an independent evaluation. A 4-bit version of the model can run on a Mac with 32 GB of memory or on a single Nvidia GPU."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Parameters",
+              "value": "34.3bn",
+              "source": "Magibu AI"
+            },
+            {
+              "label": "Released on Hugging Face",
+              "value": "15 Dec",
+              "source": "Webrazzi"
+            },
+            {
+              "label": "Turkish MMLU score",
+              "value": "77.5%",
+              "source": "Magibu AI"
+            },
+            {
+              "label": "Fewer tokens for Turkish text",
+              "value": "18%",
+              "source": "Magibu AI"
+            },
+            {
+              "label": "Layers (Mamba-3 / attention)",
+              "value": "50 / 10",
+              "source": "Magibu AI"
+            }
+          ],
+          "terms": [
+            {
+              "term": "tokenizer",
+              "note": "The part of a language model that cuts text into small pieces, tokens; fewer tokens per sentence means cheaper processing."
+            },
+            {
+              "term": "Mamba-3",
+              "note": "A newer kind of model layer that handles long texts with less memory than the usual attention layers."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Magibu’dan 34,3 milyar parametreli Türkçe model",
+          "title": "Yerli girişim Magibu, 34,3 milyar parametreli Türkçe odaklı modelini yayınladı",
+          "summary": {
+            "what": "Magibu AI, Türkçe ve İngilizce odaklı, 34,3 milyar parametreli çok kipli modeli Magibu Melez’i ağırlıklarıyla birlikte Hugging Face’te yayınladı.",
+            "why": "Girişim yabancı bir modeli uyarlamak yerine kendi mimarisini ve Türkçe metni %18 daha az token ile işlediğini söylediği bir tokenizer geliştirdi.",
+            "next": "Test sonuçları şirketin kendi ölçümleri; modelin 4-bit sürümü 32 GB belleği olan bir Mac’te ya da tek bir Nvidia GPU’da çalışıyor."
+          },
+          "body": [
+            {
+              "subhead": "Türkçe için geliştirilen model",
+              "blocks": [
+                {
+                  "text": "Webrazzi’nin haberine göre Dr. Mehmet Ali Bayram’ın doktora araştırmalarından doğan, İstanbul merkezli Magibu AI, 34,3 milyar parametreli yeni modeli Magibu Melez’i yayınladı. Girişim Türkçe dil modelleri, metin işleme altyapıları ve kurumsal yapay zekâ çözümleri üzerine çalışıyor."
+                },
+                {
+                  "text": "Model 15 Aralık’ta Hugging Face’te yayınlandı. Türkçe ve İngilizceye odaklanan, 40’tan fazla dili doğrudan destekleyen model çok kipli; yani metnin yanı sıra görselleri de işleyebiliyor. Metin üretme, görsel analiz, kod yazma ve harici araç çağırma becerileri olan modelde, yanıt vermeden önce akıl yürütmesini sağlayan düşünme modu da açılabiliyor. Ağırlıkları Apache 2.0 lisansıyla sunuluyor."
+                }
+              ]
+            },
+            {
+              "subhead": "Kendi mimarisi",
+              "blocks": [
+                {
+                  "text": "Webrazzi’ye göre Melez’i diğer Türkçe odaklı modellerden ayıran, girişimin mevcut bir modeli Türkçeye uyarlamak yerine kendi mimarisini, kodunu, tokenizer altyapısını ve değerlendirme araçlarını yazması. 60 katmanlı modelin 50 katmanında Mamba-3, 10 katmanında global attention kullanılıyor; bu hibrit yapıyla uzun metinlerde belleğin daha verimli kullanılması hedefleniyor."
+                },
+                {
+                  "text": "Magibu4 adlı tokenizer’ın 204 bin 800 tokenlık sözlüğünde Türkçeye özel 19 bin 800 birleşik token var. Şirkete göre bu sayede aynı Türkçe metin %18 daha az token ile işlenebiliyor, bu da hesaplama maliyetini düşürebilir."
+                }
+              ]
+            },
+            {
+              "subhead": "Test sonuçları",
+              "blocks": [
+                {
+                  "text": "Magibu’ya göre Melez, 62 kategoride 6 bin 200 sorudan oluşan Türkçe MMLU testinde %77,5, Türkçe okuduğunu anlama testi Belebele’de %90,9, Python kodu yazmayı ölçen HumanEval’de %95,7 aldı. Şirketin Google’ın Gemma’sı, DeepSeek, Moonshot AI’ın Kimi’si ve yerli BİLGE ile de yaptığı karşılaştırmalarda Melez, Türkçe odaklı yedi görevin ortalamasında 76,4 puan alırken Qwen4-35B-A3B 69, Mistral Small 3.2 ise 64,9 puanda kaldı."
+                },
+                {
+                  "text": "Girişim, modelin görsel analizde benzer büyüklükteki bazı rakiplerinin gerisinde kaldığını kabul ediyor. Webrazzi, sonuçların şirketin kendi testlerine dayandığını ve bağımsız bir değerlendirme olmadığını vurguladı. Modelin 4-bit sürümü 32 GB belleği olan bir Mac’te ya da tek bir Nvidia GPU’da çalışabiliyor."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Parametre sayısı",
+              "value": "34,3 milyar",
+              "source": "Magibu AI"
+            },
+            {
+              "label": "Hugging Face’te yayın",
+              "value": "15 Aralık",
+              "source": "Webrazzi"
+            },
+            {
+              "label": "Türkçe MMLU puanı",
+              "value": "%77,5",
+              "source": "Magibu AI"
+            },
+            {
+              "label": "Türkçede daha az token",
+              "value": "%18",
+              "source": "Magibu AI"
+            },
+            {
+              "label": "Katman (Mamba-3 / attention)",
+              "value": "50 / 10",
+              "source": "Magibu AI"
+            }
+          ],
+          "terms": [
+            {
+              "term": "tokenizer",
+              "note": "Dil modelinde metni token denen küçük parçalara bölen bölüm; cümle başına daha az token, daha ucuz işlem demek."
+            },
+            {
+              "term": "Mamba-3",
+              "note": "Uzun metinleri klasik attention katmanlarından daha az bellekle işleyen yeni bir model katmanı türü."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "594c9c136cbbc684",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-27T21:47:29.000Z",
+          "sourceId": "guardian-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T00:31:23.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-28T00:31:23.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T07:14:26.000Z",
+          "sourceId": "al-jazeera"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T07:24:35.000Z",
+          "sourceId": "scmp-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T08:20:42.000Z",
+          "sourceId": "npr-world"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+          "confirms": true
+        },
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3379531/us-carries-out-precision-strike-against-cuba-targeting-drone-missile-programme-trump",
+          "confirms": true
+        },
+        {
+          "sourceId": "npr-world",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+          "confirms": true
+        }
+      ],
+      "continues": "be25dc8937c89794",
+      "image": {
+        "url": "https://s.france24.com/media/display/7fd79522-fe3b-11f1-bf15-93f4f5b28d02/w:1024/p:16x9/9b93f4ae8a6c8063e1074fc0f4dd03a74fc7ae37.jpg",
+        "sourceId": "france-24",
+        "sourceName": "France 24",
+        "articleUrl": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action"
+      },
+      "publishedAt": "2026-12-28T12:30:00+03:00",
+      "updatedAt": "2026-12-28T12:30:00+03:00",
+      "versions": {
+        "en": {
+          "news": "The US struck Cuba on Monday: Trump says F-35s destroyed a military facility and naval shipyard in the Port of Havana.",
+          "shortTitle": "US strikes Havana port facilities",
+          "title": "US strikes Cuba, hitting a military facility and shipyard in Havana",
+          "summary": {
+            "what": "Trump says US F-35s destroyed a military facility and naval shipyard in the Port of Havana where, he says, Cuba built attack drones.",
+            "why": "It is the first US military attack on Cuba after weeks of build-up, a day after lawmakers of both parties warned against it.",
+            "next": "Trump threatens a “much more powerful” attack if Cuba retaliates; senators want to know why Congress was not asked."
+          },
+          "body": [
+            {
+              "subhead": "What Trump announced",
+              "blocks": [
+                {
+                  "text": "President Donald Trump said on Monday that the US military had carried out a “precision strike” on Cuba to “eliminate” its drone and missile programme, the Guardian, France 24, Al Jazeera, the South China Morning Post and NPR reported. He wrote on Truth Social that the strike destroyed a military facility and a naval shipyard in the Port of Havana."
+                },
+                {
+                  "quote": "We have destroyed the Military Facility and Naval Shipyard in the Port of Havana, which is where the Cuban Regime has been building, assembling, and testing various attack drones.",
+                  "speaker": "Donald Trump",
+                  "sourceId": "france-24"
+                },
+                {
+                  "text": "Trump said the strike was “completely successful” and had eliminated all offensive weapons. Defence Secretary Pete Hegseth said on X that it was led by US Southern Command and delivered by F-35 fighter jets, and that any retaliation would be met with “overwhelming force”."
+                }
+              ]
+            },
+            {
+              "subhead": "In Havana",
+              "blocks": [
+                {
+                  "text": "An AFP reporter heard six explosions early on Monday, France 24 reported. Journalist Yoani Sánchez said sirens were sounding near Havana Bay but that the area around Revolution Square and the armed forces ministry appeared calm, and that national television had yet to say anything. Al Jazeera said there was no immediate response from the Cuban government."
+                },
+                {
+                  "text": "On Sunday President Miguel Díaz-Canel had written that an attack “would have no possible justification” and that Cuba “is not a threat to the US and never will be”, Al Jazeera reported."
+                }
+              ]
+            },
+            {
+              "subhead": "Warnings and reactions",
+              "blocks": [
+                {
+                  "text": "Trump warned that if Cuba made “any offensive moves” against the US, “a much more powerful and severe attack” would follow. The strike came a day after Democrats and several Republicans said military action without congressional approval would be illegal. Republican senator Mike Lee said he wanted to be briefed on why the strikes were needed, how long they would last and why no authorisation or declaration of war was sought from Congress."
+                },
+                {
+                  "text": "Iran’s foreign ministry condemned what it called US “military aggression” against Cuba, its ally, according to the Tasnim news agency cited by France 24. The Guardian noted that a US oil blockade and sanctions had already devastated Cuba’s health system and public services."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Targets hit, per Trump",
+              "value": "Base and shipyard",
+              "source": "Donald Trump"
+            },
+            {
+              "label": "Aircraft used",
+              "value": "F-35",
+              "source": "Pete Hegseth"
+            },
+            {
+              "label": "Explosions heard in Havana",
+              "value": "6",
+              "source": "AFP via France 24"
+            }
+          ],
+          "place": {
+            "name": "Port of Havana",
+            "lat": 23.14,
+            "lon": -82.35,
+            "region": "Havana, Cuba"
+          }
+        },
+        "tr": {
+          "news": "ABD pazartesi günü Küba’yı vurdu: Trump’a göre F-35’ler Havana Limanı’ndaki bir askeri tesisi ve tersaneyi yok etti.",
+          "shortTitle": "ABD Havana Limanı’nı vurdu",
+          "title": "ABD Küba’yı vurdu: Havana’da askeri tesis ve tersane hedef alındı",
+          "summary": {
+            "what": "Trump, ABD’nin F-35’lerinin Havana Limanı’nda Küba’nın saldırı İHA’ları ürettiğini söylediği askeri tesisi ve deniz tersanesini yok ettiğini açıkladı.",
+            "why": "Haftalardır süren yığınağın ardından ABD’nin Küba’ya ilk askeri saldırısı; iki partiden kongre üyeleri bir gün önce uyarmıştı.",
+            "next": "Trump, Küba karşılık verirse “çok daha güçlü” bir saldırı tehdidinde bulundu; senatörler Kongre’ye neden danışılmadığını soruyor."
+          },
+          "body": [
+            {
+              "subhead": "Trump ne açıkladı",
+              "blocks": [
+                {
+                  "text": "The Guardian, France 24, Al Jazeera, South China Morning Post ve NPR’ın haberine göre ABD Başkanı Donald Trump pazartesi günü ABD ordusunun Küba’nın İHA ve füze programını “ortadan kaldırmak” için “nokta atışı” bir saldırı düzenlediğini açıkladı. Trump, Truth Social’da saldırının Havana Limanı’ndaki bir askeri tesisi ve deniz tersanesini yok ettiğini yazdı."
+                },
+                {
+                  "quote": "Küba rejiminin çeşitli saldırı İHA’larını ürettiği, monte ettiği ve test ettiği Havana Limanı’ndaki Askeri Tesis’i ve Deniz Tersanesi’ni yok ettik.",
+                  "speaker": "Donald Trump",
+                  "sourceId": "france-24",
+                  "translated": true
+                },
+                {
+                  "text": "Trump saldırının “tamamen başarılı” olduğunu ve tüm saldırı silahlarının ortadan kaldırıldığını söyledi. Savunma Bakanı Pete Hegseth X’te, saldırıyı ABD Güney Komutanlığı’nın yönettiğini ve F-35 savaş uçaklarının gerçekleştirdiğini, her türlü misillemeye “ezici güçle” karşılık verileceğini yazdı."
+                }
+              ]
+            },
+            {
+              "subhead": "Havana’da durum",
+              "blocks": [
+                {
+                  "text": "France 24’e göre bir AFP muhabiri pazartesi sabah erken saatlerde altı patlama duydu. Gazeteci Yoani Sánchez, Havana Körfezi yakınındaki mahallelerde sirenlerin çaldığını, Devrim Meydanı ve Silahlı Kuvvetler Bakanlığı çevresinin ise şimdilik sakin göründüğünü, ulusal televizyonun henüz bir şey söylemediğini aktardı. Al Jazeera, Küba hükümetinden ilk etapta bir açıklama gelmediğini yazdı."
+                },
+                {
+                  "text": "Al Jazeera’nın aktardığına göre Devlet Başkanı Miguel Díaz-Canel pazar günü bir saldırının “hiçbir haklı gerekçesi olamayacağını” ve Küba’nın “ABD için bir tehdit olmadığını, hiçbir zaman da olmayacağını” yazmıştı."
+                }
+              ]
+            },
+            {
+              "subhead": "Uyarılar ve tepkiler",
+              "blocks": [
+                {
+                  "text": "Trump, Küba ABD’ye karşı “herhangi bir saldırgan adım” atarsa “çok daha güçlü ve sert bir saldırı” geleceği uyarısında bulundu. Saldırı, Demokratların ve bazı Cumhuriyetçilerin Kongre onayı olmadan askeri harekâtın yasa dışı olacağını söylemesinden bir gün sonra geldi. Cumhuriyetçi senatör Mike Lee, saldırıların neden gerekli olduğu, ne kadar süreceği ve Kongre’den neden yetki ya da savaş ilanı istenmediği konusunda bilgi almak istediğini söyledi."
+                },
+                {
+                  "text": "France 24’ün Tasnim ajansına dayandırdığı habere göre İran Dışişleri Bakanlığı, müttefiki Küba’ya yönelik saldırıyı “ABD’nin askeri saldırganlığı” diye kınadı. The Guardian, ABD’nin petrol ablukası ve yaptırımlarının Küba’nın sağlık sistemini ve kamu hizmetlerini zaten çökerttiğini hatırlattı."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Trump’a göre vurulan hedefler",
+              "value": "Tesis ve tersane",
+              "source": "Donald Trump"
+            },
+            {
+              "label": "Kullanılan uçak",
+              "value": "F-35",
+              "source": "Pete Hegseth"
+            },
+            {
+              "label": "Havana’da duyulan patlama",
+              "value": "6",
+              "source": "AFP (France 24)"
+            }
+          ],
+          "place": {
+            "name": "Havana Limanı",
+            "lat": 23.14,
+            "lon": -82.35,
+            "region": "Havana, Küba"
+          }
+        }
+      }
+    },
+    {
+      "id": "a76bc5f2620f6c2d",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-27T23:43:00.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T02:00:39.000Z",
+          "sourceId": "al-jazeera"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-28T02:00:39.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T05:44:18.000Z",
+          "sourceId": "scmp-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T06:27:01.000Z",
+          "sourceId": "guardian-world"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/asia-pacific/20261228-ousted-bangladesh-pm-hasina-arrives-at-india-border-ahead-of-planned-return-home",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-bangladesh-sheikh-hasina?traffic_source=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/week-asia/people/article/3379506/bangladeshs-ousted-pm-hasina-heads-home-clashes-kill-1-injure-20",
+          "confirms": true
+        },
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
+          "confirms": true
+        }
+      ],
+      "continues": "3506967a6216a9c5",
+      "image": {
+        "url": "https://s.france24.com/media/display/2f799cec-01ec-11f2-b0a5-dda51d11c6f2/w:1024/p:16x9/f1cc57c4824541b104b1c60509fae4ab157566a1.jpg",
+        "sourceId": "france-24",
+        "sourceName": "France 24",
+        "articleUrl": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence"
+      },
+      "publishedAt": "2026-12-28T12:30:00+03:00",
+      "updatedAt": "2026-12-28T12:30:00+03:00",
+      "versions": {
+        "en": {
+          "news": "Hasina reached the border on Monday but says Bangladesh refused her entry, locking the gate and blocking it with trucks.",
+          "shortTitle": "Hasina turned back at border",
+          "title": "Hasina says Bangladesh shut the border gate on her return",
+          "summary": {
+            "what": "Ousted prime minister Sheikh Hasina says Bangladeshi authorities refused her entry at the Petrapole–Benapole crossing from India on Monday.",
+            "why": "Her first public appearance since 2024 came amid clashes in which at least two people died in Narail and more than 20 were hurt near Gopalganj.",
+            "next": "Prime Minister Tarique Rahman has called an urgent meeting of parties; Dhaka says formal extradition is the only way back for her."
+          },
+          "body": [
+            {
+              "subhead": "Turned back at the gate",
+              "blocks": [
+                {
+                  "text": "Sheikh Hasina, Bangladesh’s ousted prime minister, said on Monday that she was refused entry as she tried to cross home from exile in India, France 24 and the Guardian reported. Speaking to reporters at the Petrapole crossing in India’s West Bengal, the 79-year-old said the authorities had locked the gate and blocked it."
+                },
+                {
+                  "quote": "This is my country. My father liberated the country. Now, the authority, the illegal authority actually, they didn’t allow me to go.",
+                  "speaker": "Sheikh Hasina",
+                  "sourceId": "france-24"
+                },
+                {
+                  "text": "“They locked the gate and also placed trucks and containers so that we cannot go out,” she said. It was her first public appearance in nearly two and a half years; she stepped out of a car in a green handwoven sari and waved to reporters, the South China Morning Post said."
+                }
+              ]
+            },
+            {
+              "subhead": "Security and violence",
+              "blocks": [
+                {
+                  "text": "More than 1,500 security personnel, including female police officers, were deployed at Benapole alongside a prison van, and army troops and tanks were seen along the border, the Guardian reported. Hundreds of supporters of her banned Awami League set off before dawn from Kolkata, about 90km away. Shops on both sides were shut and crossings suspended."
+                },
+                {
+                  "text": "At least two people were killed on Monday in clashes between rival factions in Narail, a district between Hasina’s stronghold of Gopalganj and the border, police told AFP. In Gopalganj, a hospital director said 20 to 25 people with bullet wounds had been admitted and one was brought in dead. A police sub-inspector was shot dead on Sunday in Jashore, and Bangladesh Railway cancelled 27 trains until the end of the month."
+                }
+              ]
+            },
+            {
+              "subhead": "What Dhaka says",
+              "blocks": [
+                {
+                  "text": "Prime Minister Tarique Rahman’s government wants Hasina formally extradited and says she will be arrested if she returns; a Bangladeshi official said on Sunday that the authorities would move to enforce her death sentence. State minister for foreign affairs Shama Obaed said extradition was “the only acceptable route”. Rahman has called an urgent meeting of political parties in Dhaka, his office said."
+                },
+                {
+                  "text": "Hasina was sentenced to death in absentia in November 2025 for ordering lethal force against the 2024 uprising, in which the UN estimates up to 1,400 people were killed. She denies the charges and calls the verdict politically motivated."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Hasina’s age",
+              "value": "79",
+              "source": "France 24"
+            },
+            {
+              "label": "Security personnel at Benapole",
+              "value": "1,500+",
+              "source": "Border Guard Bangladesh"
+            },
+            {
+              "label": "Trains cancelled to month’s end",
+              "value": "27",
+              "source": "Bangladesh Railway"
+            }
+          ],
+          "place": {
+            "name": "Petrapole–Benapole crossing",
+            "lat": 23.04,
+            "lon": 88.89,
+            "region": "India–Bangladesh border"
+          },
+          "terms": [
+            {
+              "term": "in absentia",
+              "note": "Tried and sentenced without being present in court; Hasina was in India at the time."
+            }
+          ]
+        },
+        "tr": {
+          "news": "Hasina pazartesi sınıra geldi, ancak Bangladeş’in kapıyı kilitleyip kamyonlarla kapatarak girişine izin vermediğini söyledi.",
+          "shortTitle": "Hasina sınırdan geri çevrildi",
+          "title": "Hasina, ülkesine dönmek isterken sınır kapısının yüzüne kapatıldığını söyledi",
+          "summary": {
+            "what": "Devrik Başbakan Şeyh Hasina, pazartesi günü Hindistan’dan Petrapole-Benapole kapısından geçmek isterken Bangladeş makamlarının girişine izin vermediğini söyledi.",
+            "why": "2024’ten beri ilk kez kamuoyu önüne çıktığı gün Narail’de çatışmalarda en az iki kişi öldü, Gopalganj yakınında 20’den fazla kişi yaralandı.",
+            "next": "Başbakan Tarique Rahman partileri acil toplantıya çağırdı; Dakka, Hasina’nın dönüşü için tek yolun resmi iade olduğunu söylüyor."
+          },
+          "body": [
+            {
+              "subhead": "Kapıdan geri döndü",
+              "blocks": [
+                {
+                  "text": "France 24 ve The Guardian’ın haberine göre Bangladeş’in devrik başbakanı Şeyh Hasina, pazartesi günü Hindistan’daki sürgünden ülkesine geçmeye çalışırken girişine izin verilmediğini söyledi. Hindistan’ın Batı Bengal eyaletindeki Petrapole sınır kapısında gazetecilere konuşan 79 yaşındaki Hasina, yetkililerin kapıyı kilitleyip önünü kapattığını anlattı."
+                },
+                {
+                  "quote": "Burası benim ülkem. Ülkeyi babam kurtardı. Şimdi yönetim, aslında yasa dışı yönetim, geçmeme izin vermedi.",
+                  "speaker": "Şeyh Hasina",
+                  "sourceId": "france-24",
+                  "translated": true
+                },
+                {
+                  "text": "“Kapıyı kilitlediler, çıkamayalım diye kamyon ve konteyner koydular” dedi. South China Morning Post’a göre bu, Hasina’nın yaklaşık iki buçuk yıl sonra ilk kez kamuoyu önüne çıkışıydı; yeşil, el dokuması bir sari giyen Hasina arabadan inip gazetecilere el salladı."
+                }
+              ]
+            },
+            {
+              "subhead": "Güvenlik ve şiddet",
+              "blocks": [
+                {
+                  "text": "The Guardian’a göre Benapole’de bir cezaevi aracıyla birlikte kadın polisler de dahil 1.500’den fazla güvenlik görevlisi konuşlandırıldı, sınır boyunca asker ve tanklar görüldü. Yasaklı Avami Lig’in yüzlerce destekçisi, sınıra yaklaşık 90 kilometre uzaklıktaki Kalküta’dan şafaktan önce yola çıktı. Kapının iki yakasındaki dükkânlar kapatıldı, geçişler durduruldu."
+                },
+                {
+                  "text": "Polisin AFP’ye verdiği bilgiye göre Hasina’nın kalesi Gopalganj ile sınır arasındaki Narail ilçesinde pazartesi günü rakip gruplar arasındaki çatışmalarda en az iki kişi öldü. Gopalganj’da bir hastane müdürü, kurşunla yaralanmış 20-25 kişinin getirildiğini, birinin hastaneye ulaştığında hayatını kaybetmiş olduğunu söyledi. Jashore’da pazar günü bir komiser yardımcısı vurularak öldürüldü; Bangladeş Demiryolları ay sonuna kadar 27 seferi iptal etti."
+                }
+              ]
+            },
+            {
+              "subhead": "Dakka ne diyor",
+              "blocks": [
+                {
+                  "text": "Başbakan Tarique Rahman hükümeti Hasina’nın Hindistan’dan resmen iade edilmesini istiyor ve dönerse tutuklanacağını söylüyor; bir Bangladeşli yetkili pazar günü makamların idam cezasını uygulamaya geçeceğini belirtti. Dışişleri Devlet Bakanı Shama Obaed, iadenin “kabul edilebilir tek yol” olduğunu söyledi. Rahman, Dakka’da siyasi partileri acil toplantıya çağırdı."
+                },
+                {
+                  "text": "Hasina, BM’nin 1.400’e kadar kişinin öldüğünü tahmin ettiği 2024 ayaklanmasında ölümcül güç kullanılmasını emrettiği gerekçesiyle Kasım 2025’te gıyabında idama mahkûm edilmişti. Hasina suçlamaları reddediyor ve kararı siyasi buluyor."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Hasina’nın yaşı",
+              "value": "79",
+              "source": "France 24"
+            },
+            {
+              "label": "Benapole’deki güvenlik görevlisi",
+              "value": "1.500+",
+              "source": "Bangladeş Sınır Muhafızları"
+            },
+            {
+              "label": "Ay sonuna kadar iptal edilen tren",
+              "value": "27",
+              "source": "Bangladeş Demiryolları"
+            }
+          ],
+          "place": {
+            "name": "Petrapole-Benapole sınır kapısı",
+            "lat": 23.04,
+            "lon": 88.89,
+            "region": "Hindistan-Bangladeş sınırı"
+          },
+          "terms": [
+            {
+              "term": "gıyabında",
+              "note": "Sanık mahkemede bulunmadan yargılanıp karar verilmesi; Hasina o sırada Hindistan’daydı."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
