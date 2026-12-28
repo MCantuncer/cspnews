@@ -1,0 +1,1915 @@
+{
+  "version": 2,
+  "slot": "morning",
+  "publishAt": "2026-12-28T07:30:00+03:00",
+  "writtenAt": "2026-12-28T06:58:20+03:00",
+  "quiz": [
+    {
+      "storyId": "995c958f454d6646",
+      "answer": 1,
+      "versions": {
+        "en": {
+          "question": "When does the second school term start under the education ministry’s calendar?",
+          "options": ["1 February", "8 February", "15 February"]
+        },
+        "tr": {
+          "question": "MEB takvimine göre okullarda ikinci dönem hangi gün başlıyor?",
+          "options": ["1 Şubat", "8 Şubat", "15 Şubat"]
+        }
+      }
+    },
+    {
+      "storyId": "e480cf92772aa843",
+      "answer": 0,
+      "versions": {
+        "en": {
+          "question": "By what vote did the US House pass the AI chip export bill?",
+          "options": ["331–0", "218–210", "405–7"]
+        },
+        "tr": {
+          "question": "ABD Temsilciler Meclisi yapay zekâ çipi ihracat yasasını kaça kaç kabul etti?",
+          "options": ["331-0", "218-210", "405-7"]
+        }
+      }
+    },
+    {
+      "storyId": "2380b869178f7a13",
+      "answer": 2,
+      "versions": {
+        "en": {
+          "question": "What share of the vote does the Student List say Saičić won?",
+          "options": ["63.2%", "74.5%", "86.6%"]
+        },
+        "tr": {
+          "question": "Öğrenci Listesi’ne göre Saičić oyların yüzde kaçını aldı?",
+          "options": ["%63,2", "%74,5", "%86,6"]
+        }
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": "3c684b395120975b",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": false,
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-27T14:19:05.000Z",
+          "sourceId": "sozcu"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T14:41:44.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-27T14:41:44.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T15:48:48.000Z",
+          "sourceId": "diken"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T16:45:47.000Z",
+          "sourceId": "ntv"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "sozcu",
+          "url": "https://www.sozcu.com.tr/antalya-yi-saganak-fena-vurdu-yollar-selaleye-dondu-p394068",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/gundem/antalya-da-siddetli-saganak-selaleyi-andirdi-3938159",
+          "confirms": true
+        },
+        {
+          "sourceId": "diken",
+          "url": "https://www.diken.com.tr/antalyayi-saganak-vurdu-mahsur-kalan-22-kisi-kurtarildi/",
+          "confirms": true
+        },
+        {
+          "sourceId": "ntv",
+          "url": "https://www.ntv.com.tr/turkiye/antalyayi-saganak-vurdu-yollar-gole-dondu-insanlar-mahsur-kaldi-1757478",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-28T07:30:00+03:00",
+      "updatedAt": "2026-12-28T07:30:00+03:00",
+      "image": {
+        "url": "https://im.haberturk.com/l/2026/12/27/ver1798377365/3938159/jpg/1920x1080",
+        "sourceId": "haberturk",
+        "sourceName": "Habertürk",
+        "articleUrl": "https://www.haberturk.com/gundem/antalya-da-siddetli-saganak-selaleyi-andirdi-3938159"
+      },
+      "versions": {
+        "en": {
+          "shortTitle": "Antalya floods strand 22 workers",
+          "title": "Downpour floods Antalya; 22 farm workers rescued, two buildings evacuated",
+          "summary": {
+            "what": "Heavy rain under a yellow warning flooded roads, homes and greenhouses across Antalya on Sunday, while snow closed mountain roads to Denizli and Burdur.",
+            "why": "AFAD rescued 22 farm workers trapped in Serik, two buildings were evacuated after the ground slid, and lightning struck three departing jets.",
+            "next": "Officials are to decide on Monday whether the evacuated buildings can be used again; snow crews are keeping mountain roads open."
+          },
+          "body": [
+            {
+              "subhead": "Roads turn into rivers",
+              "blocks": [
+                {
+                  "text": "Heavy rain hit Antalya on Sunday after the Meteorology Service and the disaster agency AFAD issued a yellow warning for heavy rain and storms, Sözcü, Habertürk, Diken and NTV reported. Water pooled on roads in the Konyaaltı and Aksu districts, streets along the coast emptied, and overflowing water poured down slopes like waterfalls."
+                },
+                {
+                  "text": "In Aksu, Kardeş Kentler Caddesi went under water and three moving cars were trapped; firefighters and AFAD teams pulled five people out, according to Habertürk and NTV. About a kilometre of the road was closed in both directions, Diken reported, and Habertürk said a one-kilometre queue formed before police sent traffic onto other roads. Some homes in the district filled with water."
+                },
+                {
+                  "quote": "It is like this every time it rains, and nothing is done. We can’t get home, we can’t get to work.",
+                  "speaker": "Fevzi Bulat, Aksu resident",
+                  "sourceId": "haberturk",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Workers rescued, buildings emptied",
+              "blocks": [
+                {
+                  "text": "In Serik, rain that began in the night flooded greenhouses and farmland, and the Beşgöz stream burst its banks in Çakallık, sending water into homes along it, Habertürk reported. In the Kocayatak area, 22 farm workers, women among them, were cut off by floodwater; AFAD teams escorted them to safety in the workers’ own minibuses, NTV and Diken reported."
+                },
+                {
+                  "text": "In the Zerdalilik neighbourhood of Muratpaşa, rainwater filled a pit dug for the foundations of a building being rebuilt under urban renewal, and the ground under two neighbouring buildings slid, NTV and Sözcü said. AFAD taped off the area and residents were evacuated as a precaution. Ümit Saldere, who runs a business in one of the buildings, told Habertürk that the district governor, the mayor and planning officials would decide on Monday morning whether the buildings could be used again."
+                }
+              ]
+            },
+            {
+              "subhead": "Lightning and snow",
+              "blocks": [
+                {
+                  "text": "Lightning struck three passenger jets just after they took off from Antalya Airport, Sözcü and Habertürk reported. A SunExpress Boeing 737-800 bound for Vienna diverted to İzmir, and two Pegasus Airbus jets bound for Kraków and Copenhagen diverted to Istanbul’s Sabiha Gökçen Airport. All three landed safely and were inspected, and their passengers were to travel on replacement aircraft."
+                },
+                {
+                  "text": "On higher ground, heavy snow closed the Antalya–Denizli road at Saksağanlıbeli until crews reopened it to controlled traffic, and snow at Çeltikçi Beli stopped traffic towards Burdur for a time, leaving long queues, NTV and Sözcü reported. Municipal teams used diggers and graders to clear snow in mountain neighbourhoods of Korkuteli, Kaş and Elmalı, NTV said."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Farm workers rescued in Serik",
+              "value": "22",
+              "source": "AFAD via NTV"
+            },
+            {
+              "label": "People pulled from trapped cars",
+              "value": "5",
+              "source": "Habertürk"
+            },
+            {
+              "label": "Jets struck by lightning",
+              "value": "3",
+              "source": "Sözcü"
+            },
+            {
+              "label": "Buildings evacuated",
+              "value": "2",
+              "source": "NTV"
+            }
+          ],
+          "place": {
+            "name": "Antalya",
+            "lat": 36.9,
+            "lon": 30.71,
+            "region": "Antalya, Türkiye"
+          },
+          "terms": [
+            {
+              "term": "AFAD",
+              "note": "Türkiye’s Disaster and Emergency Management Authority, which leads rescue and relief work after floods, earthquakes and fires."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Antalya’da selde 22 işçi kurtarıldı",
+          "title": "Antalya’yı sağanak vurdu: 22 tarım işçisi kurtarıldı, iki bina boşaltıldı",
+          "summary": {
+            "what": "Sarı kodlu uyarının ardından pazar günü Antalya’da sağanak yolları, evleri ve seraları su altında bıraktı; yükseklerde kar Denizli ve Burdur yollarını kapattı.",
+            "why": "Serik’te mahsur kalan 22 tarım işçisini AFAD kurtardı, toprak kayması nedeniyle iki bina tahliye edildi, kalkan üç uçağa yıldırım isabet etti.",
+            "next": "Tahliye edilen binaların yeniden kullanılıp kullanılmayacağına pazartesi karar verilecek; karla mücadele ekipleri yolları açık tutmaya çalışıyor."
+          },
+          "body": [
+            {
+              "subhead": "Yollar dereye döndü",
+              "blocks": [
+                {
+                  "text": "Meteoroloji Genel Müdürlüğü ve AFAD’ın kuvvetli yağış ve fırtına için sarı kodlu uyarı yaptığı Antalya’da pazar günü sağanak etkili oldu. Sözcü, Habertürk, Diken ve NTV’nin aktardığına göre Konyaaltı ve Aksu ilçelerinde yollarda su birikti, sahil ve caddelerde hareketlilik azaldı, taşan su şelaleyi andıran görüntüler oluşturdu."
+                },
+                {
+                  "text": "Habertürk ve NTV’ye göre Aksu’da Kardeş Kentler Caddesi su altında kaldı, seyir halindeki üç araç suda mahsur kaldı ve itfaiye ile AFAD ekipleri araçlardaki beş kişiyi kurtardı. Diken, yolun yaklaşık bir kilometrelik bölümünün çift yönlü trafiğe kapatıldığını yazdı; Habertürk’e göre polis araçları alternatif yollara yönlendirene kadar bir kilometrelik kuyruk oluştu. İlçede bazı evleri de su bastı."
+                },
+                {
+                  "quote": "Her yağmurda burası böyle oluyor, önlem alınmıyor. Evimize gidemiyoruz, işimize gidemiyoruz.",
+                  "speaker": "Fevzi Bulat, Aksu sakini",
+                  "sourceId": "haberturk"
+                }
+              ]
+            },
+            {
+              "subhead": "İşçiler kurtarıldı, binalar boşaltıldı",
+              "blocks": [
+                {
+                  "text": "Habertürk’ün haberine göre Serik’te gece başlayan yağış seraları ve tarım arazilerini su altında bıraktı; Çakallık Mahallesi’nde Beşgöz Deresi taştı ve dere kenarındaki evlere su girdi. NTV ve Diken’e göre Kocayatak’ta aralarında kadınların da bulunduğu 22 tarım işçisi su baskını nedeniyle mahsur kaldı; AFAD ekipleri işçileri kendi minibüsleriyle, eskort eşliğinde güvenli bölgeye ulaştırdı."
+                },
+                {
+                  "text": "NTV ve Sözcü’nün aktardığına göre Muratpaşa’nın Zerdalilik Mahallesi’nde kentsel dönüşüm kapsamında kazılan temel çukuruna yağmur suyu doldu ve yanındaki iki binanın zemininde toprak kayması yaşandı. AFAD alanı şeritle kapattı, binalardaki vatandaşlar tedbiren tahliye edildi. Binada iş yeri bulunan Ümit Saldere, Habertürk’e binaların yeniden kullanılıp kullanılmayacağına pazartesi sabahı kaymakam, belediye başkanı ve imar müdürlüğü yetkililerinin karar vereceğini söyledi."
+                }
+              ]
+            },
+            {
+              "subhead": "Yıldırım ve kar",
+              "blocks": [
+                {
+                  "text": "Sözcü ve Habertürk’e göre Antalya Havalimanı’ndan kalkan üç yolcu uçağına kalkışın hemen ardından yıldırım isabet etti. SunExpress’in Viyana seferini yapan Boeing 737-800 tipi uçağı İzmir’e, Pegasus’un Krakov ve Kopenhag seferlerini yapan iki Airbus uçağı ise İstanbul Sabiha Gökçen Havalimanı’na yöneldi. Üç uçak da güvenle indi ve teknik ekiplerce incelemeye alındı; yolcuların yeni tahsis edilen uçaklarla yolculuğa devam etmesi planlandı."
+                },
+                {
+                  "text": "Yüksek kesimlerde yoğun kar, Antalya-Denizli kara yolunu Saksağanlıbeli mevkisinde kapattı; yol ekiplerin çalışmasıyla kontrollü olarak yeniden açıldı. NTV ve Sözcü’ye göre Çeltikçi Beli’ndeki kar da Burdur yönünde trafiği bir süre durdurdu ve uzun kuyruklar oluştu. NTV’nin aktardığına göre belediye ekipleri Korkuteli, Kaş ve Elmalı’nın yüksek mahallelerinde kepçe ve greyderlerle kar temizledi."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Serik’te kurtarılan tarım işçisi",
+              "value": "22",
+              "source": "AFAD, NTV aracılığıyla"
+            },
+            {
+              "label": "Mahsur araçlardan kurtarılan",
+              "value": "5",
+              "source": "Habertürk"
+            },
+            {
+              "label": "Yıldırım isabet eden uçak",
+              "value": "3",
+              "source": "Sözcü"
+            },
+            {
+              "label": "Tahliye edilen bina",
+              "value": "2",
+              "source": "NTV"
+            }
+          ],
+          "place": {
+            "name": "Antalya",
+            "lat": 36.9,
+            "lon": 30.71,
+            "region": "Antalya, Türkiye"
+          },
+          "terms": [
+            {
+              "term": "sarı kodlu uyarı",
+              "note": "Meteorolojinin renkli uyarılarının en hafifi: hava olaylarının günlük hayatı aksatabileceği anlamına gelir. Turuncu ve kırmızı daha ciddidir."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "bb1c755a56b10a23",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": false,
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-27T15:53:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T16:57:00.000Z",
+          "sourceId": "hurriyet"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-27T16:57:00.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T17:18:23.000Z",
+          "sourceId": "aa-spor"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T17:48:37.000Z",
+          "sourceId": "diken"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T18:17:59.000Z",
+          "sourceId": "medyascope"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T19:15:58.000Z",
+          "sourceId": "haberturk"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/spor/tribunlerde-olaylar-cikmisti-galatasaray-fenerbahce-finaline-erteleme-karari-2568494",
+          "confirms": true
+        },
+        {
+          "sourceId": "onedio",
+          "url": "https://onedio.com/haber/galatasaray-fenerbahce-kadinlar-turkiye-kupasi-finali-durdu-hakemler-soyunma-odasina-gitti-1406031",
+          "confirms": false
+        },
+        {
+          "sourceId": "hurriyet",
+          "url": "https://www.hurriyet.com.tr/sporarena/galatasaray-fenerbahce-arasinda-olayli-final-aziz-yildirim-tribune-cikti-derbi-ertelendi-43428970",
+          "confirms": true
+        },
+        {
+          "sourceId": "aa-spor",
+          "url": "https://www.aa.com.tr/tr/spor/kadinlar-basketbolu-turkiye-kupasi-finali-olaylar-nedeniyle-ertelendi/4172647",
+          "confirms": true
+        },
+        {
+          "sourceId": "diken",
+          "url": "https://www.diken.com.tr/kadinlar-basketbol-turkiye-kupasi-finali-olaylar-nedeniyle-ertelendi/",
+          "confirms": true
+        },
+        {
+          "sourceId": "medyascope",
+          "url": "https://medyascope.tv/2026/12/27/galatasaray-fenerbahce-kadinlar-basketbol-turkiye-kupasi-ertelendi/",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/spor/tbf-halkbank-kadinlar-turkiye-kupasi-finalinin-yarin-seyircisiz-devam-edecegini-acikladi-3938224",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-28T07:30:00+03:00",
+      "updatedAt": "2026-12-28T07:30:00+03:00",
+      "image": {
+        "url": "https://media.cumhuriyet.com.tr/Archive/e19b0321-01de-435f-8939-2f39e4e95c36.jpg",
+        "sourceId": "cumhuriyet",
+        "sourceName": "Cumhuriyet",
+        "articleUrl": "https://www.cumhuriyet.com.tr/spor/tribunlerde-olaylar-cikmisti-galatasaray-fenerbahce-finaline-erteleme-karari-2568494"
+      },
+      "versions": {
+        "en": {
+          "shortTitle": "Women’s cup final halted by flares",
+          "title": "Flares halt Galatasaray–Fenerbahçe women’s cup final at 42–35",
+          "summary": {
+            "what": "The Turkish Women’s Basketball Cup final between Galatasaray and Fenerbahçe was suspended on Sunday with 1:42 left in the third quarter, Galatasaray leading 42–35.",
+            "why": "Objects and flares thrown from the stands damaged the court in Çayırova, and each club blamed the other’s fans in statements afterwards.",
+            "next": "The federation says the final resumes behind closed doors on Monday at 18:00 at the Turkcell Basketball Development Centre."
+          },
+          "body": [
+            {
+              "subhead": "Two stoppages",
+              "blocks": [
+                {
+                  "text": "The final of the Halkbank Women’s Turkish Cup between Galatasaray Çağdaş Faktoring and Fenerbahçe Tarfin, at the Çayırova Municipality Sports Complex in Kocaeli, was first stopped in the second quarter, Hürriyet and Onedio reported. With 4:55 left before half-time an object was thrown onto the court and the referees, led by Özge Şentürk Bayraktar, went to the dressing room. Fenerbahçe president Aziz Yıldırım walked to his club’s stand and asked fans to calm down, and play resumed after 15 minutes, Hürriyet said."
+                },
+                {
+                  "text": "With 1:42 left in the third quarter, objects were thrown again, AA, Diken and Cumhuriyet reported. The referees had a fourth warning read out over the loudspeakers and decided to empty the stands so the rest could be played without spectators. Police formed a line in front of both stands and removed first the Galatasaray fans, then the Fenerbahçe fans. Hürriyet and Onedio reported that Fenerbahçe fans threw flares and broken seats onto the court after the decision, and officials of the two clubs argued briefly beside the court."
+                }
+              ]
+            },
+            {
+              "subhead": "A burnt court",
+              "blocks": [
+                {
+                  "text": "The flares left burn marks on the parquet and smoke filled the hall, cutting visibility, Onedio reported. After a check of the floor that lasted 1 hour 10 minutes, the match was postponed, AA said. The Turkish Basketball Federation said the game had been stopped “because of unwanted incidents” with the score at 42–35."
+                },
+                {
+                  "quote": "The final, in which the champion of the Halkbank Women’s Turkish Cup will be decided, will continue from where it stopped, without spectators, on Monday 28 December at 18:00 at the Turkcell Basketball Development Centre National Teams Hall.",
+                  "speaker": "Turkish Basketball Federation statement",
+                  "sourceId": "aa-spor",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "The clubs trade blame",
+              "blocks": [
+                {
+                  "text": "Fenerbahçe said in a statement, carried by Hürriyet, that the trouble began with water thrown onto the court from the Galatasaray stands and then grew, and that it was deeply saddened the final had been left unfinished."
+                },
+                {
+                  "quote": "From now on, our whole focus is on the fight we will put up on the court tomorrow and the cup we want to win.",
+                  "speaker": "Fenerbahçe statement",
+                  "sourceId": "hurriyet",
+                  "translated": true
+                },
+                {
+                  "text": "Galatasaray replied that its rival was misleading the public, Cumhuriyet and Habertürk reported. In the reply, quoted by Hürriyet, the club said it had chosen to stay silent so as not to raise tensions, but that the real cause of the postponement was the flares thrown from the Fenerbahçe stands, the damage they did to the parquet and the thick smoke that filled the whole hall."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Score when play stopped",
+              "value": "42–35",
+              "source": "Basketball Federation via AA"
+            },
+            {
+              "label": "Time left in third quarter",
+              "value": "1:42",
+              "source": "Basketball Federation via AA"
+            },
+            {
+              "label": "Court inspection",
+              "value": "1 h 10 min",
+              "source": "AA"
+            },
+            {
+              "label": "Final resumes",
+              "value": "Mon 18:00",
+              "source": "Basketball Federation via Hürriyet"
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Kadınlar kupa finali meşalelerle durdu",
+          "title": "Galatasaray–Fenerbahçe kadınlar kupa finali 42-35’te meşaleler nedeniyle yarıda kaldı",
+          "summary": {
+            "what": "Galatasaray ile Fenerbahçe arasındaki Kadınlar Basketbol Türkiye Kupası finali, üçüncü çeyreğin bitimine 1 dakika 42 saniye kala, skor 42-35 iken yarıda kaldı.",
+            "why": "Tribünlerden atılan cisimler ve meşaleler Çayırova’daki salonun parkesine zarar verdi; iki kulüp de olaylardan rakip taraftarı sorumlu tuttu.",
+            "next": "TBF’ye göre final pazartesi 18.00’de Turkcell Basketbol Gelişim Merkezi’nde seyircisiz olarak kaldığı yerden sürecek."
+          },
+          "body": [
+            {
+              "subhead": "İki kez duran maç",
+              "blocks": [
+                {
+                  "text": "Galatasaray Çağdaş Faktoring ile Fenerbahçe Tarfin’i Kocaeli’deki Çayırova Belediyesi Spor Kompleksi’nde karşı karşıya getiren Halkbank Kadınlar Türkiye Kupası finali ilk kez ikinci çeyrekte durdu. Hürriyet ve Onedio’ya göre ikinci periyodun bitimine 4 dakika 55 saniye kala sahaya yabancı madde atılınca Özge Şentürk Bayraktar yönetimindeki hakemler soyunma odasına gitti. Fenerbahçe Başkanı Aziz Yıldırım taraftarların bulunduğu tribüne giderek sakin olmalarını istedi; Hürriyet’e göre maç 15 dakika sonra devam etti."
+                },
+                {
+                  "text": "AA, Diken ve Cumhuriyet’in aktardığına göre üçüncü çeyreğin bitimine 1 dakika 42 saniye kala sahaya yeniden yabancı madde atıldı. Hakemler dördüncü anonsu yaptırdı, tribünlerin boşaltılmasına ve kalan bölümün seyircisiz oynanmasına karar verildi. Emniyet güçleri iki tribünün önünde set oluşturdu, önce Galatasaraylı, ardından Fenerbahçeli taraftarlar salondan çıkarıldı. Hürriyet ve Onedio’ya göre kararın ardından Fenerbahçe taraftarları sahaya meşale ve kırdıkları koltukları attı; iki kulübün yöneticileri arasında da kısa bir tartışma yaşandı."
+                }
+              ]
+            },
+            {
+              "subhead": "Yanan parke",
+              "blocks": [
+                {
+                  "text": "Onedio’ya göre meşaleler parkede yanık izleri bıraktı, salonu yoğun duman kapladı ve görüş mesafesi düştü. AA’nın haberine göre parkede yapılan 1 saat 10 dakikalık kontrolün ardından maç ertelendi. Türkiye Basketbol Federasyonu, karşılaşmaya skor 42-35 iken “yaşanan istenmeyen olaylar nedeniyle” ara verildiğini açıkladı."
+                },
+                {
+                  "quote": "Halkbank Kadınlar Türkiye Kupası’nda şampiyonun belirleneceği final karşılaşması, 28 Aralık Pazartesi günü saat 18.00’de Turkcell Basketbol Gelişim Merkezi Milli Takımlar Salonu’nda seyircisiz olarak kaldığı yerden devam edecektir.",
+                  "speaker": "Türkiye Basketbol Federasyonu açıklaması",
+                  "sourceId": "aa-spor"
+                }
+              ]
+            },
+            {
+              "subhead": "Kulüpler birbirini suçladı",
+              "blocks": [
+                {
+                  "text": "Hürriyet’in aktardığı açıklamasında Fenerbahçe, olayların Galatasaray tribünlerinden sahaya su atılmasıyla başlayıp büyüdüğünü, finalin yarıda kalmasından büyük üzüntü duyduğunu belirtti."
+                },
+                {
+                  "quote": "Şu andan itibaren tüm odağımız yarın sahada vereceğimiz mücadele ve kazanmak istediğimiz kupadır.",
+                  "speaker": "Fenerbahçe açıklaması",
+                  "sourceId": "hurriyet"
+                },
+                {
+                  "text": "Cumhuriyet ve Habertürk’e göre Galatasaray da rakibinin kamuoyunu yanılttığını söyleyerek yanıt verdi. Hürriyet’in aktardığı yanıtta kulüp, ortamı germemek için açıklama yapmamayı tercih ettiğini, ancak ertelemenin asıl nedeninin Fenerbahçe tribünlerinden atılan meşaleler, bunların parkede yol açtığı hasar ve salonun tamamını kaplayan yoğun duman olduğunu savundu."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Maç durduğunda skor",
+              "value": "42-35",
+              "source": "TBF, AA aracılığıyla"
+            },
+            {
+              "label": "Üçüncü çeyrekte kalan süre",
+              "value": "1:42",
+              "source": "TBF, AA aracılığıyla"
+            },
+            {
+              "label": "Parke kontrolü",
+              "value": "1 sa 10 dk",
+              "source": "AA"
+            },
+            {
+              "label": "Final devam ediyor",
+              "value": "Pzt 18.00",
+              "source": "TBF, Hürriyet aracılığıyla"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "995c958f454d6646",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": false,
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-27T16:18:39.000Z",
+          "sourceId": "sozcu"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T16:34:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-27T16:34:00.000Z",
+          "from": "single-source",
+          "to": "reported"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T18:18:02.000Z",
+          "sourceId": "sabah"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-27T18:18:02.000Z",
+          "from": "reported",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T20:18:20.000Z",
+          "sourceId": "aa-tr"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T21:38:13.000Z",
+          "sourceId": "ntv"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "sozcu",
+          "url": "https://www.sozcu.com.tr/yariyil-tatili-ramazanla-birlesecek-mi-ramazanin-ilk-haftasi-tatil-olacak-mi-p394137",
+          "confirms": true
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/siyaset/bakan-tekin-den-yari-yil-ve-ara-tatil-sorularina-yanit-son-noktayi-koydu-2568499",
+          "confirms": true
+        },
+        {
+          "sourceId": "onedio",
+          "url": "https://onedio.com/haber/yariyil-tatili-ramazan-in-ilk-haftasiyla-birlestirilecek-mi-bakan-yusuf-tekin-acikladi-1406053",
+          "confirms": false
+        },
+        {
+          "sourceId": "sabah",
+          "url": "https://www.sabah.com.tr/gundem/2026/12/27/yariyil-tatili-ertelenecek-mi-bakan-tekin-acikladi",
+          "confirms": true
+        },
+        {
+          "sourceId": "aa-tr",
+          "url": "https://www.aa.com.tr/tr/gundem/milli-egitim-bakani-tekin-ara-tatilleri-kaldirmak-gundemimizde-yok-/4172747",
+          "confirms": true
+        },
+        {
+          "sourceId": "ntv",
+          "url": "https://www.ntv.com.tr/turkiye/yariyil-tatili-ertelenecek-mi-milli-egitim-bakani-tekin-gundemimizde-yok-1757538",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/gundem/milli-egitim-bakani-tekin-den-ara-tatil-aciklamasi-3938251",
+          "confirms": false
+        }
+      ],
+      "publishedAt": "2026-12-28T07:30:00+03:00",
+      "updatedAt": "2026-12-28T07:30:00+03:00",
+      "image": {
+        "url": "https://media.cumhuriyet.com.tr/Archive/d29b991e-0ca6-40bd-8c09-c45bbed7c8f4.jpg",
+        "sourceId": "cumhuriyet",
+        "sourceName": "Cumhuriyet",
+        "articleUrl": "https://www.cumhuriyet.com.tr/siyaset/bakan-tekin-den-yari-yil-ve-ara-tatil-sorularina-yanit-son-noktayi-koydu-2568499"
+      },
+      "versions": {
+        "en": {
+          "shortTitle": "Semester break dates stay unchanged",
+          "title": "Tekin rules out moving the semester break to Ramadan",
+          "summary": {
+            "what": "Education Minister Yusuf Tekin said the school calendar will not change: the semester break stays 25 January–5 February and pupils return on 8 February.",
+            "why": "Parents and pupils had debated claims that the break would be pushed back to cover the first week of Ramadan, which begins on 8 February.",
+            "next": "The 8–12 March mid-term break falls on the Ramadan holiday; Tekin said scrapping mid-term breaks is not on the agenda for now."
+          },
+          "body": [
+            {
+              "subhead": "No change to the calendar",
+              "blocks": [
+                {
+                  "text": "Speaking live on Ülke TV, Tekin said the academic calendar had been announced at the start of the school year and would not be changed, Sözcü, Cumhuriyet, Sabah and AA reported. He said the ministry was not working on any plan to move the semester break so that it covers the start of Ramadan, and that pupils had spent a good Ramadan at school last year and would, he hoped, feel the same excitement this year."
+                },
+                {
+                  "quote": "We have already announced our academic calendar. There is no change we can make to it. Doing that would have other consequences. So we have no plan right now to bring the break forward or change it. Our calendar will go ahead as it is.",
+                  "speaker": "Yusuf Tekin, Education Minister",
+                  "sourceId": "cumhuriyet",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "The dates",
+              "blocks": [
+                {
+                  "text": "Under the ministry’s 2026–2027 calendar, the first term, which began on 14 September, ends with report cards on Friday 22 January, Sözcü and Onedio reported. The break runs from Monday 25 January to Friday 5 February, 16 days including weekends. The second term starts on Monday 8 February, the day Ramadan begins, so pupils will be at school on the first day of fasting, Onedio noted."
+                },
+                {
+                  "text": "The second-term mid-term break is 8–12 March. The eve of the Ramadan holiday falls on Monday 8 March and its first day on Tuesday 9 March, so with weekends pupils get nine days off, from 6 to 14 March, and go back on 15 March. The school year ends on 25 June."
+                }
+              ]
+            },
+            {
+              "subhead": "Mid-term breaks stay for now",
+              "blocks": [
+                {
+                  "text": "Asked about calls to scrap the mid-term breaks in November and April, Tekin said the question had been debated since he took office. For two years the ministry has made the second-term break coincide with the Ramadan holiday to ease a crowded calendar, he said, and that squeeze will continue in years when both religious holidays fall in the same term."
+                },
+                {
+                  "quote": "For now, abolishing the mid-term breaks is not on our agenda, but this year again we combined the second-term break with the Ramadan holiday in our own academic calendar.",
+                  "speaker": "Yusuf Tekin, Education Minister",
+                  "sourceId": "aa-tr",
+                  "translated": true
+                },
+                {
+                  "text": "Pupils must have 180 school days, teachers are entitled to two months off in summer, and extending each of the two religious holidays to nine days costs 18 days in all, Tekin said, according to Onedio. He added that the breaks can be hard for children whose parents both work, that teachers are divided on them, and that the ministry is following the results and preparing reports. In the same interview, Tekin said the National Education Academy will take 15,000 teacher candidates in 2027, AA reported."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Semester break begins",
+              "value": "25 Jan",
+              "source": "Education ministry calendar via Sözcü"
+            },
+            {
+              "label": "Second term and Ramadan begin",
+              "value": "8 Feb",
+              "source": "Education ministry calendar via Onedio"
+            },
+            {
+              "label": "Length of the break",
+              "value": "16 days",
+              "source": "Sözcü"
+            },
+            {
+              "label": "Required school days a year",
+              "value": "180",
+              "source": "Tekin via Onedio"
+            },
+            {
+              "label": "Teacher candidates in 2027",
+              "value": "15,000",
+              "source": "Tekin via AA"
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Yarıyıl tatili tarihleri değişmiyor",
+          "title": "Bakan Tekin: Yarıyıl tatili ramazana göre kaydırılmayacak",
+          "summary": {
+            "what": "Milli Eğitim Bakanı Yusuf Tekin takvimin değişmeyeceğini söyledi: Yarıyıl tatili 25 Ocak-5 Şubat arasında yapılacak, okullar 8 Şubat’ta açılacak.",
+            "why": "Tatilin ertelenip 8 Şubat’ta başlayacak ramazanın ilk haftasıyla birleştirileceği iddiaları öğrenci ve velilerin gündemindeydi.",
+            "next": "8-12 Mart ara tatili Ramazan Bayramı’na denk geliyor; Tekin ara tatilleri kaldırmanın şimdilik gündemde olmadığını söyledi."
+          },
+          "body": [
+            {
+              "subhead": "Takvimde değişiklik yok",
+              "blocks": [
+                {
+                  "text": "Sözcü, Cumhuriyet, Sabah ve AA’nın aktardığına göre Ülke TV’de canlı yayında soruları yanıtlayan Tekin, eğitim öğretim takviminin yılın başında ilan edildiğini ve değiştirilmeyeceğini söyledi. Yarıyıl tatilini ramazana göre yeniden düzenlemeye yönelik bir çalışma olmadığını belirten Tekin, öğrencilerin geçen yıl okulda güzel bir ramazan geçirdiğini, bu yıl da aynı heyecanı yaşamalarını beklediklerini dile getirdi."
+                },
+                {
+                  "quote": "Biz zaten akademik takvimimizi ilan ettik. Bu takvimde yapabileceğimiz herhangi bir değişiklik yok. Bunu yapmamızın başka tür sonuçları olacak. Dolayısıyla bizim şu anda ara tatilin erkene alınması ya da değiştirilmesi gibi bir gündemimiz yok. Takvimimiz aynen yürüyecek.",
+                  "speaker": "Yusuf Tekin, Milli Eğitim Bakanı",
+                  "sourceId": "cumhuriyet"
+                }
+              ]
+            },
+            {
+              "subhead": "Tarihler",
+              "blocks": [
+                {
+                  "text": "Sözcü ve Onedio’nun aktardığı 2026-2027 takvimine göre 14 Eylül’de başlayan birinci dönem, 22 Ocak Cuma günü karnelerle sona erecek. Yarıyıl tatili 25 Ocak Pazartesi’den 5 Şubat Cuma’ya kadar sürecek ve hafta sonlarıyla 16 gün olacak. İkinci dönem 8 Şubat Pazartesi başlayacak; Onedio’nun notuna göre ramazan da aynı gün başladığından öğrenciler ilk oruç gününde okulda olacak."
+                },
+                {
+                  "text": "İkinci dönem ara tatili 8-12 Mart’ta yapılacak. Ramazan Bayramı arifesi 8 Mart Pazartesi’ye, bayramın ilk günü 9 Mart Salı’ya denk geliyor; hafta sonlarıyla öğrenciler 6-14 Mart arasında dokuz gün tatil yapıp 15 Mart’ta okula dönecek. Eğitim öğretim yılı 25 Haziran’da bitecek."
+                }
+              ]
+            },
+            {
+              "subhead": "Ara tatiller şimdilik sürüyor",
+              "blocks": [
+                {
+                  "text": "Kasım ve nisandaki ara tatillerin kaldırılması taleplerine ilişkin soruya Tekin, konunun göreve geldiği günden beri tartışıldığını söyledi. Takvimdeki sıkışıklık nedeniyle iki yıldır ikinci dönem ara tatilini Ramazan Bayramı’na denk getirdiklerini, iki bayramın aynı döneme düştüğü yıllarda bu sıkışıklığın süreceğini anlattı."
+                },
+                {
+                  "quote": "Şu an için ara tatilleri kaldırmak gündemimizde yok ama bu yıl da yine Ramazan Bayramı ile ikinci yarıyıldaki ara tatili birleştirmiş olduk biz kendi akademik takvimimizde.",
+                  "speaker": "Yusuf Tekin, Milli Eğitim Bakanı",
+                  "sourceId": "aa-tr"
+                },
+                {
+                  "text": "Onedio’ya göre Tekin, öğrencilerin 180 iş günü eğitim alması gerektiğini, öğretmenlerin yazın iki aylık tatil hakkı olduğunu ve iki bayram tatilinin dokuzar güne çıkarılmasının toplam 18 günlük kayba yol açtığını hatırlattı. Ara tatillerin anne ve babası çalışan öğrenciler için sorun olabildiğini, öğretmenlerin bu konuda bölündüğünü, bakanlığın sonuçları izleyip rapor hazırladığını ekledi. AA’ya göre Tekin aynı programda 2027’de Milli Eğitim Akademisi’ne 15 bin öğretmen adayı alınacağını da açıkladı."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Yarıyıl tatili başlıyor",
+              "value": "25 Ocak",
+              "source": "MEB takvimi, Sözcü aracılığıyla"
+            },
+            {
+              "label": "İkinci dönem ve ramazan başlıyor",
+              "value": "8 Şubat",
+              "source": "MEB takvimi, Onedio aracılığıyla"
+            },
+            {
+              "label": "Tatil süresi",
+              "value": "16 gün",
+              "source": "Sözcü"
+            },
+            {
+              "label": "Yıllık zorunlu iş günü",
+              "value": "180",
+              "source": "Tekin, Onedio aracılığıyla"
+            },
+            {
+              "label": "2027’de alınacak öğretmen adayı",
+              "value": "15 bin",
+              "source": "Tekin, AA aracılığıyla"
+            }
+          ],
+          "terms": [
+            {
+              "term": "ara tatil",
+              "note": "Dönemin ortasında, kasım ve nisanda verilen kısa okul tatili; öğrencilerin dinlenmesi amacıyla getirildi."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "e480cf92772aa843",
+      "section": "tech",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-27T22:04:26.000Z",
+          "sourceId": "scmp-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T22:38:00.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-27T22:38:00.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T22:57:46.000Z",
+          "sourceId": "bbc-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T00:09:28.000Z",
+          "sourceId": "al-jazeera"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T00:39:46.000Z",
+          "sourceId": "guardian-ai"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/news/us/politics/article/3379474/trump-says-he-wont-sign-misguided-china-chip-bill-will-let-it-become-law",
+          "confirms": true
+        },
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "guardian-ai",
+          "url": "https://www.theguardian.com/us-news/2026/dec/27/trump-chip-export-sales-china-legislation",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-28T07:30:00+03:00",
+      "updatedAt": "2026-12-28T07:30:00+03:00",
+      "image": {
+        "url": "https://s.france24.com/media/display/c8015418-0242-11f2-9a79-93f4f5b28d02/w:1024/p:16x9/2c04728c5e92c19d9c46e118f0e7c4ff60d0c0cc.jpg",
+        "sourceId": "france-24",
+        "sourceName": "France 24",
+        "articleUrl": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions"
+      },
+      "continues": "b7f51a0ae53a4413",
+      "versions": {
+        "en": {
+          "shortTitle": "Trump won’t sign chip bill",
+          "title": "Trump won’t sign AI chip export bill but lets it become law",
+          "news": "Trump reversed his pledge to sign the Export Controls Modernization Act, but will let it become law without his signature.",
+          "summary": {
+            "what": "Trump said on Sunday he will not sign the Export Controls Modernization Act of 2026, calling it “misguided”, but will let it become law without his signature.",
+            "why": "Three days earlier he had said he would sign it; he now argues it damages ties with China and will cost US farmers a big Chinese order.",
+            "next": "France 24 says it becomes law on 2 January; China has threatened countermeasures, and the EU and Japan object to its reach."
+          },
+          "body": [
+            {
+              "subhead": "A reversal in 495 words",
+              "blocks": [
+                {
+                  "text": "In a post on Truth Social that Al Jazeera counted at 495 words, President Donald Trump said on Sunday he would not sign the bill, which tightens controls on exports of AI chips and chipmaking equipment, the BBC, the Guardian, Al Jazeera, France 24 and the South China Morning Post reported."
+                },
+                {
+                  "quote": "I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China.",
+                  "speaker": "Donald Trump, US President",
+                  "sourceId": "guardian-ai"
+                },
+                {
+                  "text": "It was a U-turn. Trump told NBC News on Thursday that he would reluctantly sign the bill, the Guardian reported: “I think it’s a bill that can cause lots of problems, but I’m going to sign it.” He ended Sunday’s post by saying he would still let it go ahead: “I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security.” Without a signature or a veto the bill becomes law; France 24 said that will happen on 2 January, as Congress holds brief sessions until the end of the year."
+                }
+              ]
+            },
+            {
+              "subhead": "What the law does",
+              "blocks": [
+                {
+                  "text": "Congress passed the bill almost without dissent: the Senate by unanimous consent on 20 December and the House 331–0 a day later, Al Jazeera and the BBC reported. It merges five bills to restrict sales of chipmaking equipment to China and other US adversaries, asks allies to match US limits, and requires firms to track products so that chips are not smuggled to restricted countries, the BBC said. Al Jazeera reported that some fines for export violations rise from $300,000 to $1.2m."
+                },
+                {
+                  "text": "Lawmakers acted after Nvidia chief executive Jensen Huang admitted an affair with a businesswoman suspected of being a Chinese spy, the BBC and France 24 reported. The Guardian cited reports that 40% of AI chips in China may have been diverted there."
+                }
+              ]
+            },
+            {
+              "subhead": "China, farmers and allies",
+              "blocks": [
+                {
+                  "text": "Trump argued that the law would push China to make its own chips and endanger a deal for China to double its purchases of US farm goods such as soybeans, wheat, corn and pork."
+                },
+                {
+                  "quote": "One week ago, we had the Best Relationship with China in our History. Now, because of this hostile and insulting Legislation, that is all washed away.",
+                  "speaker": "Donald Trump, US President",
+                  "sourceId": "al-jazeera"
+                },
+                {
+                  "text": "China’s commerce ministry has said it will “resolutely take countermeasures”, the Guardian reported. The EU said it “regrets” the bill, and Japan’s trade minister Ryosei Akazawa warned that it risks undermining each country’s sovereignty over export controls, according to the Guardian and the BBC. The BBC said the Dutch firm ASML, Europe’s most valuable company, will face limits on its older machines and their servicing; analysts cited by the Guardian estimated it could lose 10% of its business."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "House vote",
+              "value": "331–0",
+              "source": "BBC"
+            },
+            {
+              "label": "Bills merged into one",
+              "value": "5",
+              "source": "BBC"
+            },
+            {
+              "label": "Becomes law",
+              "value": "2 Jan",
+              "source": "France 24"
+            },
+            {
+              "label": "Top fine for some violations",
+              "value": "$1.2m",
+              "source": "Al Jazeera"
+            }
+          ],
+          "keyNumber": {
+            "label": "Fine for some export violations",
+            "unit": "$",
+            "before": 300000,
+            "after": 1200000,
+            "source": "Al Jazeera"
+          },
+          "terms": [
+            {
+              "term": "unanimous consent",
+              "note": "A Senate fast track: a bill passes at once unless a single senator objects. Nobody did here."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Trump çip yasasını imzalamayacak",
+          "title": "Trump yapay zekâ çipi ihracat yasasını imzalamayacak ama yürürlüğe girmesine izin verecek",
+          "news": "Trump, Export Controls Modernization Act’i imzalayacağı sözünden döndü; ancak yasanın imzasız yürürlüğe girmesine izin verecek.",
+          "summary": {
+            "what": "Trump pazar günü 2026 tarihli Export Controls Modernization Act’i “yanlış” bulduğu için imzalamayacağını, ama imzası olmadan yasalaşmasına izin vereceğini söyledi.",
+            "why": "Üç gün önce imzalayacağını söylemişti; şimdi yasanın Çin’le ilişkilere zarar verdiğini ve ABD’li çiftçilere büyük bir Çin siparişini kaybettireceğini savunuyor.",
+            "next": "France 24’e göre yasa 2 Ocak’ta yürürlüğe girecek; Çin karşı önlem almakla tehdit ediyor, AB ve Japonya yasanın kapsamına itiraz ediyor."
+          },
+          "body": [
+            {
+              "subhead": "495 kelimelik geri dönüş",
+              "blocks": [
+                {
+                  "text": "BBC, Guardian, Al Jazeera, France 24 ve South China Morning Post’un aktardığına göre ABD Başkanı Donald Trump, Al Jazeera’nın 495 kelime saydığı Truth Social paylaşımında, yapay zekâ çipleri ve çip üretim ekipmanı ihracatına sıkı denetim getiren yasayı imzalamayacağını açıkladı."
+                },
+                {
+                  "quote": "2026 tarihli Export Controls Modernization Act’i imzalamayacağım, çünkü gerekli değil ve Çin’le ilişkimize ciddi zarar veriyor.",
+                  "speaker": "Donald Trump, ABD Başkanı",
+                  "sourceId": "guardian-ai",
+                  "translated": true
+                },
+                {
+                  "text": "Bu bir geri dönüştü. Guardian’a göre Trump perşembe günü NBC News’e yasayı isteksizce de olsa imzalayacağını söylemişti: “Bence pek çok soruna yol açabilecek bir yasa ama imzalayacağım.” Pazar günkü paylaşımını ise yasanın yine de ilerlemesine izin vereceğini söyleyerek bitirdi: “Bu yanlış yasanın ilerlemesine izin vereceğim ama imzalamayacağım, çünkü ülkemiz ve ulusal güvenliğimiz için çok kötü ve tehlikeli.” İmza ya da veto olmadan yasa yürürlüğe giriyor; France 24’e göre Kongre yıl sonuna kadar kısa oturumlar yapacağı için bu 2 Ocak’ta gerçekleşecek."
+                }
+              ]
+            },
+            {
+              "subhead": "Yasa ne getiriyor",
+              "blocks": [
+                {
+                  "text": "Al Jazeera ve BBC’ye göre yasa Kongre’den neredeyse itirazsız geçti: Senato 20 Aralık’ta itirazsız onay (unanimous consent) usulüyle, Temsilciler Meclisi ertesi gün 331’e 0 oyla kabul etti. BBC’ye göre yasa, Çin ve ABD’nin hasım saydığı diğer ülkelere çip üretim ekipmanı satışını kısıtlayan beş tasarıyı birleştiriyor, müttefiklerden de benzer sınırlar getirmesini istiyor ve şirketlere, çiplerin yasaklı ülkelere kaçırılmaması için ürünlerini takip etme zorunluluğu getiriyor. Al Jazeera’ya göre bazı ihracat ihlallerinde para cezası 300 bin dolardan 1,2 milyon dolara çıkıyor."
+                },
+                {
+                  "text": "BBC ve France 24’e göre Kongre, Nvidia’nın CEO’su Jensen Huang’ın Çin casusu olduğundan şüphelenilen bir iş kadınıyla ilişkisini itiraf etmesinin ardından harekete geçti. Guardian, Çin’deki yapay zekâ çiplerinin yüzde 40’ının yasa dışı yollarla oraya ulaşmış olabileceğine dair haberlere dikkat çekti."
+                }
+              ]
+            },
+            {
+              "subhead": "Çin, çiftçiler ve müttefikler",
+              "blocks": [
+                {
+                  "text": "Trump, yasanın Çin’i kendi çipini üretmeye iteceğini ve Çin’in soya fasulyesi, buğday, mısır ve domuz eti gibi ABD tarım ürünleri alımını ikiye katlama anlaşmasını tehlikeye atacağını savundu."
+                },
+                {
+                  "quote": "Bir hafta önce Çin’le tarihimizin en iyi ilişkisine sahiptik. Şimdi bu düşmanca ve aşağılayıcı yasa yüzünden hepsi silinip gitti.",
+                  "speaker": "Donald Trump, ABD Başkanı",
+                  "sourceId": "al-jazeera",
+                  "translated": true
+                },
+                {
+                  "text": "Guardian’a göre Çin Ticaret Bakanlığı “kararlılıkla karşı önlemler alacağını” açıkladı. Guardian ve BBC’nin aktardığına göre AB yasadan “üzüntü duyduğunu” bildirdi, Japonya Ticaret Bakanı Ryosei Akazawa da yasanın her ülkenin ihracat denetimindeki egemenliğini zedeleme riski taşıdığını söyledi. BBC’ye göre Avrupa’nın en değerli şirketi olan Hollandalı ASML, eski makineleri ve bunların bakımında kısıtlamayla karşılaşacak; Guardian’ın aktardığı analistler şirketin işinin yüzde 10’unu kaybedebileceğini tahmin ediyor."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Temsilciler Meclisi oylaması",
+              "value": "331-0",
+              "source": "BBC"
+            },
+            {
+              "label": "Birleştirilen tasarı",
+              "value": "5",
+              "source": "BBC"
+            },
+            {
+              "label": "Yürürlük tarihi",
+              "value": "2 Ocak",
+              "source": "France 24"
+            },
+            {
+              "label": "Bazı ihlallerde en yüksek ceza",
+              "value": "1,2 milyon $",
+              "source": "Al Jazeera"
+            }
+          ],
+          "keyNumber": {
+            "label": "Bazı ihracat ihlallerinde para cezası",
+            "unit": "$",
+            "before": 300000,
+            "after": 1200000,
+            "source": "Al Jazeera"
+          },
+          "terms": [
+            {
+              "term": "unanimous consent",
+              "note": "Senato’da hızlı geçiş usulü: Tek bir senatör itiraz etmezse tasarı oylamasız kabul edilir. Bu kez kimse itiraz etmedi."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "a696edd28276d6cb",
+      "section": "tech",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-27T14:50:31.000Z",
+          "sourceId": "google-deepmind-blog"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T19:32:22.000Z",
+          "sourceId": "techcrunch"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "google-deepmind-blog",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "confirms": true
+        },
+        {
+          "sourceId": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-28T07:30:00+03:00",
+      "updatedAt": "2026-12-28T07:30:00+03:00",
+      "versions": {
+        "en": {
+          "shortTitle": "Gemini gets cryptography-breaking guardrails",
+          "title": "Google blocks Gemini from helping break widely used cryptography",
+          "summary": {
+            "what": "Google is rolling out safeguards on its newest Gemini models, Carbon and Neon, to stop them being used to break widely used encryption.",
+            "why": "Google says AI is rapidly speeding up attacks on cryptography; a 2 December US advisory urged a faster move to post-quantum encryption.",
+            "next": "Google will also tighten its prohibited-use policy, and admits the guardrails may cause some unnecessary refusals that it will keep refining."
+          },
+          "body": [
+            {
+              "subhead": "What Google is changing",
+              "blocks": [
+                {
+                  "text": "Google said in a post on its DeepMind blog that it has started rolling out safeguards on its latest Gemini models, currently Carbon and Neon, to prevent their use to “break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography”. TechCrunch also reported the move on Sunday."
+                },
+                {
+                  "text": "The company said it will update its Generative AI Prohibited Use Policy to make it “even more explicit” that using its models to reduce the security of widely used cryptography is prohibited. It called the step the result of extensive discussions with defenders and engagement with the US government, in line with its existing limits on cyberattacks and on chemical, biological, radiological and nuclear misuse."
+                }
+              ]
+            },
+            {
+              "subhead": "Why now",
+              "blocks": [
+                {
+                  "text": "Google wrote that recent progress in cryptanalysis, the study of attacks on encryption, shows that some widespread schemes are less secure than thought against an attacker using AI or a quantum computer, and that AI is rapidly increasing the risk of breaking widely used cryptography."
+                },
+                {
+                  "text": "On 2 December the National Security Agency, the Cybersecurity and Infrastructure Security Agency and the Office of the National Cyber Director urged an accelerated migration to post-quantum encryption, Google said, and it joined seven other AI labs and internet companies in pledging to support that transition. TechCrunch reported that confusion over how serious the threat was had led to a major sell-off of bitcoin and other cryptocurrencies."
+                }
+              ]
+            },
+            {
+              "subhead": "Limits on the limits",
+              "blocks": [
+                {
+                  "text": "Google said the guardrails should affect only a limited number of very specific requests. Defenders can still use Gemini to port code to post-quantum cryptography, secure software with cryptographic libraries, run security reviews and rewrite systems for stronger security, the company said. Gemini will also keep supporting textbook study of cryptography and cryptanalysis, and helping to generate and check mathematical proofs."
+                },
+                {
+                  "quote": "We know how important it is for developers and researchers to have uninterrupted access to Gemini.",
+                  "speaker": "Google",
+                  "sourceId": "google-deepmind-blog"
+                },
+                {
+                  "text": "Google acknowledged that AI guardrails for dual-use work such as cryptanalysis can occasionally produce unnecessary refusals, and said it is refining them to reduce false positives. TechCrunch noted that restricting model capabilities in the name of safety can be a fraught decision for tech companies, and that social media commenters had already suggested Google was going down that path."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Gemini models covered first",
+              "value": "Carbon, Neon",
+              "source": "Google"
+            },
+            {
+              "label": "US post-quantum advisory",
+              "value": "2 Dec",
+              "source": "Google"
+            },
+            {
+              "label": "Companies in the post-quantum pledge",
+              "value": "8",
+              "source": "Google"
+            }
+          ],
+          "terms": [
+            {
+              "term": "post-quantum",
+              "note": "Encryption built to withstand attacks by future quantum computers, which could crack many of the schemes used today."
+            },
+            {
+              "term": "dual-use",
+              "note": "Work that can serve defence or attack: the same skill that tests a cipher’s strength can be used to break it."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Gemini’ye şifre kırma engeli",
+          "title": "Google, Gemini’nin yaygın şifreleme sistemlerini kırmak için kullanılmasını engelliyor",
+          "summary": {
+            "what": "Google, en yeni Gemini modelleri Carbon ve Neon’a, yaygın şifreleme sistemlerini kırmak için kullanılmalarını önleyecek güvenlik önlemleri ekliyor.",
+            "why": "Google’a göre yapay zekâ şifrelemeye yönelik saldırıları hızla güçlendiriyor; ABD’nin 2 Aralık uyarısı post-kuantum şifrelemeye hızlı geçiş istemişti.",
+            "next": "Google yasaklı kullanım politikasını da sıkılaştıracak; önlemlerin bazen gereksiz retlere yol açabileceğini kabul ediyor ve iyileştireceğini söylüyor."
+          },
+          "body": [
+            {
+              "subhead": "Google neyi değiştiriyor",
+              "blocks": [
+                {
+                  "text": "Google, DeepMind blogundaki yazısında en yeni Gemini modellerine, şimdilik Carbon ve Neon’a, modellerin “yaygın kullanılan şifreleme sistemlerini kırmak, şifrelemenin dayandığı zorluk varsayımlarını zayıflatmak ya da hesaplama karmaşıklığı sınıfları arasındaki farkı şifrelemeyi etkileyecek biçimde daraltmak” için kullanılmasını önleyecek güvenlik önlemleri eklemeye başladığını açıkladı. TechCrunch da adımı pazar günü haberleştirdi."
+                },
+                {
+                  "text": "Şirket, Generative AI Prohibited Use Policy adlı yasaklı kullanım politikasını güncelleyerek modellerinin yaygın şifrelemenin güvenliğini azaltmak için kullanılmasının yasak olduğunu “daha da açık” hale getireceğini belirtti. Adımı, siber savunma uzmanlarıyla kapsamlı görüşmelerin ve ABD hükümetiyle temasların sonucu olarak tanımladı; bunun siber saldırılar ve kimyasal, biyolojik, radyolojik ve nükleer kötüye kullanıma yönelik mevcut kısıtlamalarıyla uyumlu olduğunu söyledi."
+                }
+              ]
+            },
+            {
+              "subhead": "Neden şimdi",
+              "blocks": [
+                {
+                  "text": "Google, şifreleme sistemlerine yönelik saldırıları inceleyen kriptanalizdeki son gelişmelerin, bazı yaygın sistemlerin yapay zekâ ya da kuantum bilgisayar kullanan bir saldırgana karşı sanıldığı kadar güvenli olmadığını gösterdiğini ve yapay zekânın bu riski hızla artırdığını yazdı."
+                },
+                {
+                  "text": "Google’a göre ABD Ulusal Güvenlik Ajansı (NSA), Siber Güvenlik ve Altyapı Güvenliği Ajansı (CISA) ve Ulusal Siber Direktörlük Ofisi 2 Aralık’ta post-kuantum şifrelemeye hızlandırılmış geçiş çağrısı yaptı; şirket de yedi yapay zekâ laboratuvarı ve internet şirketiyle birlikte bu geçişi destekleme sözü verdi. TechCrunch, tehdidin ne kadar ciddi olduğuna dair kafa karışıklığının bitcoin ve diğer kripto paralarda büyük bir satış dalgasına yol açtığını yazdı."
+                }
+              ]
+            },
+            {
+              "subhead": "Kısıtlamanın sınırları",
+              "blocks": [
+                {
+                  "text": "Google, önlemlerin yalnızca sınırlı sayıda ve çok belirli talebi etkilemesini beklediğini söyledi. Şirkete göre siber güvenlik uzmanları Gemini’yi kodlarını post-kuantum şifrelemeye taşımak, yazılımlarını şifreleme kütüphaneleriyle korumak, güvenlik incelemesi yapmak ve sistemleri daha güvenli hale getirmek için kullanmaya devam edebilecek. Gemini, ders kitabı düzeyinde şifreleme ve kriptanaliz çalışmalarını ve matematiksel ispatların üretilip doğrulanmasını da desteklemeyi sürdürecek."
+                },
+                {
+                  "quote": "Geliştiricilerin ve araştırmacıların Gemini’ye kesintisiz erişiminin ne kadar önemli olduğunu biliyoruz.",
+                  "speaker": "Google",
+                  "sourceId": "google-deepmind-blog",
+                  "translated": true
+                },
+                {
+                  "text": "Google, kriptanaliz gibi çift kullanımlı alanlarda yapay zekâ önlemlerinin zaman zaman gereksiz retlere yol açabileceğini kabul etti ve hatalı retleri azaltmak için önlemleri iyileştirdiğini söyledi. TechCrunch, güvenlik adına model yeteneklerini kısıtlamanın teknoloji şirketleri için zor bir karar olabileceğini ve sosyal medyada bazı kullanıcıların Google’ı şimdiden eleştirdiğini aktardı."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "İlk kapsanan Gemini modelleri",
+              "value": "Carbon, Neon",
+              "source": "Google"
+            },
+            {
+              "label": "ABD’nin post-kuantum uyarısı",
+              "value": "2 Aralık",
+              "source": "Google"
+            },
+            {
+              "label": "Post-kuantum taahhüdündeki şirket",
+              "value": "8",
+              "source": "Google"
+            }
+          ],
+          "terms": [
+            {
+              "term": "post-kuantum",
+              "note": "Gelecekteki kuantum bilgisayarların saldırılarına dayanacak biçimde tasarlanan şifreleme; bugünkü sistemlerin çoğunu bu bilgisayarlar kırabilir."
+            },
+            {
+              "term": "çift kullanımlı",
+              "note": "Hem savunmaya hem saldırıya yarayabilen iş: bir şifrenin gücünü sınayan bilgi, onu kırmak için de kullanılabilir."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "2380b869178f7a13",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-27T19:06:15.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T20:31:00.000Z",
+          "sourceId": "dw-world"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-27T20:31:00.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T20:36:36.000Z",
+          "sourceId": "scmp-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T20:50:19.000Z",
+          "sourceId": "al-jazeera"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T22:33:48.000Z",
+          "sourceId": "guardian-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T03:10:33.000Z",
+          "sourceId": "bbc-world"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/video/20261227-inside-the-student-movement-reshaping-serbia",
+          "confirms": true
+        },
+        {
+          "sourceId": "dw-world",
+          "url": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf",
+          "confirms": true
+        },
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/news/world/europe/article/3379471/student-movement-declares-victory-radomir-saicic-serbias-presidential-election",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-28T07:30:00+03:00",
+      "updatedAt": "2026-12-28T07:30:00+03:00",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
+        "sourceId": "bbc-world",
+        "sourceName": "BBC News World",
+        "articleUrl": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+      },
+      "continues": "470ead3d9014b0cc",
+      "versions": {
+        "en": {
+          "shortTitle": "Saičić declares Serbian presidential win",
+          "title": "Students’ candidate Saičić declares victory in Serbia’s presidential vote",
+          "news": "Saičić declared victory: the Student List says he won 86.6%, and monitor CRTA projects 83.7% on a record-low 33.2% turnout.",
+          "summary": {
+            "what": "Radomir Saičić, the chemistry professor backed by the Student List, declared victory in Sunday’s presidential vote; the movement says he won 86.6%.",
+            "why": "It cements the students’ October win over Aleksandar Vučić’s party, though turnout fell to a record low of 33.2%, according to monitor CRTA.",
+            "next": "Official results are still due; prime minister-designate Dejan Šoškić’s government is expected to take office in January."
+          },
+          "body": [
+            {
+              "subhead": "A landslide on a low turnout",
+              "blocks": [
+                {
+                  "text": "The Student List said preliminary results gave Saičić 86.6% of the vote, against 9% for outgoing interior minister and Socialist Party leader Ivica Dačić and 4.4% for businessman Bogoljub Karić, Al Jazeera reported. The independent monitor CRTA projected 83.7%, comfortably above the 50% needed to avoid a run-off, and an early official count from fewer than half of polling stations gave him around 82%, France 24 and the South China Morning Post reported. The electoral commission has yet to announce final results."
+                },
+                {
+                  "text": "Turnout was 33.2%, a record low according to CRTA, DW reported, against nearly 69% at the parliamentary election in October. Vučić’s Serbian Progressive Party boycotted the vote. Analysts cited by France 24 put the drop down to the boycott, the approaching New Year holidays and a sense that after the students’ October landslide there was no need for mass mobilisation."
+                }
+              ]
+            },
+            {
+              "subhead": "Victory speech",
+              "blocks": [
+                {
+                  "quote": "I believe that all the people who voted today … want to see a better and more beautiful Serbia. We want a Serbia that other countries will look up to.",
+                  "speaker": "Radomir Saičić",
+                  "sourceId": "al-jazeera",
+                  "translated": true
+                },
+                {
+                  "text": "Students shouted “Victory!” and sang at their election venue in Belgrade, Al Jazeera and France 24 reported. Saičić said this was the first election in a long while held in a normal, fair atmosphere, DW reported. Vučić congratulated him but said the low turnout reflected deep divisions in society, according to Al Jazeera, while Dačić said his party had preserved its political integrity."
+                },
+                {
+                  "text": "European Commission President Ursula von der Leyen congratulated Saičić, saying “the Serbian people have confirmed the Student List’s strong mandate”."
+                }
+              ]
+            },
+            {
+              "subhead": "What comes next",
+              "blocks": [
+                {
+                  "text": "The president commands the armed forces and nominates prime ministers, but executive power rests mostly with the government, Al Jazeera noted. The Student List won 140 of the 250 seats in parliament in October and has named former central bank governor Dejan Šoškić as prime minister-designate. His government is expected to take office in January, and the movement has until 15 February to form a cabinet, DW reported."
+                },
+                {
+                  "text": "The new leadership also faces the fallout of the 12 December blasts at the Prva Iskra explosives factory in Barič, near Belgrade, which killed at least 20 people. US and allied intelligence agencies suspect Russian sabotage, the Associated Press reported, according to France 24 and Al Jazeera; Moscow denies it. Saičić, a conservative who backs reforms for EU membership but opposes sanctions on Russia, told Reuters it was “irresponsible and superficial” to speculate about the cause, DW reported."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Saičić’s share, Student List count",
+              "value": "86.6%",
+              "source": "Student List via Al Jazeera"
+            },
+            {
+              "label": "CRTA projection",
+              "value": "83.7%",
+              "source": "CRTA via DW"
+            },
+            {
+              "label": "Turnout",
+              "value": "33.2%",
+              "source": "CRTA via DW"
+            },
+            {
+              "label": "Student List seats in parliament",
+              "value": "140 of 250",
+              "source": "Al Jazeera"
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Saičić Sırbistan’da zafer ilan etti",
+          "title": "Öğrencilerin adayı Saičić, Sırbistan cumhurbaşkanlığı seçiminde zafer ilan etti",
+          "news": "Saičić zafer ilan etti: Öğrenci Listesi oyların %86,6’sını aldığını, CRTA ise rekor düşük %33,2 katılımla %83,7 aldığını açıkladı.",
+          "summary": {
+            "what": "Öğrenci Listesi’nin desteklediği kimya profesörü Radomir Saičić pazar günkü cumhurbaşkanlığı seçiminde zafer ilan etti; hareket oyların %86,6’sını aldığını açıkladı.",
+            "why": "Sonuç, öğrencilerin ekimde Aleksandar Vučić’in partisine karşı kazandığı zaferi pekiştiriyor; ancak CRTA’ya göre katılım %33,2 ile rekor düzeyde düşük kaldı.",
+            "next": "Resmî sonuçlar henüz açıklanmadı; başbakan adayı Dejan Šoškić’in hükümetinin ocakta göreve başlaması bekleniyor."
+          },
+          "body": [
+            {
+              "subhead": "Düşük katılımla ezici zafer",
+              "blocks": [
+                {
+                  "text": "Al Jazeera’ya göre Öğrenci Listesi, ön sonuçlarda Saičić’in oyların %86,6’sını aldığını, görevi bırakan İçişleri Bakanı ve Sosyalist Parti lideri Ivica Dačić’in %9’da, iş insanı Bogoljub Karić’in %4,4’te kaldığını açıkladı. France 24 ve South China Morning Post’a göre bağımsız gözlem kuruluşu CRTA Saičić’in oyunu ikinci tura kalmamak için gereken %50’nin çok üzerinde, %83,7 olarak öngördü; sandıkların yarısından azında yapılan ilk resmî sayım da ona yaklaşık %82 veriyordu. Seçim kurulu kesin sonuçları henüz açıklamadı."
+                },
+                {
+                  "text": "DW’ye göre CRTA katılımın %33,2 ile rekor düzeyde düşük olduğunu açıkladı; ekimdeki genel seçimde katılım yaklaşık %69’du. Vučić’in Sırp İlerici Partisi seçimi boykot etti. France 24’ün aktardığı analistler düşüşü boykota, yaklaşan yılbaşı tatiline ve öğrencilerin ekimdeki ezici zaferinin ardından büyük bir seferberliğe gerek görülmemesine bağladı."
+                }
+              ]
+            },
+            {
+              "subhead": "Zafer konuşması",
+              "blocks": [
+                {
+                  "quote": "Bugün oy kullanan herkesin … daha iyi ve daha güzel bir Sırbistan görmek istediğine inanıyorum. Başka ülkelerin örnek alacağı bir Sırbistan istiyoruz.",
+                  "speaker": "Radomir Saičić",
+                  "sourceId": "al-jazeera",
+                  "translated": true
+                },
+                {
+                  "text": "Al Jazeera ve France 24’e göre Belgrad’daki seçim merkezlerinde öğrenciler “Zafer!” diye bağırıp şarkı söyledi. DW’ye göre Saičić, bunun uzun zamandır normal ve adil bir ortamda yapılan ilk seçim olduğunu söyledi. Al Jazeera’ya göre Vučić Saičić’i kutladı ama düşük katılımın toplumdaki derin bölünmeyi yansıttığını savundu; Dačić ise partisinin siyasi bütünlüğünü koruduğunu söyledi."
+                },
+                {
+                  "text": "Avrupa Komisyonu Başkanı Ursula von der Leyen de Saičić’i kutlayarak “Sırp halkı Öğrenci Listesi’nin güçlü yetkisini teyit etti” dedi."
+                }
+              ]
+            },
+            {
+              "subhead": "Sırada ne var",
+              "blocks": [
+                {
+                  "text": "Al Jazeera’nın hatırlattığına göre cumhurbaşkanı silahlı kuvvetlerin başkomutanı ve başbakanı aday gösteren isim; ancak yürütme yetkisi büyük ölçüde hükümette. Öğrenci Listesi ekimde parlamentodaki 250 sandalyenin 140’ını kazandı ve eski merkez bankası başkanı Dejan Šoškić’i başbakan adayı gösterdi. DW’ye göre hükümetin ocakta göreve başlaması bekleniyor; hareketin kabineyi kurmak için 15 Şubat’a kadar süresi var."
+                },
+                {
+                  "text": "Yeni yönetim, Belgrad yakınlarındaki Barič’te Prva Iskra patlayıcı fabrikasında 12 Aralık’ta yaşanan ve en az 20 kişinin öldüğü patlamaların sonuçlarıyla da uğraşacak. France 24 ve Al Jazeera’nın aktardığı Associated Press haberine göre ABD ve müttefik istihbarat servisleri Rus sabotajından şüpheleniyor; Moskova bunu reddediyor. AB üyeliği için reformları destekleyen ama Rusya’ya yaptırımlara karşı çıkan muhafazakâr Saičić, DW’ye göre Reuters’a patlamaların nedeni hakkında spekülasyon yapmanın “sorumsuzca ve yüzeysel” olduğunu söyledi."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Öğrenci Listesi’ne göre Saičić’in oyu",
+              "value": "%86,6",
+              "source": "Öğrenci Listesi, Al Jazeera aracılığıyla"
+            },
+            {
+              "label": "CRTA tahmini",
+              "value": "%83,7",
+              "source": "CRTA, DW aracılığıyla"
+            },
+            {
+              "label": "Katılım",
+              "value": "%33,2",
+              "source": "CRTA, DW aracılığıyla"
+            },
+            {
+              "label": "Öğrenci Listesi’nin sandalyesi",
+              "value": "250’de 140",
+              "source": "Al Jazeera"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "e8d7ea33497a34ba",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-27T15:41:04.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T15:52:04.000Z",
+          "sourceId": "scmp-world"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-27T15:52:04.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T16:48:23.000Z",
+          "sourceId": "guardian-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T21:55:31.000Z",
+          "sourceId": "bbc-entertainment"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
+          "confirms": true
+        },
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/news/world/africa/article/3379464/least-21-killed-cameroon-crowd-crush-french-rappers-show",
+          "confirms": true
+        },
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-entertainment",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+          "confirms": false
+        }
+      ],
+      "publishedAt": "2026-12-28T07:30:00+03:00",
+      "updatedAt": "2026-12-28T07:30:00+03:00",
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
+        "sourceId": "bbc-entertainment",
+        "sourceName": "BBC Entertainment",
+        "articleUrl": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+      },
+      "versions": {
+        "en": {
+          "shortTitle": "Cameroon concert crush kills 21",
+          "title": "Crush kills 21 at Cameroon stadium before rapper Tiakola’s concert",
+          "summary": {
+            "what": "At least 21 people died and 31 were hurt in a crush at the entrance of Yaoundé’s Ngoa-Ekelle military stadium on Saturday, before a concert by Tiakola.",
+            "why": "The government says unofficial ticketing drew far more people than the 5,000-capacity stadium could hold; the organisers have been detained.",
+            "next": "The government calls the toll provisional and is investigating; Tiakola has cancelled the rest of his Africa tour."
+          },
+          "body": [
+            {
+              "subhead": "Crush at the gates",
+              "blocks": [
+                {
+                  "text": "At least 21 people were killed and 31 injured as crowds pushed into the Ngoa-Ekelle military stadium in Yaoundé, Cameroon’s capital, on Saturday evening, where the French rapper Tiakola was due to perform, according to a government statement reported by France 24, the Guardian, the BBC and the South China Morning Post. The statement said the toll was provisional; the BBC reported that none of the injured were in a life-threatening condition."
+                },
+                {
+                  "text": "Witnesses said people ignored instructions to queue at around 19:00 and began pushing to get in, the BBC reported. Thousands tried to pass through small entrances, witnesses told Reuters, according to the Guardian, as staff checked tickets one by one."
+                },
+                {
+                  "quote": "When we started entering the stadium around 7pm, there was a crush – people were shoving and pushing each other. Girls with asthma were fainting everywhere – some were suffocating.",
+                  "speaker": "Kendra Medong, 18, concertgoer, to AFP",
+                  "sourceId": "france-24",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Organisers detained",
+              "blocks": [
+                {
+                  "text": "Communications minister René Emmanuel Sadi said the organisers had been detained for the purposes of the investigation, the BBC and the South China Morning Post reported. He said an “unofficial ticketing system” had probably drawn too many people and that the stadium’s capacity of 5,000 was significantly exceeded. An event staff member told AFP, as cited by France 24, that around 15,000 people had been expected and that more appeared to have come."
+                },
+                {
+                  "text": "Most of the victims were reported to be young women, the BBC said, and photos from the state broadcaster CRTV showed clothes and shoes scattered on the ground. Families arrived at the morgue of Yaoundé’s hospital to identify bodies, France 24 reported. President Paul Biya sent his condolences to the families."
+                }
+              ]
+            },
+            {
+              "subhead": "Tour cancelled",
+              "blocks": [
+                {
+                  "text": "Tiakola’s label, M3LO World, said it was cancelling the rest of his Africa tour “out of respect for the victims and their families”, the BBC reported. The Yaoundé show was to be the fifth of an eight-city, sold-out tour promoting his album “WpointM”. On 20 December his concert in Abidjan, Ivory Coast, had been cut short after a crowd surge, France 24 and the BBC reported."
+                },
+                {
+                  "text": "Tiakola, 27, whose real name is William Mundala, was born in Bondy, France, to Congolese parents and first became known with the group 4Keus, the Guardian said. In 2022 at least eight people died in a crush at Yaoundé’s Olembe Stadium during an Africa Cup of Nations match between Cameroon and Comoros, the Guardian noted."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Dead (provisional)",
+              "value": "21",
+              "source": "Government statement via BBC"
+            },
+            {
+              "label": "Injured",
+              "value": "31",
+              "source": "Government statement via BBC"
+            },
+            {
+              "label": "Stadium capacity",
+              "value": "5,000",
+              "source": "Minister Sadi via BBC"
+            },
+            {
+              "label": "Cities on the cancelled tour",
+              "value": "8",
+              "source": "BBC"
+            }
+          ],
+          "place": {
+            "name": "Yaoundé",
+            "lat": 3.87,
+            "lon": 11.52,
+            "region": "Cameroon"
+          }
+        },
+        "tr": {
+          "shortTitle": "Kamerun’da konser izdihamı: 21 ölü",
+          "title": "Kamerun’da rapçi Tiakola’nın konseri öncesi stadyumdaki izdihamda 21 kişi öldü",
+          "summary": {
+            "what": "Yaoundé’deki Ngoa-Ekelle askeri stadyumunun girişinde cumartesi akşamı, Tiakola konseri öncesi yaşanan izdihamda en az 21 kişi öldü, 31 kişi yaralandı.",
+            "why": "Hükümete göre kayıt dışı bilet satışı 5 bin kişilik stadyuma kapasitesinin çok üzerinde kalabalık çekti; organizatörler gözaltına alındı.",
+            "next": "Hükümet bilançonun kesin olmadığını söylüyor ve soruşturma sürüyor; Tiakola Afrika turnesinin kalanını iptal etti."
+          },
+          "body": [
+            {
+              "subhead": "Girişte izdiham",
+              "blocks": [
+                {
+                  "text": "France 24, Guardian, BBC ve South China Morning Post’un aktardığı hükümet açıklamasına göre Kamerun’un başkenti Yaoundé’de, Fransız rapçi Tiakola’nın sahne alacağı Ngoa-Ekelle askeri stadyumuna cumartesi akşamı girmeye çalışan kalabalıkta en az 21 kişi öldü, 31 kişi yaralandı. Açıklamada bilançonun geçici olduğu belirtildi; BBC’ye göre yaralıların hiçbirinin hayati tehlikesi yok."
+                },
+                {
+                  "text": "BBC’ye göre tanıklar, insanların saat 19.00 sularında sıraya girme talimatına uymadığını ve içeri girmek için itişmeye başladığını anlattı. Guardian’ın aktardığına göre tanıklar Reuters’a, görevliler biletleri tek tek kontrol ederken binlerce kişinin dar girişlerden geçmeye çalıştığını söyledi."
+                },
+                {
+                  "quote": "Saat 19.00 civarında stadyuma girmeye başladığımızda izdiham oldu; insanlar birbirini itip kakıyordu. Astımı olan kızlar her yerde bayılıyordu, bazıları nefes alamıyordu.",
+                  "speaker": "Kendra Medong, 18, konser izleyicisi, AFP’ye",
+                  "sourceId": "france-24",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Organizatörler gözaltında",
+              "blocks": [
+                {
+                  "text": "BBC ve South China Morning Post’a göre İletişim Bakanı René Emmanuel Sadi, organizatörlerin soruşturma kapsamında gözaltına alındığını açıkladı. Sadi, “kayıt dışı bir bilet sistemi”nin muhtemelen aşırı kalabalığa yol açtığını ve 5 bin kişilik stadyum kapasitesinin büyük ölçüde aşıldığını söyledi. France 24’ün aktardığına göre etkinlikte çalışan bir görevli AFP’ye yaklaşık 15 bin kişinin beklendiğini, gelenlerin bundan da fazla göründüğünü söyledi."
+                },
+                {
+                  "text": "BBC’ye göre hayatını kaybedenlerin çoğunun genç kadınlar olduğu bildirildi; devlet yayın kuruluşu CRTV’nin yayımladığı fotoğraflarda yerlere saçılmış giysiler ve ayakkabılar görülüyordu. France 24’e göre aileler cenazeleri teşhis etmek için Yaoundé’deki hastanenin morguna geldi. Devlet Başkanı Paul Biya ailelere başsağlığı diledi."
+                }
+              ]
+            },
+            {
+              "subhead": "Turne iptal edildi",
+              "blocks": [
+                {
+                  "text": "BBC’ye göre Tiakola’nın plak şirketi M3LO World, “kurbanlara ve ailelerine saygıdan” Afrika turnesinin kalanını iptal ettiğini açıkladı. Yaoundé konseri, son albümü “WpointM”i tanıtan ve biletleri tükenen sekiz şehirlik turnenin beşinci durağı olacaktı. France 24 ve BBC’ye göre sanatçının 20 Aralık’ta Fildişi Sahili’nin Abidjan kentindeki konseri de kalabalığın taşkınlığı nedeniyle yarıda kesilmişti."
+                },
+                {
+                  "text": "Guardian’a göre gerçek adı William Mundala olan 27 yaşındaki Tiakola, Fransa’nın Bondy kentinde Kongolu bir ailenin çocuğu olarak doğdu ve 4Keus grubuyla tanındı. Guardian, 2022’de Yaoundé’deki Olembe Stadyumu’nda Kamerun ile Komorlar arasındaki Afrika Uluslar Kupası maçında yaşanan izdihamda da en az sekiz kişinin öldüğünü hatırlattı."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Ölü (geçici bilanço)",
+              "value": "21",
+              "source": "Hükümet açıklaması, BBC aracılığıyla"
+            },
+            {
+              "label": "Yaralı",
+              "value": "31",
+              "source": "Hükümet açıklaması, BBC aracılığıyla"
+            },
+            {
+              "label": "Stadyum kapasitesi",
+              "value": "5 bin",
+              "source": "Bakan Sadi, BBC aracılığıyla"
+            },
+            {
+              "label": "İptal edilen turnedeki şehir",
+              "value": "8",
+              "source": "BBC"
+            }
+          ],
+          "place": {
+            "name": "Yaoundé",
+            "lat": 3.87,
+            "lon": 11.52,
+            "region": "Kamerun"
+          }
+        }
+      }
+    },
+    {
+      "id": "be25dc8937c89794",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-27T17:42:39.000Z",
+          "sourceId": "scmp-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T19:20:39.000Z",
+          "sourceId": "al-jazeera"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-27T19:20:39.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T21:12:10.000Z",
+          "sourceId": "npr-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-27T21:47:29.000Z",
+          "sourceId": "guardian-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-28T00:31:23.000Z",
+          "sourceId": "france-24"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/news/world/americas/article/3379467/group-caribbean-nations-offers-mediate-tensions-between-us-and-cuba-escalate",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "npr-world",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+          "confirms": true
+        },
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+          "confirms": true
+        },
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-28T07:30:00+03:00",
+      "updatedAt": "2026-12-28T07:30:00+03:00",
+      "image": {
+        "url": "https://s.france24.com/media/display/7fd79522-fe3b-11f1-bf15-93f4f5b28d02/w:1024/p:16x9/9b93f4ae8a6c8063e1074fc0f4dd03a74fc7ae37.jpg",
+        "sourceId": "france-24",
+        "sourceName": "France 24",
+        "articleUrl": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action"
+      },
+      "versions": {
+        "en": {
+          "shortTitle": "Lawmakers warn Trump over Cuba",
+          "title": "US lawmakers warn Trump off attacking Cuba as Caribbean bloc offers talks",
+          "summary": {
+            "what": "Democrats and some Republicans warned Trump against military action on Cuba as US forces gathered nearby, and CARICOM offered to mediate.",
+            "why": "Trump says he will decide within weeks and told Fox News on Sunday “we have a chance to free Cuba”; Havana says it will defend itself.",
+            "next": "Democrats take control of Congress in January; lawmakers say an attack without its approval would be illegal."
+          },
+          "body": [
+            {
+              "subhead": "Warnings from Congress",
+              "blocks": [
+                {
+                  "text": "A growing number of US lawmakers warned over the weekend against military action on Cuba, as a US build-up in the region fed fears of an attack, France 24, NPR, the Guardian and the South China Morning Post reported. Democrats and several Republicans said an attack without congressional approval would be illegal and could drag the US into another costly war after the conflict with Iran that began in February, the SCMP reported."
+                },
+                {
+                  "quote": "The humanitarian crisis in Cuba must be addressed. A war of aggression is not the answer. The United States must NOT launch military action against Cuba.",
+                  "speaker": "Hakeem Jeffries, incoming House speaker",
+                  "sourceId": "france-24"
+                },
+                {
+                  "text": "Republican senator Rand Paul wrote: “Can we not start a new war please, some of us are still trying to stop the last one,” France 24 reported. Senator Eric Schmitt, who is close to the administration, said the sanctions were working and were probably the course the US would stay on. Florida Republican Carlos Gimenez, the only Cuban-born member of Congress, backed the threats."
+                }
+              ]
+            },
+            {
+              "subhead": "A build-up and Trump’s words",
+              "blocks": [
+                {
+                  "text": "A video verified by Reuters showed the US Navy warship Hershel “Woody” Williams about 12km off Cuba’s coast on Thursday, the SCMP and the Guardian reported. An AFP analysis of flight data showed at least 22 tanker planes repositioned to Florida in recent days, France 24 said, and US Southern Command has described maritime and amphibious training near the Guantánamo Bay base."
+                },
+                {
+                  "text": "Trump told NBC News on Thursday that he would decide in “the next couple of weeks” whether military action was needed, Al Jazeera and France 24 reported. On Sunday he told a Fox News reporter “we have a chance to free Cuba” and that he was “not happy” about the drones and missiles he said Cuba was building, according to France 24 and the Guardian."
+                }
+              ]
+            },
+            {
+              "subhead": "Havana and the region respond",
+              "blocks": [
+                {
+                  "text": "CARICOM, the Caribbean regional bloc, said it “stands ready to engage” with both governments and act as an interlocutor to de-escalate tensions and avert a military confrontation, Al Jazeera and the Guardian reported. Trinidad and Tobago dissociated itself from the statement and Guyana reserved its position."
+                },
+                {
+                  "quote": "We do not want war, but we do not fear it, and we will defend our sovereignty to the end.",
+                  "speaker": "Miguel Díaz-Canel, Cuban President",
+                  "sourceId": "al-jazeera",
+                  "translated": true
+                },
+                {
+                  "text": "Cuba has lived under an effective oil blockade since January, and on Saturday the Dominican Republic seized 70,000 gallons of diesel from a ship heading to the island, the Guardian and NPR reported. Mexico and Brazil have also spoken out against US threats, Al Jazeera said."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Warship’s distance off the coast",
+              "value": "12km",
+              "source": "Reuters via SCMP"
+            },
+            {
+              "label": "Tanker planes moved to Florida",
+              "value": "22",
+              "source": "AFP via France 24"
+            },
+            {
+              "label": "Diesel seized by Dominican Republic",
+              "value": "70,000 gal",
+              "source": "Guardian"
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Kongre’den Trump’a Küba uyarısı",
+          "title": "ABD’li vekiller Trump’ı Küba’ya saldırmaması için uyardı, Karayip birliği arabuluculuk önerdi",
+          "summary": {
+            "what": "ABD güçleri bölgede yığınak yaparken Demokratlar ve bazı Cumhuriyetçiler Trump’ı Küba’ya askeri müdahaleye karşı uyardı; CARICOM arabuluculuk önerdi.",
+            "why": "Trump birkaç hafta içinde karar vereceğini söylüyor; pazar günü Fox News’e “Küba’yı özgürleştirme şansımız var” dedi. Havana kendini savunacağını açıkladı.",
+            "next": "Demokratlar ocakta Kongre’nin kontrolünü devralıyor; vekiller Kongre onayı olmayan bir saldırının yasa dışı olacağını söylüyor."
+          },
+          "body": [
+            {
+              "subhead": "Kongre’den uyarılar",
+              "blocks": [
+                {
+                  "text": "France 24, NPR, Guardian ve South China Morning Post’un aktardığına göre ABD’nin bölgedeki askeri yığınağı bir saldırı endişesini büyütürken, hafta sonu giderek daha fazla ABD’li vekil Küba’ya askeri müdahaleye karşı uyarıda bulundu. SCMP’ye göre Demokratlar ve bazı Cumhuriyetçiler, Kongre onayı olmadan yapılacak bir saldırının yasa dışı olacağını ve şubatta başlayan İran savaşının ardından ABD’yi yeni ve pahalı bir savaşa sürükleyebileceğini söyledi."
+                },
+                {
+                  "quote": "Küba’daki insani krizin çözülmesi gerekiyor. Saldırgan bir savaş çözüm değil. ABD Küba’ya askeri harekât BAŞLATMAMALI.",
+                  "speaker": "Hakeem Jeffries, Temsilciler Meclisi’nin yeni başkanı olacak Demokrat lider",
+                  "sourceId": "france-24",
+                  "translated": true
+                },
+                {
+                  "text": "France 24’e göre Cumhuriyetçi senatör Rand Paul, “Lütfen yeni bir savaş başlatmayalım, bazılarımız hâlâ bir öncekini durdurmaya çalışıyor” diye yazdı. Yönetime yakın senatör Eric Schmitt ise yaptırımların işe yaradığını ve muhtemelen bu yolda devam edileceğini söyledi. Kongre’nin Küba doğumlu tek üyesi, Florida’dan Cumhuriyetçi Carlos Gimenez ise tehditleri destekledi."
+                }
+              ]
+            },
+            {
+              "subhead": "Yığınak ve Trump’ın sözleri",
+              "blocks": [
+                {
+                  "text": "SCMP ve Guardian’a göre Reuters’ın doğruladığı bir video, ABD Donanması’na ait Hershel “Woody” Williams savaş gemisini perşembe günü Küba kıyısının yaklaşık 12 kilometre açığında gösterdi. France 24’e göre AFP’nin uçuş verisi analizi, son günlerde en az 22 tanker uçağın Florida’ya kaydırıldığını ortaya koydu; ABD Güney Komutanlığı da Guantanamo Körfezi üssü yakınında deniz ve amfibi eğitimleri yapıldığını açıkladı."
+                },
+                {
+                  "text": "Al Jazeera ve France 24’e göre Trump perşembe günü NBC News’e askeri harekâtın gerekip gerekmediğine “önümüzdeki birkaç hafta içinde” karar vereceğini söyledi. France 24 ve Guardian’ın aktardığına göre pazar günü bir Fox News muhabirine “Küba’yı özgürleştirme şansımız var” dedi ve Küba’nın ürettiğini öne sürdüğü insansız hava araçları ve füzelerden “memnun olmadığını” söyledi."
+                }
+              ]
+            },
+            {
+              "subhead": "Havana ve bölgeden yanıt",
+              "blocks": [
+                {
+                  "text": "Al Jazeera ve Guardian’a göre Karayip bölgesel birliği CARICOM, iki hükümetle de “görüşmeye hazır olduğunu” ve gerilimi azaltıp askeri çatışmayı önlemek için aracılık edebileceğini açıkladı. Trinidad ve Tobago açıklamanın dışında kaldı, Guyana ise tutumunu saklı tuttu."
+                },
+                {
+                  "quote": "Savaş istemiyoruz ama ondan korkmuyoruz ve egemenliğimizi sonuna kadar savunacağız.",
+                  "speaker": "Miguel Díaz-Canel, Küba Devlet Başkanı",
+                  "sourceId": "al-jazeera",
+                  "translated": true
+                },
+                {
+                  "text": "Guardian ve NPR’a göre Küba ocaktan bu yana fiilen petrol ablukası altında; Dominik Cumhuriyeti cumartesi günü adaya giden bir gemideki 70 bin galon motorine el koydu. Al Jazeera’ya göre Meksika ve Brezilya da ABD’nin tehditlerine karşı çıktı."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Savaş gemisinin kıyıya uzaklığı",
+              "value": "12 km",
+              "source": "Reuters, SCMP aracılığıyla"
+            },
+            {
+              "label": "Florida’ya kaydırılan tanker uçak",
+              "value": "22",
+              "source": "AFP, France 24 aracılığıyla"
+            },
+            {
+              "label": "El konulan motorin",
+              "value": "70 bin galon",
+              "source": "Guardian"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
