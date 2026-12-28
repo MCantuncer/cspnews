@@ -1911,5 +1911,93 @@
         }
       }
     }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401910195",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "away": {
+        "name": "Oklahoma City Thunder",
+        "short": "Thunder",
+        "ours": false,
+        "team": "oklahoma-city-thunder"
+      },
+      "startsAt": "2026-12-27T20:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910195"
+      },
+      "result": {
+        "home": 102,
+        "away": 119
+      },
+      "lines": [
+        {
+          "person": "alperen-sengun",
+          "points": 36,
+          "minutes": 40,
+          "rebounds": 18,
+          "assists": 4
+        }
+      ]
+    },
+    {
+      "id": "espn-401910205",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "LA Clippers",
+        "short": "Clippers",
+        "ours": false,
+        "team": "la-clippers"
+      },
+      "away": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "startsAt": "2026-12-28T02:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910205"
+      },
+      "lines": [
+        {
+          "person": "adem-bona",
+          "points": 2,
+          "minutes": 14,
+          "rebounds": 5,
+          "assists": 0
+        }
+      ]
+    }
   ]
 }
