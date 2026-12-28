@@ -4,10 +4,10 @@
     "slot": "late",
     "publishAt": "2026-12-28T19:30:00.000Z"
   },
-  "generatedAt": "2026-12-28T18:51:16.018Z",
+  "generatedAt": "2026-12-28T19:28:02.250Z",
   "window": {
-    "since": "2026-12-28T04:51:16.018Z",
-    "until": "2026-12-28T18:51:16.018Z"
+    "since": "2026-12-28T05:28:02.250Z",
+    "until": "2026-12-28T19:28:02.250Z"
   },
   "sections": {
     "turkey": [
@@ -15,13 +15,13 @@
         "storyId": "d94af684ed8cd4d3",
         "language": "tr",
         "label": "disputed",
-        "developing": true,
+        "developing": false,
         "reasons": [
           "fact-checked"
         ],
-        "score": 22.96,
+        "score": 22.98,
         "firstSeenAt": "2026-12-28T13:01:40.000Z",
-        "lastUpdatedAt": "2026-12-28T18:25:17.000Z",
+        "lastUpdatedAt": "2026-12-28T19:11:37.000Z",
         "image": {
           "url": "https://geoim.bloomberght.com/l/2026/12/28/ver1798463014/3799064/jpg/1280x720",
           "sourceId": "bloomberg-ht",
@@ -72,6 +72,13 @@
             "confirms": true
           },
           {
+            "id": "hurriyet",
+            "name": "Hürriyet",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
+          },
+          {
             "id": "haberturk",
             "name": "Habertürk",
             "camp": "mainstream",
@@ -83,13 +90,6 @@
             "name": "Anadolu Ajansı",
             "camp": "state-wire",
             "tier": "wire",
-            "confirms": true
-          },
-          {
-            "id": "hurriyet",
-            "name": "Hürriyet",
-            "camp": "mainstream",
-            "tier": "established",
             "confirms": true
           },
           {
@@ -147,23 +147,23 @@
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-28T15:07:00.000Z",
+            "at": "2026-12-28T15:16:00.000Z",
             "sourceId": "cumhuriyet"
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-28T15:46:32.000Z",
+            "at": "2026-12-28T15:45:13.000Z",
+            "sourceId": "hurriyet"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-28T16:36:46.000Z",
             "sourceId": "haberturk"
           },
           {
             "kind": "outlet-joined",
             "at": "2026-12-28T16:48:54.000Z",
             "sourceId": "aa-tr"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-28T17:00:00.000Z",
-            "sourceId": "hurriyet"
           },
           {
             "kind": "outlet-joined",
@@ -216,12 +216,11 @@
             "imageUrl": "https://md.teyit.org/2026/12/video-abd-nin-kuba-ya-duzenledigi-saldiriyi-mi-gos-kapak-8a0e9fe0.webp"
           },
           {
-            "sourceId": "cumhuriyet",
-            "url": "https://www.cumhuriyet.com.tr/siyaset/abd-den-kuba-ya-hava-saldirisi-trump-tan-dikkat-ceken-aciklamalar-saldirilar-surecek-mi-2568747",
-            "title": "ABD'den Küba'ya hava saldırısı! Trump'tan dikkat çeken açıklamalar: Saldırılar sürecek mi?",
-            "summary": "ABD Başkanı Trump, Küba'ya düzenledikleri hava saldırısı sonrası yaptığı basın toplantısında \"Küba rejiminin yapacağı en ahmakça şey, misilleme yapmaya teşebbüs etmek olacaktır. Böyle bir durumda hiç görmedikleri bir güçle karşılaşırlar. Böyle bir şeyin gerekli olduğunu sanmıyoruz ama buna hazırız\" ifadelerini kullandı. İşte ayrıntılar...",
-            "publishedAt": "2026-12-28T15:07:00.000Z",
-            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/5ee07ce4-b128-4385-b2ed-53f108c09a05.jpeg"
+            "sourceId": "dw-turkce",
+            "url": "https://www.dw.com/tr/abd-k%C3%BCba-gerilimi-1959-dan-bug%C3%BCne-neler-ya%C5%9Fand%C4%B1/a-80308689?maca=tur-rss-tur-all-1495-rdf",
+            "title": "ABD-Küba gerilimi: 1959'dan bugüne neler yaşandı?",
+            "summary": "ABD'nin Küba'ya yönelik saldırısı, iki ülke arasındaki yaklaşık 70 yıllık gerilimde yeni bir dönüm noktası oldu. Domuzlar Körfezi çıkarmasından Füze Krizi'ne, Obama'dan Trump'a ABD-Küba ilişkilerinde neler yaşandı?",
+            "publishedAt": "2026-12-28T15:10:00.000Z"
           },
           {
             "sourceId": "cumhuriyet",
@@ -248,12 +247,12 @@
             "imageUrl": "https://media.cumhuriyet.com.tr/Archive/d20935a8-bfd1-417c-be36-aae2d2148c84.jpg"
           },
           {
-            "sourceId": "haberturk",
-            "url": "https://www.haberturk.com/dunya/son-dakika-abd-baskani-donald-trump-tan-kuba-aciklamalari-3938440",
-            "title": "Trump: Küba özgür olacak",
-            "summary": "ABD Başkanı Trump, Küba'ya saldırının ardından kameraların karşısına geçti. \"Küba bölgeyi terörize ediyordu. Saldırılar tamamen başarılı oldu\" diyen Trump, \"Küba misilleme yaparsa hiç görmediği güçle karşılaşırlar. Gerekli olursa hazırız bunu yapmaya, çok daha yıkıcı, yakıcı saldırı olur. Bu yolsuzlaşmış komünist rejim Küba halkı ve dünya için tehlikelidir. Küba halkının özgürleşmesini istiyoruz.\" ifadelerini kullandı",
-            "publishedAt": "2026-12-28T15:46:32.000Z",
-            "imageUrl": "https://im.haberturk.com/l/2026/12/28/ver1798472532/3938440/jpg/1920x1080"
+            "sourceId": "hurriyet",
+            "url": "https://www.hurriyet.com.tr/dunya/abdden-kubadaki-vatandaslarina-uyari-43429957",
+            "title": "ABD'den Küba'daki vatandaşlarına uyarı",
+            "summary": "ABD'nin Havana Büyükelçiliği, Küba'da bulunan Amerikan vatandaşlarına \"evlerinde kalma\" çağrısı yaptı.",
+            "publishedAt": "2026-12-28T15:45:13.000Z",
+            "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b3283e69a7be0d9c9faee3d.jpg"
           },
           {
             "sourceId": "cumhuriyet",
@@ -277,13 +276,6 @@
             "summary": "İran'ın dini lideri Ayetullah Mücteba Hamaney'in danışmanı Muhammed Muhbir, ABD'nin Küba'ya saldırısına ilişkin açıklamasında, Washington'a caydırıcı bir karşılık verilmesi gerektiğini belirtti.",
             "publishedAt": "2026-12-28T16:03:00.000Z",
             "imageUrl": "https://media.cumhuriyet.com.tr/Archive/6875f218-52af-4137-91da-0b9fac6ece24.jpg"
-          },
-          {
-            "sourceId": "dw-turkce",
-            "url": "https://www.dw.com/tr/trump-tan-k%C3%BCba-ya-yeni-sald%C4%B1r%C4%B1-tehdidi-k%C3%BCba-%C3%B6zg%C3%BCr-olacak/a-80309271?maca=tur-rss-tur-all-1495-rdf",
-            "title": "Trump'tan Küba'ya yeni saldırı tehdidi: \"Küba özgür olacak\"",
-            "summary": "ABD Başkanı Trump, Küba yönetiminin Washington'ın taleplerine boyun eğmemesi halinde yeni askeri saldırılar düzenleyebileceklerini söyledi.",
-            "publishedAt": "2026-12-28T16:36:00.000Z"
           },
           {
             "sourceId": "haberturk",
@@ -362,6 +354,21 @@
             "summary": "ABD Başkanı Donald Trump Küba'ya \"nokta atış\" saldırı düzenlediklerini duyurdu. Başkent Havana'daki bir askeri tesis ile donanmaya ait bir tersanenin imha edildiğini açıkladı. ABD saldırısına birçok ülkeden tepki geldi.",
             "publishedAt": "2026-12-28T18:25:17.000Z",
             "imageUrl": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/52f1/live/a6d73d00-02d5-11f2-abcf-c1c05d62fe1b.jpg"
+          },
+          {
+            "sourceId": "haberturk",
+            "url": "https://www.haberturk.com/dunya/devrimden-askeri-mudahaleye-washington-ile-havana-arasindaki-gerilimin-donum-noktalari-3938492",
+            "title": "Küba krizinin 67 yıllık geçmişi",
+            "summary": "Küba Devrimi, Domuzlar Körfezi Çıkarması, füze krizi, ekonomik ambargolar ve diplomatik kopuşlar... ABD ile Küba arasında 1959'dan bu yana devam eden gerilim, Washington'ın son askeri saldırısıyla yeni bir boyut kazandı. İşte iki ülke arasındaki 67 yıllık krizin perde arkası",
+            "publishedAt": "2026-12-28T19:04:49.000Z",
+            "imageUrl": "https://im.haberturk.com/l/2026/12/28/ver1798484373/3938492/jpg/1920x1080"
+          },
+          {
+            "sourceId": "euronews-tr",
+            "url": "https://tr.euronews.com/video/2026/12/28/roma-ve-berlinde-protestolar-abdnin-havanaya-hava-saldirilarina-tepki",
+            "title": "Roma ve Berlin'de protestolar: ABD'nin Havana'ya hava saldırılarına tepki",
+            "summary": "28 Aralık 2026 Pazartesi Roma ve Berlin'deki ABD büyükelçilikleri önünde toplanan göstericiler, ABD'nin Küba'ya hava saldırılarını protesto etti. Protestolar, Washington ile Havana arasındaki büyük diplomatik kriz sürerken yapıldı.",
+            "publishedAt": "2026-12-28T19:11:37.000Z"
           }
         ]
       },
@@ -374,7 +381,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 18.87,
+        "score": 18.81,
         "firstSeenAt": "2026-12-28T13:30:41.000Z",
         "lastUpdatedAt": "2026-12-28T17:14:09.000Z",
         "image": {
@@ -539,12 +546,12 @@
         "storyId": "4c956d74169e550e",
         "language": "tr",
         "label": "confirmed",
-        "developing": true,
+        "developing": false,
         "reasons": [
           "independent-sources",
           "cross-camp"
         ],
-        "score": 16.89,
+        "score": 16.83,
         "firstSeenAt": "2026-12-28T16:23:49.000Z",
         "lastUpdatedAt": "2026-12-28T17:29:06.000Z",
         "image": {
@@ -695,7 +702,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 16.8,
+        "score": 16.75,
         "firstSeenAt": "2026-12-28T11:57:00.000Z",
         "lastUpdatedAt": "2026-12-28T16:30:31.000Z",
         "image": {
@@ -876,7 +883,7 @@
         ]
       },
       {
-        "storyId": "e81250a643bdf99a",
+        "storyId": "10708a5b49424c49",
         "language": "tr",
         "label": "confirmed",
         "developing": false,
@@ -884,30 +891,16 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 16.42,
-        "firstSeenAt": "2026-12-28T09:05:10.000Z",
-        "lastUpdatedAt": "2026-12-28T11:56:41.000Z",
+        "score": 14.99,
+        "firstSeenAt": "2026-12-28T07:19:24.000Z",
+        "lastUpdatedAt": "2026-12-28T19:18:17.000Z",
         "image": {
-          "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b3275769a08a601f67d757b.jpg",
-          "sourceId": "hurriyet",
-          "sourceName": "Hürriyet",
-          "articleUrl": "https://www.hurriyet.com.tr/gundem/lise-mudurunun-olumunde-korkunc-gercek-ortaya-cikti-yapay-zeka-ile-santaj-2-ogrenci-gozaltinda-43429501"
+          "url": "https://geoim.bloomberght.com/l/2026/12/28/ver1798469350/3799073/jpg/1280x720",
+          "sourceId": "bloomberg-ht",
+          "sourceName": "Bloomberg HT",
+          "articleUrl": "https://www.bloomberght.com/trump-kuba-misilleme-yaparsa-cevap-vermeye-haziriz-3799073"
         },
         "sources": [
-          {
-            "id": "sabah",
-            "name": "Sabah",
-            "camp": "pro-government",
-            "tier": "partisan",
-            "confirms": true
-          },
-          {
-            "id": "hurriyet",
-            "name": "Hürriyet",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
           {
             "id": "onedio",
             "name": "Onedio",
@@ -916,24 +909,24 @@
             "confirms": false
           },
           {
-            "id": "ntv",
-            "name": "NTV",
+            "id": "sabah",
+            "name": "Sabah",
+            "camp": "pro-government",
+            "tier": "partisan",
+            "confirms": true
+          },
+          {
+            "id": "bloomberg-ht",
+            "name": "Bloomberg HT",
             "camp": "mainstream",
             "tier": "established",
             "confirms": true
           },
           {
-            "id": "a-haber",
-            "name": "A Haber",
-            "camp": "pro-government",
-            "tier": "partisan",
-            "confirms": false
-          },
-          {
-            "id": "sozcu",
-            "name": "Sözcü",
+            "id": "cumhuriyet",
+            "name": "Cumhuriyet",
             "camp": "opposition",
-            "tier": "partisan",
+            "tier": "established",
             "confirms": true
           },
           {
@@ -944,9 +937,9 @@
             "confirms": true
           },
           {
-            "id": "diken",
-            "name": "Diken",
-            "camp": "independent",
+            "id": "dw-turkce",
+            "name": "DW Türkçe",
+            "camp": "international",
             "tier": "established",
             "confirms": true
           }
@@ -954,104 +947,96 @@
         "timeline": [
           {
             "kind": "first-reported",
-            "at": "2026-12-28T09:05:10.000Z",
+            "at": "2026-12-28T07:19:24.000Z",
+            "sourceId": "onedio"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-28T14:36:38.000Z",
             "sourceId": "sabah"
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-28T09:19:00.000Z",
-            "sourceId": "hurriyet"
+            "at": "2026-12-28T14:48:16.000Z",
+            "sourceId": "bloomberg-ht"
           },
           {
             "kind": "label-changed",
-            "at": "2026-12-28T09:19:00.000Z",
+            "at": "2026-12-28T14:48:16.000Z",
             "from": "single-source",
             "to": "confirmed"
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-28T09:48:34.000Z",
-            "sourceId": "ntv"
+            "at": "2026-12-28T15:07:00.000Z",
+            "sourceId": "cumhuriyet"
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-28T10:43:28.000Z",
-            "sourceId": "sozcu"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-28T11:20:34.000Z",
+            "at": "2026-12-28T15:46:32.000Z",
             "sourceId": "haberturk"
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-28T11:56:41.000Z",
-            "sourceId": "diken"
+            "at": "2026-12-28T16:36:00.000Z",
+            "sourceId": "dw-turkce"
           }
         ],
         "articles": [
           {
-            "sourceId": "sabah",
-            "url": "https://www.sabah.com.tr/yasam/pendik-anadolu-lisesi-mudurunun-olumunde-santaj-detayi-2-kisi-tutuklandi-7731281",
-            "title": "Pendik Anadolu Lisesi müdürünün ölümünde şantaj detayı! 2 kişi tutuklandı",
-            "summary": "İstanbul Pendik Anadolu Lisesi Müdürü İsmail Bayram’ın \"Onur Candan Önce Gelir\" mesajından sonra intihar ederek hayatını kaybetmesine ilişkin başlatılan soruşturmada çarpıcı detaylar ortaya çıktı. Bayram’a,... Devamı için tıklayınız",
-            "publishedAt": "2026-12-28T09:05:10.000Z",
-            "imageUrl": "https://iasbh.tmgrup.com.tr/bae3f2/1200/675/0/162/495/441?u=https://isbh.tmgrup.com.tr/sbh/2026/12/28/pendik-anadolu-lisesi-mudurunun-olumunde-santaj-detayi-2-kisi-tutuklandi-1798448530788.jpg"
-          },
-          {
-            "sourceId": "hurriyet",
-            "url": "https://www.hurriyet.com.tr/gundem/lise-mudurunun-olumunde-korkunc-gercek-ortaya-cikti-yapay-zeka-ile-santaj-2-ogrenci-gozaltinda-43429501",
-            "title": "Öğrencilerin şantajı ölüme sürükledi | Okul müdürünün kardeşi konuştu... Makam odasında unutulmaz uyarı: Aynısını yengeme de yapmış",
-            "summary": "Pendik Anadolu Lisesi (PAL) müdürü İsmail Bayram'ın ölümüne ilişkin çarpıcı detaylar ortaya çıktı. yürütülen soruşturma kapsamında, kendisine tehdit mesajları ve yapay zekayla oluşturulan görüntüler göndererek şantaj yaptıkları iddiasıyla gözaltına alınan 18 yaşından küçük 3 şüpheliden 2’si tutuklandı, 1’i hakkında ev hapsi kararı verildi. İsmail Bayram'ın kardeşi Vahdettin Bayram, ağabeyinin mezarı başına giderek dua etti. Kardeşi ile arasında geçen unutulmaz bir anıyı anlatan Vahdettin Bayram, \"o kadar hassastı ki ben kardeşimle beraber müdür odasına girdiğimizde biraz özel konuşuruz diye kapıyı kapattık, gitti kendisi açtı. 'Bu kapı kapanmaz, kapalıysa ben içeride yokumdur' dedi. Aynısını yengeme de yapmış; eşi gidince kapıyı kendisi açmış.\" dedi.",
-            "publishedAt": "2026-12-28T09:19:00.000Z",
-            "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b3275769a08a601f67d757b.jpg"
-          },
-          {
             "sourceId": "onedio",
-            "url": "https://onedio.com/haber/okul-muduru-ismail-bayram-sorusturmasinda-yapay-zekayla-santaj-iddiasi-biri-ogrenci-2-kisi-tutuklandi-1406163",
-            "title": "Okul Müdürü İsmail Bayram Soruşturmasında Yapay Zekayla Şantaj İddiası: Biri Öğrenci 2 Kişi Tutuklandı",
-            "summary": "Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın yaşamına son vermesinin ardından başlatılan soruşturmada iki kişi tutuklandı. Hakkında ortaya çıkan taciz iddialarının ardından yaşamına son verdiği ileri sürülen Bayram, 'Onur candan önce gelir' notunu bıraktı. Bayram'a yapay zekayla üretilmiş görüntüler gönderildiği ortaya çıktı. Biri öğrenci 2 kişi tutuklandı.",
-            "publishedAt": "2026-12-28T09:39:45.000Z",
-            "imageUrl": "https://img-s2.onedio.com/id-6b322cca998399329190db74/rev-0/w-1200/h-675/f-jpg/s-d7d6f89e465caed87bbc2db5a662751a2c8c86ac.jpg"
+            "url": "https://onedio.com/haber/abd-baskani-donald-trump-duyurdu-kuba-ya-saldiri-baslattik-1406126",
+            "title": "ABD Başkanı Donald Trump Duyurdu: \"Küba'ya Saldırı Başlattık\"",
+            "summary": "ABD Başkanı Donald Trump, Küba’ya düzenlenen saldırının başarıyla tamamlandığını ve ülkenin tüm taarruz silahlarının imha edildiğini açıkladı.Trump'ın operasyon sinyali olarak yorumlanan bazı açıklamalarının ardından, bölgeye intikal eden savaş gemisi ve ikmal uçakları görüntülenmişti. Trump, sosyal medya hesabından yaptığı açıklamada 'Saldırı tamamen başarılı oldu. Küba hamle yaparsa çok daha güçlü karşılık verilecektir.' dedi.",
+            "publishedAt": "2026-12-28T07:19:24.000Z",
+            "imageUrl": "https://img-s2.onedio.com/id-6b321105f102a913b23f0251/rev-0/w-1200/h-675/f-jpg/s-b6acf0c4b04fa5213df13add7ce38454bfa48035.jpg"
           },
           {
-            "sourceId": "ntv",
-            "url": "https://www.ntv.com.tr/turkiye/pendik-anadolu-lisesi-muduru-ismail-bayramin-olumunde-iki-tutuklama-1757601",
-            "title": "Şantaj ölüme sürükledi iddiası. Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın ölümünde iki tutuklama",
-            "summary": "İstanbul'da Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın Yalova'da denizde cansız bedeninin bulunmasının ardından başlatılan soruşturmada iki öğrenci tutuklandı.",
-            "publishedAt": "2026-12-28T09:48:34.000Z",
-            "imageUrl": "https://images.ntv.com.tr/images/ismailbayram-226463(2)(2)"
+            "sourceId": "sabah",
+            "url": "https://www.sabah.com.tr/dunya/abdnin-askeri-saldirisinin-ardindan-kubadan-kritik-hamle-diplomatik-iliskileri-kestik-7731416",
+            "title": "ABD Başkanı Trump'tan yeni Küba açıklaması: Saldırılar artabilir",
+            "summary": "Son dakika haberleri: ABD Başkanı Donald Trump, ABD ordusunun Küba'ya karşı \"insansız hava aracı ve füze programını ortadan kaldırmak için\" saldırı düzenlediğini bildirdi. Küba Dışişleri Bakanı Bruno Rodriguez,... Devamı için tıklayınız",
+            "publishedAt": "2026-12-28T14:36:38.000Z",
+            "imageUrl": "https://iasbh.tmgrup.com.tr/3458c1/1200/675/0/0/702/395?u=https://isbh.tmgrup.com.tr/sbh/2026/12/28/abdnin-askeri-saldirisinin-ardindan-kubadan-kritik-hamle-diplomatik-iliskileri-kestik-1798468580422.jpg"
           },
           {
-            "sourceId": "a-haber",
-            "url": "https://www.ahaber.com.tr/gundem/2026/12/28/yapay-zeka-santaji-faciayla-bitti-lise-mudurunun-olumunde-kahreden-gercek-onur-candan-once-gelir",
-            "title": "Yapay zekâ şantajı faciayla bitti! Lise müdürünün ölümünde kahreden gerçek: \"Onur candan önce gelir\"",
-            "summary": "İstanbul Pendik Anadolu Lisesi Müdürü İsmail Bayram’ın \"Onur candan önce gelir\" mesajını geride bırakarak hayatına son vermesine ilişkin başlatılan soruşturmada çarpıcı detaylar ortaya çıktı. Devamı için tıklayınız",
-            "publishedAt": "2026-12-28T10:39:10.000Z",
-            "imageUrl": "https://iaahbr.tmgrup.com.tr/dcf213/0/0/0/0/1672/941?u=https://iahbr.tmgrup.com.tr/2026/12/28/yapay-zeka-santaji-faciayla-bitti-lise-mudurunun-olumunde-kahreden-gercek-onur-candan-once-gelir-1798454343960.jpeg"
+            "sourceId": "bloomberg-ht",
+            "url": "https://www.bloomberght.com/trump-kuba-misilleme-yaparsa-cevap-vermeye-haziriz-3799073",
+            "title": "Trump: Küba misilleme yaparsa cevap vermeye hazırız",
+            "summary": "Basın toplantısında konuşan ABD Başkanı Donald Trump Küba saldırısıyla insansız hava araçları ve füze programını ortadan kaldırmayı amaçladıklarını kaydetti. Trump \"Küba gizlice drone ve füzeler geliştiriyordu. Ülkemiz için doğrudan bir tehditti, teorik değil yakınımızda olan bir tehditti\" dedi.",
+            "publishedAt": "2026-12-28T14:48:16.000Z",
+            "imageUrl": "https://geoim.bloomberght.com/l/2026/12/28/ver1798469350/3799073/jpg/1280x720"
           },
           {
-            "sourceId": "sozcu",
-            "url": "https://www.sozcu.com.tr/istanbul-da-okul-mudurunun-supheli-olumu-2-ogrenci-tutuklandi-p394313",
-            "title": "İstanbul'da okul müdürünün şüpheli ölümü: 2 öğrenci tutuklandı",
-            "summary": "İstanbul Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın Yalova'da denizde ölü bulunmasına ilişkin soruşturmada 2 öğrenci ...",
-            "publishedAt": "2026-12-28T10:43:28.000Z",
-            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/974884001e97076d3552644c28eef8655311586e4webp-KP34IYtyf0CjoN5dG3OIDA.webp"
+            "sourceId": "cumhuriyet",
+            "url": "https://www.cumhuriyet.com.tr/siyaset/abd-den-kuba-ya-hava-saldirisi-trump-tan-dikkat-ceken-aciklamalar-saldirilar-surecek-mi-2568747",
+            "title": "ABD'den Küba'ya hava saldırısı! Trump'tan dikkat çeken açıklamalar: Saldırılar sürecek mi?",
+            "summary": "ABD Başkanı Trump, Küba'ya düzenledikleri hava saldırısı sonrası yaptığı basın toplantısında \"Küba rejiminin yapacağı en ahmakça şey, misilleme yapmaya teşebbüs etmek olacaktır. Böyle bir durumda hiç görmedikleri bir güçle karşılaşırlar. Böyle bir şeyin gerekli olduğunu sanmıyoruz ama buna hazırız\" ifadelerini kullandı. İşte ayrıntılar...",
+            "publishedAt": "2026-12-28T15:07:00.000Z",
+            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/5ee07ce4-b128-4385-b2ed-53f108c09a05.jpeg"
           },
           {
             "sourceId": "haberturk",
-            "url": "https://www.haberturk.com/gundem/pendik-anadolu-lisesi-muduru-ismail-bayram-a-yapay-zekali-santaj-2-ogrenci-tutuklandi-3938374",
-            "title": "Yapay zekalı şantaj",
-            "summary": "Yalova'da cesedi bulunan Pendik Anadolu Lisesi Müdürü İsmail Bayram'a yapay zeka görüntüleriyle şantaj yapan 2 öğrenci tutuklandı. Uğradığı şantajın ardından yaşamına son veren Pendik Anadolu Lisesi müdürünün bıraktığı veda notu ortaya çıktı",
-            "publishedAt": "2026-12-28T11:20:34.000Z",
-            "imageUrl": "https://im.haberturk.com/l/2026/12/28/ver1798451867/3938374/jpg/1920x1080"
+            "url": "https://www.haberturk.com/dunya/son-dakika-abd-baskani-donald-trump-tan-kuba-aciklamalari-3938440",
+            "title": "Trump: Küba özgür olacak",
+            "summary": "ABD Başkanı Trump, Küba'ya saldırının ardından kameraların karşısına geçti. \"Küba bölgeyi terörize ediyordu. Saldırılar tamamen başarılı oldu\" diyen Trump, \"Küba misilleme yaparsa hiç görmediği güçle karşılaşırlar. Gerekli olursa hazırız bunu yapmaya, çok daha yıkıcı, yakıcı saldırı olur. Bu yolsuzlaşmış komünist rejim Küba halkı ve dünya için tehlikelidir. Küba halkının özgürleşmesini istiyoruz.\" ifadelerini kullandı",
+            "publishedAt": "2026-12-28T15:46:32.000Z",
+            "imageUrl": "https://im.haberturk.com/l/2026/12/28/ver1798472532/3938440/jpg/1920x1080"
           },
           {
-            "sourceId": "diken",
-            "url": "https://www.diken.com.tr/yapay-zekayla-santaj-lise-muduru-intihar-etti/",
-            "title": "Yapay zekayla şantaj: Lise müdürü intihar etti",
-            "summary": "Yapay zekayla şantaj: Lise müdürü intihar etti 28.12.2026 Diken İstanbul'da yapay zekayla şantaj yapıldığı öne sürülen Pendik Anadolu Lisesi Müdürü İsmail Bayram intihar etti. The post Yapay zekayla şantaj: Lise müdürü intihar etti appeared first on #site_linkat 28.12.2026 .",
-            "publishedAt": "2026-12-28T11:56:41.000Z"
+            "sourceId": "dw-turkce",
+            "url": "https://www.dw.com/tr/trump-tan-k%C3%BCba-ya-yeni-sald%C4%B1r%C4%B1-tehdidi-k%C3%BCba-%C3%B6zg%C3%BCr-olacak/a-80309271?maca=tur-rss-tur-all-1495-rdf",
+            "title": "Trump'tan Küba'ya yeni saldırı tehdidi: \"Küba özgür olacak\"",
+            "summary": "ABD Başkanı Trump, Küba yönetiminin Washington'ın taleplerine boyun eğmemesi halinde yeni askeri saldırılar düzenleyebileceklerini söyledi.",
+            "publishedAt": "2026-12-28T16:36:00.000Z"
+          },
+          {
+            "sourceId": "haberturk",
+            "url": "https://www.haberturk.com/dunya/son-dakika-trump-kuba-ya-saldiri-gerceklestirdik-3938309",
+            "title": "Trump: Küba'ya saldırı gerçekleştirdik",
+            "summary": "ABD Başkanı Trump, Küba'ya nokta atışı saldırı gerçekleştirdiklerini açıkladı. \"Saldırı tamamen başarılı oldu, tüm silahları imha edildi\" Saldırının ana amacının Küba'nın drone gücü ve füze kapasitesini yok etmek olduğunu söyleyen Trump, \"Bize cevap verirlerse kendilerine çok güçlü bir şekilde yeniden saldırırız\" mesajını verdi. Küba lideri Diaz-Canel, ABD saldırısının ardından yaptığı ilk açıklamada \"Her türlü saldırıyı püskürtmeye hazırız, ABD'nin gerekçeleri yalan\" ifadelerini kullandı. Saldırıya dair yaşanan tüm gelişmeler an be an Habertürk'te...",
+            "publishedAt": "2026-12-28T19:18:17.000Z",
+            "imageUrl": "https://im.haberturk.com/l/2026/12/28/ver1798457320/3938309/jpg/1920x1080"
           }
         ]
       },
@@ -1065,9 +1050,9 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 14.99,
+        "score": 14.95,
         "firstSeenAt": "2026-12-28T15:50:03.000Z",
-        "lastUpdatedAt": "2026-12-28T18:46:48.000Z",
+        "lastUpdatedAt": "2026-12-28T18:52:23.000Z",
         "image": {
           "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b328a74640bbb504c811203.jpg",
           "sourceId": "hurriyet",
@@ -1159,7 +1144,7 @@
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-28T18:45:13.000Z",
+            "at": "2026-12-28T18:52:23.000Z",
             "sourceId": "haberturk"
           }
         ],
@@ -1227,14 +1212,6 @@
             "publishedAt": "2026-12-28T18:22:42.000Z"
           },
           {
-            "sourceId": "haberturk",
-            "url": "https://www.haberturk.com/spor/arda-guler-e-globe-soccer-awards-ta-maradona-ve-en-iyi-gol-odulu-3938490",
-            "title": "Arda Güler'e 'Maradona' ve 'En iyi gol' ödülü!",
-            "summary": "Real Madrid forması giyen milli futbolcu Arda Güler, futbolun en prestijli ödül törenlerinden biri olarak kabul edilen 'Globe Soccer Awards' gecesinde iki ödüle birden layık görüldü. 21 yaşındaki yıldızın Elche'ye yaklaşık 70 metreden attığı gol, İspanya LaLiga'da yılın en iyi golü seçildi. Arda ayrıca, törende Diego Armando Maradona Ödülü'nün de sahibi oldu.",
-            "publishedAt": "2026-12-28T18:45:13.000Z",
-            "imageUrl": "https://im.haberturk.com/l/2026/12/28/ver1798483397/3938490/jpg/1920x1080"
-          },
-          {
             "sourceId": "haberler-magazin",
             "url": "https://www.haberler.com/spor/arda-guleri-yine-yalniz-birakmayan-duru-nayman-20570249-haberi/",
             "title": "Arda Güler'i yine yalnız bırakmayan Duru Nayman güzelliğiyle göz kamaştırdı",
@@ -1242,6 +1219,14 @@
             "publishedAt": "2026-12-28T18:46:48.000Z",
             "copyOf": "90864de6c2f69091",
             "imageUrl": "https://foto.haberler.com/haber/2026/12/28/arda-guleri-yine-yalniz-birakmayan-duru-nayman_1119b99482_amp.jpg"
+          },
+          {
+            "sourceId": "haberturk",
+            "url": "https://www.haberturk.com/spor/arda-guler-e-globe-soccer-awards-ta-maradona-ve-en-iyi-gol-odulu-3938490",
+            "title": "Arda Güler'e 'Maradona' ve 'En iyi gol' ödülü!",
+            "summary": "Real Madrid forması giyen milli futbolcu Arda Güler, futbolun en prestijli ödül törenlerinden biri olarak kabul edilen 'Globe Soccer Awards' gecesinde iki ödüle birden layık görüldü. 21 yaşındaki yıldızın Elche'ye yaklaşık 70 metreden attığı gol, İspanya LaLiga'da yılın en iyi golü seçildi. Arda ayrıca, törende Diego Armando Maradona Ödülü'nün de sahibi oldu.",
+            "publishedAt": "2026-12-28T18:52:23.000Z",
+            "imageUrl": "https://im.haberturk.com/l/2026/12/28/ver1798483397/3938490/jpg/1920x1080"
           }
         ]
       },
@@ -1255,7 +1240,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 14.78,
+        "score": 14.73,
         "firstSeenAt": "2026-12-28T12:35:09.000Z",
         "lastUpdatedAt": "2026-12-28T16:13:14.000Z",
         "image": {
@@ -1441,7 +1426,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 14.47,
+        "score": 14.42,
         "firstSeenAt": "2026-12-28T10:12:00.000Z",
         "lastUpdatedAt": "2026-12-28T12:33:09.000Z",
         "image": {
@@ -1523,7 +1508,7 @@
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-28T11:16:04.000Z",
+            "at": "2026-12-28T12:33:09.000Z",
             "sourceId": "haberturk"
           }
         ],
@@ -1570,19 +1555,171 @@
           },
           {
             "sourceId": "haberturk",
-            "url": "https://www.haberturk.com/gundem/cumhurbaskani-erdogan-dan-aciklamalar-3938372",
-            "title": "Cumhurbaşkanı Erdoğan: İnsan merkezli siyaset yapıyoruz",
-            "summary": "Cumhurbaşkanı Erdoğan, 600 Adet Ambulans ve UMKE Araçlarının Sağlık Hizmetine Alım Töreni'nde açıklamalarda bulundu. Konuşmasında, \"İnsan merkezli siyaset yapıyoruz. İnsanımıza hizmet etmeyi kendimiz için görev biliyoruz. Bizim için bir insanın hayatı, sağlığı her türlü hesabın üzerindedir. \" diyen Erdoğan, \"Ambulans başına düşen nüfus sayısı 180 binden 13 binlere indi. 2027 yılında milli gururumuz GÖKBEY helikopter ambulansımız da milletimizin hizmetinde olacak. \" ifadelerini kullandı",
-            "publishedAt": "2026-12-28T11:16:04.000Z",
-            "imageUrl": "https://im.haberturk.com/l/2026/12/28/ver1798455720/3938372/jpg/1920x1080"
-          },
-          {
-            "sourceId": "haberturk",
             "url": "https://www.haberturk.com/spor/karsiyaka-spor-kulubu-nden-cumhurbaskani-recep-tayyip-erdogan-a-tesekkur-3938422",
             "title": "Karşıyaka'dan Cumhurbaşkanı Erdoğan'a teşekkür",
             "summary": "Karşıyaka Spor Kulübü, Cumhurbaşkanı Recep Tayyip Erdoğan’ın cumartesi günü yaptığı İzmir ziyaretinde yeni stadının müjdesini vermesi nedeniyle teşekkür açıklaması paylaştı. Ziyaretinde Cumhurbaşkanı Erdoğan'a Karşıyaka forması hediye edildi.",
             "publishedAt": "2026-12-28T12:33:09.000Z",
             "imageUrl": "https://im.haberturk.com/l/2026/12/28/ver1798461045/3938422/jpg/1920x1080"
+          }
+        ]
+      },
+      {
+        "storyId": "e81250a643bdf99a",
+        "language": "tr",
+        "label": "confirmed",
+        "developing": false,
+        "reasons": [
+          "independent-sources",
+          "cross-camp"
+        ],
+        "score": 14.37,
+        "firstSeenAt": "2026-12-28T09:05:10.000Z",
+        "lastUpdatedAt": "2026-12-28T11:56:41.000Z",
+        "image": {
+          "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b3275769a08a601f67d757b.jpg",
+          "sourceId": "hurriyet",
+          "sourceName": "Hürriyet",
+          "articleUrl": "https://www.hurriyet.com.tr/gundem/lise-mudurunun-olumunde-korkunc-gercek-ortaya-cikti-yapay-zeka-ile-santaj-2-ogrenci-gozaltinda-43429501"
+        },
+        "sources": [
+          {
+            "id": "sabah",
+            "name": "Sabah",
+            "camp": "pro-government",
+            "tier": "partisan",
+            "confirms": true
+          },
+          {
+            "id": "hurriyet",
+            "name": "Hürriyet",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "onedio",
+            "name": "Onedio",
+            "camp": "specialist",
+            "tier": "low",
+            "confirms": false
+          },
+          {
+            "id": "ntv",
+            "name": "NTV",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "a-haber",
+            "name": "A Haber",
+            "camp": "pro-government",
+            "tier": "partisan",
+            "confirms": false
+          },
+          {
+            "id": "sozcu",
+            "name": "Sözcü",
+            "camp": "opposition",
+            "tier": "partisan",
+            "confirms": true
+          },
+          {
+            "id": "diken",
+            "name": "Diken",
+            "camp": "independent",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-28T09:05:10.000Z",
+            "sourceId": "sabah"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-28T09:19:00.000Z",
+            "sourceId": "hurriyet"
+          },
+          {
+            "kind": "label-changed",
+            "at": "2026-12-28T09:19:00.000Z",
+            "from": "single-source",
+            "to": "confirmed"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-28T09:48:34.000Z",
+            "sourceId": "ntv"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-28T10:43:28.000Z",
+            "sourceId": "sozcu"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-28T11:56:41.000Z",
+            "sourceId": "diken"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "sabah",
+            "url": "https://www.sabah.com.tr/yasam/pendik-anadolu-lisesi-mudurunun-olumunde-santaj-detayi-2-kisi-tutuklandi-7731281",
+            "title": "Pendik Anadolu Lisesi müdürünün ölümünde şantaj detayı! 2 kişi tutuklandı",
+            "summary": "İstanbul Pendik Anadolu Lisesi Müdürü İsmail Bayram’ın \"Onur Candan Önce Gelir\" mesajından sonra intihar ederek hayatını kaybetmesine ilişkin başlatılan soruşturmada çarpıcı detaylar ortaya çıktı. Bayram’a,... Devamı için tıklayınız",
+            "publishedAt": "2026-12-28T09:05:10.000Z",
+            "imageUrl": "https://iasbh.tmgrup.com.tr/bae3f2/1200/675/0/162/495/441?u=https://isbh.tmgrup.com.tr/sbh/2026/12/28/pendik-anadolu-lisesi-mudurunun-olumunde-santaj-detayi-2-kisi-tutuklandi-1798448530788.jpg"
+          },
+          {
+            "sourceId": "hurriyet",
+            "url": "https://www.hurriyet.com.tr/gundem/lise-mudurunun-olumunde-korkunc-gercek-ortaya-cikti-yapay-zeka-ile-santaj-2-ogrenci-gozaltinda-43429501",
+            "title": "Öğrencilerin şantajı ölüme sürükledi | Okul müdürünün kardeşi konuştu... Makam odasında unutulmaz uyarı: Aynısını yengeme de yapmış",
+            "summary": "Pendik Anadolu Lisesi (PAL) müdürü İsmail Bayram'ın ölümüne ilişkin çarpıcı detaylar ortaya çıktı. yürütülen soruşturma kapsamında, kendisine tehdit mesajları ve yapay zekayla oluşturulan görüntüler göndererek şantaj yaptıkları iddiasıyla gözaltına alınan 18 yaşından küçük 3 şüpheliden 2’si tutuklandı, 1’i hakkında ev hapsi kararı verildi. İsmail Bayram'ın kardeşi Vahdettin Bayram, ağabeyinin mezarı başına giderek dua etti. Kardeşi ile arasında geçen unutulmaz bir anıyı anlatan Vahdettin Bayram, \"o kadar hassastı ki ben kardeşimle beraber müdür odasına girdiğimizde biraz özel konuşuruz diye kapıyı kapattık, gitti kendisi açtı. 'Bu kapı kapanmaz, kapalıysa ben içeride yokumdur' dedi. Aynısını yengeme de yapmış; eşi gidince kapıyı kendisi açmış.\" dedi.",
+            "publishedAt": "2026-12-28T09:19:00.000Z",
+            "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b3275769a08a601f67d757b.jpg"
+          },
+          {
+            "sourceId": "onedio",
+            "url": "https://onedio.com/haber/okul-muduru-ismail-bayram-sorusturmasinda-yapay-zekayla-santaj-iddiasi-biri-ogrenci-2-kisi-tutuklandi-1406163",
+            "title": "Okul Müdürü İsmail Bayram Soruşturmasında Yapay Zekayla Şantaj İddiası: Biri Öğrenci 2 Kişi Tutuklandı",
+            "summary": "Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın yaşamına son vermesinin ardından başlatılan soruşturmada iki kişi tutuklandı. Hakkında ortaya çıkan taciz iddialarının ardından yaşamına son verdiği ileri sürülen Bayram, 'Onur candan önce gelir' notunu bıraktı. Bayram'a yapay zekayla üretilmiş görüntüler gönderildiği ortaya çıktı. Biri öğrenci 2 kişi tutuklandı.",
+            "publishedAt": "2026-12-28T09:39:45.000Z",
+            "imageUrl": "https://img-s2.onedio.com/id-6b322cca998399329190db74/rev-0/w-1200/h-675/f-jpg/s-d7d6f89e465caed87bbc2db5a662751a2c8c86ac.jpg"
+          },
+          {
+            "sourceId": "ntv",
+            "url": "https://www.ntv.com.tr/turkiye/pendik-anadolu-lisesi-muduru-ismail-bayramin-olumunde-iki-tutuklama-1757601",
+            "title": "Şantaj ölüme sürükledi iddiası. Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın ölümünde iki tutuklama",
+            "summary": "İstanbul'da Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın Yalova'da denizde cansız bedeninin bulunmasının ardından başlatılan soruşturmada iki öğrenci tutuklandı.",
+            "publishedAt": "2026-12-28T09:48:34.000Z",
+            "imageUrl": "https://images.ntv.com.tr/images/ismailbayram-226463(2)(2)"
+          },
+          {
+            "sourceId": "a-haber",
+            "url": "https://www.ahaber.com.tr/gundem/2026/12/28/yapay-zeka-santaji-faciayla-bitti-lise-mudurunun-olumunde-kahreden-gercek-onur-candan-once-gelir",
+            "title": "Yapay zekâ şantajı faciayla bitti! Lise müdürünün ölümünde kahreden gerçek: \"Onur candan önce gelir\"",
+            "summary": "İstanbul Pendik Anadolu Lisesi Müdürü İsmail Bayram’ın \"Onur candan önce gelir\" mesajını geride bırakarak hayatına son vermesine ilişkin başlatılan soruşturmada çarpıcı detaylar ortaya çıktı. Olayla... Devamı için tıklayınız",
+            "publishedAt": "2026-12-28T10:39:10.000Z",
+            "imageUrl": "https://iaahbr.tmgrup.com.tr/b616b9/0/0/0/0/2048/1152?u=https://iahbr.tmgrup.com.tr/2026/12/28/yapay-zeka-santaji-faciayla-bitti-lise-mudurunun-olumunde-kahreden-gercek-onur-candan-once-gelir-1798485290153.jpg"
+          },
+          {
+            "sourceId": "sozcu",
+            "url": "https://www.sozcu.com.tr/istanbul-da-okul-mudurunun-supheli-olumu-2-ogrenci-tutuklandi-p394313",
+            "title": "İstanbul'da okul müdürünün şüpheli ölümü: 2 öğrenci tutuklandı",
+            "summary": "İstanbul Pendik Anadolu Lisesi Müdürü İsmail Bayram'ın Yalova'da denizde ölü bulunmasına ilişkin soruşturmada 2 öğrenci ...",
+            "publishedAt": "2026-12-28T10:43:28.000Z",
+            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/974884001e97076d3552644c28eef8655311586e4webp-KP34IYtyf0CjoN5dG3OIDA.webp"
+          },
+          {
+            "sourceId": "diken",
+            "url": "https://www.diken.com.tr/yapay-zekayla-santaj-lise-muduru-intihar-etti/",
+            "title": "Yapay zekayla şantaj: Lise müdürü intihar etti",
+            "summary": "Yapay zekayla şantaj: Lise müdürü intihar etti 28.12.2026 Diken İstanbul'da yapay zekayla şantaj yapıldığı öne sürülen Pendik Anadolu Lisesi Müdürü İsmail Bayram intihar etti. The post Yapay zekayla şantaj: Lise müdürü intihar etti appeared first on #site_linkat 28.12.2026 .",
+            "publishedAt": "2026-12-28T11:56:41.000Z"
           }
         ]
       },
@@ -1595,7 +1732,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 12.96,
+        "score": 12.91,
         "firstSeenAt": "2026-12-28T11:43:52.000Z",
         "lastUpdatedAt": "2026-12-28T18:26:00.000Z",
         "image": {
@@ -1712,7 +1849,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 12.83,
+        "score": 12.78,
         "firstSeenAt": "2026-12-28T16:37:13.000Z",
         "lastUpdatedAt": "2026-12-28T16:49:00.000Z",
         "image": {
@@ -1814,247 +1951,6 @@
         ]
       },
       {
-        "storyId": "76801dc4eb1812bb",
-        "language": "tr",
-        "label": "confirmed",
-        "developing": false,
-        "reasons": [
-          "independent-sources",
-          "cross-camp"
-        ],
-        "score": 12.79,
-        "firstSeenAt": "2026-12-28T10:20:48.000Z",
-        "lastUpdatedAt": "2026-12-28T16:17:23.000Z",
-        "image": {
-          "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b3237ad972beacfe6f5067b.jpg",
-          "sourceId": "hurriyet",
-          "sourceName": "Hürriyet",
-          "articleUrl": "https://www.hurriyet.com.tr/gundem/16-ilde-siber-suclara-yonelik-operasyon-114-supheli-yakalandi-43429597"
-        },
-        "sources": [
-          {
-            "id": "hurriyet",
-            "name": "Hürriyet",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "sozcu",
-            "name": "Sözcü",
-            "camp": "opposition",
-            "tier": "partisan",
-            "confirms": true
-          },
-          {
-            "id": "haberturk",
-            "name": "Habertürk",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "aa-tr",
-            "name": "Anadolu Ajansı",
-            "camp": "state-wire",
-            "tier": "wire",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-28T10:20:48.000Z",
-            "sourceId": "hurriyet"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-28T11:15:38.000Z",
-            "sourceId": "sozcu"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-28T11:15:38.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-28T16:03:29.000Z",
-            "sourceId": "haberturk"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-28T16:17:23.000Z",
-            "sourceId": "aa-tr"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "hurriyet",
-            "url": "https://www.hurriyet.com.tr/gundem/16-ilde-siber-suclara-yonelik-operasyon-114-supheli-yakalandi-43429597",
-            "title": "16 ilde siber suçlara yönelik operasyon: 114 şüpheli yakalandı",
-            "summary": "İçişleri Bakanlığı, Siber Suçlarla Mücadele kapsamında son 5 günde düzenlenen operasyonlarda 114 şüphelinin yakalandığını duyurdu.",
-            "publishedAt": "2026-12-28T10:20:48.000Z",
-            "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b3237ad972beacfe6f5067b.jpg"
-          },
-          {
-            "sourceId": "sozcu",
-            "url": "https://www.sozcu.com.tr/16-ilde-siber-suc-operasyonu-80-tutuklama-p394354",
-            "title": "16 ilde siber suç operasyonu: 80 tutuklama",
-            "summary": "İçişleri Bakanlığı, 16 ilde siber suçlara yönelik son 5 günde düzenlenen operasyonlarda gözaltına alınan 114 şüpheliden ...",
-            "publishedAt": "2026-12-28T11:15:38.000Z",
-            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/siberrrjpg-0Uas50uLe06LIQRrRf0lMg.jpg"
-          },
-          {
-            "sourceId": "haberturk",
-            "url": "https://www.haberturk.com/gundem/istanbul-merkezli-kisisel-veri-operasyonunda-19-supheli-tutuklandi-3938467",
-            "title": "12 ilde sorgu paneli operasyonu",
-            "summary": "İstanbul merkezli 12 ilde, kişisel verileri yasa dışı sorgu paneli üzerinden ücret karşılığında üçüncü kişilere sundukları belirlenen şüphelilere yönelik operasyon düzenlendi. Gözaltına alınan 25 şüpheliden 19'u tutuklandı",
-            "publishedAt": "2026-12-28T16:03:29.000Z",
-            "imageUrl": "https://im.haberturk.com/l/2026/12/28/ver1798473782/3938467/jpg/1920x1080"
-          },
-          {
-            "sourceId": "aa-tr",
-            "url": "https://www.aa.com.tr/tr/gundem/kisisel-verileri-panel-sistemiyle-hukuka-aykiri-ele-gecirdikleri-iddiasiyla-19-supheli-tutuklandi/4173855",
-            "title": "Kişisel verileri \"panel\" sistemiyle hukuka aykırı ele geçirdikleri iddiasıyla 19 şüpheli tutuklandı",
-            "summary": "İstanbul merkezli 12 ilde düzenlenen operasyonda, vatandaşların kişisel verilerini \"panel\" diye bilinen sistemle hukuka aykırı ele geçirdikleri iddiasıyla gözaltına alınan 25 şüpheliden 19'u tutuklandı.",
-            "publishedAt": "2026-12-28T16:17:23.000Z"
-          }
-        ]
-      },
-      {
-        "storyId": "5b19ae0cf73780dd",
-        "language": "tr",
-        "label": "confirmed",
-        "developing": false,
-        "reasons": [
-          "independent-sources",
-          "cross-camp"
-        ],
-        "score": 12.74,
-        "firstSeenAt": "2026-12-28T07:35:33.000Z",
-        "lastUpdatedAt": "2026-12-28T15:45:13.000Z",
-        "image": {
-          "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b3283e69a7be0d9c9faee3d.jpg",
-          "sourceId": "hurriyet",
-          "sourceName": "Hürriyet",
-          "articleUrl": "https://www.hurriyet.com.tr/dunya/abdden-kubadaki-vatandaslarina-uyari-43429957"
-        },
-        "sources": [
-          {
-            "id": "euronews-tr",
-            "name": "Euronews Türkçe",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "dw-turkce",
-            "name": "DW Türkçe",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "onedio",
-            "name": "Onedio",
-            "camp": "specialist",
-            "tier": "low",
-            "confirms": false
-          },
-          {
-            "id": "sabah",
-            "name": "Sabah",
-            "camp": "pro-government",
-            "tier": "partisan",
-            "confirms": true
-          },
-          {
-            "id": "hurriyet",
-            "name": "Hürriyet",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-28T07:35:33.000Z",
-            "sourceId": "euronews-tr"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-28T09:19:00.000Z",
-            "sourceId": "dw-turkce"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-28T09:19:00.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-28T14:36:38.000Z",
-            "sourceId": "sabah"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-28T15:45:13.000Z",
-            "sourceId": "hurriyet"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "euronews-tr",
-            "url": "https://tr.euronews.com/2026/12/28/trumptan-kuba-aciklamasi-abd-ordusu-havana-limanini-hedef-aldi",
-            "title": "Trump'tan Küba açıklaması: ABD ordusu Havana Limanı'nı hedef aldı",
-            "summary": "Trump, pazartesi sabahı Truth Social hesabından yaptığı paylaşımda, ABD ordusunun Havana Limanı'ndaki askeri tesis ve tersaneyi imha ettiğini duyurdu.",
-            "publishedAt": "2026-12-28T07:35:33.000Z"
-          },
-          {
-            "sourceId": "dw-turkce",
-            "url": "https://www.dw.com/tr/trump-duyurdu-abd-ordusu-k%C3%BCba-daki-hedeflere-sald%C4%B1r%C4%B1-d%C3%BCzenledi/a-80303677?maca=tur-rss-tur-all-1495-rdf",
-            "title": "Trump duyurdu: ABD ordusu Küba'daki hedeflere saldırı düzenledi",
-            "summary": "ABD Başkanı Donald Trump, Küba'ya yönelik saldırıda Havana'daki bir askerî tesis ile tersanenin imha edildiğini açıkladı. Olası bir müdahaleye ABD Kongresinden itirazlar gelmişti.",
-            "publishedAt": "2026-12-28T09:19:00.000Z"
-          },
-          {
-            "sourceId": "onedio",
-            "url": "https://onedio.com/haber/abd-kuba-geriliminde-son-durum-trump-tan-yeni-uyari-havana-dan-ilk-yanit-geldi-1406164",
-            "title": "ABD-Küba Geriliminde Son Durum: Trump'tan Yeni Uyarı, Havana'dan İlk Yanıt Geldi",
-            "summary": "ABD ile Küba arasında aylardır tırmanan gerilim, 28 Aralık sabahı askeri boyuta taşındı. ABD Başkanı Donald Trump, Havana Limanı'ndaki bir askeri tesis ile tersanenin hedef alındığını duyurdu, Küba'ya da karşılık vermemesi için uyarıda bulundu. Havana'dan ilk yanıt yaklaşık bir buçuk saat sonra geldi.",
-            "publishedAt": "2026-12-28T09:41:24.000Z",
-            "imageUrl": "https://img-s1.onedio.com/id-6b322cd6b23f69f89a66681e/rev-0/w-1200/h-675/f-jpg/s-cd735ce62c7b0900ba6e168bd85e130f3792c92e.jpg"
-          },
-          {
-            "sourceId": "sabah",
-            "url": "https://www.sabah.com.tr/dunya/abdnin-askeri-saldirisinin-ardindan-kubadan-kritik-hamle-diplomatik-iliskileri-kestik-7731416",
-            "title": "ABD Başkanı Trump'tan yeni Küba açıklaması: Saldırılar artabilir",
-            "summary": "Son dakika haberleri: ABD Başkanı Donald Trump, ABD ordusunun Küba'ya karşı \"insansız hava aracı ve füze programını ortadan kaldırmak için\" saldırı düzenlediğini bildirdi. Küba Dışişleri Bakanı Bruno Rodriguez,... Devamı için tıklayınız",
-            "publishedAt": "2026-12-28T14:36:38.000Z",
-            "imageUrl": "https://iasbh.tmgrup.com.tr/3458c1/1200/675/0/0/702/395?u=https://isbh.tmgrup.com.tr/sbh/2026/12/28/abdnin-askeri-saldirisinin-ardindan-kubadan-kritik-hamle-diplomatik-iliskileri-kestik-1798468580422.jpg"
-          },
-          {
-            "sourceId": "dw-turkce",
-            "url": "https://www.dw.com/tr/abd-k%C3%BCba-gerilimi-1959-dan-bug%C3%BCne-neler-ya%C5%9Fand%C4%B1/a-80308689?maca=tur-rss-tur-all-1495-rdf",
-            "title": "ABD-Küba gerilimi: 1959'dan bugüne neler yaşandı?",
-            "summary": "ABD'nin Küba'ya yönelik saldırısı, iki ülke arasındaki yaklaşık 70 yıllık gerilimde yeni bir dönüm noktası oldu. Domuzlar Körfezi çıkarmasından Füze Krizi'ne, Obama'dan Trump'a ABD-Küba ilişkilerinde neler yaşandı?",
-            "publishedAt": "2026-12-28T15:10:00.000Z"
-          },
-          {
-            "sourceId": "hurriyet",
-            "url": "https://www.hurriyet.com.tr/dunya/abdden-kubadaki-vatandaslarina-uyari-43429957",
-            "title": "ABD'den Küba'daki vatandaşlarına uyarı",
-            "summary": "ABD'nin Havana Büyükelçiliği, Küba'da bulunan Amerikan vatandaşlarına \"evlerinde kalma\" çağrısı yaptı.",
-            "publishedAt": "2026-12-28T15:45:13.000Z",
-            "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b3283e69a7be0d9c9faee3d.jpg"
-          }
-        ]
-      },
-      {
         "storyId": "751c19a42d4fe64a",
         "language": "tr",
         "label": "confirmed",
@@ -2064,7 +1960,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 12.62,
+        "score": 12.56,
         "firstSeenAt": "2026-12-28T13:37:18.000Z",
         "lastUpdatedAt": "2026-12-28T14:14:23.000Z",
         "image": {
@@ -2189,7 +2085,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 12.59,
+        "score": 12.54,
         "firstSeenAt": "2026-12-28T09:06:17.000Z",
         "lastUpdatedAt": "2026-12-28T13:58:00.000Z",
         "image": {
@@ -2329,7 +2225,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 12.44,
+        "score": 12.38,
         "firstSeenAt": "2026-12-28T07:12:31.000Z",
         "lastUpdatedAt": "2026-12-28T12:04:54.000Z",
         "image": {
@@ -2429,6 +2325,137 @@
             "imageUrl": "https://im.haberturk.com/l/2026/12/28/ver1798459454/3938289/jpg/1920x1080"
           }
         ]
+      },
+      {
+        "storyId": "2aad8e1475b714b8",
+        "language": "tr",
+        "label": "confirmed",
+        "developing": false,
+        "reasons": [
+          "independent-sources",
+          "cross-camp"
+        ],
+        "score": 12.05,
+        "firstSeenAt": "2026-12-28T06:03:31.000Z",
+        "lastUpdatedAt": "2026-12-28T08:01:08.000Z",
+        "image": {
+          "url": "https://im.haberturk.com/l/2026/12/28/ver1798434191/3938275/jpg/1920x1080",
+          "sourceId": "haberturk-magazin",
+          "sourceName": "Habertürk Magazin",
+          "articleUrl": "https://www.haberturk.com/magazin/atilla-tas-hayatini-kaybeden-kiziyla-son-konusmasini-anlatti-3938275"
+        },
+        "sources": [
+          {
+            "id": "onedio",
+            "name": "Onedio",
+            "camp": "specialist",
+            "tier": "low",
+            "confirms": false
+          },
+          {
+            "id": "sozcu-magazin",
+            "name": "Sözcü Magazin",
+            "camp": "opposition",
+            "tier": "partisan",
+            "confirms": true
+          },
+          {
+            "id": "haberturk-magazin",
+            "name": "Habertürk Magazin",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "hurriyet",
+            "name": "Hürriyet",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "ntv-yasam",
+            "name": "NTV Yaşam",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-28T06:03:31.000Z",
+            "sourceId": "onedio"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-28T06:04:28.000Z",
+            "sourceId": "sozcu-magazin"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-28T06:42:30.000Z",
+            "sourceId": "haberturk-magazin"
+          },
+          {
+            "kind": "label-changed",
+            "at": "2026-12-28T06:42:30.000Z",
+            "from": "single-source",
+            "to": "confirmed"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-28T06:52:59.000Z",
+            "sourceId": "hurriyet"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-28T08:01:08.000Z",
+            "sourceId": "ntv-yasam"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "onedio",
+            "url": "https://onedio.com/haber/atilla-tas-in-kizi-sezen-tas-ile-son-konusmasi-ortaya-cikti-vefatindan-bir-gun-once-babasina-ne-dedi-1406108",
+            "title": "Atilla Taş'ın Kızı Sezen Taş ile Son Konuşması Ortaya Çıktı: Vefatından Bir Gün Önce Babasına Ne Dedi?",
+            "summary": "Atilla Taş, 8 Ekim'de 34 yaşında hayatını kaybeden kızı Sezen Taş ile yaptığı son konuşmayı Instagram hesabından yayımladığı videoda anlattı. Vefattan bir gün önce kızına sesli mesaj attığını söyleyen şarkıcı, ardından gelen görüntülü aramada onun yüzündeki hüznü hemen fark etmiş. Atilla Taş'ın kızı Sezen Taş ile son konuşması, babasının içinde kalan pişmanlığı da gün yüzüne çıkardı.",
+            "publishedAt": "2026-12-28T06:03:31.000Z",
+            "imageUrl": "https://img-s2.onedio.com/id-6b31fcd041a0de64a42a9484/rev-0/w-1200/h-675/f-jpg/s-61c788ef3c263bc9d568a992ef0b315952f47cc8.jpg"
+          },
+          {
+            "sourceId": "sozcu-magazin",
+            "url": "https://www.sozcu.com.tr/hayatini-kaybeden-kiziyla-son-konusmasini-anlatti-keske-o-telefonu-hic-kapatmasaydim-p394231",
+            "title": "Hayatını kaybeden kızıyla son konuşmasını anlattı: ''Keşke o telefonu hiç kapatmasaydım''",
+            "summary": "Ekim ayında 34 yaşındaki kızı Sezen Taş'ı kaybeden Atilla Taş, acı olaydan bir gün önce yaptıkları son görüntülü görüşme...",
+            "publishedAt": "2026-12-28T06:04:28.000Z",
+            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/hayatini-kaybeden-kiziyla-son-konusmasini-anlatti-keske-o-telefonu-hic-kapatmasaydimpng-FaiZPpIfNkWMW9DzEjjiJw.png"
+          },
+          {
+            "sourceId": "haberturk-magazin",
+            "url": "https://www.haberturk.com/magazin/atilla-tas-hayatini-kaybeden-kiziyla-son-konusmasini-anlatti-3938275",
+            "title": "Kızıyla son konuşmasını anlattı",
+            "summary": "Ekim ayında kızını kaybeden şarkıcı Atilla Taş, Sezen Taş'ın vefatından bir gün önce yaptıkları son görüşmeyi anlattı. Kızının yaşadığı sıkıntıları o dönemde fark edemediğini belirten Taş, \"Keşke bilseydim; o telefonu hiç kapatmasaydım. Bir dakika daha fazla konuşsaydım\" dedi",
+            "publishedAt": "2026-12-28T06:42:30.000Z",
+            "imageUrl": "https://im.haberturk.com/l/2026/12/28/ver1798434191/3938275/jpg/1920x1080"
+          },
+          {
+            "sourceId": "hurriyet",
+            "url": "https://www.hurriyet.com.tr/kelebek/hayat/atilla-tas-kiziyla-son-konusmasini-anlatti-keske-o-telefonu-kapatmasaydim-43429235",
+            "title": "Atilla Taş kızıyla son konuşmasını anlattı: Keşke o telefonu kapatmasaydım",
+            "summary": "Atilla Taş'ın kızı Sezen Taş, ekim ayında Mersin'deki evinin 14. katından düşerek hayatını kaybetmişti. Kızının acısıyla sarsılan ve zor günler geçiren Taş, sessizliğini günler sonra bozdu.",
+            "publishedAt": "2026-12-28T06:52:59.000Z",
+            "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b3206aa640bbb504c810e83.jpg"
+          },
+          {
+            "sourceId": "ntv-yasam",
+            "url": "https://www.ntv.com.tr/yasam/galeri-atilla-tas-kiziyla-son-konusmasini-anlatti-keske-o-telefonu-kapatmasaydim-kendime-cok-kizdim-1757592",
+            "title": "Atilla Taş kızıyla son konuşmasını anlattı. \"Keşke o telefonu kapatmasaydım, kendime çok kızdım\"",
+            "summary": "Tek kızı Sezen Taş'ı kısa bir süre önce kaybeden Atilla Taş, zor günler geçiyor. Evlat acısıyla sarsılan şarkıcı, kızıyla vefatından önce yaptığı son konuşmayı anlattı.",
+            "publishedAt": "2026-12-28T08:01:08.000Z",
+            "imageUrl": "https://images.ntv.com.tr/images/atilla-ta%C5%9F-689545.jpg"
+          }
+        ]
       }
     ],
     "tech": [
@@ -2440,9 +2467,9 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 20.97,
+        "score": 20.93,
         "firstSeenAt": "2026-12-28T07:24:35.000Z",
-        "lastUpdatedAt": "2026-12-28T18:30:37.000Z",
+        "lastUpdatedAt": "2026-12-28T18:40:56.000Z",
         "image": {
           "url": "https://s.france24.com/media/display/13284968-02c2-11f2-bb5e-b345180e84f4/w:1024/p:16x9/mini2-8.jpg",
           "sourceId": "france-24",
@@ -2746,7 +2773,7 @@
             "title": "Trump’s Cuba strikes trigger global backlash",
             "summary": "Governments across Latin America, Europe and Asia on Monday condemned the US bombing of a naval shipyard in Havana, and some of Washington’s own allies said it broke international law. US President Donald Trump said the shipyard was used to build and test attack drones that could threaten the US. Cuba is the third country he has attacked this year after Venezuela and Iran. Cuba said it held no offensive weapons at the site and that one person was injured. Hours later, Foreign Minister Bruno...",
             "publishedAt": "2026-12-28T16:43:34.000Z",
-            "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/19656948-d59b-45b9-ac29-fba2e0861167_4054b9ec.jpg?itok=BXivxrT7&v=1798483632"
+            "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/2446d7d4-8f63-45b6-8617-09bfac621685_da908702.jpg?itok=A2CdN4k1&v=1798484720"
           },
           {
             "sourceId": "france-24",
@@ -2779,6 +2806,14 @@
             "summary": "US strike on a military facility in Havana follows year-long pressure campaign by Trump administration US attacks Cuba - live updates Donald Trump has said the US military launched a “precision strike” against Cuba , marking the most dramatic escalation between Washington and Havana in many decades. Here is what happened and why, and what could come next. Continue reading...",
             "publishedAt": "2026-12-28T16:58:45.000Z",
             "imageUrl": "https://i.guim.co.uk/img/media/ec07b0852fe6360c042fc61bbd9008345b0ddc11/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=0f0d35b187edc8538ef9865871a015bd"
+          },
+          {
+            "sourceId": "france-24",
+            "url": "https://www.france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes",
+            "title": "Trump gives shifting justifications for Cuba strikes",
+            "summary": "President Donald Trump justified US strikes on Cuba by saying the Communist-run island posed a threat to America, but left a host of questions unanswered on Monday about his third major military operation of the year.",
+            "publishedAt": "2026-12-28T17:15:40.000Z",
+            "imageUrl": "https://s.france24.com/media/display/4031827e-02dd-11f2-8b27-b345180e84f4/w:1024/p:16x9/AP26362583417553.jpg"
           },
           {
             "sourceId": "guardian-world",
@@ -2825,6 +2860,21 @@
             "summary": "In Havana, residents heard explosions. In Miami, Cuban exiles took to the streets to dance. On opposite sides of the Florida Straits, Monday’s US military strike on Cuba unfolded against dramatically different backdrops. Residents of the Cuban capital reported hearing at least six explosions coming from the city’s port in the early hours of Monday, as American fighter jets struck a naval shipyard in Casablanca – Spanish for “White House”. In scenes reminiscent of those captured in Caracas nearly...",
             "publishedAt": "2026-12-28T18:30:37.000Z",
             "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/4ff1ed1f-7b6f-4d2c-bebb-0b4cc83ec846_af950bce.jpg?itok=s4dNaopM&v=1798482629"
+          },
+          {
+            "sourceId": "guardian-world",
+            "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+            "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
+            "summary": "Labour MPs and Lib Dem leader Ed Davey call on PM to condemn strike as breach of international law US attacks Cuba – latest updates Why has US attacked Cuba and what might happen next? The UK government has expressed “concern” about the US strike on Cuba , saying it is “vital to uphold international law”. The statement stopped short of condemning the US actions or accusing Donald Trump of violating international law, as France’s Emmanuel Macron has done. MPs from across the political spectrum have urged Andy Burnham to go further in calling out the attacks as illegal. Continue reading...",
+            "publishedAt": "2026-12-28T18:37:22.000Z",
+            "imageUrl": "https://i.guim.co.uk/img/media/ff042518b45d8e80ee8998174ee93bbab7c9728e/1294_0_6471_5176/master/6471.jpg?width=140&quality=85&auto=format&fit=max&s=21d8e82a5cdb8fac5f1174e75a739bc6"
+          },
+          {
+            "sourceId": "al-jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
+            "title": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
+            "summary": "Cuba’s foreign minister Bruno Rodriguez says the country’s leaders will not leave the island after a US air strike.",
+            "publishedAt": "2026-12-28T18:40:56.000Z"
           }
         ]
       },
@@ -2837,7 +2887,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.92,
+        "score": 8.86,
         "firstSeenAt": "2026-12-28T07:57:46.000Z",
         "lastUpdatedAt": "2026-12-28T17:50:08.000Z",
         "image": {
@@ -2927,7 +2977,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.7,
+        "score": 8.65,
         "firstSeenAt": "2026-12-28T05:39:33.000Z",
         "lastUpdatedAt": "2026-12-28T15:13:10.000Z",
         "sources": [
@@ -2989,7 +3039,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.64,
+        "score": 8.59,
         "firstSeenAt": "2026-12-28T06:31:56.000Z",
         "lastUpdatedAt": "2026-12-28T14:35:19.000Z",
         "sources": [
@@ -3052,6 +3102,96 @@
         ]
       },
       {
+        "storyId": "4174e2ad12ad4580",
+        "language": "tr",
+        "label": "single-source",
+        "developing": false,
+        "reasons": [
+          "single-owner"
+        ],
+        "score": 3.99,
+        "firstSeenAt": "2026-12-28T08:15:00.000Z",
+        "lastUpdatedAt": "2026-12-28T19:18:18.000Z",
+        "sources": [
+          {
+            "id": "webrazzi",
+            "name": "Webrazzi",
+            "camp": "specialist",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "shiftdelete",
+            "name": "ShiftDelete.Net",
+            "camp": "specialist",
+            "tier": "low",
+            "confirms": false
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-28T08:15:00.000Z",
+            "sourceId": "webrazzi"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "webrazzi",
+            "url": "https://webrazzi.com/2026/12/28/google-geminiin-sifreleme-sistemlerini-kirmasini-onlemek-icin-harekete-gecti/",
+            "title": "Google, Gemini'ın şifreleme sistemlerini kırmasını önlemek için harekete geçti",
+            "summary": "Google DeepMind, yapay zekanın kriptografi alanında oluşturduğu güvenlik risklerine karşı yeni adımlar atıyor. Şirket, yaptığı açıklamada Gemini modellerinin yaygın olarak kullanılan kriptografik sist...",
+            "publishedAt": "2026-12-28T08:15:00.000Z",
+            "imageUrl": "https://cdn.webrazzi.com/uploads/2026/12/gemini-kriptografi-558.png"
+          },
+          {
+            "sourceId": "shiftdelete",
+            "url": "https://shiftdelete.net/gemini-kullanim-kurallari-degisiyor",
+            "title": "Gemini kullanım kuralları 5 Ocak'ta değişiyor",
+            "summary": "Google'ın yeni yapay zeka politikası, üretilen içeriğin kaynağını yanlış tanıtmayı aldatma amacı aranmadan yasaklıyor. İhlal edenlerin Google hizmetlerine erişimi de kesilebilecek.",
+            "publishedAt": "2026-12-28T19:18:18.000Z",
+            "imageUrl": "https://ares.shiftdelete.net/static/img/content/26-12/28/google-bay-view-kampusu-temsili-kapak-2812.jpg"
+          }
+        ]
+      },
+      {
+        "storyId": "abf52307807800cb",
+        "language": "en",
+        "label": "single-source",
+        "developing": true,
+        "reasons": [
+          "single-owner"
+        ],
+        "score": 3.97,
+        "firstSeenAt": "2026-12-28T19:08:14.000Z",
+        "lastUpdatedAt": "2026-12-28T19:08:14.000Z",
+        "sources": [
+          {
+            "id": "techcrunch",
+            "name": "TechCrunch",
+            "camp": "specialist",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-28T19:08:14.000Z",
+            "sourceId": "techcrunch"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "techcrunch",
+            "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+            "title": "How Hinge is courting an AI-wary Gen Z",
+            "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.",
+            "publishedAt": "2026-12-28T19:08:14.000Z"
+          }
+        ]
+      },
+      {
         "storyId": "0f4cfdbe161125f0",
         "language": "en",
         "label": "single-source",
@@ -3059,7 +3199,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.87,
+        "score": 3.82,
         "firstSeenAt": "2026-12-28T17:16:06.000Z",
         "lastUpdatedAt": "2026-12-28T17:16:06.000Z",
         "sources": [
@@ -3096,7 +3236,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.86,
+        "score": 3.81,
         "firstSeenAt": "2026-12-28T14:52:00.000Z",
         "lastUpdatedAt": "2026-12-28T17:07:59.000Z",
         "image": {
@@ -3155,7 +3295,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.85,
+        "score": 3.8,
         "firstSeenAt": "2026-12-28T17:05:07.000Z",
         "lastUpdatedAt": "2026-12-28T17:05:07.000Z",
         "image": {
@@ -3199,7 +3339,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.76,
+        "score": 3.71,
         "firstSeenAt": "2026-12-28T15:00:00.000Z",
         "lastUpdatedAt": "2026-12-28T16:00:00.000Z",
         "sources": [
@@ -3243,7 +3383,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.74,
+        "score": 3.69,
         "firstSeenAt": "2026-12-28T15:46:39.000Z",
         "lastUpdatedAt": "2026-12-28T15:46:39.000Z",
         "sources": [
@@ -3280,7 +3420,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.7,
+        "score": 3.65,
         "firstSeenAt": "2026-12-28T15:13:05.000Z",
         "lastUpdatedAt": "2026-12-28T15:13:05.000Z",
         "image": {
@@ -3324,7 +3464,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.65,
+        "score": 3.6,
         "firstSeenAt": "2026-12-28T09:02:58.000Z",
         "lastUpdatedAt": "2026-12-28T14:40:18.000Z",
         "image": {
@@ -3388,7 +3528,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.64,
+        "score": 3.59,
         "firstSeenAt": "2026-12-28T14:30:00.000Z",
         "lastUpdatedAt": "2026-12-28T14:30:00.000Z",
         "sources": [
@@ -3426,7 +3566,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.6,
+        "score": 3.55,
         "firstSeenAt": "2026-12-28T14:04:00.000Z",
         "lastUpdatedAt": "2026-12-28T14:04:00.000Z",
         "sources": [
@@ -3454,88 +3594,6 @@
             "publishedAt": "2026-12-28T14:04:00.000Z"
           }
         ]
-      },
-      {
-        "storyId": "341679192bd1b8eb",
-        "language": "en",
-        "label": "single-source",
-        "developing": false,
-        "reasons": [
-          "single-owner"
-        ],
-        "score": 3.6,
-        "firstSeenAt": "2026-12-28T14:00:34.000Z",
-        "lastUpdatedAt": "2026-12-28T14:00:34.000Z",
-        "image": {
-          "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193994834-1152x648.jpg",
-          "sourceId": "ars-technica",
-          "sourceName": "Ars Technica",
-          "articleUrl": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/"
-        },
-        "sources": [
-          {
-            "id": "ars-technica",
-            "name": "Ars Technica",
-            "camp": "specialist",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-28T14:00:34.000Z",
-            "sourceId": "ars-technica"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "ars-technica",
-            "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
-            "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
-            "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
-            "publishedAt": "2026-12-28T14:00:34.000Z",
-            "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193994834-1152x648.jpg"
-          }
-        ]
-      },
-      {
-        "storyId": "1d421f3d4c7f9e72",
-        "language": "en",
-        "label": "single-source",
-        "developing": false,
-        "reasons": [
-          "single-owner"
-        ],
-        "score": 3.6,
-        "firstSeenAt": "2026-12-28T14:00:23.000Z",
-        "lastUpdatedAt": "2026-12-28T14:00:23.000Z",
-        "sources": [
-          {
-            "id": "guardian-ai",
-            "name": "The Guardian AI",
-            "camp": "specialist",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-28T14:00:23.000Z",
-            "sourceId": "guardian-ai"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "guardian-ai",
-            "url": "https://www.theguardian.com/technology/video/2026/dec/28/black-box-the-chatbots-spirals-episode-1",
-            "title": "Black Box: The Chatbots | Spirals | Episode 1",
-            "summary": "Across the world, hundreds of people have come to believe they have made extraordinary scientific discoveries with AI chatbots such as ChatGPT, Claude and Gemini. Others say their AI has ‘awakened’, or is leading them to a higher spiritual realm. The Guardian journalist Michael Safi begins investigating a phenomenon labelled ‘AI psychosis’, travelling to the US to meet two people who have been on weird journeys with their chatbots. Continue reading...",
-            "publishedAt": "2026-12-28T14:00:23.000Z",
-            "imageUrl": "https://i.guim.co.uk/img/media/4c85abb174c68555842108292cbc66659566b096/0_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=8c777dcdee5af042b8e94b6af4b02a9f"
-          }
-        ]
       }
     ],
     "world": [
@@ -3547,9 +3605,9 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 20.97,
+        "score": 20.93,
         "firstSeenAt": "2026-12-28T07:24:35.000Z",
-        "lastUpdatedAt": "2026-12-28T18:30:37.000Z",
+        "lastUpdatedAt": "2026-12-28T18:40:56.000Z",
         "image": {
           "url": "https://s.france24.com/media/display/13284968-02c2-11f2-bb5e-b345180e84f4/w:1024/p:16x9/mini2-8.jpg",
           "sourceId": "france-24",
@@ -3853,7 +3911,7 @@
             "title": "Trump’s Cuba strikes trigger global backlash",
             "summary": "Governments across Latin America, Europe and Asia on Monday condemned the US bombing of a naval shipyard in Havana, and some of Washington’s own allies said it broke international law. US President Donald Trump said the shipyard was used to build and test attack drones that could threaten the US. Cuba is the third country he has attacked this year after Venezuela and Iran. Cuba said it held no offensive weapons at the site and that one person was injured. Hours later, Foreign Minister Bruno...",
             "publishedAt": "2026-12-28T16:43:34.000Z",
-            "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/19656948-d59b-45b9-ac29-fba2e0861167_4054b9ec.jpg?itok=BXivxrT7&v=1798483632"
+            "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/2446d7d4-8f63-45b6-8617-09bfac621685_da908702.jpg?itok=A2CdN4k1&v=1798484720"
           },
           {
             "sourceId": "france-24",
@@ -3886,6 +3944,14 @@
             "summary": "US strike on a military facility in Havana follows year-long pressure campaign by Trump administration US attacks Cuba - live updates Donald Trump has said the US military launched a “precision strike” against Cuba , marking the most dramatic escalation between Washington and Havana in many decades. Here is what happened and why, and what could come next. Continue reading...",
             "publishedAt": "2026-12-28T16:58:45.000Z",
             "imageUrl": "https://i.guim.co.uk/img/media/ec07b0852fe6360c042fc61bbd9008345b0ddc11/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=0f0d35b187edc8538ef9865871a015bd"
+          },
+          {
+            "sourceId": "france-24",
+            "url": "https://www.france24.com/en/americas/20261228-trump-gives-shifting-justifications-for-cuba-strikes",
+            "title": "Trump gives shifting justifications for Cuba strikes",
+            "summary": "President Donald Trump justified US strikes on Cuba by saying the Communist-run island posed a threat to America, but left a host of questions unanswered on Monday about his third major military operation of the year.",
+            "publishedAt": "2026-12-28T17:15:40.000Z",
+            "imageUrl": "https://s.france24.com/media/display/4031827e-02dd-11f2-8b27-b345180e84f4/w:1024/p:16x9/AP26362583417553.jpg"
           },
           {
             "sourceId": "guardian-world",
@@ -3932,130 +3998,21 @@
             "summary": "In Havana, residents heard explosions. In Miami, Cuban exiles took to the streets to dance. On opposite sides of the Florida Straits, Monday’s US military strike on Cuba unfolded against dramatically different backdrops. Residents of the Cuban capital reported hearing at least six explosions coming from the city’s port in the early hours of Monday, as American fighter jets struck a naval shipyard in Casablanca – Spanish for “White House”. In scenes reminiscent of those captured in Caracas nearly...",
             "publishedAt": "2026-12-28T18:30:37.000Z",
             "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/4ff1ed1f-7b6f-4d2c-bebb-0b4cc83ec846_af950bce.jpg?itok=s4dNaopM&v=1798482629"
-          }
-        ]
-      },
-      {
-        "storyId": "70b731db401e1bf1",
-        "language": "en",
-        "label": "confirmed",
-        "developing": false,
-        "reasons": [
-          "independent-sources"
-        ],
-        "score": 12.61,
-        "firstSeenAt": "2026-12-28T05:44:18.000Z",
-        "lastUpdatedAt": "2026-12-28T14:11:25.000Z",
-        "image": {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg",
-          "sourceId": "bbc-world",
-          "sourceName": "BBC News World",
-          "articleUrl": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
-        },
-        "sources": [
-          {
-            "id": "scmp-world",
-            "name": "South China Morning Post",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "guardian-world",
-            "name": "The Guardian World",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "bbc-world",
-            "name": "BBC News World",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "al-jazeera",
-            "name": "Al Jazeera English",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-28T05:44:18.000Z",
-            "sourceId": "scmp-world"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-28T06:27:01.000Z",
-            "sourceId": "guardian-world"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-28T06:27:01.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-28T10:58:53.000Z",
-            "sourceId": "bbc-world"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-28T14:06:41.000Z",
-            "sourceId": "al-jazeera"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "scmp-world",
-            "url": "https://www.scmp.com/week-asia/people/article/3379506/bangladeshs-ousted-pm-hasina-heads-home-clashes-kill-1-injure-20",
-            "title": "Has Bangladesh handed Sheikh Hasina a political lifeline by blocking her return?",
-            "summary": "Bangladesh’s refusal to allow ousted prime minister Sheikh Hasina to re-enter the country could breathe new life into her sidelined Awami League and fuel further political unrest, analysts have said, even as she faces the prospect of more years in exile. Hasina, who faces a death sentence in Bangladesh for crimes against humanity, made her first public appearance in more than two years on Monday at the border with India, where she has lived since a student-led uprising toppled her government in...",
-            "publishedAt": "2026-12-28T05:44:18.000Z",
-            "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/28/36c0b204-64ba-4156-b633-ef6256a9d79e_bdf3fcf6.jpg?itok=1h3ilDAp&v=1798437316"
           },
           {
             "sourceId": "guardian-world",
-            "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
-            "title": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh",
-            "summary": "Hasina fled to India in 2024 after a deadly student-led uprising toppled her government and plans to return despite facing a death sentence Bangladesh’s ousted prime minister Sheikh Hasina made her first public appearance since 2024 at the Indian border ⁠on Monday, ahead of a planned return home ⁠from self-imposed exile, as violence flared in ​her nation, leaving at least one dead and 20 injured. The 79-year-old, who fled to India in August 2024 after a deadly student-led uprising toppled her government, plans to return via the Benapole Land Port despite facing a death sentence. Continue reading...",
-            "publishedAt": "2026-12-28T06:27:01.000Z",
-            "imageUrl": "https://i.guim.co.uk/img/media/a26a140c5afe806c9b1df57ef16b01d9bae3b3db/296_0_4228_3383/master/4228.jpg?width=140&quality=85&auto=format&fit=max&s=9d03bab7c5d6c5bf6ba0cd9780d0e0fe"
-          },
-          {
-            "sourceId": "bbc-world",
-            "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-            "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-            "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-            "publishedAt": "2026-12-28T10:58:53.000Z",
-            "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg"
-          },
-          {
-            "sourceId": "guardian-world",
-            "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-            "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-            "summary": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh Bangladesh’s ousted prime minister Sheikh Hasina has been turned back at the country’s border with India, thwarting an attempt to return after more than two years in exile. A senior political aide to Bangladesh’s prime minister, Tarique Rahman, told the Guardian on Monday that Hasina had attempted to cross the border after completing departure formalities on the Indian side but had not entered Bangladeshi territory. Continue reading...",
-            "publishedAt": "2026-12-28T13:06:30.000Z",
-            "imageUrl": "https://i.guim.co.uk/img/media/253c42d03d8e93f63b85633e37a86d8d6884a0d7/0_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=52d82a76c2445c81795528e29d1fa52e"
+            "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+            "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
+            "summary": "Labour MPs and Lib Dem leader Ed Davey call on PM to condemn strike as breach of international law US attacks Cuba – latest updates Why has US attacked Cuba and what might happen next? The UK government has expressed “concern” about the US strike on Cuba , saying it is “vital to uphold international law”. The statement stopped short of condemning the US actions or accusing Donald Trump of violating international law, as France’s Emmanuel Macron has done. MPs from across the political spectrum have urged Andy Burnham to go further in calling out the attacks as illegal. Continue reading...",
+            "publishedAt": "2026-12-28T18:37:22.000Z",
+            "imageUrl": "https://i.guim.co.uk/img/media/ff042518b45d8e80ee8998174ee93bbab7c9728e/1294_0_6471_5176/master/6471.jpg?width=140&quality=85&auto=format&fit=max&s=21d8e82a5cdb8fac5f1174e75a739bc6"
           },
           {
             "sourceId": "al-jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile?traffic_source=rss",
-            "title": "Sheikh Hasina denied Bangladesh entry in first attempt since 2024 exile",
-            "summary": "Ousted leader facing a death sentence says she will 'try again next month' after she was refused entry to Bangladesh.",
-            "publishedAt": "2026-12-28T14:06:41.000Z"
-          },
-          {
-            "sourceId": "al-jazeera",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/protesters-demolish-party-office-of-ousted-bangladeshi-pm-sheikh-hasina?traffic_source=rss",
-            "title": "Protesters demolish party office of ousted Bangladeshi PM Sheikh Hasina",
-            "summary": "Protesters used an excavator to demolish an Awami League office in Bangladesh’s capital, Dhaka.",
-            "publishedAt": "2026-12-28T14:11:25.000Z"
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
+            "title": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
+            "summary": "Cuba’s foreign minister Bruno Rodriguez says the country’s leaders will not leave the island after a US air strike.",
+            "publishedAt": "2026-12-28T18:40:56.000Z"
           }
         ]
       },
@@ -4067,7 +4024,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 10.95,
+        "score": 10.9,
         "firstSeenAt": "2026-12-28T16:27:24.000Z",
         "lastUpdatedAt": "2026-12-28T18:15:48.000Z",
         "image": {
@@ -4156,7 +4113,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 10.86,
+        "score": 10.8,
         "firstSeenAt": "2026-12-28T14:25:55.000Z",
         "lastUpdatedAt": "2026-12-28T17:07:01.000Z",
         "image": {
@@ -4237,6 +4194,167 @@
         ]
       },
       {
+        "storyId": "70b731db401e1bf1",
+        "language": "en",
+        "label": "confirmed",
+        "developing": false,
+        "reasons": [
+          "independent-sources"
+        ],
+        "score": 10.47,
+        "firstSeenAt": "2026-12-28T05:44:18.000Z",
+        "lastUpdatedAt": "2026-12-28T13:06:30.000Z",
+        "image": {
+          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg",
+          "sourceId": "bbc-world",
+          "sourceName": "BBC News World",
+          "articleUrl": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+        },
+        "sources": [
+          {
+            "id": "scmp-world",
+            "name": "South China Morning Post",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "guardian-world",
+            "name": "The Guardian World",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "bbc-world",
+            "name": "BBC News World",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-28T05:44:18.000Z",
+            "sourceId": "scmp-world"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-28T06:27:01.000Z",
+            "sourceId": "guardian-world"
+          },
+          {
+            "kind": "label-changed",
+            "at": "2026-12-28T06:27:01.000Z",
+            "from": "single-source",
+            "to": "confirmed"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-28T10:58:53.000Z",
+            "sourceId": "bbc-world"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "scmp-world",
+            "url": "https://www.scmp.com/week-asia/people/article/3379506/bangladeshs-ousted-pm-hasina-heads-home-clashes-kill-1-injure-20",
+            "title": "Has Bangladesh handed Sheikh Hasina a political lifeline by blocking her return?",
+            "summary": "Bangladesh’s refusal to allow ousted prime minister Sheikh Hasina to re-enter the country could breathe new life into her sidelined Awami League and fuel further political unrest, analysts have said, even as she faces the prospect of more years in exile. Hasina, who faces a death sentence in Bangladesh for crimes against humanity, made her first public appearance in more than two years on Monday at the border with India, where she has lived since a student-led uprising toppled her government in...",
+            "publishedAt": "2026-12-28T05:44:18.000Z",
+            "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/28/36c0b204-64ba-4156-b633-ef6256a9d79e_bdf3fcf6.jpg?itok=1h3ilDAp&v=1798437316"
+          },
+          {
+            "sourceId": "guardian-world",
+            "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
+            "title": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh",
+            "summary": "Hasina fled to India in 2024 after a deadly student-led uprising toppled her government and plans to return despite facing a death sentence Bangladesh’s ousted prime minister Sheikh Hasina made her first public appearance since 2024 at the Indian border ⁠on Monday, ahead of a planned return home ⁠from self-imposed exile, as violence flared in ​her nation, leaving at least one dead and 20 injured. The 79-year-old, who fled to India in August 2024 after a deadly student-led uprising toppled her government, plans to return via the Benapole Land Port despite facing a death sentence. Continue reading...",
+            "publishedAt": "2026-12-28T06:27:01.000Z",
+            "imageUrl": "https://i.guim.co.uk/img/media/a26a140c5afe806c9b1df57ef16b01d9bae3b3db/296_0_4228_3383/master/4228.jpg?width=140&quality=85&auto=format&fit=max&s=9d03bab7c5d6c5bf6ba0cd9780d0e0fe"
+          },
+          {
+            "sourceId": "bbc-world",
+            "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+            "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+            "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+            "publishedAt": "2026-12-28T10:58:53.000Z",
+            "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg"
+          },
+          {
+            "sourceId": "guardian-world",
+            "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+            "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+            "summary": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh Bangladesh’s ousted prime minister Sheikh Hasina has been turned back at the country’s border with India, thwarting an attempt to return after more than two years in exile. A senior political aide to Bangladesh’s prime minister, Tarique Rahman, told the Guardian on Monday that Hasina had attempted to cross the border after completing departure formalities on the Indian side but had not entered Bangladeshi territory. Continue reading...",
+            "publishedAt": "2026-12-28T13:06:30.000Z",
+            "imageUrl": "https://i.guim.co.uk/img/media/253c42d03d8e93f63b85633e37a86d8d6884a0d7/0_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=52d82a76c2445c81795528e29d1fa52e"
+          }
+        ]
+      },
+      {
+        "storyId": "5f5f567f49243738",
+        "language": "en",
+        "label": "confirmed",
+        "developing": false,
+        "reasons": [
+          "independent-sources"
+        ],
+        "score": 8.93,
+        "firstSeenAt": "2026-12-28T10:33:50.000Z",
+        "lastUpdatedAt": "2026-12-28T18:41:07.000Z",
+        "sources": [
+          {
+            "id": "scmp-world",
+            "name": "South China Morning Post",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "al-jazeera",
+            "name": "Al Jazeera English",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-28T10:33:50.000Z",
+            "sourceId": "scmp-world"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-28T18:41:07.000Z",
+            "sourceId": "al-jazeera"
+          },
+          {
+            "kind": "label-changed",
+            "at": "2026-12-28T18:41:07.000Z",
+            "from": "single-source",
+            "to": "confirmed"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "scmp-world",
+            "url": "https://www.scmp.com/news/asia/southeast-asia/article/3379570/thai-court-suspends-25-senators-vote-rigging-case",
+            "title": "Thai court suspends 25 senators in vote rigging case",
+            "summary": "Thailand’s Supreme Court accepted a petition from ⁠the Election Commission ⁠on Monday against 77 people ⁠accused of manipulating the Senate selection process in 2024, effectively suspending 25 sitting senators from their duties, a statement from the court said. The case stems from complaints by other ‌candidates about alleged irregularities during the June 2024 senate selection process, including accusations of vote buying and vote rigging. The Supreme Court has scheduled a preliminary meeting...",
+            "publishedAt": "2026-12-28T10:33:50.000Z",
+            "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/28/8013f461-902c-40fd-aaa6-5e24dada9d4d_17485612.jpg?itok=CNKP5Rcz&v=1798454026"
+          },
+          {
+            "sourceId": "al-jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
+            "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
+            "summary": "The Election Commission accused 77 people of colluding to buy and rig votes in the 2024 Senate election.",
+            "publishedAt": "2026-12-28T18:41:07.000Z"
+          }
+        ]
+      },
+      {
         "storyId": "0beae30c7e7ce22a",
         "language": "en",
         "label": "confirmed",
@@ -4244,7 +4362,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.87,
+        "score": 8.81,
         "firstSeenAt": "2026-12-28T14:19:38.000Z",
         "lastUpdatedAt": "2026-12-28T17:14:18.000Z",
         "sources": [
@@ -4307,7 +4425,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.7,
+        "score": 8.65,
         "firstSeenAt": "2026-12-28T05:39:33.000Z",
         "lastUpdatedAt": "2026-12-28T15:13:10.000Z",
         "sources": [
@@ -4362,69 +4480,6 @@
         ]
       },
       {
-        "storyId": "4920ad18a48e8725",
-        "language": "en",
-        "label": "confirmed",
-        "developing": false,
-        "reasons": [
-          "independent-sources"
-        ],
-        "score": 8.69,
-        "firstSeenAt": "2026-12-28T04:51:20.000Z",
-        "lastUpdatedAt": "2026-12-28T15:06:04.000Z",
-        "sources": [
-          {
-            "id": "euronews-en",
-            "name": "Euronews",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "france-24",
-            "name": "France 24",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-28T04:51:20.000Z",
-            "sourceId": "euronews-en"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-28T15:06:04.000Z",
-            "sourceId": "france-24"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-28T15:06:04.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "euronews-en",
-            "url": "https://www.euronews.com/2026/12/28/student-movement-backed-radomir-saicic-wins-serbian-presidency-vows-to-be-president-for-al",
-            "title": "Student movement-backed Saicic wins Serbian presidency, vows to be president for all",
-            "summary": "Official preliminary results give the chemistry professor almost 85 percent of the vote",
-            "publishedAt": "2026-12-28T04:51:20.000Z"
-          },
-          {
-            "sourceId": "france-24",
-            "url": "https://www.france24.com/en/video/20261228-serbia-election-who-is-radomir-saicic-the-declared-winner",
-            "title": "Serbia election: Who is Radomir Saicic, the declared winner?",
-            "summary": "Official results are yet to be released in Serbia's presidential election, but the Student List has declared a sweeping victory for its candidate, Radomir Saicic. The announcement comes just two months after the movement brought an end to Aleksandar Vucic's 14-year political dominance. The 65-year-old former chemistry professor celebrated what he described as the first election in a long time to be held in a \"normal, fair atmosphere\". Eliza Herbert takes a closer look at the man who could soon lead Serbia.",
-            "publishedAt": "2026-12-28T15:06:04.000Z",
-            "imageUrl": "https://s.france24.com/media/display/992eef26-02c7-11f2-8c42-dda51d11c6f2/w:1024/p:16x9/EN-20261228-132001-132119-CS.jpg"
-          }
-        ]
-      },
-      {
         "storyId": "6263e927d1d273a5",
         "language": "en",
         "label": "confirmed",
@@ -4432,7 +4487,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.68,
+        "score": 8.63,
         "firstSeenAt": "2026-12-28T08:29:23.000Z",
         "lastUpdatedAt": "2026-12-28T15:00:08.000Z",
         "image": {
@@ -4510,7 +4565,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.65,
+        "score": 8.6,
         "firstSeenAt": "2026-12-28T09:46:18.000Z",
         "lastUpdatedAt": "2026-12-28T14:37:38.000Z",
         "sources": [
@@ -4572,7 +4627,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.64,
+        "score": 8.59,
         "firstSeenAt": "2026-12-28T06:31:56.000Z",
         "lastUpdatedAt": "2026-12-28T14:35:19.000Z",
         "sources": [
@@ -4642,7 +4697,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.26,
+        "score": 8.21,
         "firstSeenAt": "2026-12-28T07:00:08.000Z",
         "lastUpdatedAt": "2026-12-28T09:56:40.000Z",
         "sources": [
@@ -4699,7 +4754,7 @@
         ]
       },
       {
-        "storyId": "07274e13e178863a",
+        "storyId": "966486c1d8dbbd35",
         "language": "en",
         "label": "single-source",
         "developing": true,
@@ -4707,6 +4762,118 @@
           "single-owner"
         ],
         "score": 3.98,
+        "firstSeenAt": "2026-12-28T19:10:34.000Z",
+        "lastUpdatedAt": "2026-12-28T19:10:34.000Z",
+        "sources": [
+          {
+            "id": "euronews-en",
+            "name": "Euronews",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-28T19:10:34.000Z",
+            "sourceId": "euronews-en"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "euronews-en",
+            "url": "https://www.euronews.com/video/2026/12/28/protests-erupt-in-rome-and-berlin-over-us-strikes-on-cuba",
+            "title": "Protests erupt in Rome and Berlin over US strikes on Cuba",
+            "summary": "Demonstrators gathered outside United States embassies in Rome and Berlin on Monday 28 December 2026 to protest against American airstrikes on Cuba. The protests come amid a major diplomatic rupture between Washington and Havana.",
+            "publishedAt": "2026-12-28T19:10:34.000Z"
+          }
+        ]
+      },
+      {
+        "storyId": "2783be7c4a3a4dca",
+        "language": "en",
+        "label": "single-source",
+        "developing": true,
+        "reasons": [
+          "single-owner"
+        ],
+        "score": 3.96,
+        "firstSeenAt": "2026-12-28T18:58:48.000Z",
+        "lastUpdatedAt": "2026-12-28T18:58:48.000Z",
+        "sources": [
+          {
+            "id": "euronews-en",
+            "name": "Euronews",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-28T18:58:48.000Z",
+            "sourceId": "euronews-en"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "euronews-en",
+            "url": "https://www.euronews.com/video/2026/12/28/cameroon-death-toll-rises-to-21-after-crowd-crush-before-french-rap-stars-concert",
+            "title": "Cameroon: Death toll rises to 21 after crowd crush before French rap star’s concert",
+            "summary": "Abandoned shoes and personal belongings lay scattered outside Yaoundé’s Military Stadium on Sunday 27 December 2026, the day after a deadly crowd crush ahead of a concert by a French rap star. At least 21 people were killed and 31 others injured, according to a provisional government toll.",
+            "publishedAt": "2026-12-28T18:58:48.000Z"
+          }
+        ]
+      },
+      {
+        "storyId": "2d575578001f50ec",
+        "language": "en",
+        "label": "single-source",
+        "developing": true,
+        "reasons": [
+          "single-owner"
+        ],
+        "score": 3.96,
+        "firstSeenAt": "2026-12-28T18:57:26.000Z",
+        "lastUpdatedAt": "2026-12-28T18:57:26.000Z",
+        "sources": [
+          {
+            "id": "guardian-world",
+            "name": "The Guardian World",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-28T18:57:26.000Z",
+            "sourceId": "guardian-world"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "guardian-world",
+            "url": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+            "title": "London has had biggest exodus of residents among global capitals, says OECD",
+            "summary": "Economist calls for Andy Burnham to back city’s revival after net loss of 1.8m people to other parts of UK London has experienced the largest exodus of residents among capital cities in the industrialised world since 2006, the Organisation for Economic Co-operation and Development has found. There was a net loss of about 1.8 million domestic residents to the rest of the UK between 2006 and 2025, including more than 130,000 in the year to mid-2025 alone, according to the OECD report, as the city’s housing costs outweighed the benefits of its higher average income . Continue reading...",
+            "publishedAt": "2026-12-28T18:57:26.000Z",
+            "imageUrl": "https://i.guim.co.uk/img/media/7b0efe78b39588cb9db9363a5b80f8aa5f8840d3/216_0_4426_3543/master/4426.jpg?width=140&quality=85&auto=format&fit=max&s=dd045da62928b8f0d08f02a0d1fc4d2a"
+          }
+        ]
+      },
+      {
+        "storyId": "07274e13e178863a",
+        "language": "en",
+        "label": "single-source",
+        "developing": true,
+        "reasons": [
+          "single-owner"
+        ],
+        "score": 3.93,
         "firstSeenAt": "2026-12-28T18:34:03.000Z",
         "lastUpdatedAt": "2026-12-28T18:34:03.000Z",
         "sources": [
@@ -4735,120 +4902,6 @@
             "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/83522edc-bd27-40f4-82a5-8b652c1e893b_b42e6886.jpg?itok=vZ6sOcxv&v=1798482783"
           }
         ]
-      },
-      {
-        "storyId": "8f5391ecedc218d8",
-        "language": "en",
-        "label": "single-source",
-        "developing": true,
-        "reasons": [
-          "single-owner"
-        ],
-        "score": 3.94,
-        "firstSeenAt": "2026-12-28T18:11:05.000Z",
-        "lastUpdatedAt": "2026-12-28T18:11:05.000Z",
-        "sources": [
-          {
-            "id": "scmp-world",
-            "name": "South China Morning Post",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-28T18:11:05.000Z",
-            "sourceId": "scmp-world"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "scmp-world",
-            "url": "https://www.scmp.com/news/world/africa/article/3379598/somalis-deeply-concerned-trump-plan-ban-money-transfers-us",
-            "title": "Somalis ‘deeply concerned’ by Trump plan to ban money transfers from the US",
-            "summary": "Somalis said on Monday they were deeply concerned by the Trump administration’s plans to cut off money transfers from the United States. US President Donald Trump announced on Sunday that he would seek to ban international remittances to Somalia in his latest move against the country’s immigrant community. In a Truth Social post, Trump wrote: “Somali SCAMMERS... have looted BILLIONS in Welfare Dollars” and the money “routinely winds up in the hands of criminals, terrorists, and radical...",
-            "publishedAt": "2026-12-28T18:11:05.000Z",
-            "imageUrl": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/29/e695d878-d5ee-4bda-b806-644a4e3a8b78_5b5e76f9.jpg?itok=8UM70gQU&v=1798481401"
-          }
-        ]
-      },
-      {
-        "storyId": "417f45e0f9adec08",
-        "language": "en",
-        "label": "single-source",
-        "developing": true,
-        "reasons": [
-          "single-owner"
-        ],
-        "score": 3.92,
-        "firstSeenAt": "2026-12-28T17:52:45.000Z",
-        "lastUpdatedAt": "2026-12-28T17:52:45.000Z",
-        "sources": [
-          {
-            "id": "guardian-world",
-            "name": "The Guardian World",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-28T17:52:45.000Z",
-            "sourceId": "guardian-world"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "guardian-world",
-            "url": "https://www.theguardian.com/us-news/2026/dec/28/virginia-zoo-welcomes-birth-of-baby-pygmy-hippo",
-            "title": "Virginia zoo welcomes birth of baby pygmy hippo",
-            "summary": "Male calf that has yet to be named was born on 21 December at the Metro Richmond zoo and weighed in at 13lb A baby pygmy hippo was born at the Metro Richmond zoo in Virginia just days before Christmas, the zoo announced. Revealing the birth just a few days ago, the zoo said the male calf was born on 21 December to parents Iris and Corwin. The fourth calf for the pair, he is their first male offspring and the baby brother of the zoo’s popular older pygmy hippo, Poppy. Continue reading...",
-            "publishedAt": "2026-12-28T17:52:45.000Z",
-            "imageUrl": "https://i.guim.co.uk/img/media/d3eafcfd6b1efc7b1a6d41537f3f00ad6c01c638/212_0_1117_894/master/1117.jpg?width=140&quality=85&auto=format&fit=max&s=874659b8407334094cac1ac8eb38c5a9"
-          }
-        ]
-      },
-      {
-        "storyId": "dcd107201e0f9014",
-        "language": "en",
-        "label": "single-source",
-        "developing": true,
-        "reasons": [
-          "single-owner"
-        ],
-        "score": 3.91,
-        "firstSeenAt": "2026-12-28T17:46:51.000Z",
-        "lastUpdatedAt": "2026-12-28T17:46:51.000Z",
-        "sources": [
-          {
-            "id": "guardian-world",
-            "name": "The Guardian World",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-28T17:46:51.000Z",
-            "sourceId": "guardian-world"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "guardian-world",
-            "url": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
-            "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
-            "summary": "Notice to kick off process reportedly expected as early as Tuesday after efforts to find viable offer for retailer fail The budget retail chain Poundstretcher is said to be considering calling in administrators, in a move that would threaten more than 3,000 jobs. Directors of the retailer, which is owned by a US private equity investor, are expected to file a notice of intention to appoint administrators as early as Tuesday, Sky News reported. Continue reading...",
-            "publishedAt": "2026-12-28T17:46:51.000Z",
-            "imageUrl": "https://i.guim.co.uk/img/media/3523308c7677b1792f54d2146bc1f1e8ab342db6/1341_0_6726_5381/master/6726.jpg?width=140&quality=85&auto=format&fit=max&s=4aa17544849c93cee46c81c8f2289e6f"
-          }
-        ]
       }
     ]
   },
@@ -4863,9 +4916,9 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 10.91,
+        "score": 10.94,
         "firstSeenAt": "2026-12-28T15:41:46.000Z",
-        "lastUpdatedAt": "2026-12-28T17:46:00.000Z",
+        "lastUpdatedAt": "2026-12-28T18:47:07.000Z",
         "image": {
           "url": "https://media.cumhuriyet.com.tr/Archive/350464e9-357c-4088-b1e8-5a1308f8bd8f.jpg",
           "sourceId": "cumhuriyet",
@@ -4888,18 +4941,18 @@
             "confirms": true
           },
           {
-            "id": "haberturk",
-            "name": "Habertürk",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
-          {
             "id": "onedio",
             "name": "Onedio",
             "camp": "specialist",
             "tier": "low",
             "confirms": false
+          },
+          {
+            "id": "haberturk",
+            "name": "Habertürk",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
           }
         ],
         "timeline": [
@@ -4921,7 +4974,7 @@
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-28T16:36:22.000Z",
+            "at": "2026-12-28T17:30:50.000Z",
             "sourceId": "haberturk"
           }
         ],
@@ -4940,14 +4993,6 @@
             "summary": "Galatasaray Çağdaş Faktoring, tribün olayları nedeniyle ertelenen Kadınlar Türkiye Kupası finalinde karşılaştığı Fenerbahçe Tarfin'i 55-51 mağlup ederek şampiyon oldu.",
             "publishedAt": "2026-12-28T15:44:00.000Z",
             "imageUrl": "https://media.cumhuriyet.com.tr/Archive/350464e9-357c-4088-b1e8-5a1308f8bd8f.jpg"
-          },
-          {
-            "sourceId": "haberturk",
-            "url": "https://www.haberturk.com/spor/canli-galatasaray-cagdas-faktoring-fenerbahce-tarfin-canli-izle-galatasaray-fenerbahce-neden-ertelendi-saat-kacta-ve-hangi-kanalda-ht-spor-canli-yayin-3938389",
-            "title": "Türkiye Kupası Galatasaray'ın!",
-            "summary": "Galatasaray Çağdaş Faktoring, Halkbank Kadınlar Basketbol Türkiye Kupası finalinde ezeli rakibi Fenerbahçe Tarfin'i 55-51 yenerek şampiyon oldu. Sarı-kırmızılılar kupayı 12. kez müzesine götürdü. Dev final, Kocaeli'de dün çıkan saha olayları ve parkeye atılan yanıcı maddeler nedeniyle Galatasaray 42-35 öndeyken üçüncü çeyreğin bitimine 1 dakika 42 saniye kala yarıda kalıp ertelenmişti.",
-            "publishedAt": "2026-12-28T16:36:22.000Z",
-            "imageUrl": "https://im.haberturk.com/l/2026/12/28/ver1798475740/3938389/jpg/1920x1080"
           },
           {
             "sourceId": "onedio",
@@ -4972,11 +5017,19 @@
             "summary": "Galatasaray Çağdaş Faktoring Başantrenörü Ekrem Memnun, Fenerbahçe Tarfin'i mağlup ederek Kadınlar Türkiye Kupası şampiyonu olmalarının ardından açıklamalarda bulundu.",
             "publishedAt": "2026-12-28T17:46:00.000Z",
             "imageUrl": "https://media.cumhuriyet.com.tr/Archive/96ee4070-b81d-443a-bb8f-dcc64fe22568.jpg"
+          },
+          {
+            "sourceId": "haberturk",
+            "url": "https://www.haberturk.com/spor/galatasaray-cagdas-faktoring-55-fenerbahce-tarfin-51-mac-sonucu-halkbank-kadinlar-basketbol-turkiye-3938389",
+            "title": "Türkiye Kupası Galatasaray'ın!",
+            "summary": "Galatasaray Çağdaş Faktoring, Halkbank Kadınlar Basketbol Türkiye Kupası finalinde ezeli rakibi Fenerbahçe Tarfin'i 55-51 yenerek şampiyon oldu. Sarı-kırmızılılar kupayı 12. kez müzesine götürdü. Dev final, Kocaeli'de dün çıkan saha olayları ve parkeye atılan yanıcı maddeler nedeniyle Galatasaray 42-35 öndeyken üçüncü çeyreğin bitimine 1 dakika 42 saniye kala yarıda kalıp ertelenmişti.",
+            "publishedAt": "2026-12-28T18:47:07.000Z",
+            "imageUrl": "https://im.haberturk.com/l/2026/12/28/ver1798475740/3938389/jpg/1920x1080"
           }
         ]
       },
       {
-        "storyId": "0f50e999641cbf8a",
+        "storyId": "724b1da778588683",
         "language": "tr",
         "label": "confirmed",
         "developing": false,
@@ -4984,8 +5037,8 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 10.47,
-        "firstSeenAt": "2026-12-28T05:21:16.000Z",
+        "score": 10.42,
+        "firstSeenAt": "2026-12-28T10:31:10.000Z",
         "lastUpdatedAt": "2026-12-28T12:33:00.000Z",
         "image": {
           "url": "https://media.cumhuriyet.com.tr/Archive/58d45d4c-14a3-4dac-a8f5-f77401760328.jpg",
@@ -4994,13 +5047,6 @@
           "articleUrl": "https://www.cumhuriyet.com.tr/magazin/hulya-avsar-in-ayrildigi-kanli-nigar-muzikali-nin-yeni-basrolu-belli-oldu-2568696"
         },
         "sources": [
-          {
-            "id": "onedio",
-            "name": "Onedio",
-            "camp": "specialist",
-            "tier": "low",
-            "confirms": false
-          },
           {
             "id": "cnnturk-magazin",
             "name": "CNN Türk Magazin",
@@ -5026,11 +5072,6 @@
         "timeline": [
           {
             "kind": "first-reported",
-            "at": "2026-12-28T05:21:16.000Z",
-            "sourceId": "onedio"
-          },
-          {
-            "kind": "outlet-joined",
             "at": "2026-12-28T10:31:10.000Z",
             "sourceId": "cnnturk-magazin"
           },
@@ -5052,14 +5093,6 @@
           }
         ],
         "articles": [
-          {
-            "sourceId": "onedio",
-            "url": "https://onedio.com/haber/kanli-nigar-da-hulya-avsar-krizinin-ardindan-flas-gelisme-yeni-basrol-ata-demirer-in-filminden-geliyor-1406099",
-            "title": "Kanlı Nigar'da Hülya Avşar Krizinin Ardından Flaş Gelişme: Yeni Başrol, Ata Demirer'in Filminden Geliyor!",
-            "summary": "Hülya Avşar'ın üç ay prova yaptıktan sonra ayrıldığı Kanlı Nigar müzikalinde perde tamamen kapanmadı. Avşar'ın Kanlı Nigar'dan neden ayrıldığı günlerce konuşulurken yapımcı Onurcan Taş yeni bir Nigar aramaya koyuldu ve sonunda bir isimle imza aşamasına geldi. Kanlı Nigar müzikalinin yeni başrol oyuncusu olmaya hazırlanan bu ismi, çok yakında Ata Demirer'in yeni filminde de izleyeceğiz.Kaynak: Birsen Altuntaş",
-            "publishedAt": "2026-12-28T05:21:16.000Z",
-            "imageUrl": "https://img-s1.onedio.com/id-6b31f1c041a0de62c92a435b/rev-0/w-1200/h-675/f-jpg/s-d4b59990365878e93507af2bee35f7da56315a9a.jpg"
-          },
           {
             "sourceId": "cnnturk-magazin",
             "url": "https://www.cnnturk.com/magazin/hulya-avsar-kanli-nigar-projesinden-cekildi-murat-dalkilictan-surpriz-aciklama-cok-muthis-bir-isimle-anlastik-3514596",
@@ -5086,112 +5119,6 @@
         ]
       },
       {
-        "storyId": "af07872eb3f02a66",
-        "language": "tr",
-        "label": "confirmed",
-        "developing": false,
-        "reasons": [
-          "independent-sources",
-          "cross-camp"
-        ],
-        "score": 10.44,
-        "firstSeenAt": "2026-12-28T05:14:46.000Z",
-        "lastUpdatedAt": "2026-12-28T12:05:24.000Z",
-        "image": {
-          "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b323633640bbb504c81102d.jpg",
-          "sourceId": "hurriyet",
-          "sourceName": "Hürriyet",
-          "articleUrl": "https://www.hurriyet.com.tr/kelebek/televizyon/kerem-alisik-oglu-sadri-alisiki-nisanladi-43429593"
-        },
-        "sources": [
-          {
-            "id": "sozcu-magazin",
-            "name": "Sözcü Magazin",
-            "camp": "opposition",
-            "tier": "partisan",
-            "confirms": true
-          },
-          {
-            "id": "haberler-magazin",
-            "name": "Haberler.com Magazin",
-            "camp": "specialist",
-            "tier": "low",
-            "confirms": false
-          },
-          {
-            "id": "hurriyet",
-            "name": "Hürriyet",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
-          {
-            "id": "haberturk",
-            "name": "Habertürk",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-28T05:14:46.000Z",
-            "sourceId": "sozcu-magazin"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-28T10:14:00.000Z",
-            "sourceId": "hurriyet"
-          },
-          {
-            "kind": "label-changed",
-            "at": "2026-12-28T10:14:00.000Z",
-            "from": "single-source",
-            "to": "confirmed"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-28T12:05:24.000Z",
-            "sourceId": "haberturk"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "sozcu-magazin",
-            "url": "https://www.sozcu.com.tr/kerem-alisik-ve-sibel-turnagol-un-mutlu-gunu-ogullari-sadri-alisik-nisanlandi-p394064",
-            "title": "Kerem Alışık ve Sibel Turnagöl'ün mutlu günü: Oğulları Sadri Alışık Renin Esmer ile nişanlandı",
-            "summary": "Sibel Turnagöl ile Kerem Alışık'ın oğulları Sadri Alışık, sevgilisi Renin Esmer ile evlilik yolunda ilk adımı attı. Nişa...",
-            "publishedAt": "2026-12-28T05:14:46.000Z",
-            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/kerem-alisik-ve-sibel-turnagolun-mutlu-gunu-ogullari-sadri-alisik-nisanlandijpeg-Vw4gEOT1FUmiJl4Cxz6vkQ.jpeg"
-          },
-          {
-            "sourceId": "haberler-magazin",
-            "url": "https://www.haberler.com/haber/renin-esmer-kimdir-ne-is-yapiyor-sadri-alisik-20567466-haberi/",
-            "title": "Renin Esmer kimdir, ne iş yapıyor? Sadri Alışık nişanlısı Renin Esmer kaç yaşında, nereli?",
-            "summary": "Kerem Alışık ve Sibel Turnagöl'ün oğlu Sadri Alışık, Renin Esmer ile nişanlanmasının ardından gündeme geldi. Nişan töreninde bir araya gelen ailelerin mutluluğu dikkat çekerken, Sadri Alışık'ın müstakbel eşi Renin Esmer'in hayatı ve kariyeri de merak edilmeye başlandı. Peki, Renin Esmer kimdir, ne iş yapıyor? Sadri Alışık nişanlısı Renin Esmer kaç yaşında, nereli? Detaylar haberimizde.",
-            "publishedAt": "2026-12-28T05:44:54.000Z",
-            "imageUrl": "https://foto.haberler.com/haber/2026/12/28/renin-esmer-kimdir-ne-is-yapiyor-sadri-alisik_b3f487133a_amp.jpg"
-          },
-          {
-            "sourceId": "hurriyet",
-            "url": "https://www.hurriyet.com.tr/kelebek/televizyon/kerem-alisik-oglu-sadri-alisiki-nisanladi-43429593",
-            "title": "Kerem Alışık oğlu Sadri Alışık'ı nişanladı!",
-            "summary": "Yeşilçam'ın usta oyuncusu Sadri Alışık ile aynı adı taşıyan torunu Sadri Alışık, sevgilisi Renin Esmer ile evlilik yolunda ilk adımı attı.",
-            "publishedAt": "2026-12-28T10:14:00.000Z",
-            "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b323633640bbb504c81102d.jpg"
-          },
-          {
-            "sourceId": "haberturk",
-            "url": "https://www.haberturk.com/magazin/kerem-alisik-ve-sibel-turnagol-un-oglu-sadri-alisik-nisanlandi-3938332",
-            "title": "Nişanlandılar",
-            "summary": "1995'te vefat eden Yeşilçam'ın usta oyuncusu Sadri Alışık ile aynı ismi taşıyan torunu olan Sadri Alışık, sevgilisi Renin Esmer ile evlilik yolunda ilk adımı attı",
-            "publishedAt": "2026-12-28T12:05:24.000Z",
-            "imageUrl": "https://im.haberturk.com/l/2026/12/28/ver1798449845/3938332/jpg/1920x1080"
-          }
-        ]
-      },
-      {
         "storyId": "146a3c7522601f83",
         "language": "tr",
         "label": "confirmed",
@@ -5200,7 +5127,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 10.42,
+        "score": 10.37,
         "firstSeenAt": "2026-12-28T05:29:33.000Z",
         "lastUpdatedAt": "2026-12-28T11:56:53.000Z",
         "image": {
@@ -5292,7 +5219,7 @@
         ],
         "score": 9,
         "firstSeenAt": "2026-12-28T14:12:00.000Z",
-        "lastUpdatedAt": "2026-12-28T18:51:16.018Z",
+        "lastUpdatedAt": "2026-12-28T19:28:02.250Z",
         "image": {
           "url": "https://media.cumhuriyet.com.tr/Archive/b7a4de45-1af5-4b19-97f2-2ffa9b237875.jpg",
           "sourceId": "cumhuriyet",
@@ -5323,12 +5250,12 @@
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-28T18:51:16.018Z",
+            "at": "2026-12-28T19:28:02.250Z",
             "sourceId": "cnnturk-magazin"
           },
           {
             "kind": "label-changed",
-            "at": "2026-12-28T18:51:16.018Z",
+            "at": "2026-12-28T19:28:02.250Z",
             "from": "single-source",
             "to": "confirmed"
           }
@@ -5363,7 +5290,114 @@
             "url": "https://www.cnnturk.com/magazin/wonder-woman-filmi-konusu-nedir-wonder-woman-filminin-oyunculari-kimler-3514941",
             "title": "Wonder Woman filmi konusu nedir? Wonder Woman filminin oyuncuları kimler?",
             "summary": "Wonder Woman filmi televizyon ekranlarında yayınlanıyor. 2017 yapımı aksiyon ve macera filminin konusu, oyuncu kadrosu ve çekim yerleri merak ediliyor. Filmin başrollerinde Gal Gadot, Chris Pine gibi oyuncular yer alıyor. Filmin temel çekimleri ise Birleşik Krallık (Londra), Fransa ve İtalya'daki çeşitli lokasyonlarda gerçekleştirildi. Peki Wonder Woman filmi konusu nedir? Wonder Woman filminin oyuncuları kimler?",
-            "publishedAt": "2026-12-28T18:51:16.018Z"
+            "publishedAt": "2026-12-28T19:28:02.250Z"
+          }
+        ]
+      },
+      {
+        "storyId": "5d4332f290159fe4",
+        "language": "tr",
+        "label": "confirmed",
+        "developing": true,
+        "reasons": [
+          "independent-sources",
+          "cross-camp"
+        ],
+        "score": 8.96,
+        "firstSeenAt": "2026-12-28T16:24:54.000Z",
+        "lastUpdatedAt": "2026-12-28T18:59:50.000Z",
+        "image": {
+          "url": "https://media.cumhuriyet.com.tr/Archive/171d8645-6878-4a65-88f9-872ef1ab183f.jpg",
+          "sourceId": "cumhuriyet",
+          "sourceName": "Cumhuriyet",
+          "articleUrl": "https://www.cumhuriyet.com.tr/spor/cristiano-ronaldo-dan-arda-guler-e-buyuk-ovgu-bu-oyuncular-futbolun-gelecegi-2568765"
+        },
+        "sources": [
+          {
+            "id": "onedio",
+            "name": "Onedio",
+            "camp": "specialist",
+            "tier": "low",
+            "confirms": false
+          },
+          {
+            "id": "cumhuriyet",
+            "name": "Cumhuriyet",
+            "camp": "opposition",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "haberturk",
+            "name": "Habertürk",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-28T16:24:54.000Z",
+            "sourceId": "onedio"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-28T16:59:00.000Z",
+            "sourceId": "cumhuriyet"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-28T18:59:50.000Z",
+            "sourceId": "haberturk"
+          },
+          {
+            "kind": "label-changed",
+            "at": "2026-12-28T18:59:50.000Z",
+            "from": "single-source",
+            "to": "confirmed"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "onedio",
+            "url": "https://onedio.com/haber/cristiano-ronaldo-futbolun-gelecegi-olarak-gordugu-isimler-arasinda-arda-guler-i-de-saydi-1406337",
+            "title": "Cristiano Ronaldo Futbolun Geleceği Olarak Gördüğü İsimler Arasında Arda Güler'i de Saydı",
+            "summary": "Cristiano Ronaldo, Dubai'de düzenlenen 2026 Globe Soccer Awards'ta Kylian Mbappe ile aynı sahneye çıktı ve futbolun yeni jenerasyonu hakkında konuştu. Portekizli yıldız, kendisinin ve Lionel Messi'nin yakında futbolu bırakacağını söyledi. Ronaldo, sonraki dönemin yıldızları arasında milli futbolcu Arda Güler'in adını da andı.",
+            "publishedAt": "2026-12-28T16:24:54.000Z",
+            "imageUrl": "https://img-s1.onedio.com/id-6b328d275940ab026f17e276/rev-0/w-1200/h-675/f-jpg/s-d85427809f1d63f569e8051bd7c6efcecf4432bb.jpg"
+          },
+          {
+            "sourceId": "cumhuriyet",
+            "url": "https://www.cumhuriyet.com.tr/spor/cristiano-ronaldo-dan-arda-guler-e-buyuk-ovgu-bu-oyuncular-futbolun-gelecegi-2568765",
+            "title": "Cristiano Ronaldo'dan Arda Güler'e büyük övgü: 'Bu oyuncular futbolun geleceği'",
+            "summary": "Al Nassr forması giyen Portekizli futbolcu Cristiano Ronaldo, 2026 Globe Soccer Awards töreninde görüşlerini aktardı. Ronaldo, milli futbolcu Arda Güler'i futbolun geleceğindeki isimler arasında saydı.",
+            "publishedAt": "2026-12-28T16:59:00.000Z",
+            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/171d8645-6878-4a65-88f9-872ef1ab183f.jpg"
+          },
+          {
+            "sourceId": "cumhuriyet",
+            "url": "https://www.cumhuriyet.com.tr/spor/kylian-mbappe-den-cristiano-ronaldo-itirafi-birkac-yil-once-bana-soyleseydiniz-2568766",
+            "title": "Kylian Mbappe'den Cristiano Ronaldo itirafı: 'Birkaç yıl önce bana söyleseydiniz...'",
+            "summary": "Real Madrid forması giyen Fransız futbolcu Kylian Mbappe, 2026 Globe Soccer Awards töreninde Portekizli oyuncu Cristiano Ronaldo hakkında konuştu.",
+            "publishedAt": "2026-12-28T17:05:00.000Z",
+            "imageUrl": "https://media.cumhuriyet.com.tr/Archive/8346d2ad-621c-48f9-af87-d64d5ec120ad.jpg"
+          },
+          {
+            "sourceId": "onedio",
+            "url": "https://onedio.com/haber/cristiano-ronaldo-dunya-liderlerine-seslendi-futbolu-biraktiktan-sonra-ne-yapmak-istedigini-anlatti-1406361",
+            "title": "Cristiano Ronaldo Dünya Liderlerine Seslendi, Futbolu Bıraktıktan Sonra Ne Yapmak İstediğini Anlattı",
+            "summary": "Cristiano Ronaldo, Dubai'deki Globe Soccer Awards 2026'da 'The Greatest' ödülünü aldıktan sonra dünya liderlerine savaşı durdurma çağrısı yaptı. 41 yaşındaki Portekizli futbolcu, futbolu ne zaman bırakacağına henüz karar vermediğini söyledi. Ronaldo, futbol sonrası için ise sinemanın adını verdi.",
+            "publishedAt": "2026-12-28T18:51:38.000Z",
+            "imageUrl": "https://img-s1.onedio.com/id-6b32afa1e071219a9e318776/rev-0/w-1200/h-675/f-jpg/s-ad481a9e227bfa1a81ec753725b982a7ccfcdac5.jpg"
+          },
+          {
+            "sourceId": "haberturk",
+            "url": "https://www.haberturk.com/spor/cristiano-ronaldo-dan-arda-guler-e-buyuk-ovgu-3938493",
+            "title": "Ronaldo'dan Arda'ya büyük övgü!",
+            "summary": "Dünya futbolunun efsane ismi Cristiano Ronaldo, Globe Soccer Awards töreninde milli futbolcu Arda Güler hakında övgü dolu ifadeler kullandı. Portekizli golcü, \"Lamine Yamal, Arda Güler, Felix ve Mbappe ise şimdiki çocukların takip edip örnek aldığı büyük yıldızlar olacak\" dedi.",
+            "publishedAt": "2026-12-28T18:59:50.000Z",
+            "imageUrl": "https://im.haberturk.com/l/2026/12/28/ver1798484388/3938493/jpg/1920x1080"
           }
         ]
       },
@@ -5376,7 +5410,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.99,
+        "score": 8.94,
         "firstSeenAt": "2026-12-28T06:42:29.000Z",
         "lastUpdatedAt": "2026-12-28T18:44:56.000Z",
         "image": {
@@ -5473,7 +5507,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.93,
+        "score": 8.88,
         "firstSeenAt": "2026-12-28T08:10:00.000Z",
         "lastUpdatedAt": "2026-12-28T18:01:00.000Z",
         "image": {
@@ -5544,15 +5578,15 @@
         ]
       },
       {
-        "storyId": "b695766382370c45",
+        "storyId": "f22a5e483203e936",
         "language": "tr",
         "label": "confirmed",
         "developing": false,
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.92,
-        "firstSeenAt": "2026-12-28T05:11:23.000Z",
+        "score": 8.87,
+        "firstSeenAt": "2026-12-28T09:43:06.000Z",
         "lastUpdatedAt": "2026-12-28T17:56:31.000Z",
         "image": {
           "url": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/survivor-2027-ne-zaman-baslayacak-kirmizi-ve-mavi-takim-kadrosu-belli-oldujpg-u_cNPHCmMkeSW9glcEXLvw.jpg",
@@ -5562,18 +5596,18 @@
         },
         "sources": [
           {
-            "id": "onedio",
-            "name": "Onedio",
-            "camp": "specialist",
-            "tier": "low",
-            "confirms": false
-          },
-          {
             "id": "sozcu-magazin",
             "name": "Sözcü Magazin",
             "camp": "opposition",
             "tier": "partisan",
             "confirms": true
+          },
+          {
+            "id": "onedio",
+            "name": "Onedio",
+            "camp": "specialist",
+            "tier": "low",
+            "confirms": false
           },
           {
             "id": "cnnturk-magazin",
@@ -5586,11 +5620,6 @@
         "timeline": [
           {
             "kind": "first-reported",
-            "at": "2026-12-28T05:11:23.000Z",
-            "sourceId": "onedio"
-          },
-          {
-            "kind": "outlet-joined",
             "at": "2026-12-28T09:43:06.000Z",
             "sourceId": "sozcu-magazin"
           },
@@ -5607,14 +5636,6 @@
           }
         ],
         "articles": [
-          {
-            "sourceId": "onedio",
-            "url": "https://onedio.com/haber/turabi-mi-ogeday-mi-survivor-2027-tanitimlari-ayni-dakikada-yayinlandi-izlenmede-hangi-kaptan-fark-atti-1406097",
-            "title": "Turabi mi, Ogeday mı? Survivor 2027 Tanıtımları Aynı Dakikada Yayınlandı: İzlenmede Hangi Kaptan Fark Attı?",
-            "summary": "Survivor 2027 ne zaman başlıyor sorusuna 1 Ocak yanıtı verilmişken yeni sezonun takım tanıtımları da izleyiciyle buluştu. Turabi Çamkıran'ın Kırmızı Takımı ile Ogeday Girişken'in Mavi Takımı için hazırlanan videolar aynı dakikada yayınlandı ama ilgi ikiye eşit bölünmedi. Adaya gitmeden birbirine laf yetiştiren iki kaptandan biri, X'teki izlenmelerde rakibini açık ara geride bıraktı.",
-            "publishedAt": "2026-12-28T05:11:23.000Z",
-            "imageUrl": "https://img-s3.onedio.com/id-6b31ef6141a0dedfcd2a3f98/rev-0/w-1200/h-675/f-jpg/s-13e81539ac3b5595e767644142f02be2d17b1ae5.jpg"
-          },
           {
             "sourceId": "sozcu-magazin",
             "url": "https://www.sozcu.com.tr/survivor-2027-ne-zaman-baslayacak-kirmizi-ve-mavi-takim-kadrosu-belli-oldu-p394327",
@@ -5648,7 +5669,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.92,
+        "score": 8.87,
         "firstSeenAt": "2026-12-28T11:06:42.000Z",
         "lastUpdatedAt": "2026-12-28T17:56:02.000Z",
         "image": {
@@ -5740,7 +5761,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.9,
+        "score": 8.85,
         "firstSeenAt": "2026-12-28T08:04:14.000Z",
         "lastUpdatedAt": "2026-12-28T17:37:47.000Z",
         "image": {
@@ -5845,7 +5866,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.75,
+        "score": 8.7,
         "firstSeenAt": "2026-12-28T13:02:00.000Z",
         "lastUpdatedAt": "2026-12-28T15:54:04.000Z",
         "image": {
@@ -5923,6 +5944,188 @@
         ]
       },
       {
+        "storyId": "bb345947e5c29396",
+        "language": "tr",
+        "label": "confirmed",
+        "developing": false,
+        "reasons": [
+          "independent-sources",
+          "cross-camp"
+        ],
+        "score": 8.6,
+        "firstSeenAt": "2026-12-28T08:22:05.000Z",
+        "lastUpdatedAt": "2026-12-28T14:38:47.000Z",
+        "image": {
+          "url": "https://im.haberturk.com/l/2026/12/21/ver1797844779/3936620/jpg/1920x1080",
+          "sourceId": "haberturk",
+          "sourceName": "Habertürk",
+          "articleUrl": "https://www.haberturk.com/bilgi/foto/milli-piyango-da-en-cok-cikan-rakamlar-belli-oldu-son-10-yilin-kazandiran-numaralarinda-bakin-hangisi-zirvede-3936620"
+        },
+        "sources": [
+          {
+            "id": "onedio",
+            "name": "Onedio",
+            "camp": "specialist",
+            "tier": "low",
+            "confirms": false
+          },
+          {
+            "id": "sozcu",
+            "name": "Sözcü",
+            "camp": "opposition",
+            "tier": "partisan",
+            "confirms": true
+          },
+          {
+            "id": "haberturk",
+            "name": "Habertürk",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-28T08:22:05.000Z",
+            "sourceId": "onedio"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-28T10:56:07.000Z",
+            "sourceId": "sozcu"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-28T14:38:47.000Z",
+            "sourceId": "haberturk"
+          },
+          {
+            "kind": "label-changed",
+            "at": "2026-12-28T14:38:47.000Z",
+            "from": "single-source",
+            "to": "confirmed"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "onedio",
+            "url": "https://onedio.com/haber/tam-yarim-ceyrek-yilbasi-cekilisinde-senin-tercihin-hangisi-1404343",
+            "title": "Tam, Yarım, Çeyrek: Yılbaşı Çekilişinde Senin Tercihin Hangisi?",
+            "summary": "Yılbaşı çekilişine katılmayı düşünüyorsun ama tam, yarım ve çeyrek bilet arasında nasıl bir seçim yapacağına karar veremedin mi? Aslında bu üç seçenek arasındaki fark yalnızca fiyatla sınırlı değil; kazanılması durumunda ikramiyeden alınacak pay da bilet türüne göre değişiyor. 2027 Milli Piyango Yılbaşı Özel Çekilişi için biletler satışa çıkmışken seçenekleri ve aralarındaki farkları birlikte inceleyelim.",
+            "publishedAt": "2026-12-28T08:22:05.000Z",
+            "imageUrl": "https://img-s3.onedio.com/id-6b29432b21365b131fcbf408/rev-0/w-1200/h-669/f-jpg/s-16baaa45bebdcc59b603a56f541b3378abdeb950.jpg"
+          },
+          {
+            "sourceId": "sozcu",
+            "url": "https://www.sozcu.com.tr/milli-piyango-da-ceyrek-bilete-ne-kadar-para-dusuyor-vergi-kesintisi-sonrasi-talihlilerin-eline-kac-p394349",
+            "title": "Milli Piyango çeyrek bilete ne kadar veriyor, vergi kesintisi sonrası talihlilerin eline kaç TL geçiyor?",
+            "summary": "Milli Piyango 2027 Yılbaşı Özel Çekilişi'nde 1 milyar TL'lik büyük ikramiyenin çeyrek bilete çıkması halinde kazanılacak...",
+            "publishedAt": "2026-12-28T10:56:07.000Z",
+            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/millijpg-YAoQzBPGg0mQltow0b5dzg.jpg"
+          },
+          {
+            "sourceId": "haberturk",
+            "url": "https://www.haberturk.com/bilgi/foto/milli-piyango-da-en-cok-cikan-rakamlar-belli-oldu-son-10-yilin-kazandiran-numaralarinda-bakin-hangisi-zirvede-3936620",
+            "title": "Milli Piyango'da en çok çıkan rakamlar belli oldu",
+            "summary": "Milli Piyango yılbaşı özel çekilişi yaklaşırken büyük ikramiyenin hangi numaralara çıkacağı merak konusu oldu. Geçmiş yılların çekiliş sonuçları incelendiğinde bazı rakamların diğerlerine göre daha sık tekrarlandığı görülüyor. Peki, Milli Piyango'da en çok çıkan rakamlar hangileri, büyük ikramiye kazandıran numaralarda hangi rakam öne çıkıyor? İşte, geçmiş yılların çekiliş sonuçlarında dikkat çeken ayrıntılar...",
+            "publishedAt": "2026-12-28T14:38:47.000Z",
+            "imageUrl": "https://im.haberturk.com/l/2026/12/21/ver1797844779/3936620/jpg/1920x1080"
+          }
+        ]
+      },
+      {
+        "storyId": "a7f41fd2c1c620f1",
+        "language": "tr",
+        "label": "confirmed",
+        "developing": false,
+        "reasons": [
+          "independent-sources",
+          "cross-camp"
+        ],
+        "score": 8.39,
+        "firstSeenAt": "2026-12-28T05:44:54.000Z",
+        "lastUpdatedAt": "2026-12-28T12:05:24.000Z",
+        "image": {
+          "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b323633640bbb504c81102d.jpg",
+          "sourceId": "hurriyet",
+          "sourceName": "Hürriyet",
+          "articleUrl": "https://www.hurriyet.com.tr/kelebek/televizyon/kerem-alisik-oglu-sadri-alisiki-nisanladi-43429593"
+        },
+        "sources": [
+          {
+            "id": "haberler-magazin",
+            "name": "Haberler.com Magazin",
+            "camp": "specialist",
+            "tier": "low",
+            "confirms": false
+          },
+          {
+            "id": "hurriyet",
+            "name": "Hürriyet",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
+          },
+          {
+            "id": "haberturk",
+            "name": "Habertürk",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-28T05:44:54.000Z",
+            "sourceId": "haberler-magazin"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-28T10:14:00.000Z",
+            "sourceId": "hurriyet"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-28T12:05:24.000Z",
+            "sourceId": "haberturk"
+          },
+          {
+            "kind": "label-changed",
+            "at": "2026-12-28T12:05:24.000Z",
+            "from": "single-source",
+            "to": "confirmed"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "haberler-magazin",
+            "url": "https://www.haberler.com/haber/renin-esmer-kimdir-ne-is-yapiyor-sadri-alisik-20567466-haberi/",
+            "title": "Renin Esmer kimdir, ne iş yapıyor? Sadri Alışık nişanlısı Renin Esmer kaç yaşında, nereli?",
+            "summary": "Kerem Alışık ve Sibel Turnagöl'ün oğlu Sadri Alışık, Renin Esmer ile nişanlanmasının ardından gündeme geldi. Nişan töreninde bir araya gelen ailelerin mutluluğu dikkat çekerken, Sadri Alışık'ın müstakbel eşi Renin Esmer'in hayatı ve kariyeri de merak edilmeye başlandı. Peki, Renin Esmer kimdir, ne iş yapıyor? Sadri Alışık nişanlısı Renin Esmer kaç yaşında, nereli? Detaylar haberimizde.",
+            "publishedAt": "2026-12-28T05:44:54.000Z",
+            "imageUrl": "https://foto.haberler.com/haber/2026/12/28/renin-esmer-kimdir-ne-is-yapiyor-sadri-alisik_b3f487133a_amp.jpg"
+          },
+          {
+            "sourceId": "hurriyet",
+            "url": "https://www.hurriyet.com.tr/kelebek/televizyon/kerem-alisik-oglu-sadri-alisiki-nisanladi-43429593",
+            "title": "Kerem Alışık oğlu Sadri Alışık'ı nişanladı!",
+            "summary": "Yeşilçam'ın usta oyuncusu Sadri Alışık ile aynı adı taşıyan torunu Sadri Alışık, sevgilisi Renin Esmer ile evlilik yolunda ilk adımı attı.",
+            "publishedAt": "2026-12-28T10:14:00.000Z",
+            "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b323633640bbb504c81102d.jpg"
+          },
+          {
+            "sourceId": "haberturk",
+            "url": "https://www.haberturk.com/magazin/kerem-alisik-ve-sibel-turnagol-un-oglu-sadri-alisik-nisanlandi-3938332",
+            "title": "Nişanlandılar",
+            "summary": "1995'te vefat eden Yeşilçam'ın usta oyuncusu Sadri Alışık ile aynı ismi taşıyan torunu olan Sadri Alışık, sevgilisi Renin Esmer ile evlilik yolunda ilk adımı attı",
+            "publishedAt": "2026-12-28T12:05:24.000Z",
+            "imageUrl": "https://im.haberturk.com/l/2026/12/28/ver1798449845/3938332/jpg/1920x1080"
+          }
+        ]
+      },
+      {
         "storyId": "2b0b173dcb3ee54b",
         "language": "tr",
         "label": "confirmed",
@@ -5931,7 +6134,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.41,
+        "score": 8.36,
         "firstSeenAt": "2026-12-28T08:20:12.000Z",
         "lastUpdatedAt": "2026-12-28T11:47:43.000Z",
         "image": {
@@ -6016,7 +6219,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.41,
+        "score": 8.35,
         "firstSeenAt": "2026-12-28T05:53:33.000Z",
         "lastUpdatedAt": "2026-12-28T11:43:17.000Z",
         "image": {
@@ -6122,7 +6325,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.34,
+        "score": 8.28,
         "firstSeenAt": "2026-12-28T08:07:16.000Z",
         "lastUpdatedAt": "2026-12-28T10:52:52.000Z",
         "image": {
@@ -6206,7 +6409,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.04,
+        "score": 7.98,
         "firstSeenAt": "2026-12-28T06:34:39.000Z",
         "lastUpdatedAt": "2026-12-28T07:17:00.000Z",
         "image": {
@@ -6278,7 +6481,7 @@
           "independent-sources",
           "single-camp"
         ],
-        "score": 7.67,
+        "score": 7.62,
         "firstSeenAt": "2026-12-28T13:04:25.000Z",
         "lastUpdatedAt": "2026-12-28T14:54:34.000Z",
         "image": {
@@ -6376,11 +6579,11 @@
         "storyId": "92c5bb5482b5e717",
         "language": "tr",
         "label": "single-source",
-        "developing": true,
+        "developing": false,
         "reasons": [
           "single-owner"
         ],
-        "score": 3.97,
+        "score": 3.92,
         "firstSeenAt": "2026-12-28T13:13:00.000Z",
         "lastUpdatedAt": "2026-12-28T18:30:45.000Z",
         "image": {
@@ -6435,11 +6638,11 @@
         "storyId": "2d430ac475744116",
         "language": "tr",
         "label": "single-source",
-        "developing": true,
+        "developing": false,
         "reasons": [
           "single-owner"
         ],
-        "score": 3.92,
+        "score": 3.87,
         "firstSeenAt": "2026-12-28T14:21:28.000Z",
         "lastUpdatedAt": "2026-12-28T17:56:40.000Z",
         "sources": [
@@ -6483,7 +6686,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.81,
+        "score": 3.76,
         "firstSeenAt": "2026-12-28T16:33:03.000Z",
         "lastUpdatedAt": "2026-12-28T16:33:03.000Z",
         "sources": [
@@ -6513,31 +6716,23 @@
         ]
       },
       {
-        "storyId": "ab3513d92b21cb62",
+        "storyId": "09e4d303812f5141",
         "language": "tr",
         "label": "single-source",
         "developing": false,
         "reasons": [
-          "copies-not-counted",
           "single-owner"
         ],
-        "score": 3.56,
-        "firstSeenAt": "2026-12-28T05:04:05.000Z",
+        "score": 3.51,
+        "firstSeenAt": "2026-12-28T07:38:18.000Z",
         "lastUpdatedAt": "2026-12-28T13:31:44.000Z",
         "image": {
-          "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b31eda3640bbb504c810d97.jpg",
-          "sourceId": "hurriyet",
-          "sourceName": "Hürriyet",
-          "articleUrl": "https://www.hurriyet.com.tr/kelebek/hayat/fareli-ev-geliyor-43429157"
+          "url": "https://im.haberturk.com/l/2026/12/28/ver1798451823/3938371/jpg/1920x1080",
+          "sourceId": "haberturk",
+          "sourceName": "Habertürk",
+          "articleUrl": "https://www.haberturk.com/magazin/foto/ozcan-deniz-fareli-ev-geliyor-3938371"
         },
         "sources": [
-          {
-            "id": "hurriyet",
-            "name": "Hürriyet",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
           {
             "id": "haberler-magazin",
             "name": "Haberler.com Magazin",
@@ -6550,25 +6745,22 @@
             "name": "Habertürk",
             "camp": "mainstream",
             "tier": "established",
-            "confirms": false
+            "confirms": true
           }
         ],
         "timeline": [
           {
             "kind": "first-reported",
-            "at": "2026-12-28T05:04:05.000Z",
-            "sourceId": "hurriyet"
+            "at": "2026-12-28T07:38:18.000Z",
+            "sourceId": "haberler-magazin"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-28T13:31:44.000Z",
+            "sourceId": "haberturk"
           }
         ],
         "articles": [
-          {
-            "sourceId": "hurriyet",
-            "url": "https://www.hurriyet.com.tr/kelebek/hayat/fareli-ev-geliyor-43429157",
-            "title": "'Fareli Ev' geliyor",
-            "summary": "Özcan Deniz, geçmişinden esinlenerek kaleme aldığı “Fareli Ev” adlı senaryosunu 2028’de sinemaseverlerle buluşturmayı planlıyor. Ailesiyle Dubai tatili dönüşü havalimanında görüntülenen sanatçı “‘Fareli Ev’ diye bir senaryom var. Geçmişimden esinlenerek yazdığım bir hikâye. 2028’de onu izlersiniz inşallah” dedi.",
-            "publishedAt": "2026-12-28T05:04:05.000Z",
-            "imageUrl": "https://image.hurimg.com/i/hurriyet/90/620x350/6b31eda3640bbb504c810d97.jpg"
-          },
           {
             "sourceId": "haberler-magazin",
             "url": "https://www.haberler.com/haberler/ozcan-denizden-2028-icin-film-mujdesi-senaryoyu-20567874-haberi/",
@@ -6582,7 +6774,6 @@
             "title": "Özcan Deniz: 'Fareli Ev' geliyor",
             "summary": "Özcan Deniz, geçmişinden esinlenerek kaleme aldığı 'Fareli Ev' adlı senaryosunu 2028’de sinemaseverlerle buluşturmayı planladığını söyledi",
             "publishedAt": "2026-12-28T13:31:44.000Z",
-            "copyOf": "ab3513d92b21cb62",
             "imageUrl": "https://im.haberturk.com/l/2026/12/28/ver1798451823/3938371/jpg/1920x1080"
           }
         ]
@@ -6595,7 +6786,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.52,
+        "score": 3.47,
         "firstSeenAt": "2026-12-28T12:37:41.000Z",
         "lastUpdatedAt": "2026-12-28T13:05:15.000Z",
         "image": {
@@ -6653,7 +6844,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.5,
+        "score": 3.45,
         "firstSeenAt": "2026-12-28T12:51:51.000Z",
         "lastUpdatedAt": "2026-12-28T12:51:51.000Z",
         "sources": [
@@ -6690,7 +6881,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.47,
+        "score": 3.42,
         "firstSeenAt": "2026-12-28T09:35:11.000Z",
         "lastUpdatedAt": "2026-12-28T12:32:43.000Z",
         "image": {
@@ -6763,78 +6954,6 @@
         ]
       },
       {
-        "storyId": "1d8a34929ad35b02",
-        "language": "tr",
-        "label": "single-source",
-        "developing": false,
-        "reasons": [
-          "single-owner"
-        ],
-        "score": 3.46,
-        "firstSeenAt": "2026-12-28T10:39:39.000Z",
-        "lastUpdatedAt": "2026-12-28T12:21:33.000Z",
-        "image": {
-          "url": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/esref-tekjpg-ZQOxr52JhEGRA530VraC7g.jpg",
-          "sourceId": "sozcu-magazin",
-          "sourceName": "Sözcü Magazin",
-          "articleUrl": "https://www.sozcu.com.tr/esref-tek-3-bolum-ne-zaman-saat-kacta-yayinlanacak-esref-tek-bu-aksam-mi-cikacak-nereden-izlenir-p394350"
-        },
-        "sources": [
-          {
-            "id": "haberler-magazin",
-            "name": "Haberler.com Magazin",
-            "camp": "specialist",
-            "tier": "low",
-            "confirms": false
-          },
-          {
-            "id": "sozcu-magazin",
-            "name": "Sözcü Magazin",
-            "camp": "opposition",
-            "tier": "partisan",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-28T10:39:39.000Z",
-            "sourceId": "haberler-magazin"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-28T10:55:23.000Z",
-            "sourceId": "sozcu-magazin"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "haberler-magazin",
-            "url": "https://www.haberler.com/haber/esref-tek-3-bolum-yayinlandi-mi-esref-tek-3-bolum-20568813-haberi/",
-            "title": "Eşref Tek 3. bölüm yayınlandı mı? Eşref Tek 3. bölüm bugün saat kaçta çıkacak?",
-            "summary": "Eşref Tek dizisinin merakla beklenen 3. bölümü için izleyicilerin araştırmaları hız kazandı. Yeni bölümün yayın tarihinin yaklaşmasıyla birlikte dizinin takipçileri, Prime Video'da yayınlanacak bölümün erişime açılacağı saati merak ediyor. Peki, Eşref Tek 3. bölüm yayınlandı mı, bugün saat kaçta çıkacak? Detaylar haberimizde.",
-            "publishedAt": "2026-12-28T10:39:39.000Z",
-            "imageUrl": "https://foto.haberler.com/haber/2026/12/28/esref-tek-3-bolum-yayinlandi-mi-esref-tek-3-bolum_eb5ad1241f_amp.jpg"
-          },
-          {
-            "sourceId": "sozcu-magazin",
-            "url": "https://www.sozcu.com.tr/esref-tek-3-bolum-ne-zaman-saat-kacta-yayinlanacak-esref-tek-bu-aksam-mi-cikacak-nereden-izlenir-p394350",
-            "title": "Eşref Tek 3. bölüm ne zaman, saat kaçta yayınlanacak? Eşref Tek bu akşam mı çıkacak, nereden izlenir?",
-            "summary": "Eşref Tek dizisinin heyecanla beklenen 3. bölümü için geri sayım başladı. Peki, Eşref Tek 3. bölüm bu akşam mı yayınlana...",
-            "publishedAt": "2026-12-28T10:55:23.000Z",
-            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/esref-tekjpg-ZQOxr52JhEGRA530VraC7g.jpg"
-          },
-          {
-            "sourceId": "haberler-magazin",
-            "url": "https://www.haberler.com/haber/esref-tek-3-bolum-full-hd-izle-esref-tek-1-sezon-20569220-haberi/",
-            "title": "Eşref Tek 3. bölüm Full HD izle! Eşref Tek 1. sezon 3. bölüm tek parça nereden izlenir, hangi platformda?",
-            "summary": "Eşref Tek dizisinin takipçileri, yeni bölümün yayınlanacağı tarihi ve izleme seçeneklerini araştırmaya başladı. İlk sezonun merakla beklenen 3. bölümü için izleyiciler, full HD ve tek parça izleme bağlantısının yanı sıra yayın platformunu da merak ediyor. Peki, Eşref Tek 3. bölüm nereden izlenir, hangi platformda yayınlanacak? Eşref Tek 3. bölüm Full HD izle!",
-            "publishedAt": "2026-12-28T12:21:33.000Z",
-            "imageUrl": "https://foto.haberler.com/haber/2026/12/28/esref-tek-3-bolum-full-hd-izle-esref-tek-1-sezon_79867cd9de_amp.jpg"
-          }
-        ]
-      },
-      {
         "storyId": "13a50702428407dc",
         "language": "tr",
         "label": "single-source",
@@ -6843,7 +6962,7 @@
           "copies-not-counted",
           "single-owner"
         ],
-        "score": 3.45,
+        "score": 3.4,
         "firstSeenAt": "2026-12-28T09:04:46.000Z",
         "lastUpdatedAt": "2026-12-28T12:15:48.000Z",
         "image": {
@@ -6904,7 +7023,7 @@
           "copies-not-counted",
           "single-owner"
         ],
-        "score": 3.41,
+        "score": 3.36,
         "firstSeenAt": "2026-12-28T08:57:00.000Z",
         "lastUpdatedAt": "2026-12-28T11:49:48.000Z",
         "image": {
@@ -6963,7 +7082,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.39,
+        "score": 3.34,
         "firstSeenAt": "2026-12-28T06:33:03.000Z",
         "lastUpdatedAt": "2026-12-28T11:34:46.000Z",
         "image": {
@@ -7022,7 +7141,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.32,
+        "score": 3.27,
         "firstSeenAt": "2026-12-28T10:38:53.000Z",
         "lastUpdatedAt": "2026-12-28T10:38:53.000Z",
         "sources": [
@@ -7059,7 +7178,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.31,
+        "score": 3.26,
         "firstSeenAt": "2026-12-28T08:14:54.000Z",
         "lastUpdatedAt": "2026-12-28T10:36:29.000Z",
         "image": {
@@ -7117,7 +7236,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.24,
+        "score": 3.19,
         "firstSeenAt": "2026-12-28T06:03:22.000Z",
         "lastUpdatedAt": "2026-12-28T09:45:29.000Z",
         "image": {
@@ -7176,7 +7295,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.13,
+        "score": 3.08,
         "firstSeenAt": "2026-12-28T05:50:17.000Z",
         "lastUpdatedAt": "2026-12-28T08:26:55.000Z",
         "image": {
@@ -7235,7 +7354,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.1,
+        "score": 3.05,
         "firstSeenAt": "2026-12-28T08:03:00.000Z",
         "lastUpdatedAt": "2026-12-28T08:03:00.000Z",
         "image": {
@@ -7279,7 +7398,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.07,
+        "score": 3.01,
         "firstSeenAt": "2026-12-28T07:38:05.000Z",
         "lastUpdatedAt": "2026-12-28T07:38:05.000Z",
         "image": {
@@ -7323,7 +7442,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.06,
+        "score": 3.01,
         "firstSeenAt": "2026-12-28T06:46:28.000Z",
         "lastUpdatedAt": "2026-12-28T07:35:52.000Z",
         "image": {
@@ -7381,7 +7500,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.06,
+        "score": 3.01,
         "firstSeenAt": "2026-12-28T07:34:39.000Z",
         "lastUpdatedAt": "2026-12-28T07:34:39.000Z",
         "image": {
@@ -7418,69 +7537,6 @@
         ]
       },
       {
-        "storyId": "a9c2951267a5d4dd",
-        "language": "tr",
-        "label": "single-source",
-        "developing": false,
-        "reasons": [
-          "single-owner"
-        ],
-        "score": 3.06,
-        "firstSeenAt": "2026-12-28T06:37:20.000Z",
-        "lastUpdatedAt": "2026-12-28T07:34:23.000Z",
-        "image": {
-          "url": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/zerrin-ozerrrjpg-LF9f8NcbIUO0VyMMw7mghg.jpg",
-          "sourceId": "sozcu-magazin",
-          "sourceName": "Sözcü Magazin",
-          "articleUrl": "https://www.sozcu.com.tr/6-ayda-iki-ablasini-kaybeden-zerrin-ozer-yokluklarina-alisamadi-p394283"
-        },
-        "sources": [
-          {
-            "id": "haberler-magazin",
-            "name": "Haberler.com Magazin",
-            "camp": "specialist",
-            "tier": "low",
-            "confirms": false
-          },
-          {
-            "id": "sozcu-magazin",
-            "name": "Sözcü Magazin",
-            "camp": "opposition",
-            "tier": "partisan",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-28T06:37:20.000Z",
-            "sourceId": "haberler-magazin"
-          },
-          {
-            "kind": "outlet-joined",
-            "at": "2026-12-28T07:34:23.000Z",
-            "sourceId": "sozcu-magazin"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "haberler-magazin",
-            "url": "https://www.haberler.com/haberler/zerrin-ozerden-iki-abla-acisina-yurek-burkan-20567615-haberi/",
-            "title": "Zerrin Özer'den iki abla acısına yürek burkan sözler! Kendini böyle teselli ediyor",
-            "summary": "Bu yıl ablaları Tülay Özer ve Nilgün Özer'i kaybeden usta sanatçı Zerrin Özer, verdiği röportajda yokluk acısını, şöhretin bedelini ve üzerinde çalıştığı yeni şarkıyı anlattı.",
-            "publishedAt": "2026-12-28T06:37:20.000Z"
-          },
-          {
-            "sourceId": "sozcu-magazin",
-            "url": "https://www.sozcu.com.tr/6-ayda-iki-ablasini-kaybeden-zerrin-ozer-yokluklarina-alisamadi-p394283",
-            "title": "6 ayda iki ablasını kaybeden Zerrin Özer yokluklarına alışamadı",
-            "summary": "Ünlü sanatçı Zerrin Özer, bu yıl altı ay arayla iki ablasını kaybetmenin acısını yaşıyor. Sabah Gazetesi'nden Tuba Kalçı...",
-            "publishedAt": "2026-12-28T07:34:23.000Z",
-            "imageUrl": "https://sozcu01.sozcucdn.com/sozcu/production/uploads/images/2026/12/zerrin-ozerrrjpg-LF9f8NcbIUO0VyMMw7mghg.jpg"
-          }
-        ]
-      },
-      {
         "storyId": "96646580f3407a5d",
         "language": "en",
         "label": "single-source",
@@ -7488,7 +7544,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.01,
+        "score": 2.96,
         "firstSeenAt": "2026-12-28T07:00:12.000Z",
         "lastUpdatedAt": "2026-12-28T07:00:12.000Z",
         "sources": [
@@ -7526,7 +7582,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3,
+        "score": 2.95,
         "firstSeenAt": "2026-12-28T06:53:28.000Z",
         "lastUpdatedAt": "2026-12-28T06:53:28.000Z",
         "image": {
@@ -7570,7 +7626,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 2.98,
+        "score": 2.93,
         "firstSeenAt": "2026-12-28T06:39:18.000Z",
         "lastUpdatedAt": "2026-12-28T06:39:18.000Z",
         "image": {
@@ -7618,7 +7674,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 12.62,
+        "score": 12.56,
         "firstSeenAt": "2026-12-28T13:37:18.000Z",
         "lastUpdatedAt": "2026-12-28T14:14:23.000Z",
         "image": {
@@ -7743,9 +7799,9 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 10.91,
+        "score": 10.94,
         "firstSeenAt": "2026-12-28T15:41:46.000Z",
-        "lastUpdatedAt": "2026-12-28T17:46:00.000Z",
+        "lastUpdatedAt": "2026-12-28T18:47:07.000Z",
         "image": {
           "url": "https://media.cumhuriyet.com.tr/Archive/350464e9-357c-4088-b1e8-5a1308f8bd8f.jpg",
           "sourceId": "cumhuriyet",
@@ -7768,18 +7824,18 @@
             "confirms": true
           },
           {
-            "id": "haberturk",
-            "name": "Habertürk",
-            "camp": "mainstream",
-            "tier": "established",
-            "confirms": true
-          },
-          {
             "id": "onedio",
             "name": "Onedio",
             "camp": "specialist",
             "tier": "low",
             "confirms": false
+          },
+          {
+            "id": "haberturk",
+            "name": "Habertürk",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
           }
         ],
         "timeline": [
@@ -7801,7 +7857,7 @@
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-28T16:36:22.000Z",
+            "at": "2026-12-28T17:30:50.000Z",
             "sourceId": "haberturk"
           }
         ],
@@ -7820,14 +7876,6 @@
             "summary": "Galatasaray Çağdaş Faktoring, tribün olayları nedeniyle ertelenen Kadınlar Türkiye Kupası finalinde karşılaştığı Fenerbahçe Tarfin'i 55-51 mağlup ederek şampiyon oldu.",
             "publishedAt": "2026-12-28T15:44:00.000Z",
             "imageUrl": "https://media.cumhuriyet.com.tr/Archive/350464e9-357c-4088-b1e8-5a1308f8bd8f.jpg"
-          },
-          {
-            "sourceId": "haberturk",
-            "url": "https://www.haberturk.com/spor/canli-galatasaray-cagdas-faktoring-fenerbahce-tarfin-canli-izle-galatasaray-fenerbahce-neden-ertelendi-saat-kacta-ve-hangi-kanalda-ht-spor-canli-yayin-3938389",
-            "title": "Türkiye Kupası Galatasaray'ın!",
-            "summary": "Galatasaray Çağdaş Faktoring, Halkbank Kadınlar Basketbol Türkiye Kupası finalinde ezeli rakibi Fenerbahçe Tarfin'i 55-51 yenerek şampiyon oldu. Sarı-kırmızılılar kupayı 12. kez müzesine götürdü. Dev final, Kocaeli'de dün çıkan saha olayları ve parkeye atılan yanıcı maddeler nedeniyle Galatasaray 42-35 öndeyken üçüncü çeyreğin bitimine 1 dakika 42 saniye kala yarıda kalıp ertelenmişti.",
-            "publishedAt": "2026-12-28T16:36:22.000Z",
-            "imageUrl": "https://im.haberturk.com/l/2026/12/28/ver1798475740/3938389/jpg/1920x1080"
           },
           {
             "sourceId": "onedio",
@@ -7852,6 +7900,14 @@
             "summary": "Galatasaray Çağdaş Faktoring Başantrenörü Ekrem Memnun, Fenerbahçe Tarfin'i mağlup ederek Kadınlar Türkiye Kupası şampiyonu olmalarının ardından açıklamalarda bulundu.",
             "publishedAt": "2026-12-28T17:46:00.000Z",
             "imageUrl": "https://media.cumhuriyet.com.tr/Archive/96ee4070-b81d-443a-bb8f-dcc64fe22568.jpg"
+          },
+          {
+            "sourceId": "haberturk",
+            "url": "https://www.haberturk.com/spor/galatasaray-cagdas-faktoring-55-fenerbahce-tarfin-51-mac-sonucu-halkbank-kadinlar-basketbol-turkiye-3938389",
+            "title": "Türkiye Kupası Galatasaray'ın!",
+            "summary": "Galatasaray Çağdaş Faktoring, Halkbank Kadınlar Basketbol Türkiye Kupası finalinde ezeli rakibi Fenerbahçe Tarfin'i 55-51 yenerek şampiyon oldu. Sarı-kırmızılılar kupayı 12. kez müzesine götürdü. Dev final, Kocaeli'de dün çıkan saha olayları ve parkeye atılan yanıcı maddeler nedeniyle Galatasaray 42-35 öndeyken üçüncü çeyreğin bitimine 1 dakika 42 saniye kala yarıda kalıp ertelenmişti.",
+            "publishedAt": "2026-12-28T18:47:07.000Z",
+            "imageUrl": "https://im.haberturk.com/l/2026/12/28/ver1798475740/3938389/jpg/1920x1080"
           }
         ]
       },
@@ -7864,7 +7920,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 10.65,
+        "score": 10.6,
         "firstSeenAt": "2026-12-28T12:43:59.000Z",
         "lastUpdatedAt": "2026-12-28T14:39:00.000Z",
         "image": {
@@ -7953,7 +8009,7 @@
         "reasons": [
           "independent-sources"
         ],
-        "score": 8.97,
+        "score": 8.92,
         "firstSeenAt": "2026-12-28T17:40:29.000Z",
         "lastUpdatedAt": "2026-12-28T18:30:00.000Z",
         "image": {
@@ -8025,7 +8081,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.8,
+        "score": 8.74,
         "firstSeenAt": "2026-12-28T08:03:13.000Z",
         "lastUpdatedAt": "2026-12-28T16:23:50.000Z",
         "image": {
@@ -8125,7 +8181,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 8.44,
+        "score": 8.39,
         "firstSeenAt": "2026-12-28T10:16:16.000Z",
         "lastUpdatedAt": "2026-12-28T12:09:00.000Z",
         "image": {
@@ -8187,6 +8243,50 @@
         ]
       },
       {
+        "storyId": "a3abbaf44218eb26",
+        "language": "en",
+        "label": "single-source",
+        "developing": true,
+        "reasons": [
+          "single-owner"
+        ],
+        "score": 4,
+        "firstSeenAt": "2026-12-28T19:28:02.250Z",
+        "lastUpdatedAt": "2026-12-28T19:28:02.250Z",
+        "image": {
+          "url": "https://ichef.bbci.co.uk/images/ic/240x135/p0n3mq8q.jpg",
+          "sourceId": "bbc-sport-football",
+          "sourceName": "BBC Sport",
+          "articleUrl": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live?at_medium=RSS&at_campaign=rss"
+        },
+        "sources": [
+          {
+            "id": "bbc-sport-football",
+            "name": "BBC Sport",
+            "camp": "international",
+            "tier": "established",
+            "confirms": true
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "first-reported",
+            "at": "2026-12-28T19:28:02.250Z",
+            "sourceId": "bbc-sport-football"
+          }
+        ],
+        "articles": [
+          {
+            "sourceId": "bbc-sport-football",
+            "url": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live?at_medium=RSS&at_campaign=rss",
+            "title": "Monday Night Club",
+            "summary": "Mark Chapman is joined by Chris Sutton, Stephen Warnock and Adam Crafton.",
+            "publishedAt": "2026-12-28T19:28:02.250Z",
+            "imageUrl": "https://ichef.bbci.co.uk/images/ic/240x135/p0n3mq8q.jpg"
+          }
+        ]
+      },
+      {
         "storyId": "5e759d7b239cf287",
         "language": "en",
         "label": "single-source",
@@ -8194,7 +8294,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.93,
+        "score": 3.88,
         "firstSeenAt": "2026-12-28T18:00:26.000Z",
         "lastUpdatedAt": "2026-12-28T18:00:26.000Z",
         "sources": [
@@ -8228,11 +8328,11 @@
         "storyId": "8c6bb6e4b7bff202",
         "language": "en",
         "label": "single-source",
-        "developing": true,
+        "developing": false,
         "reasons": [
           "single-owner"
         ],
-        "score": 3.92,
+        "score": 3.87,
         "firstSeenAt": "2026-12-28T17:54:04.000Z",
         "lastUpdatedAt": "2026-12-28T17:54:04.000Z",
         "sources": [
@@ -8266,11 +8366,11 @@
         "storyId": "cd4a51461c8f9477",
         "language": "en",
         "label": "single-source",
-        "developing": true,
+        "developing": false,
         "reasons": [
           "single-owner"
         ],
-        "score": 3.91,
+        "score": 3.86,
         "firstSeenAt": "2026-12-28T17:49:00.000Z",
         "lastUpdatedAt": "2026-12-28T17:49:00.000Z",
         "image": {
@@ -8310,11 +8410,11 @@
         "storyId": "d0142dcaa75de8f8",
         "language": "en",
         "label": "single-source",
-        "developing": true,
+        "developing": false,
         "reasons": [
           "single-owner"
         ],
-        "score": 3.91,
+        "score": 3.86,
         "firstSeenAt": "2026-12-28T17:48:00.000Z",
         "lastUpdatedAt": "2026-12-28T17:48:00.000Z",
         "image": {
@@ -8354,11 +8454,11 @@
         "storyId": "cb7779b96c0b36f1",
         "language": "en",
         "label": "single-source",
-        "developing": true,
+        "developing": false,
         "reasons": [
           "single-owner"
         ],
-        "score": 3.91,
+        "score": 3.86,
         "firstSeenAt": "2026-12-28T17:45:00.000Z",
         "lastUpdatedAt": "2026-12-28T17:45:00.000Z",
         "image": {
@@ -8393,50 +8493,6 @@
             "imageUrl": "https://e2.365dm.com/26/08/1920x1080/skysports-nottingham-forest_7331923.jpg?20260826154014"
           }
         ]
-      },
-      {
-        "storyId": "3b96ce4782c99813",
-        "language": "en",
-        "label": "single-source",
-        "developing": true,
-        "reasons": [
-          "single-owner"
-        ],
-        "score": 3.88,
-        "firstSeenAt": "2026-12-28T17:25:57.000Z",
-        "lastUpdatedAt": "2026-12-28T17:25:57.000Z",
-        "image": {
-          "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/359b/live/42006d70-02e4-11f2-93fb-ad5532332e86.jpg",
-          "sourceId": "bbc-sport-football",
-          "sourceName": "BBC Sport",
-          "articleUrl": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss"
-        },
-        "sources": [
-          {
-            "id": "bbc-sport-football",
-            "name": "BBC Sport",
-            "camp": "international",
-            "tier": "established",
-            "confirms": true
-          }
-        ],
-        "timeline": [
-          {
-            "kind": "first-reported",
-            "at": "2026-12-28T17:25:57.000Z",
-            "sourceId": "bbc-sport-football"
-          }
-        ],
-        "articles": [
-          {
-            "sourceId": "bbc-sport-football",
-            "url": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
-            "title": "Man Utd transfer stance could open door to Amad exit",
-            "summary": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
-            "publishedAt": "2026-12-28T17:25:57.000Z",
-            "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/359b/live/42006d70-02e4-11f2-93fb-ad5532332e86.jpg"
-          }
-        ]
       }
     ],
     "abroad": [
@@ -8450,9 +8506,9 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 14.99,
+        "score": 14.95,
         "firstSeenAt": "2026-12-28T15:50:03.000Z",
-        "lastUpdatedAt": "2026-12-28T18:46:48.000Z",
+        "lastUpdatedAt": "2026-12-28T18:52:23.000Z",
         "image": {
           "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b328a74640bbb504c811203.jpg",
           "sourceId": "hurriyet",
@@ -8544,7 +8600,7 @@
           },
           {
             "kind": "outlet-joined",
-            "at": "2026-12-28T18:45:13.000Z",
+            "at": "2026-12-28T18:52:23.000Z",
             "sourceId": "haberturk"
           }
         ],
@@ -8612,14 +8668,6 @@
             "publishedAt": "2026-12-28T18:22:42.000Z"
           },
           {
-            "sourceId": "haberturk",
-            "url": "https://www.haberturk.com/spor/arda-guler-e-globe-soccer-awards-ta-maradona-ve-en-iyi-gol-odulu-3938490",
-            "title": "Arda Güler'e 'Maradona' ve 'En iyi gol' ödülü!",
-            "summary": "Real Madrid forması giyen milli futbolcu Arda Güler, futbolun en prestijli ödül törenlerinden biri olarak kabul edilen 'Globe Soccer Awards' gecesinde iki ödüle birden layık görüldü. 21 yaşındaki yıldızın Elche'ye yaklaşık 70 metreden attığı gol, İspanya LaLiga'da yılın en iyi golü seçildi. Arda ayrıca, törende Diego Armando Maradona Ödülü'nün de sahibi oldu.",
-            "publishedAt": "2026-12-28T18:45:13.000Z",
-            "imageUrl": "https://im.haberturk.com/l/2026/12/28/ver1798483397/3938490/jpg/1920x1080"
-          },
-          {
             "sourceId": "haberler-magazin",
             "url": "https://www.haberler.com/spor/arda-guleri-yine-yalniz-birakmayan-duru-nayman-20570249-haberi/",
             "title": "Arda Güler'i yine yalnız bırakmayan Duru Nayman güzelliğiyle göz kamaştırdı",
@@ -8627,6 +8675,14 @@
             "publishedAt": "2026-12-28T18:46:48.000Z",
             "copyOf": "90864de6c2f69091",
             "imageUrl": "https://foto.haberler.com/haber/2026/12/28/arda-guleri-yine-yalniz-birakmayan-duru-nayman_1119b99482_amp.jpg"
+          },
+          {
+            "sourceId": "haberturk",
+            "url": "https://www.haberturk.com/spor/arda-guler-e-globe-soccer-awards-ta-maradona-ve-en-iyi-gol-odulu-3938490",
+            "title": "Arda Güler'e 'Maradona' ve 'En iyi gol' ödülü!",
+            "summary": "Real Madrid forması giyen milli futbolcu Arda Güler, futbolun en prestijli ödül törenlerinden biri olarak kabul edilen 'Globe Soccer Awards' gecesinde iki ödüle birden layık görüldü. 21 yaşındaki yıldızın Elche'ye yaklaşık 70 metreden attığı gol, İspanya LaLiga'da yılın en iyi golü seçildi. Arda ayrıca, törende Diego Armando Maradona Ödülü'nün de sahibi oldu.",
+            "publishedAt": "2026-12-28T18:52:23.000Z",
+            "imageUrl": "https://im.haberturk.com/l/2026/12/28/ver1798483397/3938490/jpg/1920x1080"
           }
         ],
         "people": [
@@ -8642,7 +8698,7 @@
           "independent-sources",
           "cross-camp"
         ],
-        "score": 10.65,
+        "score": 10.6,
         "firstSeenAt": "2026-12-28T12:43:59.000Z",
         "lastUpdatedAt": "2026-12-28T14:39:00.000Z",
         "image": {
@@ -8729,14 +8785,15 @@
       {
         "storyId": "5d4332f290159fe4",
         "language": "tr",
-        "label": "single-source",
-        "developing": false,
+        "label": "confirmed",
+        "developing": true,
         "reasons": [
-          "single-owner"
+          "independent-sources",
+          "cross-camp"
         ],
-        "score": 3.85,
+        "score": 8.96,
         "firstSeenAt": "2026-12-28T16:24:54.000Z",
-        "lastUpdatedAt": "2026-12-28T17:05:00.000Z",
+        "lastUpdatedAt": "2026-12-28T18:59:50.000Z",
         "image": {
           "url": "https://media.cumhuriyet.com.tr/Archive/171d8645-6878-4a65-88f9-872ef1ab183f.jpg",
           "sourceId": "cumhuriyet",
@@ -8757,6 +8814,13 @@
             "camp": "opposition",
             "tier": "established",
             "confirms": true
+          },
+          {
+            "id": "haberturk",
+            "name": "Habertürk",
+            "camp": "mainstream",
+            "tier": "established",
+            "confirms": true
           }
         ],
         "timeline": [
@@ -8769,6 +8833,17 @@
             "kind": "outlet-joined",
             "at": "2026-12-28T16:59:00.000Z",
             "sourceId": "cumhuriyet"
+          },
+          {
+            "kind": "outlet-joined",
+            "at": "2026-12-28T18:59:50.000Z",
+            "sourceId": "haberturk"
+          },
+          {
+            "kind": "label-changed",
+            "at": "2026-12-28T18:59:50.000Z",
+            "from": "single-source",
+            "to": "confirmed"
           }
         ],
         "articles": [
@@ -8795,6 +8870,22 @@
             "summary": "Real Madrid forması giyen Fransız futbolcu Kylian Mbappe, 2026 Globe Soccer Awards töreninde Portekizli oyuncu Cristiano Ronaldo hakkında konuştu.",
             "publishedAt": "2026-12-28T17:05:00.000Z",
             "imageUrl": "https://media.cumhuriyet.com.tr/Archive/8346d2ad-621c-48f9-af87-d64d5ec120ad.jpg"
+          },
+          {
+            "sourceId": "onedio",
+            "url": "https://onedio.com/haber/cristiano-ronaldo-dunya-liderlerine-seslendi-futbolu-biraktiktan-sonra-ne-yapmak-istedigini-anlatti-1406361",
+            "title": "Cristiano Ronaldo Dünya Liderlerine Seslendi, Futbolu Bıraktıktan Sonra Ne Yapmak İstediğini Anlattı",
+            "summary": "Cristiano Ronaldo, Dubai'deki Globe Soccer Awards 2026'da 'The Greatest' ödülünü aldıktan sonra dünya liderlerine savaşı durdurma çağrısı yaptı. 41 yaşındaki Portekizli futbolcu, futbolu ne zaman bırakacağına henüz karar vermediğini söyledi. Ronaldo, futbol sonrası için ise sinemanın adını verdi.",
+            "publishedAt": "2026-12-28T18:51:38.000Z",
+            "imageUrl": "https://img-s1.onedio.com/id-6b32afa1e071219a9e318776/rev-0/w-1200/h-675/f-jpg/s-ad481a9e227bfa1a81ec753725b982a7ccfcdac5.jpg"
+          },
+          {
+            "sourceId": "haberturk",
+            "url": "https://www.haberturk.com/spor/cristiano-ronaldo-dan-arda-guler-e-buyuk-ovgu-3938493",
+            "title": "Ronaldo'dan Arda'ya büyük övgü!",
+            "summary": "Dünya futbolunun efsane ismi Cristiano Ronaldo, Globe Soccer Awards töreninde milli futbolcu Arda Güler hakında övgü dolu ifadeler kullandı. Portekizli golcü, \"Lamine Yamal, Arda Güler, Felix ve Mbappe ise şimdiki çocukların takip edip örnek aldığı büyük yıldızlar olacak\" dedi.",
+            "publishedAt": "2026-12-28T18:59:50.000Z",
+            "imageUrl": "https://im.haberturk.com/l/2026/12/28/ver1798484388/3938493/jpg/1920x1080"
           }
         ],
         "people": [
@@ -8809,7 +8900,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.5,
+        "score": 3.45,
         "firstSeenAt": "2026-12-28T12:52:00.000Z",
         "lastUpdatedAt": "2026-12-28T12:52:00.000Z",
         "image": {
@@ -8856,7 +8947,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 3.02,
+        "score": 2.97,
         "firstSeenAt": "2026-12-28T07:04:29.000Z",
         "lastUpdatedAt": "2026-12-28T07:04:29.000Z",
         "sources": [
@@ -8896,7 +8987,7 @@
         "reasons": [
           "single-owner"
         ],
-        "score": 1.7,
+        "score": 1.65,
         "firstSeenAt": "2026-12-28T15:14:51.000Z",
         "lastUpdatedAt": "2026-12-28T15:14:51.000Z",
         "image": {
