@@ -87,18 +87,18 @@
               "source": "Akın Gürlek, Justice Minister"
             }
           ],
-          "terms": [
-            {
-              "term": "bonded warehouses",
-              "note": "Customs-controlled stores where imported goods wait, duty unpaid, until they are cleared or sent on."
-            }
-          ],
           "place": {
             "name": "Mersin",
             "lat": 36.81,
             "lon": 34.64,
             "region": "Mersin, Türkiye"
-          }
+          },
+          "terms": [
+            {
+              "term": "bonded warehouses",
+              "note": "Customs-controlled stores where imported goods wait, duty unpaid, until they are cleared or sent on."
+            }
+          ]
         },
         "tr": {
           "shortTitle": "Mersin’de 903 ton arek cevizi",
@@ -175,18 +175,18 @@
               "source": "Adalet Bakanı Akın Gürlek"
             }
           ],
-          "terms": [
-            {
-              "term": "antrepo",
-              "note": "Gümrük denetimindeki depo; ithal mallar vergisi ödenmeden, gümrükten çekilene ya da başka yere gönderilene kadar burada bekler."
-            }
-          ],
           "place": {
             "name": "Mersin",
             "lat": 36.81,
             "lon": 34.64,
             "region": "Mersin, Türkiye"
-          }
+          },
+          "terms": [
+            {
+              "term": "antrepo",
+              "note": "Gümrük denetimindeki depo; ithal mallar vergisi ödenmeden, gümrükten çekilene ya da başka yere gönderilene kadar burada bekler."
+            }
+          ]
         }
       },
       "timeline": [
@@ -217,6 +217,12 @@
           "sourceId": "dw-turkce"
         }
       ],
+      "image": {
+        "url": "https://images.ntv.com.tr/images/69fd038fce3eb91b24a1d710-696463.webp?format=webp&width=1200&height=630",
+        "sourceId": "ntv",
+        "sourceName": "NTV",
+        "articleUrl": "https://www.ntv.com.tr/turkiye/bakan-gurlek-903-ton-arek-cevizi-ele-gecirildi-5-supheli-tutuklandi-1757603"
+      },
       "sources": [
         {
           "sourceId": "sozcu",
@@ -244,12 +250,6 @@
           "confirms": true
         }
       ],
-      "image": {
-        "url": "https://images.ntv.com.tr/images/69fd038fce3eb91b24a1d710-696463.webp",
-        "sourceId": "ntv",
-        "sourceName": "NTV",
-        "articleUrl": "https://www.ntv.com.tr/turkiye/bakan-gurlek-903-ton-arek-cevizi-ele-gecirildi-5-supheli-tutuklandi-1757603"
-      },
       "publishedAt": "2026-12-28T22:30:00+03:00",
       "updatedAt": "2026-12-28T22:30:00+03:00"
     },
@@ -447,6 +447,12 @@
           "sourceId": "haberturk"
         }
       ],
+      "image": {
+        "url": "https://geoim.bloomberght.com/l/2026/12/28/ver1798442122/3799024/jpg/1280x720",
+        "sourceId": "bloomberg-ht",
+        "sourceName": "Bloomberg HT",
+        "articleUrl": "https://www.bloomberght.com/ekk-toplandi-3799024"
+      },
       "sources": [
         {
           "sourceId": "aa-ekonomi",
@@ -469,12 +475,6 @@
           "confirms": true
         }
       ],
-      "image": {
-        "url": "https://geoim.bloomberght.com/l/2026/12/28/ver1798442122/3799024/jpg/1280x720",
-        "sourceId": "bloomberg-ht",
-        "sourceName": "Bloomberg HT",
-        "articleUrl": "https://www.bloomberght.com/ekk-toplandi-3799024"
-      },
       "publishedAt": "2026-12-28T22:30:00+03:00",
       "updatedAt": "2026-12-28T22:30:00+03:00"
     },
@@ -662,6 +662,12 @@
           "to": "confirmed"
         }
       ],
+      "image": {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2248538911-1152x648.jpg",
+        "sourceId": "ars-technica",
+        "sourceName": "Ars Technica",
+        "articleUrl": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"
+      },
       "sources": [
         {
           "sourceId": "ars-technica",
@@ -674,12 +680,6 @@
           "confirms": true
         }
       ],
-      "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2248538911-1152x648.jpg",
-        "sourceId": "ars-technica",
-        "sourceName": "Ars Technica",
-        "articleUrl": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"
-      },
       "publishedAt": "2026-12-28T22:30:00+03:00",
       "updatedAt": "2026-12-28T22:30:00+03:00"
     },
@@ -755,6 +755,13 @@
               "source": "TechCrunch"
             }
           ],
+          "keyNumber": {
+            "label": "Energy storage installed in a year",
+            "unit": "GWh",
+            "before": 500,
+            "after": 640,
+            "source": "Benchmark Minerals (2026), BloombergNEF (2027)"
+          },
           "terms": [
             {
               "term": "gigawatt-hours",
@@ -764,14 +771,7 @@
               "term": "flow battery",
               "note": "A battery that keeps its active chemicals dissolved in liquid tanks and pumps them through a cell to make power."
             }
-          ],
-          "keyNumber": {
-            "label": "Energy storage installed in a year",
-            "unit": "GWh",
-            "before": 500,
-            "after": 640,
-            "source": "Benchmark Minerals (2026), BloombergNEF (2027)"
-          }
+          ]
         },
         "tr": {
           "shortTitle": "Enerji depolama 640 GWh yolunda",
@@ -838,6 +838,13 @@
               "source": "TechCrunch"
             }
           ],
+          "keyNumber": {
+            "label": "Bir yılda kurulan enerji depolama",
+            "unit": "GWh",
+            "before": 500,
+            "after": 640,
+            "source": "Benchmark Minerals (2026), BloombergNEF (2027)"
+          },
           "terms": [
             {
               "term": "gigavatsaat",
@@ -847,14 +854,7 @@
               "term": "akışlı pil",
               "note": "Etkin kimyasalları sıvı tanklarda tutan ve bunları bir hücreden pompalayarak elektrik üreten pil (flow battery)."
             }
-          ],
-          "keyNumber": {
-            "label": "Bir yılda kurulan enerji depolama",
-            "unit": "GWh",
-            "before": 500,
-            "after": 640,
-            "source": "Benchmark Minerals (2026), BloombergNEF (2027)"
-          }
+          ]
         }
       },
       "timeline": [
@@ -885,7 +885,6 @@
         "en": {
           "shortTitle": "Putin admits missile over Finland",
           "title": "Putin blames ‘malfunction’ for missile Finland shot down, accepts responsibility",
-          "news": "Putin told Finland’s president that the missile shot down on 23 December was Russian and strayed in through a “technical malfunction”.",
           "summary": {
             "what": "Vladimir Putin told Finnish President Alexander Stubb that the cruise missile Finland downed last week was Russian and entered its airspace through a technical malfunction.",
             "why": "It is the first time Moscow has owned up to the missile, which Finnish investigators say was a Kh-101; NATO and the EU had condemned the incursion.",
@@ -959,6 +958,7 @@
               "source": "France 24"
             }
           ],
+          "news": "Putin told Finland’s president that the missile shot down on 23 December was Russian and strayed in through a “technical malfunction”.",
           "terms": [
             {
               "term": "cruise missile",
@@ -969,7 +969,6 @@
         "tr": {
           "shortTitle": "Putin Finlandiya füzesini kabul etti",
           "title": "Putin, Finlandiya’nın düşürdüğü füze için “teknik arıza” dedi, sorumluluğu kabul etti",
-          "news": "Putin, Finlandiya Cumhurbaşkanı’na 23 Aralık’ta düşürülen füzenin Rus füzesi olduğunu ve “teknik arıza” nedeniyle sınırı geçtiğini söyledi.",
           "summary": {
             "what": "Vladimir Putin, Finlandiya Cumhurbaşkanı Alexander Stubb’a geçen hafta düşürülen seyir füzesinin Rus füzesi olduğunu ve teknik arıza nedeniyle hava sahasına girdiğini söyledi.",
             "why": "Moskova füzeyi ilk kez üstlendi; Finli müfettişlere göre füze bir Kh-101’di. NATO ve AB ihlali kınamıştı.",
@@ -1044,6 +1043,7 @@
               "source": "France 24"
             }
           ],
+          "news": "Putin, Finlandiya Cumhurbaşkanı’na 23 Aralık’ta düşürülen füzenin Rus füzesi olduğunu ve “teknik arıza” nedeniyle sınırı geçtiğini söyledi.",
           "terms": [
             {
               "term": "seyir füzesi",
@@ -1075,6 +1075,12 @@
           "sourceId": "al-jazeera"
         }
       ],
+      "image": {
+        "url": "https://s.france24.com/media/display/01b8e664-02d7-11f2-90d3-dda51d11c6f2/w:1024/p:16x9/AP26360413175685.jpg",
+        "sourceId": "france-24",
+        "sourceName": "France 24",
+        "articleUrl": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says"
+      },
       "sources": [
         {
           "sourceId": "france-24",
@@ -1092,12 +1098,6 @@
           "confirms": true
         }
       ],
-      "image": {
-        "url": "https://s.france24.com/media/display/01b8e664-02d7-11f2-90d3-dda51d11c6f2/w:1024/p:16x9/AP26360413175685.jpg",
-        "sourceId": "france-24",
-        "sourceName": "France 24",
-        "articleUrl": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says"
-      },
       "publishedAt": "2026-12-28T22:30:00+03:00",
       "updatedAt": "2026-12-28T22:30:00+03:00"
     },
@@ -1112,7 +1112,6 @@
         "en": {
           "shortTitle": "Strikes cut Kyiv power before truce",
           "title": "Russian strikes kill four and cut Kyiv’s power before New Year truce",
-          "news": "Overnight strikes killed at least four and cut power in Kyiv; Zelensky says Russia is readying a strike of up to 70 missiles before the next truce.",
           "summary": {
             "what": "Russian drone and air strikes killed at least four people in Ukraine overnight into Monday and caused power cuts in Kyiv, Euronews and France 24 reported.",
             "why": "Zelensky says intelligence shows Russia preparing “a new massive strike” of around 70 missiles this week, days before the second holiday truce.",
@@ -1180,12 +1179,12 @@
               "value": "3,300+",
               "source": "UN via Al Jazeera"
             }
-          ]
+          ],
+          "news": "Overnight strikes killed at least four and cut power in Kyiv; Zelensky says Russia is readying a strike of up to 70 missiles before the next truce."
         },
         "tr": {
           "shortTitle": "Saldırılar Kiev’i elektriksiz bıraktı",
           "title": "Rus saldırıları yılbaşı ateşkesi öncesi 4 can aldı, Kiev elektriksiz kaldı",
-          "news": "Gece saldırılarında en az 4 kişi öldü, Kiev’de elektrik kesildi; Zelenski, Rusya’nın bir sonraki ateşkesten önce 70 füzelik saldırı hazırladığını söyledi.",
           "summary": {
             "what": "Euronews ve France 24’e göre Rusya’nın pazartesiye bağlanan gece düzenlediği saldırılarda Ukrayna’da en az 4 kişi öldü, Kiev’de elektrik kesintileri yaşandı.",
             "why": "Zelenski, istihbarat bilgilerine göre Rusya’nın bu hafta, ikinci bayram ateşkesinden günler önce yaklaşık 70 füzelik “yeni bir büyük saldırı” hazırladığını söylüyor.",
@@ -1253,7 +1252,8 @@
               "value": "3.300+",
               "source": "Al Jazeera aracılığıyla BM"
             }
-          ]
+          ],
+          "news": "Gece saldırılarında en az 4 kişi öldü, Kiev’de elektrik kesildi; Zelenski, Rusya’nın bir sonraki ateşkesten önce 70 füzelik saldırı hazırladığını söyledi."
         }
       },
       "timeline": [
@@ -1279,6 +1279,12 @@
           "sourceId": "france-24"
         }
       ],
+      "image": {
+        "url": "https://s.france24.com/media/display/e14eaade-02dc-11f2-a311-dda51d11c6f2/w:1024/p:16x9/2026-12-28T090048Z-845741603-RC2VGPABZ0CK-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg",
+        "sourceId": "france-24",
+        "sourceName": "France 24",
+        "articleUrl": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
+      },
       "sources": [
         {
           "sourceId": "al-jazeera",
@@ -1296,12 +1302,6 @@
           "confirms": true
         }
       ],
-      "image": {
-        "url": "https://s.france24.com/media/display/e14eaade-02dc-11f2-a311-dda51d11c6f2/w:1024/p:16x9/2026-12-28T090048Z-845741603-RC2VGPABZ0CK-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg",
-        "sourceId": "france-24",
-        "sourceName": "France 24",
-        "articleUrl": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
-      },
       "publishedAt": "2026-12-28T22:30:00+03:00",
       "updatedAt": "2026-12-28T22:30:00+03:00"
     }
