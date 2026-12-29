@@ -200,6 +200,12 @@
           "sourceId": "sozcu"
         }
       ],
+      "image": {
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b32b0fe9a7be0d9c9faeea2.jpg",
+        "sourceId": "hurriyet",
+        "sourceName": "Hürriyet",
+        "articleUrl": "https://www.hurriyet.com.tr/gundem/icisleri-bakani-ciftciden-kimlik-karti-uyarisi-43430049"
+      },
       "sources": [
         {
           "sourceId": "hurriyet",
@@ -232,12 +238,6 @@
           "confirms": true
         }
       ],
-      "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b32b0fe9a7be0d9c9faeea2.jpg",
-        "sourceId": "hurriyet",
-        "sourceName": "Hürriyet",
-        "articleUrl": "https://www.hurriyet.com.tr/gundem/icisleri-bakani-ciftciden-kimlik-karti-uyarisi-43430049"
-      },
       "publishedAt": "2026-12-29T07:30:00+03:00",
       "updatedAt": "2026-12-29T07:30:00+03:00"
     },
@@ -430,6 +430,12 @@
           "sourceId": "sozcu"
         }
       ],
+      "image": {
+        "url": "https://media.cumhuriyet.com.tr/Archive/210c6096-bad6-4e2b-965f-5cf03ee58b13.jpg",
+        "sourceId": "cumhuriyet",
+        "sourceName": "Cumhuriyet",
+        "articleUrl": "https://www.cumhuriyet.com.tr/turkiye/resmi-gazete-de-yayimlandi-2027-yili-arabuluculuk-ucretleri-belli-oldu-2568805"
+      },
       "sources": [
         {
           "sourceId": "cumhuriyet",
@@ -447,12 +453,6 @@
           "confirms": true
         }
       ],
-      "image": {
-        "url": "https://media.cumhuriyet.com.tr/Archive/210c6096-bad6-4e2b-965f-5cf03ee58b13.jpg",
-        "sourceId": "cumhuriyet",
-        "sourceName": "Cumhuriyet",
-        "articleUrl": "https://www.cumhuriyet.com.tr/turkiye/resmi-gazete-de-yayimlandi-2027-yili-arabuluculuk-ucretleri-belli-oldu-2568805"
-      },
       "publishedAt": "2026-12-29T07:30:00+03:00",
       "updatedAt": "2026-12-29T07:30:00+03:00"
     },
@@ -648,6 +648,12 @@
           "sourceId": "euronews-tr"
         }
       ],
+      "image": {
+        "url": "https://images.ntv.com.tr/images/%C3%96mer%C3%87elik-222663(2).jpg",
+        "sourceId": "ntv",
+        "sourceName": "NTV",
+        "articleUrl": "https://www.ntv.com.tr/turkiye/abdnin-kubaya-saldirisi-omer-celik-ilkesel-olarak-karsisindayiz-1757661"
+      },
       "sources": [
         {
           "sourceId": "haberturk",
@@ -680,12 +686,6 @@
           "confirms": true
         }
       ],
-      "image": {
-        "url": "https://images.ntv.com.tr/images/%C3%96mer%C3%87elik-222663(2).jpg",
-        "sourceId": "ntv",
-        "sourceName": "NTV",
-        "articleUrl": "https://www.ntv.com.tr/turkiye/abdnin-kubaya-saldirisi-omer-celik-ilkesel-olarak-karsisindayiz-1757661"
-      },
       "publishedAt": "2026-12-29T07:30:00+03:00",
       "updatedAt": "2026-12-29T07:30:00+03:00"
     },
@@ -736,13 +736,6 @@
               ]
             }
           ],
-          "keyNumber": {
-            "label": "Security flaws found in December",
-            "unit": "flaws",
-            "before": 5400,
-            "after": 19000,
-            "source": "Epoch AI via TechCrunch"
-          },
           "facts": [
             {
               "label": "Flaws in US database, Jan–Nov",
@@ -765,6 +758,13 @@
               "source": "TechCrunch"
             }
           ],
+          "keyNumber": {
+            "label": "Security flaws found in December",
+            "unit": "flaws",
+            "before": 5400,
+            "after": 19000,
+            "source": "Epoch AI via TechCrunch"
+          },
           "terms": [
             {
               "term": "panic patching",
@@ -812,13 +812,6 @@
               ]
             }
           ],
-          "keyNumber": {
-            "label": "Aralıkta bulunan güvenlik açığı",
-            "unit": "açık",
-            "before": 5400,
-            "after": 19000,
-            "source": "TechCrunch aracılığıyla Epoch AI"
-          },
           "facts": [
             {
               "label": "ABD veritabanındaki açık, ocak–kasım",
@@ -841,6 +834,13 @@
               "source": "TechCrunch"
             }
           ],
+          "keyNumber": {
+            "label": "Aralıkta bulunan güvenlik açığı",
+            "unit": "açık",
+            "before": 5400,
+            "after": 19000,
+            "source": "TechCrunch aracılığıyla Epoch AI"
+          },
           "terms": [
             {
               "term": "junior",
@@ -1039,6 +1039,12 @@
           "sourceId": "ars-technica"
         }
       ],
+      "image": {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg",
+        "sourceId": "ars-technica",
+        "sourceName": "Ars Technica",
+        "articleUrl": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/"
+      },
       "sources": [
         {
           "sourceId": "ars-technica",
@@ -1046,12 +1052,6 @@
           "confirms": true
         }
       ],
-      "image": {
-        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg",
-        "sourceId": "ars-technica",
-        "sourceName": "Ars Technica",
-        "articleUrl": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/"
-      },
       "publishedAt": "2026-12-29T07:30:00+03:00",
       "updatedAt": "2026-12-29T07:30:00+03:00"
     },
@@ -1066,7 +1066,6 @@
         "en": {
           "shortTitle": "Cuba cuts ties with Washington",
           "title": "Cuba cuts diplomatic ties with the US as Trump signals more strikes",
-          "news": "Cuba has severed diplomatic ties with the US and halted migrant return flights; Trump says the US is ready to strike again.",
           "summary": {
             "what": "Cuba severed diplomatic relations with the US hours after the strike on Havana, suspended migrant return flights and called for urgent UN meetings, Wired reported.",
             "why": "It ends ties restored in July 2015; Trump says the US is ready for more attacks and “all options” are on the table.",
@@ -1145,12 +1144,12 @@
             "lat": 23.14,
             "lon": -82.35,
             "region": "Cuba"
-          }
+          },
+          "news": "Cuba has severed diplomatic ties with the US and halted migrant return flights; Trump says the US is ready to strike again."
         },
         "tr": {
           "shortTitle": "Küba ABD ile ilişkileri kesti",
           "title": "Küba ABD ile diplomatik ilişkilerini kesti, Trump yeni saldırı sinyali verdi",
-          "news": "Küba ABD ile diplomatik ilişkilerini kesti ve göçmen iade uçuşlarını durdurdu; Trump yeniden saldırmaya hazır olduklarını söyledi.",
           "summary": {
             "what": "Wired’a göre Küba, Havana’ya yapılan saldırıdan saatler sonra ABD ile diplomatik ilişkilerini kesti, göçmen iade uçuşlarını durdurdu ve BM’yi acil toplantıya çağırdı.",
             "why": "Temmuz 2015’te yeniden kurulan ilişkiler sona erdi; Trump yeni saldırılara hazır olduklarını ve “tüm seçeneklerin” masada olduğunu söylüyor.",
@@ -1230,7 +1229,8 @@
             "lat": 23.14,
             "lon": -82.35,
             "region": "Küba"
-          }
+          },
+          "news": "Küba ABD ile diplomatik ilişkilerini kesti ve göçmen iade uçuşlarını durdurdu; Trump yeniden saldırmaya hazır olduklarını söyledi."
         }
       },
       "timeline": [
@@ -1648,6 +1648,12 @@
           "to": "confirmed"
         }
       ],
+      "image": {
+        "url": "https://s.france24.com/media/display/39ac2aee-0300-11f2-94ef-c96e65c7c051/w:1024/p:16x9/1e6ffd39d0a1473af35ae1b1ec7af081fef9b039.jpg",
+        "sourceId": "france-24",
+        "sourceName": "France 24",
+        "articleUrl": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says"
+      },
       "sources": [
         {
           "sourceId": "al-jazeera",
@@ -1660,12 +1666,6 @@
           "confirms": true
         }
       ],
-      "image": {
-        "url": "https://s.france24.com/media/display/39ac2aee-0300-11f2-94ef-c96e65c7c051/w:1024/p:16x9/1e6ffd39d0a1473af35ae1b1ec7af081fef9b039.jpg",
-        "sourceId": "france-24",
-        "sourceName": "France 24",
-        "articleUrl": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says"
-      },
       "publishedAt": "2026-12-29T07:30:00+03:00",
       "updatedAt": "2026-12-29T07:30:00+03:00"
     }
@@ -1711,6 +1711,134 @@
           "question": "Hangi hayvanın hücreleri lazer ışığı yaydı?",
           "options": ["Papağan", "Neon tetra balığı", "Somon"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "euroleague-e2026-193",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "club",
+      "people": ["cedi-osman"],
+      "name": {
+        "en": "Fenerbahce Tarfin Istanbul",
+        "tr": "Fenerbahce Tarfin Istanbul"
+      },
+      "competition": {
+        "en": "Euroleague",
+        "tr": "EuroLeague"
+      },
+      "home": {
+        "name": "Fenerbahce Tarfin Istanbul",
+        "ours": true,
+        "team": "fenerbahce-tarfin-istanbul"
+      },
+      "away": {
+        "name": "Panathinaikos AKTOR Athens",
+        "ours": true,
+        "team": "panathinaikos-aktor-athens"
+      },
+      "startsAt": "2026-12-29T17:45:00.000Z",
+      "live": {
+        "source": "euroleague",
+        "ref": "E2026/193"
+      }
+    },
+    {
+      "id": "espn-401879186",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["ferdi-kadioglu"],
+      "name": {
+        "en": "Ferdi Kadıoğlu",
+        "tr": "Ferdi Kadıoğlu"
+      },
+      "competition": {
+        "en": "Premier League",
+        "tr": "Premier Lig"
+      },
+      "home": {
+        "name": "Tottenham Hotspur",
+        "short": "Spurs",
+        "ours": false,
+        "team": "tottenham-hotspur"
+      },
+      "away": {
+        "name": "Brighton & Hove Albion",
+        "short": "Brighton",
+        "ours": true,
+        "team": "brighton-hove-albion"
+      },
+      "startsAt": "2026-12-29T19:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/eng.1/401879186"
+      }
+    },
+    {
+      "id": "espn-401910218",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Sacramento Kings",
+        "short": "Kings",
+        "ours": false,
+        "team": "sacramento-kings"
+      },
+      "away": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "startsAt": "2026-12-30T03:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910218"
+      }
+    },
+    {
+      "id": "espn-401910219",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Los Angeles Lakers",
+        "short": "Lakers",
+        "ours": false,
+        "team": "los-angeles-lakers"
+      },
+      "away": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "startsAt": "2026-12-30T03:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910219"
       }
     }
   ]
