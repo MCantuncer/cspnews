@@ -1,0 +1,379 @@
+{
+  "date": "2026-12-29",
+  "publishAt": "2026-12-29T18:00:00+03:00",
+  "genres": {
+    "global": [
+      {
+        "id": "don-toliver-e85",
+        "title": "E85",
+        "artists": ["Don Toliver"],
+        "released": "2026-01-22",
+        "kind": "climbing",
+        "reason": {
+          "en": "Up from 146 to 96 on Spotify US daily and from 73 to 65 on Apple Music US most played, while holding number 7 on Deezer's rap chart.",
+          "tr": "Spotify US günlük listesinde 146'dan 96'ya, Apple Music US en çok çalınanlarda 73'ten 65'e çıktı; Deezer rap listesinde de 7. sırada duruyor."
+        },
+        "evidence": [
+          {
+            "source": "spotify",
+            "metric": "rank",
+            "value": 96,
+            "chart": "Spotify US daily",
+            "at": "2026-12-29T14:13:21Z",
+            "url": "https://kworb.net/spotify/country/us_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "plays",
+            "value": 314532,
+            "chart": "Spotify US daily",
+            "at": "2026-12-29T14:13:21Z",
+            "url": "https://kworb.net/spotify/country/us_daily.html"
+          },
+          {
+            "source": "spotify",
+            "metric": "rankBefore",
+            "value": 146,
+            "chart": "Spotify US daily",
+            "at": "2026-12-29T14:13:21Z",
+            "before": "2026-12-28",
+            "url": "https://kworb.net/spotify/country/us_daily.html"
+          },
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 65,
+            "chart": "Apple Music US most played",
+            "at": "2026-12-29T14:13:21Z",
+            "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/songs.json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 73,
+            "chart": "Apple Music US most played",
+            "at": "2026-12-29T14:13:21Z",
+            "before": "2026-12-28",
+            "url": "https://rss.marketingtools.apple.com/api/v2/us/music/most-played/100/songs.json"
+          },
+          {
+            "source": "deezer",
+            "metric": "rank",
+            "value": 7,
+            "chart": "Deezer Rap/Hip Hop chart",
+            "at": "2026-12-29T14:13:21Z",
+            "url": "https://api.deezer.com/chart/116/tracks?limit=100"
+          },
+          {
+            "source": "deezer",
+            "metric": "rankBefore",
+            "value": 7,
+            "chart": "Deezer Rap/Hip Hop chart",
+            "at": "2026-12-29T14:13:21Z",
+            "before": "2026-12-26",
+            "url": "https://api.deezer.com/chart/116/tracks?limit=100"
+          }
+        ],
+        "duration": 153,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e8/e5/c6/e8e5c690-a958-622e-eb62-0dce6059300e/075679599360.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/68/e1/1768e109-c034-115d-affc-01a97c427142/mzaf_4718121937950048317.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/track/3B4cjvGlPvyBLNG3AzEgkZ",
+          "appleMusic": "https://music.apple.com/us/album/e85/1871258329?i=1871258330"
+        }
+      },
+      {
+        "id": "nas-ether",
+        "title": "Ether",
+        "artists": ["Nas"],
+        "released": "2001-12-18",
+        "kind": "alltime",
+        "reason": {
+          "en": "Nas in 2001, answering JAY-Z with a gunshot intro and verse after verse of personal shots: the diss record everyone measures against.",
+          "tr": "Nas, 2001: silah sesiyle açılan girişin ardından JAY-Z'ye verse verse kişisel göndermelerle cevap veriyor; herkesin kendini ölçtüğü diss kaydı."
+        },
+        "evidence": [],
+        "duration": 272,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/39/07/34/390734a6-4855-9ceb-7e19-25cc8b6e9e33/696998626522.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/66/4d/8b664df9-d033-fd3d-3fb9-fa0f3acf7ac2/mzaf_2128384808244066449.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Nas%20Ether",
+          "appleMusic": "https://music.apple.com/us/album/ether/265104376?i=265104395"
+        }
+      },
+      {
+        "id": "rick-ross-hustlin",
+        "title": "Hustlin'",
+        "artists": ["Rick Ross"],
+        "released": "2006-03-11",
+        "kind": "alltime",
+        "reason": {
+          "en": "Rick Ross's 2006 debut single: a slow, heavy Miami beat and a deep-voiced boss flex built around one chanted hook.",
+          "tr": "Rick Ross'un 2006'daki ilk single'ı: yavaş, ağır bir Miami beat'i ve tek bir tekrarlanan nakaratın etrafında kalın sesli bir patron flex'i."
+        },
+        "evidence": [],
+        "duration": 254,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/1e/4f/b51e4fea-5f53-67ad-f3fb-f53b026e42a6/06UMGIM19332.rgb.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/bb/ef/38bbef55-8b56-f44a-3456-6fa301adc9d8/mzaf_16606493862565039842.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Rick%20Ross%20Hustlin%27",
+          "appleMusic": "https://music.apple.com/us/album/hustlin/1440778709?i=1440778713"
+        }
+      },
+      {
+        "id": "craig-mack-flava-in-ya-ear",
+        "title": "Flava in Ya Ear",
+        "artists": ["Craig Mack"],
+        "released": "1994-07-26",
+        "kind": "alltime",
+        "reason": {
+          "en": "Craig Mack's 1994 Bad Boy single: a bare, bouncing drum loop and loose, playful bars that set up Puff Daddy's label.",
+          "tr": "Craig Mack'in 1994 Bad Boy single'ı: çıplak, zıplayan bir davul loop'u ve Puff Daddy'nin plak şirketini ayağa kaldıran rahat, oyunbaz kafiyeler."
+        },
+        "evidence": [],
+        "duration": 302,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ad/d5/73/add573ca-8c81-e1b1-879d-6b92cd3ef0df/603497871957.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/3d/1c/b73d1c9d-0b4d-405d-d906-8f31e4a7f12a/mzaf_4323326307386585884.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Craig%20Mack%20Flava%20in%20Ya%20Ear",
+          "appleMusic": "https://music.apple.com/us/album/flava-in-ya-ear-feat-the-notorious-b-i-g-ll-cool-j/1145519016?i=1145520597"
+        }
+      },
+      {
+        "id": "digable-planets-rebirth-of-slick-cool-like-dat",
+        "title": "Rebirth of Slick (Cool Like Dat)",
+        "artists": ["Digable Planets"],
+        "released": "1992-11-09",
+        "kind": "alltime",
+        "reason": {
+          "en": "Digable Planets in 1992: an upright bass and muted horn loop under laid-back Brooklyn rhymes, jazz rap at its smoothest.",
+          "tr": "Digable Planets, 1992: kontrbas ve sordinli trompet loop'unun üstünde rahat Brooklyn kafiyeleri; jazz rap'in en akıcı hâli."
+        },
+        "evidence": [],
+        "duration": 261,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/3c/d5/2a/3cd52ad4-e011-49df-5981-2a05ee1543cb/13UABIM59289.rgb.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/70/8e/1d708e45-d1f3-e6e7-121c-97cd18bdee18/mzaf_14632389000309978879.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Digable%20Planets%20Rebirth%20of%20Slick%20%28Cool%20Like%20Dat%29",
+          "appleMusic": "https://music.apple.com/us/album/rebirth-of-slick-cool-like-dat/725211790?i=725211798"
+        }
+      }
+    ],
+    "turkey": [
+      {
+        "id": "blok3-her-gece",
+        "title": "Her Gece",
+        "artists": ["BLOK3"],
+        "released": "2026-06-04",
+        "kind": "climbing",
+        "reason": {
+          "en": "Up from 24 to 14 on Apple Music Türkiye Hip-Hop/Rap in a day: BLOK3's latest climber this winter.",
+          "tr": "Apple Music Türkiye Hip-Hop/Rap listesinde bir günde 24'ten 14'e çıktı: BLOK3'ün bu kışki son yükselen şarkısı."
+        },
+        "evidence": [
+          {
+            "source": "apple",
+            "metric": "rank",
+            "value": 14,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-29T14:13:21Z",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          },
+          {
+            "source": "apple",
+            "metric": "rankBefore",
+            "value": 24,
+            "chart": "Apple Music Türkiye Hip-Hop/Rap",
+            "at": "2026-12-29T14:13:21Z",
+            "before": "2026-12-28",
+            "url": "https://itunes.apple.com/tr/rss/topsongs/limit=100/genre=18/json"
+          }
+        ],
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/9b/d0/a69bd0ba-76af-bedd-9857-a6e2cb3087e0/cover.jpg/600x600bb.png",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ad/34/2c/ad342c7b-f083-1945-da44-129ca7980cc6/mzaf_12544008657826880586.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/BLOK3%20Her%20Gece",
+          "appleMusic": "https://music.apple.com/tr/album/her-gece/6773420726"
+        }
+      },
+      {
+        "id": "uzi-zor",
+        "title": "Zor",
+        "artists": ["Uzi"],
+        "released": "2022-09-09",
+        "kind": "alltime",
+        "reason": {
+          "en": "Uzi in 2022: a tight drill beat and his clipped, confident flow, flexing in under three minutes.",
+          "tr": "Uzi, 2022: sıkı bir drill beat'i ve kesik kesik, kendinden emin flow'u; üç dakikaya sığan bir flex."
+        },
+        "evidence": [],
+        "duration": 172,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/85/49/2b/85492b11-62f0-d357-4106-79ccde3228c4/0.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/35/14/16/3514163e-b8a4-7744-dde2-99c1630e797a/mzaf_15130898273302858800.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Uzi%20Zor",
+          "appleMusic": "https://music.apple.com/tr/album/zor/6771979578?i=6771979587"
+        }
+      },
+      {
+        "id": "sefo-imparator",
+        "title": "İmparator",
+        "artists": ["Sefo"],
+        "released": "2023-07-07",
+        "kind": "alltime",
+        "reason": {
+          "en": "Sefo in 2023: a short, punchy track where he crowns himself over a booming bass line.",
+          "tr": "Sefo, 2023: gümleyen bir bas hattının üstünde kendini taçlandırdığı kısa ve vurucu bir parça."
+        },
+        "evidence": [],
+        "duration": 130,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b7/2e/ea/b72eeaf8-8234-837f-e87b-b771fca2b8a8/196871285568.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/6e/ff/31/6eff31c9-c4b3-5485-76ae-e6ed3b1527df/mzaf_7829553195964710498.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Sefo%20%C4%B0mparator",
+          "appleMusic": "https://music.apple.com/tr/album/imparator/1695596842?i=1695596851"
+        }
+      },
+      {
+        "id": "esat-bargun-operasyon",
+        "title": "Operasyon",
+        "artists": ["Esat Bargun"],
+        "released": "2020-07-17",
+        "kind": "alltime",
+        "reason": {
+          "en": "Esat Bargun in 2020: dark, tense production and rapid street rhymes that hit like a raid.",
+          "tr": "Esat Bargun, 2020: karanlık, gergin bir prodüksiyon ve baskın gibi çarpan hızlı sokak kafiyeleri."
+        },
+        "evidence": [],
+        "duration": 170,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a0/14/72/a01472d1-5add-98f2-ad05-a4b2333bb731/cover.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/04/a9/26/04a926f2-a79b-5c7f-df8d-7aff5945656f/mzaf_7807762980120485736.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Esat%20Bargun%20Operasyon",
+          "appleMusic": "https://music.apple.com/tr/album/operasyon/1523853266?i=1523853489"
+        }
+      },
+      {
+        "id": "taladro-artik-size-kanmam",
+        "title": "Artık Size Kanmam",
+        "artists": ["Taladro"],
+        "released": "2019-07-26",
+        "kind": "alltime",
+        "reason": {
+          "en": "Taladro in 2019: a sad piano loop and his heavy-hearted delivery, the arabesk side of Turkish rap.",
+          "tr": "Taladro, 2019: hüzünlü bir piyano loop'u ve ağır yüreğiyle okuduğu satırlar; Türkçe rap'in arabesk yüzü."
+        },
+        "evidence": [],
+        "duration": 236,
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/17/0e/24/170e244d-c929-f2c7-93b0-8cc106daf32b/194491076634.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f9/a5/de/f9a5de3b-08df-b4ed-79d9-64ff5db652cc/mzaf_12557865136416572217.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Taladro%20Art%C4%B1k%20Size%20Kanmam",
+          "appleMusic": "https://music.apple.com/tr/album/art%C4%B1k-size-kanmam/1472218582?i=1472218702"
+        }
+      }
+    ],
+    "indiedance": [
+      {
+        "id": "dame-bonnet-pleasure-dreams",
+        "title": "Pleasure Dreams",
+        "artists": ["Dame Bonnet", "Mufti"],
+        "released": "2023-09-15",
+        "kind": "alltime",
+        "reason": {
+          "en": "Dame Bonnet and Mufti in 2023: a cold, rolling bassline and whispered vocals, picked by Curses for Next Wave Acid Punx.",
+          "tr": "Dame Bonnet ve Mufti, 2023: soğuk, yuvarlanan bir bas hattı ve fısıltılı vokaller; Curses bunu Next Wave Acid Punx için seçti."
+        },
+        "evidence": [],
+        "duration": 219,
+        "label": "Eskimo Recordings",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6d/4c/b4/6d4cb41f-435f-20d7-2a81-901604091478/5414166670383.png/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/86/02/57/8602577e-8d6d-3bf6-c216-2329c124e6fd/mzaf_6061339883556343699.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Dame%20Bonnet%20Pleasure%20Dreams",
+          "appleMusic": "https://music.apple.com/us/album/pleasure-dreams/1707356214?i=1707356227"
+        }
+      },
+      {
+        "id": "eva-industrial-hope",
+        "title": "Industrial Hope",
+        "artists": ["EVA"],
+        "released": "2023-10-06",
+        "kind": "alltime",
+        "reason": {
+          "en": "EVA in 2023 on Eskimo Recordings: a stomping EBM kick, metallic synths and a deadpan vocal.",
+          "tr": "EVA, 2023, Eskimo Recordings: tepinen bir EBM kick'i, metalik synth'ler ve duygusuz bir vokal."
+        },
+        "evidence": [],
+        "duration": 256,
+        "label": "Eskimo Recordings",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/bf/7d/3cbf7d63-9df7-cdc7-f4a9-077a3528d80a/5414166671700.png/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ec/59/93/ec5993b8-a48c-a3a3-bba6-3ffd66edf5d4/mzaf_18349154259696166240.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/EVA%20Industrial%20Hope",
+          "appleMusic": "https://music.apple.com/us/album/industrial-hope/1702877524?i=1702877525"
+        }
+      },
+      {
+        "id": "unhuman-unterstutzung",
+        "title": "Unterstützung",
+        "artists": ["Unhuman"],
+        "released": "2016-01-01",
+        "kind": "alltime",
+        "reason": {
+          "en": "Unhuman in 2016 on AMOK Tapes: a slow, menacing body-music groove with shouted German vocals.",
+          "tr": "Unhuman, 2016, AMOK Tapes: bağırılan Almanca vokallerle yavaş, tehditkâr bir body music groove'u."
+        },
+        "evidence": [],
+        "duration": 336,
+        "label": "AMOK Tapes",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/86/ed/2f/86ed2f42-bade-0e1f-e151-0da98bc81dfe/8718723152044.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/ed/02/c0/ed02c0ae-fe97-a286-6adb-6873fd11ac6c/mzaf_6547475956434827060.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Unhuman%20Unterst%C3%BCtzung",
+          "appleMusic": "https://music.apple.com/us/album/unterst%C3%BCtzung/1520653895?i=1520655127"
+        }
+      },
+      {
+        "id": "an-i-kino-i-dub",
+        "title": "Kino I (Dub)",
+        "artists": ["An-i"],
+        "released": "2014-05-27",
+        "kind": "alltime",
+        "reason": {
+          "en": "An-i on Cititrax in 2014: a long, hypnotic dub with a dark analog bassline and echoing drums.",
+          "tr": "An-i, 2014, Cititrax: karanlık analog bas hattı ve yankılanan davullarla uzun, hipnotik bir dub."
+        },
+        "evidence": [],
+        "duration": 531,
+        "label": "Cititrax",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/1c/2a/e0/1c2ae0da-dd7e-fe7b-8439-26401d29826d/888831122050.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/33/1a/f4/331af484-8e83-203d-9419-df3e596ea872/mzaf_1863246337483061857.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/An-i%20Kino%20I%20%28Dub%29",
+          "appleMusic": "https://music.apple.com/us/album/kino-i-feat-lee-douglas-dub/880542656?i=880542662"
+        }
+      },
+      {
+        "id": "phase-fatale-anubis",
+        "title": "Anubis",
+        "artists": ["Phase Fatale"],
+        "released": "2017-05-05",
+        "kind": "alltime",
+        "reason": {
+          "en": "Phase Fatale in 2017 on Unterton: a relentless, distorted EBM pulse and a hissing synth line, built for dark rooms.",
+          "tr": "Phase Fatale, 2017, Unterton: amansız, distorsiyonlu bir EBM nabzı ve tıslayan bir synth hattı; karanlık odalar için yapılmış."
+        },
+        "evidence": [],
+        "duration": 363,
+        "label": "Unterton",
+        "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/6f/72/a9/6f72a916-56e1-6ed9-ee1e-4d751f4221b2/880319857010_cover.jpg/600x600bb.jpg",
+        "play": {
+          "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/87/6c/19/876c1905-fccf-f5f6-5329-c2f2075655a6/mzaf_17121892292224393706.plus.aac.p.m4a",
+          "spotify": "https://open.spotify.com/search/Phase%20Fatale%20Anubis",
+          "appleMusic": "https://music.apple.com/us/album/anubis/1225199051?i=1225199332"
+        }
+      }
+    ]
+  }
+}
