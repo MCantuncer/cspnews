@@ -1,0 +1,1420 @@
+{
+  "version": 2,
+  "slot": "midday",
+  "publishAt": "2026-12-31T12:30:00+03:00",
+  "writtenAt": "2026-12-31T11:56:25+03:00",
+  "stories": [
+    {
+      "id": "957442b12897dec4",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": true,
+      "versions": {
+        "en": {
+          "shortTitle": "Safe payment for property sales",
+          "title": "Safe payment becomes mandatory for every property sale from 1 January",
+          "summary": {
+            "what": "From 1 January 2027, the money for any house or land sale in Türkiye must go through the Safe Payment System, the Trade Ministry said.",
+            "why": "The buyer’s money is held in a bank pool account until the title deed changes hands, to stop fraud, theft and off-the-books payments.",
+            "next": "The system, optional since 1 December, becomes compulsory tomorrow; the ministry warns of scammers using its name."
+          },
+          "body": [
+            {
+              "subhead": "Money waits until the deed moves",
+              "blocks": [
+                {
+                  "text": "Every sale of a house, a plot of land or other property in Türkiye will have to be paid through the Safe Payment System from 1 January 2027, the Trade Ministry announced, as reported by Habertürk, Bloomberg HT, Anadolu Ajansı and Cumhuriyet. The system was launched on 1 December 2026 as an option and now becomes compulsory."
+                },
+                {
+                  "text": "Its aim is to protect buyers and sellers from fraud and theft during the title deed transfer and to cut down unrecorded transactions. Instead of handing the money straight to the seller, the buyer pays into a pool account, where it stays blocked until the sale is completed at the land registry office. Once the deed is transferred, the money moves to the seller’s account automatically, so payment and transfer happen at the same time."
+                }
+              ]
+            },
+            {
+              "subhead": "How a sale works",
+              "blocks": [
+                {
+                  "text": "The seller starts the process on Web Tapu, the land registry’s online service, choosing the bank that will run the pool account and entering the amount and their own IBAN. The system then creates a reference number and sends it by text message to both sides. The buyer enters that number on the property safe payment screen of their own bank’s mobile app, checks the details of the property that appear automatically, and sends the money."
+                },
+                {
+                  "text": "The technical work was done by the Land Registry and Cadastre General Directorate (TKGM) with the Union of Chambers and Commodity Exchanges of Türkiye (TOBB) as integrator, the ministry said."
+                }
+              ]
+            },
+            {
+              "subhead": "Which banks take part",
+              "blocks": [
+                {
+                  "text": "Ziraat Bankası, VakıfBank, Halkbank and Vakıf Katılım run the pool accounts. Seventeen banks can be used on the buyer’s side, including İş Bankası, Garanti BBVA, Akbank, Yapı Kredi, QNB, DenizBank and Enpara Bank. Buyers need an account at one of these 17 banks, but neither side needs an account at the bank holding the pool account, which the seller can choose freely."
+                }
+              ]
+            },
+            {
+              "subhead": "A warning about scams",
+              "blocks": [
+                {
+                  "text": "The ministry stressed that buyers and sellers never have to do anything extra by phone call, text-message approval or similar methods. It urged citizens to be wary of anyone who calls or messages asking them to send money “through the safe payment system”. A guide titled “How to use the Safe Payment System in property sales” is on the ministry’s website, Sabah and Anadolu Ajansı noted."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Mandatory from",
+              "value": "1 Jan 2027",
+              "source": "Trade Ministry"
+            },
+            {
+              "label": "Optional since",
+              "value": "1 Dec 2026",
+              "source": "Trade Ministry"
+            },
+            {
+              "label": "Pool-account banks",
+              "value": "4",
+              "source": "Trade Ministry, via Anadolu Ajansı"
+            },
+            {
+              "label": "Banks on the buyer’s side",
+              "value": "17",
+              "source": "Trade Ministry, via Habertürk"
+            }
+          ],
+          "terms": [
+            {
+              "term": "pool account",
+              "note": "An account held by a bank on behalf of both sides, where the price sits blocked until the deal is done, like escrow."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Tapuda güvenli ödeme zorunlu",
+          "title": "Taşınmaz satışlarında Güvenli Ödeme Sistemi 1 Ocak’tan itibaren zorunlu",
+          "summary": {
+            "what": "Ticaret Bakanlığı’na göre 1 Ocak 2027’den itibaren tüm ev ve arsa satışlarında bedel Güvenli Ödeme Sistemi üzerinden ödenecek.",
+            "why": "Alıcının parası tapu devri tamamlanana kadar bankadaki havuz hesabında bloke kalacak; amaç dolandırıcılığı, hırsızlığı ve kayıt dışılığı önlemek.",
+            "next": "1 Aralık’tan beri isteğe bağlı olan sistem yarın zorunlu hale geliyor; bakanlık sistemin adını kullanan dolandırıcılara karşı uyardı."
+          },
+          "body": [
+            {
+              "subhead": "Para tapu devrine kadar bekleyecek",
+              "blocks": [
+                {
+                  "text": "Ticaret Bakanlığı, taşınmaz satışlarında Güvenli Ödeme Sistemi’nin 1 Ocak 2027’den itibaren zorunlu olacağını duyurdu. Habertürk, Bloomberg HT, Anadolu Ajansı ve Cumhuriyet’in aktardığına göre 1 Aralık 2026’da isteğe bağlı olarak devreye alınan sistem, yeni yılla birlikte ev, arsa ve diğer tüm taşınmaz satışlarında uygulanacak."
+                },
+                {
+                  "text": "Sistemin amacı, tapu devri sırasında alıcı ve satıcıyı dolandırıcılık ve hırsızlık risklerine karşı korumak ve kayıt dışı işlemlerin önüne geçmek. Alıcı satış bedelini doğrudan satıcıya vermek yerine havuz hesabına gönderecek; para, tapu müdürlüğünde satış tamamlanana kadar burada bloke kalacak. Devir gerçekleşince tutar otomatik olarak satıcının hesabına geçecek, böylece ödeme ve devir eş zamanlı yapılacak."
+                }
+              ]
+            },
+            {
+              "subhead": "Satış adım adım nasıl yapılacak",
+              "blocks": [
+                {
+                  "text": "Satıcı, satış başvurusunu Web Tapu üzerinden yapacak; havuz hesabını işletecek bankayı seçip satış tutarını ve kendi IBAN bilgisini girecek. Ardından oluşan referans numarası SMS ile iki tarafa da gönderilecek. Alıcı bu numarayı kendi bankasının mobil uygulamasındaki taşınmaz güvenli ödeme ekranına girecek, ekrana otomatik gelen taşınmaz bilgilerini kontrol edip parayı gönderecek."
+                },
+                {
+                  "text": "Bakanlığa göre sistemin teknik altyapısı Tapu ve Kadastro Genel Müdürlüğü (TKGM) ile entegratör olarak belirlenen Türkiye Odalar ve Borsalar Birliği (TOBB) iş birliğinde tamamlandı."
+                }
+              ]
+            },
+            {
+              "subhead": "Hangi bankalar sistemde",
+              "blocks": [
+                {
+                  "text": "Havuz hesabı işleticisi olarak Ziraat Bankası, VakıfBank, Halkbank ve Vakıf Katılım hizmet veriyor. Alıcı tarafında ise aralarında İş Bankası, Garanti BBVA, Akbank, Yapı Kredi, QNB, DenizBank ve Enpara Bank’ın da bulunduğu 17 banka yer alıyor. Alıcının bu bankalardan birinde hesabı olması gerekiyor; ancak tarafların, satıcının serbestçe seçtiği havuz hesabı bankasında hesap sahibi olması zorunlu değil."
+                }
+              ]
+            },
+            {
+              "subhead": "Dolandırıcılık uyarısı",
+              "blocks": [
+                {
+                  "text": "Bakanlık, sistem kapsamında telefon araması, SMS onayı ya da benzeri yollarla ayrıca bir işlem yapılmasına gerek olmadığını vurguladı ve “güvenli ödeme sistemi üzerinden” para gönderilmesini isteyen arama ve mesajlara karşı dikkatli olunması çağrısında bulundu. Sabah ve Anadolu Ajansı’nın hatırlattığına göre “Taşınmaz Satışlarında Güvenli Ödeme Sistemi Nasıl Kullanılır?” başlıklı rehber bakanlığın internet sitesinde yer alıyor."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Zorunlu olduğu tarih",
+              "value": "1 Ocak 2027",
+              "source": "Ticaret Bakanlığı"
+            },
+            {
+              "label": "İsteğe bağlı başlangıç",
+              "value": "1 Aralık 2026",
+              "source": "Ticaret Bakanlığı"
+            },
+            {
+              "label": "Havuz hesabı bankası",
+              "value": "4",
+              "source": "Ticaret Bakanlığı, AA aracılığıyla"
+            },
+            {
+              "label": "Alıcı tarafı bankası",
+              "value": "17",
+              "source": "Ticaret Bakanlığı, Habertürk aracılığıyla"
+            }
+          ],
+          "terms": [
+            {
+              "term": "havuz hesabı",
+              "note": "Bankanın iki taraf adına tuttuğu hesap; satış bedeli işlem bitene kadar burada bloke kalır."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-31T06:01:04.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T06:05:31.000Z",
+          "sourceId": "bloomberg-ht"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-31T06:05:31.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T06:06:16.000Z",
+          "sourceId": "sabah"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T06:31:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T06:52:56.000Z",
+          "sourceId": "aa-ekonomi"
+        }
+      ],
+      "image": {
+        "url": "https://im.haberturk.com/l/2026/12/31/ver1798696842/3939105/jpg/1920x1080",
+        "sourceId": "haberturk",
+        "sourceName": "Habertürk",
+        "articleUrl": "https://www.haberturk.com/ekonomi/ev-ve-arsa-alip-satacaklar-dikkat-tapuda-guvenli-odeme-sistemi-zorunlu-oluyor-3939105"
+      },
+      "sources": [
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/ekonomi/ev-ve-arsa-alip-satacaklar-dikkat-tapuda-guvenli-odeme-sistemi-zorunlu-oluyor-3939105",
+          "confirms": true
+        },
+        {
+          "sourceId": "bloomberg-ht",
+          "url": "https://www.bloomberght.com/tasinmaz-satislarinda-guvenli-odeme-yil-basindan-itibaren-zorunlu-oluyor-3799302",
+          "confirms": true
+        },
+        {
+          "sourceId": "sabah",
+          "url": "https://www.sabah.com.tr/ekonomi/ev-alip-satacaklar-dikkat-guvenli-odeme-sistemi-yarin-basliyor-iste-yeni-uygulamanin-detaylari-7733340",
+          "confirms": true
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/ekonomi/ev-ve-arsa-satislarinda-yeni-donem-guvenli-odeme-sistemi-nasil-isleyecek-2569472",
+          "confirms": true
+        },
+        {
+          "sourceId": "aa-ekonomi",
+          "url": "https://www.aa.com.tr/tr/ekonomi/tasinmaz-satislarinda-guvenli-odeme-sistemi-yarindan-itibaren-zorunlu-oluyor/4176446",
+          "confirms": true
+        },
+        {
+          "sourceId": "onedio",
+          "url": "https://onedio.com/haber/tapuda-1-ocak-ta-bu-sisteme-geciliyor-1407039",
+          "confirms": false
+        }
+      ],
+      "publishedAt": "2026-12-31T12:30:00+03:00",
+      "updatedAt": "2026-12-31T12:30:00+03:00"
+    },
+    {
+      "id": "989dc397cc3fc0c5",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Fuel tax rise frozen",
+          "title": "Automatic fuel tax rise frozen for six months; cigarette tax reshaped",
+          "summary": {
+            "what": "Presidential decrees published on 31 December scrap January’s automatic, inflation-linked rise in the fixed ÖTV on petrol, diesel and LPG, and rework the tax on cigarettes.",
+            "why": "Without the freeze, petrol would have risen by about ₺2 a litre and diesel by ₺1.96, Anadolu Ajansı said; the state gives up about ₺6.9 billion a month.",
+            "next": "Both decrees take effect on 4 January 2027; the next regular fuel tax update is due in July 2027."
+          },
+          "body": [
+            {
+              "subhead": "No inflation rise at the pump",
+              "blocks": [
+                {
+                  "text": "The fixed special consumption tax (ÖTV) on fuel will not rise automatically in the first half of 2027, under presidential decree no. 12186 published in the Official Gazette on 31 December, Sözcü, Bloomberg HT and Anadolu Ajansı reported. The fixed amounts on products in list (I) of the ÖTV law, which includes petrol, diesel and LPG, are normally updated every January and July in line with the last six months of the domestic producer price index (Yİ-ÜFE)."
+                },
+                {
+                  "text": "Without the freeze, prices would have risen by about ₺2 a litre for 95-octane petrol, ₺1.96 for diesel and ₺0.78 for LPG autogas, Anadolu Ajansı and Diken said. According to Anadolu Ajansı, the state gives up about ₺6.9 billion a month in ÖTV revenue, and the economy management expects the step to take 0.07 points off inflation."
+                }
+              ]
+            },
+            {
+              "subhead": "Tax not scrapped, only the indexation",
+              "blocks": [
+                {
+                  "text": "Sözcü stressed that the decision does not remove the tax: only the automatic, inflation-linked increase is skipped, and oil prices and the exchange rate can still push pump prices up or down. Since an increase on 16 December that left pump prices unchanged, the tax has stood at ₺16.2777 a litre on 95-octane petrol, ₺16.9937 on 98-octane and ₺16.0166 on diesel, Diken and Anadolu Ajansı reported. Diesel also fell by ₺3.10 a litre at midnight on 31 December, Diken said."
+                },
+                {
+                  "text": "Onedio noted that a similar freeze was applied in the July to December 2026 period. Bloomberg HT said the next six-monthly update is due in July 2027."
+                }
+              ]
+            },
+            {
+              "subhead": "Cigarettes: lower rate, higher fixed tax",
+              "blocks": [
+                {
+                  "text": "A second decree, no. 12185, reshapes the tax on cigarettes, Bloomberg HT, Habertürk and A Haber reported. The ÖTV rate falls from 42% to 40%, while the fixed tax rises from ₺23.7404 to ₺28.05 a pack; the minimum fixed tax stays the same. The January indexation of cigarette taxes is also skipped for January to June 2027."
+                }
+              ]
+            },
+            {
+              "subhead": "Why it was done",
+              "blocks": [
+                {
+                  "text": "According to Anadolu Ajansı, the lower rate means a one-unit rise in a producer’s pre-tax price now adds 2.75 units to the shelf price instead of 2.91, softening cost-driven price rises. Economic circles expect the step to limit the price effect on cigarettes and support disinflation, A Haber and Anadolu Ajansı said. Both decrees take effect on 4 January 2027."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Petrol rise avoided",
+              "value": "≈₺2/litre",
+              "source": "Anadolu Ajansı"
+            },
+            {
+              "label": "Diesel rise avoided",
+              "value": "₺1.96/litre",
+              "source": "Anadolu Ajansı"
+            },
+            {
+              "label": "Revenue given up",
+              "value": "≈₺6.9bn a month",
+              "source": "Anadolu Ajansı"
+            },
+            {
+              "label": "Cigarette ÖTV rate",
+              "value": "42% → 40%",
+              "source": "Official Gazette, via Habertürk"
+            },
+            {
+              "label": "Takes effect",
+              "value": "4 Jan 2027",
+              "source": "Official Gazette"
+            }
+          ],
+          "keyNumber": {
+            "label": "Fixed cigarette tax per pack",
+            "unit": "₺",
+            "before": 23.7404,
+            "after": 28.05,
+            "source": "Anadolu Ajansı"
+          },
+          "terms": [
+            {
+              "term": "ÖTV",
+              "note": "Türkiye’s special consumption tax, charged on fuel, tobacco, alcohol and cars, partly as a fixed amount per unit."
+            },
+            {
+              "term": "disinflation",
+              "note": "Inflation slowing down, prices still rising but more slowly."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Akaryakıtta ÖTV artışına fren",
+          "title": "Akaryakıtta otomatik ÖTV artışı altı ay durduruldu, sigarada vergi değişti",
+          "summary": {
+            "what": "31 Aralık’ta yayımlanan Cumhurbaşkanı kararlarıyla benzin, motorin ve LPG’de ocaktaki otomatik ÖTV artışı yapılmayacak, sigara vergisi yeniden düzenlendi.",
+            "why": "AA’ya göre artış yapılsaydı benzin litrede yaklaşık 2 lira, motorin 1,96 lira zamlanacaktı; devlet ayda yaklaşık 6,9 milyar liralık gelirden vazgeçiyor.",
+            "next": "Kararlar 4 Ocak 2027’de yürürlüğe giriyor; akaryakıtta bir sonraki olağan güncelleme Temmuz 2027’de."
+          },
+          "body": [
+            {
+              "subhead": "Pompaya enflasyon zammı yok",
+              "blocks": [
+                {
+                  "text": "Resmî Gazete’nin 31 Aralık tarihli sayısında yayımlanan 12186 sayılı Cumhurbaşkanı Kararı ile akaryakıtta 2027’nin ilk altı ayında otomatik ÖTV artışı yapılmayacak. Sözcü, Bloomberg HT ve Anadolu Ajansı’nın aktardığına göre ÖTV Kanunu’na ekli (I) sayılı listedeki benzin, motorin ve LPG gibi ürünlerin maktu vergi tutarları her yıl ocak ve temmuzda son altı aylık Yİ-ÜFE değişimine göre güncelleniyordu."
+                },
+                {
+                  "text": "AA ve Diken’e göre artış uygulansaydı 95 oktan benzinde litre başına yaklaşık 2 lira, motorinde 1,96 lira, LPG-otogazda 0,78 lira zam gelecekti. Anadolu Ajansı, kararla aylık yaklaşık 6,9 milyar liralık ÖTV gelirinden vazgeçildiğini, ekonomi yönetiminin enflasyona 0,07 puanlık olumlu katkı beklediğini yazdı."
+                }
+              ]
+            },
+            {
+              "subhead": "Vergi kalkmıyor, endeksleme duruyor",
+              "blocks": [
+                {
+                  "text": "Sözcü, kararın akaryakıttan alınan ÖTV’nin kaldırıldığı anlamına gelmediğini, yalnızca enflasyona bağlı otomatik artışın uygulanmayacağını vurguladı; petrol fiyatları ve döviz kuru pompa fiyatlarını yine etkileyecek. Diken ve AA’ya göre pompa fiyatlarını değiştirmeyen 16 Aralık’taki artıştan bu yana 95 oktan benzinden 16,2777 lira, 98 oktandan 16,9937 lira, motorinden 16,0166 lira ÖTV alınıyor. Diken, motorine 31 Aralık gece yarısı litrede 3 lira 10 kuruş indirim geldiğini de hatırlattı."
+                },
+                {
+                  "text": "Onedio’ya göre benzer bir adım 2026’nın temmuz-aralık döneminde de atılmıştı. Bloomberg HT, bir sonraki altı aylık güncellemenin Temmuz 2027’de yapılacağını belirtti."
+                }
+              ]
+            },
+            {
+              "subhead": "Sigarada oran düştü, maktu arttı",
+              "blocks": [
+                {
+                  "text": "Bloomberg HT, Habertürk ve A Haber’in aktardığına göre 12185 sayılı kararla sigaranın vergisi de yeniden düzenlendi. ÖTV oranı yüzde 42’den yüzde 40’a inerken paket başına maktu vergi 23,7404 liradan 28,05 liraya çıktı; asgari maktu tutar ise sabit tutuldu. Sigarada ocakta yapılması gereken endeksleme de ocak-haziran 2027 dönemi için uygulanmayacak."
+                }
+              ]
+            },
+            {
+              "subhead": "Gerekçe ne",
+              "blocks": [
+                {
+                  "text": "Anadolu Ajansı’na göre oran indirimiyle üreticinin vergisiz fiyata yapacağı 1 birimlik artışın perakende fiyata yansıması 2,91 birimden 2,75 birime düşüyor. A Haber ve AA, ekonomi çevrelerinin bu adımın sigaradaki fiyat etkisini sınırlayarak dezenflasyon sürecine katkı sağlamasını beklediğini yazdı. İki karar da 4 Ocak 2027’de yürürlüğe giriyor."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Benzinde önlenen zam",
+              "value": "≈2 ₺/litre",
+              "source": "Anadolu Ajansı"
+            },
+            {
+              "label": "Motorinde önlenen zam",
+              "value": "1,96 ₺/litre",
+              "source": "Anadolu Ajansı"
+            },
+            {
+              "label": "Vazgeçilen gelir",
+              "value": "Ayda ≈6,9 milyar ₺",
+              "source": "Anadolu Ajansı"
+            },
+            {
+              "label": "Sigarada ÖTV oranı",
+              "value": "%42 → %40",
+              "source": "Resmî Gazete, Habertürk aracılığıyla"
+            },
+            {
+              "label": "Yürürlük",
+              "value": "4 Ocak 2027",
+              "source": "Resmî Gazete"
+            }
+          ],
+          "keyNumber": {
+            "label": "Paket başına maktu sigara vergisi",
+            "unit": "₺",
+            "before": 23.7404,
+            "after": 28.05,
+            "source": "Anadolu Ajansı"
+          },
+          "terms": [
+            {
+              "term": "maktu",
+              "note": "Fiyattan bağımsız, birim başına sabit tutar olarak alınan vergi; örneğin litre ya da paket başına belirli bir lira."
+            },
+            {
+              "term": "Yİ-ÜFE",
+              "note": "Yurt İçi Üretici Fiyat Endeksi: üreticilerin sattığı malların fiyatlarındaki değişimi ölçen enflasyon göstergesi."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-31T01:53:52.000Z",
+          "sourceId": "sozcu"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T02:23:54.000Z",
+          "sourceId": "a-haber"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T04:32:08.000Z",
+          "sourceId": "bloomberg-ht"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-31T04:32:08.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T04:47:30.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T05:33:24.000Z",
+          "sourceId": "aa-ekonomi"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T06:36:07.000Z",
+          "sourceId": "diken"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T07:01:00.000Z",
+          "sourceId": "cumhuriyet"
+        }
+      ],
+      "image": {
+        "url": "https://geoim.bloomberght.com/l/2026/12/31/ver1798691556/3799288/jpg/1280x720",
+        "sourceId": "bloomberg-ht",
+        "sourceName": "Bloomberg HT",
+        "articleUrl": "https://www.bloomberght.com/akaryakitta-ilk-6-ayda-otv-otomatik-degismeyecek-3799288"
+      },
+      "sources": [
+        {
+          "sourceId": "sozcu",
+          "url": "https://www.sozcu.com.tr/akaryakitta-otv-artisina-6-aylik-fren-p395059",
+          "confirms": true
+        },
+        {
+          "sourceId": "bloomberg-ht",
+          "url": "https://www.bloomberght.com/akaryakitta-ilk-6-ayda-otv-otomatik-degismeyecek-3799288",
+          "confirms": true
+        },
+        {
+          "sourceId": "aa-ekonomi",
+          "url": "https://www.aa.com.tr/tr/ekonomi/akaryakitta-otomatik-otv-artisi-durduruldu/4176379",
+          "confirms": true
+        },
+        {
+          "sourceId": "onedio",
+          "url": "https://onedio.com/haber/arac-sahipleri-dikkat-akaryakitta-o-artis-6-ay-boyunca-uygulanmayacak-1407031",
+          "confirms": false
+        },
+        {
+          "sourceId": "diken",
+          "url": "https://www.diken.com.tr/akaryakitta-otomatik-otv-artisi-durduruldu/",
+          "confirms": true
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/ekonomi/akaryakit-fiyatlarinda-zam-onlemi-benzin-motorin-ve-lpg-icin-yeni-karar-2569481",
+          "confirms": true
+        },
+        {
+          "sourceId": "a-haber",
+          "url": "https://www.ahaber.com.tr/gundem/2026/12/31/sigara-ve-tutun-urunlerinde-vergi-duzenlemesi-oranlar-yeniden-belirlendi",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/ekonomi/sigara-ve-tutunde-otv-yuzde-40-a-indirildi-akaryakitta-artis-durduruldu-3939095",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-31T12:30:00+03:00",
+      "updatedAt": "2026-12-31T12:30:00+03:00"
+    },
+    {
+      "id": "54b03dba74935f3f",
+      "section": "tech",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": true,
+      "continues": "64c66aaba2013799",
+      "versions": {
+        "en": {
+          "shortTitle": "Anthropic fends off attacks",
+          "title": "Anthropic says it blocked cyber-attacks after Google’s Gemini code theft",
+          "news": "Anthropic says it also faced attack attempts and blocked them, with no effect on its code, data, models or model weights.",
+          "summary": {
+            "what": "Anthropic faced cyber-attack attempts similar to the one that stole Google’s Gemini code and blocked them, Webrazzi reported, citing Reuters.",
+            "why": "After Google and Mistral, it is the third AI developer this week to report a security incident, a sign that models and their infrastructure have become prime targets.",
+            "next": "CEO Dario Amodei says Anthropic will speed up its security work in January and would slow model development if needed."
+          },
+          "body": [
+            {
+              "subhead": "A third AI lab targeted",
+              "blocks": [
+                {
+                  "text": "Anthropic, the US artificial intelligence company, faced cyber-attack attempts similar to the one that hit Google, Webrazzi reported on Thursday, citing Reuters. The company said it blocked the attacks on its systems and that they had no effect on its source code, customer or employee data, its AI models or its model weights."
+                },
+                {
+                  "text": "It is not yet known whether the attempts on Google and Anthropic were made by the same person or group, Webrazzi said. After Google’s announcement, the French AI company Mistral also reported a security incident affecting its test environments."
+                },
+                {
+                  "text": "Webrazzi said the incidents show that the models AI companies build, and the technical infrastructure behind them, have become important targets for cyber-attacks. The stakes are highest for model weights: whoever holds them can run a model outside its maker’s control, which is why Anthropic stressed that none of its own were touched."
+                }
+              ]
+            },
+            {
+              "subhead": "What Google lost",
+              "blocks": [
+                {
+                  "text": "Google said on Tuesday that code from its Gemini 4 Hydrogen and Gemini 4 Carbon models was taken in an attack on 24 and 25 December on the cloud-based test environment where the models were kept, Hürriyet reported. The attacker got in by using an employee’s credentials, and Google’s security teams then cut off the access. The company said it found no sign that user, customer or training data had been reached or that the models had been altered, and that it is investigating with law enforcement."
+                },
+                {
+                  "text": "Helen Toner, a former OpenAI board member, warned that if the models’ parameters were seized, they could be used without their safety restrictions for dangerous purposes such as biological weapons research, Hürriyet said."
+                }
+              ]
+            },
+            {
+              "subhead": "Amodei: slow down if needed",
+              "blocks": [
+                {
+                  "text": "Dario Amodei, Anthropic’s chief executive, said companies must increase their investment in security after the attacks. He said part of Anthropic’s technical teams had been moved to security work over the past few months and that the company plans to speed this up in January. Amodei also argued that model development could be slowed down if that is what it takes to strengthen security, and said AI companies should raise their security standards together, according to Webrazzi."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Days of the Google attack",
+              "value": "24–25 Dec",
+              "source": "Google, via Hürriyet"
+            },
+            {
+              "label": "Gemini models whose code was taken",
+              "value": "2",
+              "source": "Google, via Hürriyet"
+            },
+            {
+              "label": "AI labs reporting incidents this week",
+              "value": "3",
+              "source": "Webrazzi"
+            }
+          ],
+          "terms": [
+            {
+              "term": "model weights",
+              "note": "The billions of numbers a model learned in training. Whoever has them can run the model, without its maker’s safeguards."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Anthropic saldırıları engelledi",
+          "title": "Anthropic, Google’ın Gemini kodlarının çalınmasının ardından siber saldırıları engellediğini açıkladı",
+          "news": "Anthropic da saldırı girişimleriyle karşılaştığını ve bunları engellediğini, kodlarının, verilerin ve model ağırlıklarının etkilenmediğini açıkladı.",
+          "summary": {
+            "what": "Webrazzi’nin Reuters’a dayandırdığı habere göre Anthropic, Google’ın Gemini kodlarını çalan saldırıya benzer girişimlerle karşılaştı ve bunları engelledi.",
+            "why": "Google ve Mistral’in ardından bu hafta güvenlik olayı bildiren üçüncü yapay zekâ şirketi; modeller ve altyapıları saldırganların öncelikli hedefi haline geldi.",
+            "next": "CEO Dario Amodei, güvenlik çalışmalarını ocakta hızlandıracaklarını ve gerekirse model geliştirmeyi yavaşlatabileceklerini söyledi."
+          },
+          "body": [
+            {
+              "subhead": "Hedefteki üçüncü şirket",
+              "blocks": [
+                {
+                  "text": "Webrazzi’nin Reuters’a dayandırdığı habere göre ABD merkezli yapay zekâ şirketi Anthropic de Google’ı hedef alan saldırıya benzer siber saldırı girişimleriyle karşılaştı. Şirket, sistemlerine yönelik saldırıları engellediğini ve girişimlerin kaynak kodlarına, müşteri ve çalışan verilerine, yapay zekâ modellerine ya da model ağırlıklarına herhangi bir etkisi olmadığını açıkladı."
+                },
+                {
+                  "text": "Webrazzi’ye göre Google ve Anthropic’e yönelik girişimlerin aynı kişi ya da grup tarafından yapılıp yapılmadığı henüz bilinmiyor. Fransız yapay zekâ şirketi Mistral de Google’ın açıklamasının ardından test ortamlarını etkileyen bir güvenlik olayı yaşadığını bildirmişti."
+                },
+                {
+                  "text": "Webrazzi’ye göre gelişmeler, yapay zekâ şirketlerinin geliştirdiği modellerin ve teknik altyapılarının siber saldırılar için önemli hedefler haline geldiğini gösteriyor. En büyük risk model ağırlıklarında: bunlara sahip olan biri modeli üreticisinin denetimi dışında çalıştırabilir. Anthropic’in kendi ağırlıklarının etkilenmediğini özellikle vurgulaması da bu yüzden."
+                }
+              ]
+            },
+            {
+              "subhead": "Google’dan ne çalındı",
+              "blocks": [
+                {
+                  "text": "Hürriyet’in aktardığına göre Google salı günü, 24 ve 25 Aralık’ta Gemini modellerinin bulunduğu bulut tabanlı test ortamına düzenlenen saldırıda Gemini 4 Hydrogen ve Gemini 4 Carbon modellerine ait yazılım kodlarının ele geçirildiğini açıkladı. Saldırgan bir çalışanın kimlik bilgilerini kullanarak sisteme girdi; güvenlik ekipleri erişimi kesti. Google, kullanıcı, müşteri ve eğitim verilerine erişildiğine ya da modellerde değişiklik yapıldığına dair bulgu olmadığını, soruşturmanın kolluk kuvvetleriyle birlikte sürdüğünü bildirdi."
+                },
+                {
+                  "text": "Hürriyet’e göre eski OpenAI yönetim kurulu üyesi Helen Toner, parametreler ele geçirildiyse modellerin güvenlik kısıtlamaları olmadan biyolojik silah araştırmaları gibi tehlikeli amaçlarla kullanılabileceği uyarısında bulundu."
+                }
+              ]
+            },
+            {
+              "subhead": "Amodei: gerekirse yavaşlarız",
+              "blocks": [
+                {
+                  "text": "Anthropic CEO’su Dario Amodei, saldırıların ardından şirketlerin güvenlik yatırımlarını artırması gerektiğini söyledi. Amodei, son birkaç aydır teknik ekiplerin bir bölümünü güvenlik çalışmalarına kaydırdıklarını ve bu çalışmaları ocakta hızlandırmayı planladıklarını belirtti. Webrazzi’ye göre Amodei, güvenliği güçlendirmek için gerekirse model geliştirme süreçlerinin yavaşlatılabileceğini savundu ve sektördeki şirketlerin güvenlik standartlarını birlikte yükseltmesi gerektiğini vurguladı."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Google’a saldırı tarihleri",
+              "value": "24-25 Aralık",
+              "source": "Google, Hürriyet aracılığıyla"
+            },
+            {
+              "label": "Kodu çalınan Gemini modeli",
+              "value": "2",
+              "source": "Google, Hürriyet aracılığıyla"
+            },
+            {
+              "label": "Bu hafta olay bildiren şirket",
+              "value": "3",
+              "source": "Webrazzi"
+            }
+          ],
+          "terms": [
+            {
+              "term": "model ağırlıkları",
+              "note": "Modelin eğitimde öğrendiği milyarlarca sayı; elinde olan, modeli üreticisinin güvenlik önlemleri olmadan çalıştırabilir."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-31T04:00:00.000Z",
+          "sourceId": "hurriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T08:30:00.000Z",
+          "sourceId": "webrazzi"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-31T08:30:00.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        }
+      ],
+      "image": {
+        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b35ab7f496472d90e949798.jpg",
+        "sourceId": "hurriyet",
+        "sourceName": "Hürriyet",
+        "articleUrl": "https://www.hurriyet.com.tr/dunya/yapay-zekaya-siber-saldiri-43432609"
+      },
+      "sources": [
+        {
+          "sourceId": "hurriyet",
+          "url": "https://www.hurriyet.com.tr/dunya/yapay-zekaya-siber-saldiri-43432609",
+          "confirms": true
+        },
+        {
+          "sourceId": "webrazzi",
+          "url": "https://webrazzi.com/2026/12/31/anthropic-de-google-gibi-siber-saldirilarin-hedefi-oldu/",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-31T12:30:00+03:00",
+      "updatedAt": "2026-12-31T12:30:00+03:00"
+    },
+    {
+      "id": "8a03f3365657102c",
+      "section": "tech",
+      "sourceLanguage": "en",
+      "label": "single-source",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Meta’s Wang apologises",
+          "title": "Meta AI chief Alexandr Wang apologises for calling humans ‘stupid’",
+          "summary": {
+            "what": "Alexandr Wang, Meta’s chief AI officer, apologised for a talk last summer in which he called humans “stupid”, used a slur and said AI would replace workers.",
+            "why": "His remarks, recorded and published by the New York Times, clash with Mark Zuckerberg’s promise that AI will give people more power.",
+            "next": "Critics online are asking Wang to release the full audio of the 45-minute talk so people can judge the context for themselves."
+          },
+          "body": [
+            {
+              "subhead": "An apology on X",
+              "blocks": [
+                {
+                  "text": "Alexandr Wang, Meta’s chief AI officer, apologised on Tuesday for remarks at a private event last summer in which he said AI is superior to people, will replace human workers and could damage society, The Guardian reported. The 29-year-old called humans “stupid” and used a slur."
+                },
+                {
+                  "quote": "I apologize for language I used at a private event last summer. It was totally dumb and wrong and that’s on me.",
+                  "speaker": "Alexandr Wang",
+                  "sourceId": "guardian-ai"
+                },
+                {
+                  "quote": "I also understand people might see these statements as confirming all of their worst opinions of me and AI.",
+                  "speaker": "Alexandr Wang",
+                  "sourceId": "guardian-ai"
+                }
+              ]
+            },
+            {
+              "subhead": "What he said in the recording",
+              "blocks": [
+                {
+                  "text": "The New York Times obtained a recording in which Wang spoke for 45 minutes to a room of start-up founders. He said AI could become a “siphon” that “slowly hollowed out the entirety of human society”, that humans would have to work to stay relevant in a world dominated by AI, and that a handful of AI companies would soon control the world economy, according to The Guardian. He also listed ways humanity could ruin itself along the way, naming bio-risk, societal collapse and a large war with China."
+                },
+                {
+                  "text": "His view stands in contrast to that of Meta’s chief executive, Mark Zuckerberg, who has said AI will benefit people and give them more power in “building a positive future for everyone”. Zuckerberg picked Wang, the founder of the start-up Scale AI, to lead Meta’s AI research lab in June 2025."
+                }
+              ]
+            },
+            {
+              "subhead": "Out of context, he says",
+              "blocks": [
+                {
+                  "text": "In his note, Wang said he had been “specifically asked to explore provocative scenarios about the future of AI” and argued that the New York Times had published excerpts that were “clearly taken out of context”. He said he was “incredibly optimistic about what AI can unlock for people around the world”. Neil Mehta, who hosted the event, said on Tuesday that he had deliberately challenged Wang to be provocative and explore uncomfortable scenarios."
+                },
+                {
+                  "text": "The apology still drew a backlash online, The Guardian said. Some users asked Wang to post the full audio so people could judge the slant of his arguments for themselves, while others called him an “enemy to the human race”."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Wang’s age",
+              "value": "29",
+              "source": "The Guardian"
+            },
+            {
+              "label": "Length of the recorded talk",
+              "value": "45 minutes",
+              "source": "The New York Times, via The Guardian"
+            },
+            {
+              "label": "Joined Meta to lead its AI lab",
+              "value": "June 2025",
+              "source": "The Guardian"
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Meta’dan Wang özür diledi",
+          "title": "Meta’nın yapay zekâ şefi Alexandr Wang, insanlara “aptal” dediği için özür diledi",
+          "summary": {
+            "what": "Meta’nın yapay zekâ şefi Alexandr Wang, geçen yaz bir konuşmada insanlara “aptal” deyip hakaret içeren bir söz kullandığı ve yapay zekânın işçilerin yerini alacağını söylediği için özür diledi.",
+            "why": "New York Times’ın yayımladığı ses kaydındaki sözler, Mark Zuckerberg’in yapay zekânın insanları güçlendireceği vaadiyle çelişiyor.",
+            "next": "Sosyal medyada eleştirenler, bağlamı herkes görsün diye Wang’dan 45 dakikalık konuşmanın tam kaydını yayımlamasını istiyor."
+          },
+          "body": [
+            {
+              "subhead": "X’te özür",
+              "blocks": [
+                {
+                  "text": "The Guardian’ın haberine göre Meta’nın yapay zekâdan sorumlu yöneticisi Alexandr Wang, geçen yaz özel bir etkinlikte yapay zekânın insanlardan üstün olduğunu, insan çalışanların yerini alacağını ve topluma zarar verebileceğini söylediği sözler için salı günü özür diledi. 29 yaşındaki Wang konuşmada insanlara “aptal” demiş, hakaret içeren bir ifade de kullanmıştı."
+                },
+                {
+                  "quote": "Geçen yaz özel bir etkinlikte kullandığım dil için özür dilerim. Tamamen aptalcaydı ve yanlıştı, sorumluluk bende.",
+                  "speaker": "Alexandr Wang",
+                  "sourceId": "guardian-ai",
+                  "translated": true
+                },
+                {
+                  "quote": "İnsanların bu sözleri, benim ve yapay zekâ hakkındaki en kötü düşüncelerini doğrulayan sözler olarak görebileceğini de anlıyorum.",
+                  "speaker": "Alexandr Wang",
+                  "sourceId": "guardian-ai",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Kayıtta ne söyledi",
+              "blocks": [
+                {
+                  "text": "New York Times’ın ele geçirdiği kayıtta Wang, girişim kurucularıyla dolu bir salonda 45 dakika konuşuyor. The Guardian’a göre Wang, yapay zekânın “insan toplumunun tamamını yavaş yavaş içini boşaltan” bir “sifon” haline gelebileceğini, insanların yapay zekânın hâkim olduğu bir dünyada önemini korumak için çabalaması gerekeceğini ve birkaç yapay zekâ şirketinin yakında dünya ekonomisini kontrol edeceğini söyledi. İnsanlığın bu yolda kendini mahvedebileceği senaryolar arasında biyolojik riskleri, toplumsal çöküşü ve Çin’le büyük bir savaşı saydı."
+                },
+                {
+                  "text": "Bu görüş, yapay zekânın insanlara fayda sağlayacağını ve onlara “herkes için olumlu bir gelecek kurma” gücü vereceğini söyleyen Meta CEO’su Mark Zuckerberg’in tutumuyla çelişiyor. Zuckerberg, Scale AI girişiminin kurucusu Wang’ı Haziran 2025’te Meta’nın yapay zekâ araştırma laboratuvarının başına getirmişti."
+                }
+              ]
+            },
+            {
+              "subhead": "“Bağlamından koparıldı”",
+              "blocks": [
+                {
+                  "text": "Wang özür notunda kendisinden “yapay zekânın geleceğine dair kışkırtıcı senaryoları özellikle keşfetmesinin istendiğini” yazdı ve New York Times’ın yayımladığı bölümlerin “açıkça bağlamından koparıldığını” savundu. Yapay zekânın dünyanın dört bir yanındaki insanlar için açabileceği imkânlar konusunda “inanılmaz derecede iyimser” olduğunu söyledi. Etkinliğin sunucusu Neil Mehta da salı günü Wang’ı bilerek kışkırtıcı olmaya ve rahatsız edici senaryoları tartışmaya zorladığını açıkladı."
+                },
+                {
+                  "text": "The Guardian’a göre özür yine de tepki çekti. Bazı kullanıcılar, herkes argümanların yönünü kendisi değerlendirebilsin diye Wang’dan kaydın tamamını yayımlamasını istedi; bazıları ise onu “insan ırkının düşmanı” olarak nitelendirdi."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Wang’ın yaşı",
+              "value": "29",
+              "source": "The Guardian"
+            },
+            {
+              "label": "Kayda alınan konuşmanın süresi",
+              "value": "45 dakika",
+              "source": "New York Times, The Guardian aracılığıyla"
+            },
+            {
+              "label": "Meta’nın yapay zekâ laboratuvarına geliş",
+              "value": "Haziran 2025",
+              "source": "The Guardian"
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-30T19:53:28.000Z",
+          "sourceId": "guardian-ai"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "guardian-ai",
+          "url": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-31T12:30:00+03:00",
+      "updatedAt": "2026-12-31T12:30:00+03:00"
+    },
+    {
+      "id": "aab87a9478a559b3",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": true,
+      "versions": {
+        "en": {
+          "shortTitle": "US bans Chinese cars to 2042",
+          "title": "Trump signs law banning Chinese cars from the US market until 2042",
+          "summary": {
+            "what": "President Donald Trump signed the Connected Vehicle Security Act, banning the import, manufacture and sale of Chinese cars in the US until at least 2042.",
+            "why": "It is one of Washington’s biggest moves on the car industry in decades and could keep Chinese vehicles out of the world’s most profitable car market for a generation.",
+            "next": "The Commerce Department can extend the ban indefinitely; Beijing has vowed to protect its companies, and a 15% copper tariff starts on 1 January."
+          },
+          "body": [
+            {
+              "subhead": "A ban for at least 15 years",
+              "blocks": [
+                {
+                  "text": "Donald Trump signed legislation on Wednesday that bans Chinese cars from being sold in the United States until at least 2042, the White House said, as reported by the BBC, The Guardian and Bloomberg HT. The law bans the import, manufacture and sale of vehicles and certain car software and hardware linked to China, Russia, Iran or North Korea, although China, with by far the largest car industry, is its focus. It also extends the bans on Chinese heavy-duty trucks and buses to 2032."
+                },
+                {
+                  "text": "The measure, which Congress passed with backing from both parties on 17 December, lets the Commerce Department extend the ban indefinitely. The Guardian called it one of Washington’s most significant actions on the car industry in decades, one that could keep Chinese cars out of the world’s most profitable car market for at least a generation."
+                },
+                {
+                  "quote": "The era of selling out American industry for cheap Chinese goods is officially over.",
+                  "speaker": "Bernie Moreno, Republican senator and co-author of the bill",
+                  "sourceId": "guardian-world"
+                }
+              ]
+            },
+            {
+              "subhead": "Jobs and driver data",
+              "blocks": [
+                {
+                  "text": "Lawmakers argue Chinese carmakers could win a large share of the US market, forcing plant closures, and endanger national security because the cars collect data from American drivers. The Alliance for Automotive Innovation, which represents GM, Toyota, Volkswagen, Hyundai and others, lobbied for the ban. Critics say it keeps out cheap, high-quality electric cars just as US companies drop EV models, The Guardian said. Chinese EVs already face US tariffs of more than 100%."
+                },
+                {
+                  "text": "Bloomberg HT said the law turns an existing de facto blockade into law even as BYD and Geely expand in neighbouring Canada and Mexico, and that it follows export bans limiting Beijing’s access to AI chips, which are expected to become law on 2 January."
+                }
+              ]
+            },
+            {
+              "subhead": "Beijing’s response",
+              "blocks": [
+                {
+                  "text": "China’s foreign ministry spokeswoman Mao Ning said on Thursday that the US had violated the principles of a market economy and politicised and weaponised trade issues, the BBC reported. Beijing recently summoned General Motors and other carmakers over the ban, The Guardian said; it is unclear how China could retaliate."
+                },
+                {
+                  "quote": "China expresses strong dissatisfaction with and firmly opposes these protectionist measures... China will resolutely safeguard its own legitimate rights and interests.",
+                  "speaker": "Mao Ning, Chinese foreign ministry spokeswoman",
+                  "sourceId": "bbc-world",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Copper tariffs too",
+              "blocks": [
+                {
+                  "text": "On the same day Trump signed a proclamation putting tariffs on copper imports, the BBC reported. From 1 January refined copper, including copper alloys, will face a 15% tariff, doubling to 30% a year later. The most-traded copper contract on the Shanghai Futures Exchange rose by nearly 9% on Thursday morning."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Car ban lasts until at least",
+              "value": "2042",
+              "source": "White House, via BBC"
+            },
+            {
+              "label": "Truck and bus ban extended to",
+              "value": "2032",
+              "source": "BBC"
+            },
+            {
+              "label": "Copper tariff from 1 January",
+              "value": "15%, then 30%",
+              "source": "BBC"
+            },
+            {
+              "label": "Shanghai copper price",
+              "value": "+≈9%",
+              "source": "BBC"
+            },
+            {
+              "label": "US tariffs on Chinese EVs",
+              "value": ">100%",
+              "source": "The Guardian"
+            }
+          ],
+          "terms": [
+            {
+              "term": "Commerce Department",
+              "note": "The US ministry for trade and industry; under this law it decides whether to keep the ban going after 2042."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "ABD’de Çin otomobiline 2042’ye kadar yasak",
+          "title": "Trump, Çin otomobillerini ABD pazarından 2042’ye kadar yasaklayan yasayı imzaladı",
+          "summary": {
+            "what": "ABD Başkanı Donald Trump, Çin otomobillerinin ithalatını, üretimini ve satışını en az 2042’ye kadar yasaklayan Bağlantılı Araç Güvenliği Yasası’nı imzaladı.",
+            "why": "Washington’ın otomotivde son on yılların en büyük adımlarından biri; Çin araçlarını dünyanın en kârlı otomobil pazarından bir nesil boyunca uzak tutabilir.",
+            "next": "Ticaret Bakanlığı yasağı süresiz uzatabilecek; Pekin şirketlerini koruyacağını söyledi, bakıra yüzde 15’lik gümrük vergisi 1 Ocak’ta başlıyor."
+          },
+          "body": [
+            {
+              "subhead": "En az 15 yıllık yasak",
+              "blocks": [
+                {
+                  "text": "BBC Türkçe, Habertürk ve Bloomberg HT’nin aktardığına göre ABD Başkanı Donald Trump, Çin yapımı otomobillerin ABD’de en az 2042’ye kadar satılmasını yasaklayan yasayı çarşamba günü imzaladı. The Guardian’a göre yasa; Çin, Rusya, İran ya da Kuzey Kore bağlantılı araçların ve bazı otomotiv yazılım ve donanımlarının ithalatını, üretimini ve satışını yasaklıyor, ancak açık ara en büyük otomotiv sanayisine sahip Çin’i hedefliyor. Çin yapımı ağır vasıta kamyon ve otobüslere yönelik yasaklar da 2032’ye uzatıldı."
+                },
+                {
+                  "text": "Cumhuriyetçiler ve Demokratların desteğiyle 17 Aralık’ta Kongre’den geçen yasa, Ticaret Bakanlığı’na yasağı süresiz uzatma yetkisi veriyor. Habertürk’e göre bu karar Çin araçlarının dünyanın en kârlı pazarlarından ABD’ye en az 15 yıl girişini fiilen engelleyebilir."
+                },
+                {
+                  "quote": "Amerikan sanayisinin ucuz Çin malları uğruna satıldığı dönem resmen sona erdi.",
+                  "speaker": "Bernie Moreno, Cumhuriyetçi senatör, tasarının yazarlarından",
+                  "sourceId": "guardian-world",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "İstihdam ve sürücü verisi",
+              "blocks": [
+                {
+                  "text": "ABD’li vekiller, Çinli üreticilerin pazarda büyük pay kapıp fabrikaların kapanmasına yol açabileceğini, araçların Amerikalı sürücülerden veri toplaması nedeniyle de ulusal güvenliğin tehlikeye gireceğini savunuyor. GM, Toyota, Volkswagen ve Hyundai’yi temsil eden Alliance for Automotive Innovation yasak için yoğun lobi yaptı. The Guardian’a göre eleştirmenler, yasanın ABD’li şirketler elektrikli modellerden vazgeçerken ucuz ve kaliteli elektrikli araçların önünü kestiğini söylüyor. Çin elektrikli araçlarına zaten yüzde 100’ü aşan gümrük vergisi uygulanıyor."
+                },
+                {
+                  "text": "Bloomberg HT, yasanın BYD ve Geely’nin komşu Kanada ve Meksika’da büyümesine rağmen ABD’deki fiili ablukayı yasal zemine taşıdığını, Pekin’in yapay zekâ çiplerine erişimini kısıtlayan ve 2 Ocak’ta yasalaşması beklenen ihracat yasaklarının ardından geldiğini yazdı."
+                }
+              ]
+            },
+            {
+              "subhead": "Pekin’in tepkisi",
+              "blocks": [
+                {
+                  "text": "BBC’ye göre Çin Dışişleri Bakanlığı Sözcüsü Mao Ning perşembe günü ABD’nin piyasa ekonomisi ilkelerini çiğnediğini, ticaret konularını siyasallaştırıp silaha dönüştürdüğünü söyledi. The Guardian’a göre Pekin kısa süre önce General Motors ve diğer üreticileri yasak konusunda görüşmeye çağırdı; Çin’in nasıl misilleme yapabileceği belirsiz."
+                },
+                {
+                  "quote": "Çin bu korumacı önlemlerden büyük rahatsızlık duyuyor ve bunlara kesinlikle karşı çıkıyor... Çin kendi meşru hak ve çıkarlarını kararlılıkla koruyacak.",
+                  "speaker": "Mao Ning, Çin Dışişleri Bakanlığı sözcüsü",
+                  "sourceId": "bbc-world",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Bakıra da gümrük vergisi",
+              "blocks": [
+                {
+                  "text": "BBC Türkçe’ye göre Trump aynı gün bakır ithalatına gümrük vergisi getiren bir bildiri de imzaladı. 1 Ocak’tan itibaren bakır alaşımları dahil rafine bakır ithalatına yüzde 15 vergi uygulanacak, oran bir yıl sonra yüzde 30’a çıkacak. BBC’ye göre Şanghay Vadeli İşlem Borsası’nda en çok işlem gören bakır kontratı perşembe sabahı yaklaşık yüzde 9 yükseldi."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Otomobil yasağı en az",
+              "value": "2042’ye kadar",
+              "source": "Beyaz Saray, BBC aracılığıyla"
+            },
+            {
+              "label": "Kamyon ve otobüs yasağı",
+              "value": "2032’ye kadar",
+              "source": "BBC"
+            },
+            {
+              "label": "1 Ocak’tan bakır vergisi",
+              "value": "%15, sonra %30",
+              "source": "BBC"
+            },
+            {
+              "label": "Şanghay’da bakır fiyatı",
+              "value": "+≈%9",
+              "source": "BBC"
+            },
+            {
+              "label": "Çin elektrikli araçlarına ABD vergisi",
+              "value": ">%100",
+              "source": "The Guardian"
+            }
+          ],
+          "terms": [
+            {
+              "term": "fiili abluka",
+              "note": "Resmî bir yasak olmadan, yüksek vergi ve kısıtlamalarla pazara girişin pratikte engellenmesi."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-31T05:15:51.000Z",
+          "sourceId": "guardian-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T06:19:57.000Z",
+          "sourceId": "medyascope"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T06:41:17.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T07:09:38.000Z",
+          "sourceId": "bloomberg-ht"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T07:18:04.000Z",
+          "sourceId": "bbc-turkce"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T07:20:23.000Z",
+          "sourceId": "bbc-world"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-31T07:20:23.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+        "sourceId": "bbc-world",
+        "sourceName": "BBC News World",
+        "articleUrl": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "medyascope",
+          "url": "https://medyascope.tv/2026/12/31/trump-cin-otomobillerinin-abdde-satisini-2042ye-kadar-yasakladi/",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/ekonomi/abd-baskani-trump-tan-cin-araclarina-15-yillik-yasak-3939108",
+          "confirms": true
+        },
+        {
+          "sourceId": "bloomberg-ht",
+          "url": "https://www.bloomberght.com/abdden-cinli-otomobillere-15-yillik-yasak-3799315",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-turkce",
+          "url": "https://www.bbc.com/turkce/articles/c670058zzqnko?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-31T12:30:00+03:00",
+      "updatedAt": "2026-12-31T12:30:00+03:00"
+    },
+    {
+      "id": "9c83dba0073b7bcc",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": true,
+      "versions": {
+        "en": {
+          "shortTitle": "Kashmir avalanche, ~60 feared dead",
+          "title": "Avalanche in Kashmir’s Gurez feared to have killed around 60 people",
+          "summary": {
+            "what": "About 60 people are feared buried under an avalanche in GG Sheikh village in Gurez, in India-administered Kashmir, chief minister Omar Abdullah said.",
+            "why": "It comes after a week of the heaviest snowfall in decades, which had already killed at least 25 people in the region.",
+            "next": "Rescuers are heading to the village; the cold wave is expected to last over the next four days across most of the Himalayas."
+          },
+          "body": [
+            {
+              "subhead": "“All indications” point to 60",
+              "blocks": [
+                {
+                  "text": "At least five dozen people are feared buried under an avalanche in a village in the Bandipora district of India-administered Kashmir, the region’s chief minister, Omar Abdullah, said on X on Thursday, as reported by Al Jazeera and Euronews. He said the local legislator was on the ground and rescue officials were being sent to the area."
+                },
+                {
+                  "quote": "Terrible news coming in from Gurez. The death toll caused by the avalanche in GG Sheikh village is yet to be ascertained but all indications are that it will be around 60.",
+                  "speaker": "Omar Abdullah, chief minister of India-administered Kashmir",
+                  "sourceId": "al-jazeera"
+                }
+              ]
+            },
+            {
+              "subhead": "A week of record snow",
+              "blocks": [
+                {
+                  "text": "At least 25 people had already been confirmed dead after a week of the heaviest snowfall in decades in the region, Al Jazeera reported. Local officials said on Wednesday that avalanches had killed at least 21 people, including four Indian army personnel, and that four more died when a boulder hit their car."
+                },
+                {
+                  "text": "More than 1,000 stranded tourists and locals were rescued from the mountain resort of Sonamarg, where snow reached about 396cm, and taken to Srinagar. Military helicopters are evacuating civilians and delivering supplies to remote villages, and army avalanche teams are searching in difficult weather, officials said. Limited flights resumed on Monday after a three-day halt, but thousands of tourists remained stranded in one of Kashmir’s busiest holiday periods."
+                },
+                {
+                  "quote": "We knew there would be snowfall, but nobody had told us that there could be 10, 12 or 13 feet of snow. Tell me, what kind of preparations can be made for 13 feet of snow?",
+                  "speaker": "Omar Abdullah",
+                  "sourceId": "al-jazeera"
+                }
+              ]
+            },
+            {
+              "subhead": "Storms from the Mediterranean",
+              "blocks": [
+                {
+                  "text": "The snow was brought by back-to-back western disturbances, storm systems that form over the Mediterranean and bring winter rain and snow to northern India. In neighbouring Himachal Pradesh, temperatures fell below minus 15°C in places, and the weather office expects the cold wave to persist over the next four days across most of the Himalayan region."
+                }
+              ]
+            },
+            {
+              "subhead": "Pakistan hit too",
+              "blocks": [
+                {
+                  "text": "Across the line of control, Pakistan has launched rescue operations after heavy snowfall killed several people in Gilgit-Baltistan. Three people died in avalanches in the Astore district, Dawn reported, according to Al Jazeera. India and Pakistan, both nuclear-armed, each run part of Kashmir and claim all of it, Euronews noted."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Feared dead in Gurez",
+              "value": "≈60",
+              "source": "Omar Abdullah, via Al Jazeera"
+            },
+            {
+              "label": "Confirmed dead in a week",
+              "value": "25+",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Rescued from Sonamarg",
+              "value": "1,000+",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Snow depth in Sonamarg",
+              "value": "≈396 cm",
+              "source": "Al Jazeera"
+            }
+          ],
+          "place": {
+            "name": "Gurez",
+            "region": "Bandipora district, India-administered Kashmir",
+            "lat": 34.64,
+            "lon": 74.82
+          },
+          "terms": [
+            {
+              "term": "line of control",
+              "note": "The de facto border dividing Kashmir between India and Pakistan since 1972; neither recognises it as final."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Keşmir’de çığ: 60 kişiden endişe",
+          "title": "Keşmir’in Gurez bölgesinde çığ: yaklaşık 60 kişinin öldüğünden korkuluyor",
+          "summary": {
+            "what": "Hindistan yönetimindeki Keşmir’in Gurez bölgesindeki GG Sheikh köyünde yaklaşık 60 kişinin çığ altında kaldığından korkuluyor; bilgiyi Başbakan Omar Abdullah verdi.",
+            "why": "Çığ, bölgede şimdiden en az 25 kişinin ölümüne yol açan, on yılların en yoğun kar yağışlı haftasının ardından geldi.",
+            "next": "Kurtarma ekipleri köye yönlendiriliyor; soğuk hava dalgasının Himalayalar’ın büyük bölümünde dört gün daha sürmesi bekleniyor."
+          },
+          "body": [
+            {
+              "subhead": "“Tüm işaretler” 60’ı gösteriyor",
+              "blocks": [
+                {
+                  "text": "Al Jazeera ve Euronews’in aktardığına göre Hindistan yönetimindeki Keşmir’in başbakanı Omar Abdullah, perşembe günü X’te yaptığı paylaşımda Bandipora bölgesindeki bir köyde en az 60 kişinin çığ altında kaldığından korkulduğunu açıkladı. Abdullah, bölge milletvekilinin olay yerinde olduğunu ve kurtarma ekiplerinin bölgeye sevk edildiğini söyledi."
+                },
+                {
+                  "quote": "Gurez’den korkunç haberler geliyor. GG Sheikh köyündeki çığın yol açtığı can kaybı henüz netleşmedi, ancak tüm işaretler 60 civarında olacağını gösteriyor.",
+                  "speaker": "Omar Abdullah, Hindistan yönetimindeki Keşmir’in başbakanı",
+                  "sourceId": "al-jazeera",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Rekor karlı bir hafta",
+              "blocks": [
+                {
+                  "text": "Al Jazeera’ye göre bölgede on yılların en yoğun kar yağışının yaşandığı bir haftada en az 25 kişinin öldüğü zaten doğrulanmıştı. Yerel yetkililer çarşamba günü çığlarda aralarında dört Hint askerinin de bulunduğu en az 21 kişinin öldüğünü, dört kişinin de araçlarına kaya düşmesi sonucu hayatını kaybettiğini açıkladı."
+                },
+                {
+                  "text": "Karın yaklaşık 396 santimetreye ulaştığı dağ tatil merkezi Sonamarg’da mahsur kalan 1.000’den fazla turist ve yerel halk kurtarılarak Srinagar’a götürüldü. Yetkililere göre askeri helikopterler sivilleri tahliye edip ücra köylere erzak taşıyor, ordunun çığ ekipleri zorlu koşullarda arama yapıyor. Üç günlük aranın ardından pazartesi sınırlı sayıda uçuş başladı, ancak Keşmir’in en yoğun tatil dönemlerinden birinde binlerce turist hâlâ mahsur."
+                },
+                {
+                  "quote": "Kar yağacağını biliyorduk, ama kimse bize 10, 12 ya da 13 fit kar yağabileceğini söylememişti. Söyleyin, 13 fit kar için nasıl bir hazırlık yapılabilir?",
+                  "speaker": "Omar Abdullah",
+                  "sourceId": "al-jazeera",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Akdeniz’den gelen fırtınalar",
+              "blocks": [
+                {
+                  "text": "Kar, Akdeniz üzerinde oluşup kuzey Hindistan’a kış yağmuru ve kar getiren ve “western disturbance” denen art arda fırtına sistemlerinden kaynaklandı. Komşu Himaçal Pradeş’te sıcaklık bazı yerlerde eksi 15 derecenin altına düştü; meteoroloji, soğuk hava dalgasının önümüzdeki dört gün Himalayalar’ın büyük bölümünde süreceğini bekliyor."
+                }
+              ]
+            },
+            {
+              "subhead": "Pakistan da etkilendi",
+              "blocks": [
+                {
+                  "text": "Kontrol hattının öbür yanında Pakistan, yoğun kar yağışının Gilgit-Baltistan’da birkaç kişinin ölümüne yol açmasının ardından kurtarma çalışması başlattı. Al Jazeera’nin aktardığı Dawn gazetesine göre Astore bölgesinde çığlarda üç kişi öldü. Euronews’in hatırlattığına göre nükleer güce sahip Hindistan ve Pakistan, Keşmir’in birer bölümünü yönetiyor ve bölgenin tamamı üzerinde hak iddia ediyor."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Gurez’de ölümünden korkulan",
+              "value": "≈60",
+              "source": "Omar Abdullah, Al Jazeera aracılığıyla"
+            },
+            {
+              "label": "Bir haftada doğrulanan ölü",
+              "value": "25+",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Sonamarg’da kurtarılan",
+              "value": "1.000+",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Sonamarg’da kar kalınlığı",
+              "value": "≈396 cm",
+              "source": "Al Jazeera"
+            }
+          ],
+          "place": {
+            "name": "Gurez",
+            "region": "Bandipora bölgesi, Hindistan yönetimindeki Keşmir",
+            "lat": 34.64,
+            "lon": 74.82
+          },
+          "terms": [
+            {
+              "term": "Kontrol hattı",
+              "note": "1972’den beri Keşmir’i Hindistan ve Pakistan arasında fiilen bölen hat; iki ülke de kesin sınır olarak tanımıyor."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-31T07:46:48.000Z",
+          "sourceId": "al-jazeera"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T08:37:20.000Z",
+          "sourceId": "euronews-en"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-31T08:37:20.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "euronews-en",
+          "url": "https://www.euronews.com/2026/12/31/at-least-60-feared-killed-by-avalanche-in-indian-kashmir-chief-minister-says",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2026-12-31T12:30:00+03:00",
+      "updatedAt": "2026-12-31T12:30:00+03:00"
+    }
+  ],
+  "quiz": [
+    {
+      "storyId": "957442b12897dec4",
+      "answer": 2,
+      "versions": {
+        "en": {
+          "question": "From which date must property sales in Türkiye be paid through the Safe Payment System?",
+          "options": ["1 December 2026", "4 January 2027", "1 January 2027"]
+        },
+        "tr": {
+          "question": "Taşınmaz satışlarında Güvenli Ödeme Sistemi hangi tarihten itibaren zorunlu?",
+          "options": ["1 Aralık 2026", "4 Ocak 2027", "1 Ocak 2027"]
+        }
+      }
+    },
+    {
+      "storyId": "8a03f3365657102c",
+      "answer": 0,
+      "versions": {
+        "en": {
+          "question": "Which start-up did Alexandr Wang found before Zuckerberg put him in charge of Meta’s AI lab?",
+          "options": ["Scale AI", "Anthropic", "Mistral"]
+        },
+        "tr": {
+          "question": "Alexandr Wang, Zuckerberg onu Meta’nın yapay zekâ laboratuvarına getirmeden önce hangi girişimi kurmuştu?",
+          "options": ["Scale AI", "Anthropic", "Mistral"]
+        }
+      }
+    },
+    {
+      "storyId": "aab87a9478a559b3",
+      "answer": 1,
+      "versions": {
+        "en": {
+          "question": "Until at least which year does the new US law ban Chinese cars?",
+          "options": ["2032", "2042", "2030"]
+        },
+        "tr": {
+          "question": "Yeni ABD yasası Çin otomobillerini en az hangi yıla kadar yasaklıyor?",
+          "options": ["2032", "2042", "2030"]
+        }
+      }
+    }
+  ]
+}
