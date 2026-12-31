@@ -206,7 +206,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b35c770496472d90e9497bd.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b35cc8a703e955cfaebb821.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/erzurumda-katliam-gibi-kaza-23-kisi-hayatini-kaybetti-43432615"
@@ -265,7 +265,6 @@
       "continues": "1e35672e3d34ad9d",
       "versions": {
         "en": {
-          "news": "Washington welcomed the S-400s’ departure as a path back to F-35 cooperation; the Kremlin said the systems belong to Türkiye, not Russia.",
           "shortTitle": "US welcomes S-400 move, eyes F-35s",
           "title": "US welcomes Türkiye’s S-400 move as path back to F-35 cooperation",
           "summary": {
@@ -341,6 +340,7 @@
               "source": "Diken"
             }
           ],
+          "news": "Washington welcomed the S-400s’ departure as a path back to F-35 cooperation; the Kremlin said the systems belong to Türkiye, not Russia.",
           "terms": [
             {
               "term": "NDAA",
@@ -353,7 +353,6 @@
           ]
         },
         "tr": {
-          "news": "ABD, S-400’lerin Türkiye’den ayrılmasını F-35 işbirliğine dönüş yolu olarak memnuniyetle karşıladı; Kremlin sistemlerin Türkiye’ye ait olduğunu söyledi.",
           "shortTitle": "ABD’den S-400 kararına F-35 mesajı",
           "title": "ABD, S-400 kararını memnuniyetle karşıladı: F-35 işbirliğinin önü açılacak",
           "summary": {
@@ -430,6 +429,7 @@
               "source": "Diken"
             }
           ],
+          "news": "ABD, S-400’lerin Türkiye’den ayrılmasını F-35 işbirliğine dönüş yolu olarak memnuniyetle karşıladı; Kremlin sistemlerin Türkiye’ye ait olduğunu söyledi.",
           "terms": [
             {
               "term": "NDAA",
@@ -1138,7 +1138,6 @@
       "continues": "51de4e5604d33dbd",
       "versions": {
         "en": {
-          "news": "The 48-hour New Year truce took effect at 21:00 GMT after Putin and Trump spoke and agreed to aim for new talks in Abu Dhabi in January.",
           "shortTitle": "New Year truce takes effect",
           "title": "New Year truce takes effect after Putin and Trump discuss January talks",
           "summary": {
@@ -1214,10 +1213,10 @@
               "value": "8",
               "source": "BBC"
             }
-          ]
+          ],
+          "news": "The 48-hour New Year truce took effect at 21:00 GMT after Putin and Trump spoke and agreed to aim for new talks in Abu Dhabi in January."
         },
         "tr": {
-          "news": "48 saatlik yılbaşı ateşkesi, Putin ile Trump’ın ocakta Abu Dabi’de yeni görüşme hedeflediği telefon görüşmesinin ardından TSİ 00.00’da başladı.",
           "shortTitle": "Yılbaşı ateşkesi yürürlüğe girdi",
           "title": "Putin ve Trump ocak görüşmelerini konuştu, yılbaşı ateşkesi başladı",
           "summary": {
@@ -1295,7 +1294,8 @@
               "value": "8",
               "source": "BBC"
             }
-          ]
+          ],
+          "news": "48 saatlik yılbaşı ateşkesi, Putin ile Trump’ın ocakta Abu Dabi’de yeni görüşme hedeflediği telefon görüşmesinin ardından TSİ 00.00’da başladı."
         }
       },
       "timeline": [
@@ -1451,9 +1451,9 @@
           ],
           "place": {
             "name": "Stanley",
-            "region": "New Mexico, US",
             "lat": 35.15,
-            "lon": -105.97
+            "lon": -105.97,
+            "region": "New Mexico, US"
           },
           "terms": [
             {
@@ -1541,9 +1541,9 @@
           ],
           "place": {
             "name": "Stanley",
-            "region": "New Mexico, ABD",
             "lat": 35.15,
-            "lon": -105.97
+            "lon": -105.97,
+            "region": "New Mexico, ABD"
           },
           "terms": [
             {
@@ -1860,6 +1860,143 @@
           "options": ["Şövalyelik", "MBE", "CBE"]
         }
       }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401879188",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["altay-bayindir"],
+      "name": {
+        "en": "Altay Bayındır",
+        "tr": "Altay Bayındır"
+      },
+      "competition": {
+        "en": "Premier League",
+        "tr": "Premier Lig"
+      },
+      "home": {
+        "name": "Manchester United",
+        "short": "Man Utd",
+        "ours": true,
+        "team": "manchester-united"
+      },
+      "away": {
+        "name": "Sunderland",
+        "ours": false,
+        "team": "sunderland"
+      },
+      "startsAt": "2026-12-30T19:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/eng.1/401879188"
+      },
+      "scorers": [
+        {
+          "side": "home",
+          "name": "Marcus Rashford",
+          "minutes": ["2'"]
+        },
+        {
+          "side": "home",
+          "name": "Bruno Fernandes",
+          "minutes": ["67'"]
+        }
+      ],
+      "result": {
+        "home": 2,
+        "away": 0
+      },
+      "lines": [
+        {
+          "person": "altay-bayindir",
+          "didNotPlay": "notInSquad"
+        }
+      ]
+    },
+    {
+      "id": "espn-401910223",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Phoenix Suns",
+        "short": "Suns",
+        "ours": false,
+        "team": "phoenix-suns"
+      },
+      "away": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "startsAt": "2026-12-31T02:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910223"
+      },
+      "lines": [
+        {
+          "person": "adem-bona",
+          "points": 2,
+          "minutes": 17,
+          "rebounds": 4,
+          "assists": 0
+        }
+      ]
+    },
+    {
+      "id": "espn-401910225",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Golden State Warriors",
+        "short": "Warriors",
+        "ours": false,
+        "team": "golden-state-warriors"
+      },
+      "away": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "startsAt": "2026-12-31T03:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910225"
+      },
+      "lines": [
+        {
+          "person": "alperen-sengun",
+          "points": 3,
+          "minutes": 13,
+          "rebounds": 8,
+          "assists": 4
+        }
+      ]
     }
   ]
 }
