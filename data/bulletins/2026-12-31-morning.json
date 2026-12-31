@@ -205,12 +205,6 @@
           "to": "confirmed"
         }
       ],
-      "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b35cc8a703e955cfaebb821.jpg",
-        "sourceId": "hurriyet",
-        "sourceName": "Hürriyet",
-        "articleUrl": "https://www.hurriyet.com.tr/gundem/erzurumda-katliam-gibi-kaza-23-kisi-hayatini-kaybetti-43432615"
-      },
       "sources": [
         {
           "sourceId": "hurriyet",
@@ -624,7 +618,13 @@
               "term": "Kandil",
               "note": "The mountain range in northern Iraq where the PKK’s armed leadership has been based; shorthand for that leadership."
             }
-          ]
+          ],
+          "place": {
+            "name": "İmralı",
+            "region": "Sea of Marmara, Türkiye",
+            "lat": 40.53,
+            "lon": 28.52
+          }
         },
         "tr": {
           "shortTitle": "Öcalan’ın kurulunda kimler var?",
@@ -706,7 +706,13 @@
               "term": "İmralı Heyeti",
               "note": "DEM Parti’nin Öcalan’la İmralı Cezaevi’nde görüşen ve süreçte aracılık yapan milletvekillerinden oluşan heyeti."
             }
-          ]
+          ],
+          "place": {
+            "name": "İmralı",
+            "region": "Marmara Denizi, Türkiye",
+            "lat": 40.53,
+            "lon": 28.52
+          }
         }
       },
       "timeline": [
@@ -732,12 +738,6 @@
           "sourceId": "bbc-turkce"
         }
       ],
-      "image": {
-        "url": "https://media.cumhuriyet.com.tr/Archive/75cf42b7-9158-4c50-ab54-029ae81585f6.jpg",
-        "sourceId": "cumhuriyet",
-        "sourceName": "Cumhuriyet",
-        "articleUrl": "https://www.cumhuriyet.com.tr/siyaset/dem-li-buldan-dan-teror-orgutu-pkk-lideri-ocalan-koordinatorlugunde-kurulan-koalisyona-iliskin-aciklamalar-kurulda-kimler-var-nasil-calisacak-2569396"
-      },
       "sources": [
         {
           "sourceId": "cumhuriyet",
@@ -1791,12 +1791,6 @@
           "sourceId": "bbc-entertainment"
         }
       ],
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6ba4/live/51cc2870-0447-11f2-83aa-1be806eb3ef7.png",
-        "sourceId": "bbc-entertainment",
-        "sourceName": "BBC Entertainment",
-        "articleUrl": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss"
-      },
       "sources": [
         {
           "sourceId": "guardian-world",
