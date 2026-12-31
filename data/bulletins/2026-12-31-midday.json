@@ -539,7 +539,6 @@
         "en": {
           "shortTitle": "Anthropic fends off attacks",
           "title": "Anthropic says it blocked cyber-attacks after Google’s Gemini code theft",
-          "news": "Anthropic says it also faced attack attempts and blocked them, with no effect on its code, data, models or model weights.",
           "summary": {
             "what": "Anthropic faced cyber-attack attempts similar to the one that stole Google’s Gemini code and blocked them, Webrazzi reported, citing Reuters.",
             "why": "After Google and Mistral, it is the third AI developer this week to report a security incident, a sign that models and their infrastructure have become prime targets.",
@@ -597,6 +596,7 @@
               "source": "Webrazzi"
             }
           ],
+          "news": "Anthropic says it also faced attack attempts and blocked them, with no effect on its code, data, models or model weights.",
           "terms": [
             {
               "term": "model weights",
@@ -607,7 +607,6 @@
         "tr": {
           "shortTitle": "Anthropic saldırıları engelledi",
           "title": "Anthropic, Google’ın Gemini kodlarının çalınmasının ardından siber saldırıları engellediğini açıkladı",
-          "news": "Anthropic da saldırı girişimleriyle karşılaştığını ve bunları engellediğini, kodlarının, verilerin ve model ağırlıklarının etkilenmediğini açıkladı.",
           "summary": {
             "what": "Webrazzi’nin Reuters’a dayandırdığı habere göre Anthropic, Google’ın Gemini kodlarını çalan saldırıya benzer girişimlerle karşılaştı ve bunları engelledi.",
             "why": "Google ve Mistral’in ardından bu hafta güvenlik olayı bildiren üçüncü yapay zekâ şirketi; modeller ve altyapıları saldırganların öncelikli hedefi haline geldi.",
@@ -665,6 +664,7 @@
               "source": "Webrazzi"
             }
           ],
+          "news": "Anthropic da saldırı girişimleriyle karşılaştığını ve bunları engellediğini, kodlarının, verilerin ve model ağırlıklarının etkilenmediğini açıkladı.",
           "terms": [
             {
               "term": "model ağırlıkları",
@@ -692,7 +692,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b35ab7f496472d90e949798.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b35ab7f496472d90e949798.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/dunya/yapay-zekaya-siber-saldiri-43432609"
@@ -1235,9 +1235,9 @@
           ],
           "place": {
             "name": "Gurez",
-            "region": "Bandipora district, India-administered Kashmir",
             "lat": 34.64,
-            "lon": 74.82
+            "lon": 74.82,
+            "region": "Bandipora district, India-administered Kashmir"
           },
           "terms": [
             {
@@ -1327,9 +1327,9 @@
           ],
           "place": {
             "name": "Gurez",
-            "region": "Bandipora bölgesi, Hindistan yönetimindeki Keşmir",
             "lat": 34.64,
-            "lon": 74.82
+            "lon": 74.82,
+            "region": "Bandipora bölgesi, Hindistan yönetimindeki Keşmir"
           },
           "terms": [
             {
@@ -1415,6 +1415,98 @@
           "options": ["2032", "2042", "2030"]
         }
       }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401910223",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Phoenix Suns",
+        "short": "Suns",
+        "ours": false,
+        "team": "phoenix-suns"
+      },
+      "away": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "startsAt": "2026-12-31T02:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910223"
+      },
+      "result": {
+        "home": 123,
+        "away": 117
+      },
+      "lines": [
+        {
+          "person": "adem-bona",
+          "points": 2,
+          "minutes": 19,
+          "rebounds": 6,
+          "assists": 0
+        }
+      ]
+    },
+    {
+      "id": "espn-401910225",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Golden State Warriors",
+        "short": "Warriors",
+        "ours": false,
+        "team": "golden-state-warriors"
+      },
+      "away": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "startsAt": "2026-12-31T03:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910225"
+      },
+      "result": {
+        "home": 106,
+        "away": 105
+      },
+      "lines": [
+        {
+          "person": "alperen-sengun",
+          "points": 17,
+          "minutes": 34,
+          "rebounds": 10,
+          "assists": 9
+        }
+      ]
     }
   ]
 }
