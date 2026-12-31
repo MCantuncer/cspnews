@@ -10,77 +10,6 @@
       "sourceLanguage": "tr",
       "label": "confirmed",
       "developing": true,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-31T13:57:46.000Z",
-          "sourceId": "haberturk"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-31T13:59:56.000Z",
-          "sourceId": "sozcu"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-31T13:59:56.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-31T14:43:20.000Z",
-          "sourceId": "a-haber"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-31T15:06:00.000Z",
-          "sourceId": "cumhuriyet"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-31T18:01:14.000Z",
-          "sourceId": "diken"
-        }
-      ],
-      "sources": [
-        {
-          "sourceId": "haberturk",
-          "url": "https://www.haberturk.com/gundem/rojin-kabais-in-olumune-iliskin-sorusturmada-502-kisiden-kan-ve-dna-ornegi-alindi-3939242",
-          "confirms": true
-        },
-        {
-          "sourceId": "sozcu",
-          "url": "https://www.sozcu.com.tr/rojin-kabais-dosyasinda-502-kisiden-dna-alindi-p395269",
-          "confirms": true
-        },
-        {
-          "sourceId": "a-haber",
-          "url": "https://www.ahaber.com.tr/gundem/2026/12/31/rojin-kabais-sorusturmasinda-yeni-gelisme-502-kisiden-dna-ornegi-alindi-bassavci-acikladi",
-          "confirms": true
-        },
-        {
-          "sourceId": "cumhuriyet",
-          "url": "https://www.cumhuriyet.com.tr/siyaset/rojin-kabais-sorusturmasinda-yeni-gelisme-bassavcidan-dna-ornegi-aciklamasi-2569642",
-          "confirms": true
-        },
-        {
-          "sourceId": "diken",
-          "url": "https://www.diken.com.tr/rojin-kabais-sorusturmasinda-502-kisiden-kan-ve-dna-ornegi-alinmis/",
-          "confirms": true
-        },
-        {
-          "sourceId": "sabah",
-          "url": "https://www.sabah.com.tr/yasam/rojin-kabais-sorusturmasinda-502-kisiden-dna-ornegi-alindi-7733796",
-          "confirms": false
-        }
-      ],
-      "image": {
-        "url": "https://im.haberturk.com/l/2026/12/31/ver1798725437/3939242/jpg/1920x1080",
-        "sourceId": "haberturk",
-        "sourceName": "Habertürk",
-        "articleUrl": "https://www.haberturk.com/gundem/rojin-kabais-in-olumune-iliskin-sorusturmada-502-kisiden-kan-ve-dna-ornegi-alindi-3939242"
-      },
       "versions": {
         "en": {
           "shortTitle": "502 DNA samples, no match yet",
@@ -258,6 +187,77 @@
           ]
         }
       },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-31T13:57:46.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T13:59:56.000Z",
+          "sourceId": "sozcu"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-31T13:59:56.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T14:43:20.000Z",
+          "sourceId": "a-haber"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T15:06:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T18:01:14.000Z",
+          "sourceId": "diken"
+        }
+      ],
+      "image": {
+        "url": "https://im.haberturk.com/l/2026/12/31/ver1798725437/3939242/jpg/1920x1080",
+        "sourceId": "haberturk",
+        "sourceName": "Habertürk",
+        "articleUrl": "https://www.haberturk.com/gundem/rojin-kabais-in-olumune-iliskin-sorusturmada-502-kisiden-kan-ve-dna-ornegi-alindi-3939242"
+      },
+      "sources": [
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/gundem/rojin-kabais-in-olumune-iliskin-sorusturmada-502-kisiden-kan-ve-dna-ornegi-alindi-3939242",
+          "confirms": true
+        },
+        {
+          "sourceId": "sozcu",
+          "url": "https://www.sozcu.com.tr/rojin-kabais-dosyasinda-502-kisiden-dna-alindi-p395269",
+          "confirms": true
+        },
+        {
+          "sourceId": "a-haber",
+          "url": "https://www.ahaber.com.tr/gundem/2026/12/31/rojin-kabais-sorusturmasinda-yeni-gelisme-502-kisiden-dna-ornegi-alindi-bassavci-acikladi",
+          "confirms": true
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/siyaset/rojin-kabais-sorusturmasinda-yeni-gelisme-bassavcidan-dna-ornegi-aciklamasi-2569642",
+          "confirms": true
+        },
+        {
+          "sourceId": "diken",
+          "url": "https://www.diken.com.tr/rojin-kabais-sorusturmasinda-502-kisiden-kan-ve-dna-ornegi-alinmis/",
+          "confirms": true
+        },
+        {
+          "sourceId": "sabah",
+          "url": "https://www.sabah.com.tr/yasam/rojin-kabais-sorusturmasinda-502-kisiden-dna-ornegi-alindi-7733796",
+          "confirms": false
+        }
+      ],
       "publishedAt": "2026-12-31T22:30:00+03:00",
       "updatedAt": "2026-12-31T22:30:00+03:00"
     },
@@ -267,87 +267,6 @@
       "sourceLanguage": "tr",
       "label": "confirmed",
       "developing": false,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-31T08:10:41.000Z",
-          "sourceId": "bbc-turkce"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-31T16:06:00.000Z",
-          "sourceId": "cumhuriyet"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-31T16:13:36.000Z",
-          "sourceId": "bloomberg-ht"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-31T16:13:36.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-31T16:22:43.000Z",
-          "sourceId": "ntv"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-31T16:25:37.000Z",
-          "sourceId": "diken"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-31T16:37:54.000Z",
-          "sourceId": "haberturk"
-        }
-      ],
-      "sources": [
-        {
-          "sourceId": "bbc-turkce",
-          "url": "https://www.bbc.com/turkce/articles/c83vvw50l744o?at_medium=RSS&at_campaign=rss",
-          "confirms": true
-        },
-        {
-          "sourceId": "haberturk",
-          "url": "https://www.haberturk.com/ekonomi/vergi-ve-harclar-yuzde-27-83-artti-yeni-tutarlar-1-ocak-ta-yururluge-girecek-3939273",
-          "confirms": true
-        },
-        {
-          "sourceId": "bloomberg-ht",
-          "url": "https://www.bloomberght.com/trafik-cezalari-mtv-ve-harclara-yeni-yil-zammi-3799404",
-          "confirms": true
-        },
-        {
-          "sourceId": "cumhuriyet",
-          "url": "https://www.cumhuriyet.com.tr/siyaset/2027-yilinin-mtv-zammi-belli-oldu-hangi-araca-ne-kadar-vergi-odenecek-2569693",
-          "confirms": true
-        },
-        {
-          "sourceId": "onedio",
-          "url": "https://onedio.com/haber/yurt-disina-cikis-harcina-zam-geldi-bugun-odeyenler-10-ocak-a-kadar-fark-odemeyecek-1407232",
-          "confirms": false
-        },
-        {
-          "sourceId": "ntv",
-          "url": "https://www.ntv.com.tr/turkiye/yurt-disina-cikis-harcina-zam-1590-tl-oldu-1758178",
-          "confirms": true
-        },
-        {
-          "sourceId": "diken",
-          "url": "https://www.diken.com.tr/yurt-disina-cikis-harcina-yuzde-272-zam/",
-          "confirms": true
-        }
-      ],
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/7903/live/4a068090-0433-11f2-867a-3f6d23f2a099.jpg",
-        "sourceId": "bbc-turkce",
-        "sourceName": "BBC Türkçe",
-        "articleUrl": "https://www.bbc.com/turkce/articles/c83vvw50l744o?at_medium=RSS&at_campaign=rss"
-      },
       "versions": {
         "en": {
           "shortTitle": "Exit fee rises to ₺1,590",
@@ -542,6 +461,87 @@
           ]
         }
       },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-31T08:10:41.000Z",
+          "sourceId": "bbc-turkce"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T16:06:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T16:13:36.000Z",
+          "sourceId": "bloomberg-ht"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-31T16:13:36.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T16:22:43.000Z",
+          "sourceId": "ntv"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T16:25:37.000Z",
+          "sourceId": "diken"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T16:37:54.000Z",
+          "sourceId": "haberturk"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/7903/live/4a068090-0433-11f2-867a-3f6d23f2a099.jpg",
+        "sourceId": "bbc-turkce",
+        "sourceName": "BBC Türkçe",
+        "articleUrl": "https://www.bbc.com/turkce/articles/c83vvw50l744o?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "sourceId": "bbc-turkce",
+          "url": "https://www.bbc.com/turkce/articles/c83vvw50l744o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/ekonomi/vergi-ve-harclar-yuzde-27-83-artti-yeni-tutarlar-1-ocak-ta-yururluge-girecek-3939273",
+          "confirms": true
+        },
+        {
+          "sourceId": "bloomberg-ht",
+          "url": "https://www.bloomberght.com/trafik-cezalari-mtv-ve-harclara-yeni-yil-zammi-3799404",
+          "confirms": true
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/siyaset/2027-yilinin-mtv-zammi-belli-oldu-hangi-araca-ne-kadar-vergi-odenecek-2569693",
+          "confirms": true
+        },
+        {
+          "sourceId": "onedio",
+          "url": "https://onedio.com/haber/yurt-disina-cikis-harcina-zam-geldi-bugun-odeyenler-10-ocak-a-kadar-fark-odemeyecek-1407232",
+          "confirms": false
+        },
+        {
+          "sourceId": "ntv",
+          "url": "https://www.ntv.com.tr/turkiye/yurt-disina-cikis-harcina-zam-1590-tl-oldu-1758178",
+          "confirms": true
+        },
+        {
+          "sourceId": "diken",
+          "url": "https://www.diken.com.tr/yurt-disina-cikis-harcina-yuzde-272-zam/",
+          "confirms": true
+        }
+      ],
       "publishedAt": "2026-12-31T22:30:00+03:00",
       "updatedAt": "2026-12-31T22:30:00+03:00"
     },
@@ -551,57 +551,6 @@
       "sourceLanguage": "tr",
       "label": "confirmed",
       "developing": false,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-31T13:41:29.000Z",
-          "sourceId": "a-haber"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-31T13:45:00.000Z",
-          "sourceId": "hurriyet"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-31T13:45:00.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-31T14:03:41.000Z",
-          "sourceId": "sozcu"
-        }
-      ],
-      "sources": [
-        {
-          "sourceId": "a-haber",
-          "url": "https://www.ahaber.com.tr/gundem/2026/12/31/kaan-p1-bir-haftada-ikinci-test-ucusunu-gerceklestirdi",
-          "confirms": true
-        },
-        {
-          "sourceId": "hurriyet",
-          "url": "https://www.hurriyet.com.tr/gundem/kaan-p1-ikinci-ucusunu-gerceklestirdi-43433473",
-          "confirms": true
-        },
-        {
-          "sourceId": "sozcu",
-          "url": "https://www.sozcu.com.tr/kaan-p1-ikinci-kez-havalandi-p395263",
-          "confirms": true
-        },
-        {
-          "sourceId": "shiftdelete",
-          "url": "https://shiftdelete.net/kaan-p1-ikinci-ucusu-2026-bitmeden-tamamladi",
-          "confirms": false
-        }
-      ],
-      "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b365c794e6888bb3429d7fb.jpg",
-        "sourceId": "hurriyet",
-        "sourceName": "Hürriyet",
-        "articleUrl": "https://www.hurriyet.com.tr/gundem/kaan-p1-ikinci-ucusunu-gerceklestirdi-43433473"
-      },
       "versions": {
         "en": {
           "shortTitle": "KAAN P1 flies again",
@@ -760,6 +709,57 @@
           ]
         }
       },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-31T13:41:29.000Z",
+          "sourceId": "a-haber"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T13:45:00.000Z",
+          "sourceId": "hurriyet"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-31T13:45:00.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T14:03:41.000Z",
+          "sourceId": "sozcu"
+        }
+      ],
+      "image": {
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b365c794e6888bb3429d7fb.jpg",
+        "sourceId": "hurriyet",
+        "sourceName": "Hürriyet",
+        "articleUrl": "https://www.hurriyet.com.tr/gundem/kaan-p1-ikinci-ucusunu-gerceklestirdi-43433473"
+      },
+      "sources": [
+        {
+          "sourceId": "a-haber",
+          "url": "https://www.ahaber.com.tr/gundem/2026/12/31/kaan-p1-bir-haftada-ikinci-test-ucusunu-gerceklestirdi",
+          "confirms": true
+        },
+        {
+          "sourceId": "hurriyet",
+          "url": "https://www.hurriyet.com.tr/gundem/kaan-p1-ikinci-ucusunu-gerceklestirdi-43433473",
+          "confirms": true
+        },
+        {
+          "sourceId": "sozcu",
+          "url": "https://www.sozcu.com.tr/kaan-p1-ikinci-kez-havalandi-p395263",
+          "confirms": true
+        },
+        {
+          "sourceId": "shiftdelete",
+          "url": "https://shiftdelete.net/kaan-p1-ikinci-ucusu-2026-bitmeden-tamamladi",
+          "confirms": false
+        }
+      ],
       "publishedAt": "2026-12-31T22:30:00+03:00",
       "updatedAt": "2026-12-31T22:30:00+03:00"
     },
@@ -769,20 +769,6 @@
       "sourceLanguage": "en",
       "label": "single-source",
       "developing": false,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-31T16:00:00.000Z",
-          "sourceId": "techcrunch"
-        }
-      ],
-      "sources": [
-        {
-          "sourceId": "techcrunch",
-          "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
-          "confirms": true
-        }
-      ],
       "versions": {
         "en": {
           "shortTitle": "183 new US unicorns in 2026",
@@ -937,6 +923,20 @@
           ]
         }
       },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-31T16:00:00.000Z",
+          "sourceId": "techcrunch"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "techcrunch",
+          "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+          "confirms": true
+        }
+      ],
       "publishedAt": "2026-12-31T22:30:00+03:00",
       "updatedAt": "2026-12-31T22:30:00+03:00"
     },
@@ -946,42 +946,6 @@
       "sourceLanguage": "en",
       "label": "confirmed",
       "developing": false,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-31T10:52:37.000Z",
-          "sourceId": "bbc-world"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-31T13:48:53.000Z",
-          "sourceId": "al-jazeera"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-31T13:48:53.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        }
-      ],
-      "sources": [
-        {
-          "sourceId": "bbc-world",
-          "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-          "confirms": true
-        },
-        {
-          "sourceId": "al-jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
-          "confirms": true
-        }
-      ],
-      "image": {
-        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg",
-        "sourceId": "bbc-world",
-        "sourceName": "BBC News World",
-        "articleUrl": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
-      },
       "versions": {
         "en": {
           "shortTitle": "Al Jazeera cameraman killed in Sudan",
@@ -1139,6 +1103,42 @@
           }
         }
       },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-31T10:52:37.000Z",
+          "sourceId": "bbc-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T13:48:53.000Z",
+          "sourceId": "al-jazeera"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-31T13:48:53.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg",
+        "sourceId": "bbc-world",
+        "sourceName": "BBC News World",
+        "articleUrl": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
+          "confirms": true
+        }
+      ],
       "publishedAt": "2026-12-31T22:30:00+03:00",
       "updatedAt": "2026-12-31T22:30:00+03:00"
     },
@@ -1148,72 +1148,6 @@
       "sourceLanguage": "en",
       "label": "confirmed",
       "developing": true,
-      "timeline": [
-        {
-          "kind": "first-reported",
-          "at": "2026-12-31T12:02:05.000Z",
-          "sourceId": "scmp-world"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-31T12:58:44.000Z",
-          "sourceId": "france-24"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-31T13:05:54.000Z",
-          "sourceId": "euronews-en"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-31T17:28:39.000Z",
-          "sourceId": "guardian-world"
-        },
-        {
-          "kind": "label-changed",
-          "at": "2026-12-31T17:28:39.000Z",
-          "from": "single-source",
-          "to": "confirmed"
-        },
-        {
-          "kind": "outlet-joined",
-          "at": "2026-12-31T18:01:29.000Z",
-          "sourceId": "al-jazeera"
-        }
-      ],
-      "sources": [
-        {
-          "sourceId": "france-24",
-          "url": "https://www.france24.com/en/culture/20261231-the-world-ushers-in-2027-with-fireworks-and-festivities",
-          "confirms": true
-        },
-        {
-          "sourceId": "al-jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
-          "confirms": true
-        },
-        {
-          "sourceId": "guardian-world",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
-          "confirms": true
-        },
-        {
-          "sourceId": "scmp-world",
-          "url": "https://www.scmp.com/news/hong-kong/society/article/3379971/atmosphere-amazing-crowds-gather-hong-kongs-fireworks-return",
-          "confirms": true
-        },
-        {
-          "sourceId": "euronews-en",
-          "url": "https://www.euronews.com/2026/12/31/hong-kong-welcomes-2027-with-the-largest-fireworks-display-in-its-history",
-          "confirms": true
-        }
-      ],
-      "image": {
-        "url": "https://s.france24.com/media/display/5dc26dd2-0506-11f2-8f99-dda51d11c6f2/w:1024/p:16x9/2026-12-31T101133Z-1917667224-RC2YIPA6SGW9-RTRMADP-3-NEW-YEAR-AUSTRALIA-FIREWORKS.jpg",
-        "sourceId": "france-24",
-        "sourceName": "France 24",
-        "articleUrl": "https://www.france24.com/en/culture/20261231-the-world-ushers-in-2027-with-fireworks-and-festivities"
-      },
       "versions": {
         "en": {
           "shortTitle": "The world welcomes 2027",
@@ -1368,6 +1302,72 @@
           ]
         }
       },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2026-12-31T12:02:05.000Z",
+          "sourceId": "scmp-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T12:58:44.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T13:05:54.000Z",
+          "sourceId": "euronews-en"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T17:28:39.000Z",
+          "sourceId": "guardian-world"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2026-12-31T17:28:39.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2026-12-31T18:01:29.000Z",
+          "sourceId": "al-jazeera"
+        }
+      ],
+      "image": {
+        "url": "https://s.france24.com/media/display/5dc26dd2-0506-11f2-8f99-dda51d11c6f2/w:1024/p:16x9/2026-12-31T101133Z-1917667224-RC2YIPA6SGW9-RTRMADP-3-NEW-YEAR-AUSTRALIA-FIREWORKS.jpg",
+        "sourceId": "france-24",
+        "sourceName": "France 24",
+        "articleUrl": "https://www.france24.com/en/culture/20261231-the-world-ushers-in-2027-with-fireworks-and-festivities"
+      },
+      "sources": [
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/culture/20261231-the-world-ushers-in-2027-with-fireworks-and-festivities",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
+          "confirms": true
+        },
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/news/hong-kong/society/article/3379971/atmosphere-amazing-crowds-gather-hong-kongs-fireworks-return",
+          "confirms": true
+        },
+        {
+          "sourceId": "euronews-en",
+          "url": "https://www.euronews.com/2026/12/31/hong-kong-welcomes-2027-with-the-largest-fireworks-display-in-its-history",
+          "confirms": true
+        }
+      ],
       "publishedAt": "2026-12-31T22:30:00+03:00",
       "updatedAt": "2026-12-31T22:30:00+03:00"
     }
