@@ -3,50 +3,6 @@
   "slot": "evening",
   "publishAt": "2026-12-31T18:30:00+03:00",
   "writtenAt": "2026-12-31T17:59:12+03:00",
-  "quiz": [
-    {
-      "storyId": "185ece0d3f347287",
-      "answer": 1,
-      "versions": {
-        "en": {
-          "question": "According to Erdoğan, what did Türkiye’s exports reach in the 12 months to November?",
-          "options": ["$262 billion", "$288 billion", "$310 billion"]
-        },
-        "tr": {
-          "question": "Erdoğan’a göre Türkiye’nin kasım itibarıyla yıllık ihracatı ne kadara ulaştı?",
-          "options": ["262 milyar dolar", "288 milyar dolar", "310 milyar dolar"]
-        }
-      }
-    },
-    {
-      "storyId": "697064f7e36e1e37",
-      "answer": 0,
-      "versions": {
-        "en": {
-          "question": "What had scientists long thought the buried Amazon “indigenous breads” were?",
-          "options": ["An underground fungus", "Clay cooking pots", "Hardened tree resin"]
-        },
-        "tr": {
-          "question": "Bilim insanları Amazon’daki gömülü “yerli ekmekleri”ni uzun süre ne sanmıştı?",
-          "options": ["Toprak altı mantarı", "Kil pişirme kapları", "Sertleşmiş ağaç reçinesi"]
-        }
-      }
-    },
-    {
-      "storyId": "90bdb4520c54efc9",
-      "answer": 2,
-      "versions": {
-        "en": {
-          "question": "Which government joined France and the UK in doubting that the US strike on Cuba was lawful?",
-          "options": ["Spain", "Italy", "Germany"]
-        },
-        "tr": {
-          "question": "ABD’nin Küba saldırısının hukuka uygunluğundan şüphe eden Fransa ve İngiltere’ye hangi hükümet katıldı?",
-          "options": ["İspanya", "İtalya", "Almanya"]
-        }
-      }
-    }
-  ],
   "stories": [
     {
       "id": "9f8fabf15c34efaa",
@@ -59,7 +15,6 @@
         "en": {
           "shortTitle": "Erzurum crash driver questions",
           "title": "Erzurum bus crash: tachograph held owner’s licence, another man was driving",
-          "news": "Records show the tour owner’s licence was in the tachograph while another man, with 31 traffic fines, drove the bus.",
           "summary": {
             "what": "Investigators found the tour company owner’s licence in the bus tachograph, while plate-recognition records show another man was driving when it fell into a ravine near Tortum.",
             "why": "Interior Minister Mustafa Çiftçi spoke of “a chain of negligence”: survivors say the driver ignored warnings to slow down, and most of the 23 dead were not wearing seat belts.",
@@ -141,6 +96,7 @@
               "source": "Governor Aydın Baruş"
             }
           ],
+          "news": "Records show the tour owner’s licence was in the tachograph while another man, with 31 traffic fines, drove the bus.",
           "terms": [
             {
               "term": "tachograph",
@@ -151,7 +107,6 @@
         "tr": {
           "shortTitle": "Erzurum kazasında sürücü sorusu",
           "title": "Erzurum’daki otobüs kazasında takografta firma sahibinin ehliyeti takılıymış",
-          "news": "Takografta tur firması sahibinin ehliyeti takılıyken otobüsü 31 trafik cezası olan başka bir kişinin kullandığı belirlendi.",
           "summary": {
             "what": "Tortum’da uçuruma yuvarlanan tur otobüsünün takografında firma sahibinin ehliyeti takılıyken, PTS kayıtları aracı başka birinin kullandığını gösterdi.",
             "why": "İçişleri Bakanı Mustafa Çiftçi “ihmaller zinciri” olduğunu söyledi; yolcular şoförü hız konusunda uyarmış, ölenlerin çoğu emniyet kemeri takmıyormuş.",
@@ -232,6 +187,7 @@
               "source": "Vali Aydın Baruş"
             }
           ],
+          "news": "Takografta tur firması sahibinin ehliyeti takılıyken otobüsü 31 trafik cezası olan başka bir kişinin kullandığı belirlendi.",
           "terms": [
             {
               "term": "PTS",
@@ -298,12 +254,6 @@
           "sourceId": "haberturk"
         }
       ],
-      "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b35cc8a703e955cfaebb821.jpg",
-        "sourceId": "hurriyet",
-        "sourceName": "Hürriyet",
-        "articleUrl": "https://www.hurriyet.com.tr/gundem/live-erzurumda-katliam-gibi-kaza-23-kisi-hayatini-kaybetti-43432615"
-      },
       "sources": [
         {
           "sourceId": "sabah",
@@ -375,7 +325,6 @@
         "en": {
           "shortTitle": "S-400 buyer kept secret",
           "title": "Defence ministry won’t name S-400 buyer, presses US for concrete steps",
-          "news": "The ministry said the systems were shipped from 24 December and their new owner won’t be named for security reasons.",
           "summary": {
             "what": "Türkiye’s defence ministry said the S-400s began shipping on 24 December and have left the country, but it will not say which country received them, citing security.",
             "why": "With the systems gone, Ankara says lifting US sanctions and clearing the legal barriers to F-35 purchases can now run at the same time.",
@@ -454,6 +403,7 @@
               "source": "Diken"
             }
           ],
+          "news": "The ministry said the systems were shipped from 24 December and their new owner won’t be named for security reasons.",
           "terms": [
             {
               "term": "CAATSA",
@@ -468,7 +418,6 @@
         "tr": {
           "shortTitle": "S-400’lerin yeni adresi gizli",
           "title": "MSB S-400’lerin devredildiği ülkeyi açıklamadı, ABD’den somut adım bekliyor",
-          "news": "MSB, sistemlerin 24 Aralık’tan itibaren sevk edildiğini, yeni sahibinin güvenlik nedeniyle açıklanmayacağını bildirdi.",
           "summary": {
             "what": "MSB, S-400’lerin 24 Aralık’ta sevkine başlanarak ülkeden gönderildiğini, ancak devredildiği ülkenin güvenlik hassasiyetleri nedeniyle açıklanmayacağını duyurdu.",
             "why": "Bakanlığa göre artık yaptırımların kaldırılması ve F-35 tedarikinin önündeki hukuki engellerin aşılması eş zamanlı yürütülebilir.",
@@ -546,6 +495,7 @@
               "source": "Diken"
             }
           ],
+          "news": "MSB, sistemlerin 24 Aralık’tan itibaren sevk edildiğini, yeni sahibinin güvenlik nedeniyle açıklanmayacağını bildirdi.",
           "terms": [
             {
               "term": "CAATSA",
@@ -602,7 +552,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b358d25496472d90e949727.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b358d25496472d90e949727.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/msb-duyurdu-s-400ler-turkiyeden-ayrildi-43432589"
@@ -1391,9 +1341,9 @@
           ],
           "place": {
             "name": "Zalaszentbalázs",
-            "region": "Zala County, Hungary",
             "lat": 46.59,
-            "lon": 16.92
+            "lon": 16.92,
+            "region": "Zala County, Hungary"
           }
         },
         "tr": {
@@ -1474,9 +1424,9 @@
           ],
           "place": {
             "name": "Zalaszentbalázs",
-            "region": "Zala ili, Macaristan",
             "lat": 46.59,
-            "lon": 16.92
+            "lon": 16.92,
+            "region": "Zala ili, Macaristan"
           }
         }
       },
@@ -1762,7 +1712,6 @@
         "en": {
           "shortTitle": "Cuba vows never to kneel",
           "title": "Díaz-Canel vows Cuba will never kneel as US tells citizens to consider leaving",
-          "news": "Díaz-Canel said Cuba would never “kneel before the empire”, and the US embassy urged Americans to consider leaving.",
           "summary": {
             "what": "Cuban President Miguel Díaz-Canel called the US bombing of a Havana naval shipyard “totally ridiculous” and vowed never to surrender, The Guardian and France 24 reported.",
             "why": "The US embassy told Americans to consider leaving the island, and Germany joined France, the UK and ten UN experts in questioning whether the strike was lawful.",
@@ -1829,12 +1778,12 @@
               "value": "About 60%",
               "source": "Orlando Perez, via Al Jazeera"
             }
-          ]
+          ],
+          "news": "Díaz-Canel said Cuba would never “kneel before the empire”, and the US embassy urged Americans to consider leaving."
         },
         "tr": {
           "shortTitle": "Küba diz çökmeyeceğini söyledi",
           "title": "Díaz-Canel “asla diz çökmeyeceğiz” dedi, ABD vatandaşlarına adadan ayrılmayı önerdi",
-          "news": "Díaz-Canel Küba’nın “imparatorluk karşısında asla diz çökmeyeceğini” söyledi; ABD büyükelçiliği Amerikalılara ayrılmayı düşünmelerini önerdi.",
           "summary": {
             "what": "The Guardian ve France 24’e göre Küba Devlet Başkanı Miguel Díaz-Canel, ABD’nin Havana’daki tersaneyi bombalamasını “tamamen gülünç” buldu ve asla teslim olmayacaklarını söyledi.",
             "why": "ABD büyükelçiliği Amerikalılara adadan ayrılmayı düşünmelerini önerdi; Almanya da Fransa, İngiltere ve on BM uzmanının ardından saldırının hukuka uygunluğunu sorguladı.",
@@ -1901,7 +1850,8 @@
               "value": "Yaklaşık %60",
               "source": "Orlando Perez, Al Jazeera aracılığıyla"
             }
-          ]
+          ],
+          "news": "Díaz-Canel Küba’nın “imparatorluk karşısında asla diz çökmeyeceğini” söyledi; ABD büyükelçiliği Amerikalılara ayrılmayı düşünmelerini önerdi."
         }
       },
       "timeline": [
@@ -1969,7 +1919,6 @@
         "en": {
           "shortTitle": "Largest prisoner swap completed",
           "title": "Russia and Ukraine finish largest prisoner swap; Kharkiv reports deadly drone strike",
-          "news": "Another 700 prisoners were freed on Thursday; Kharkiv’s mayor said a drone killed a child in a car despite the truce.",
           "summary": {
             "what": "Russia and Ukraine swapped 350 prisoners each in Belarus on Thursday, completing the largest exchange of the war: 1,400 people over two days.",
             "why": "The New Year truce largely held overnight, the BBC said, but Kharkiv’s mayor reported two drone strikes on the same spot, one killing a child.",
@@ -2036,12 +1985,12 @@
               "value": "21:00, 1 Jan",
               "source": "BBC"
             }
-          ]
+          ],
+          "news": "Another 700 prisoners were freed on Thursday; Kharkiv’s mayor said a drone killed a child in a car despite the truce."
         },
         "tr": {
           "shortTitle": "En büyük esir takası tamamlandı",
           "title": "Rusya ve Ukrayna en büyük esir takasını tamamladı, Harkiv’de dron saldırısı",
-          "news": "Perşembe günü 700 esir daha serbest kaldı; Harkiv Belediye Başkanı ateşkese rağmen bir dronun araçtaki bir çocuğu öldürdüğünü söyledi.",
           "summary": {
             "what": "Rusya ve Ukrayna perşembe günü Belarus’ta karşılıklı 350’şer esiri takas ederek savaşın en büyük değişimini tamamladı: iki günde 1.400 kişi.",
             "why": "BBC’ye göre yılbaşı ateşkesi gece büyük ölçüde korundu, ancak Harkiv Belediye Başkanı aynı noktaya iki dron saldırısı yapıldığını, birinde bir çocuğun öldüğünü bildirdi.",
@@ -2108,7 +2057,8 @@
               "value": "21.00, 1 Ocak",
               "source": "BBC"
             }
-          ]
+          ],
+          "news": "Perşembe günü 700 esir daha serbest kaldı; Harkiv Belediye Başkanı ateşkese rağmen bir dronun araçtaki bir çocuğu öldürdüğünü söyledi."
         }
       },
       "timeline": [
@@ -2169,6 +2119,50 @@
       ],
       "publishedAt": "2026-12-31T18:30:00+03:00",
       "updatedAt": "2026-12-31T18:30:00+03:00"
+    }
+  ],
+  "quiz": [
+    {
+      "storyId": "185ece0d3f347287",
+      "answer": 1,
+      "versions": {
+        "en": {
+          "question": "According to Erdoğan, what did Türkiye’s exports reach in the 12 months to November?",
+          "options": ["$262 billion", "$288 billion", "$310 billion"]
+        },
+        "tr": {
+          "question": "Erdoğan’a göre Türkiye’nin kasım itibarıyla yıllık ihracatı ne kadara ulaştı?",
+          "options": ["262 milyar dolar", "288 milyar dolar", "310 milyar dolar"]
+        }
+      }
+    },
+    {
+      "storyId": "697064f7e36e1e37",
+      "answer": 0,
+      "versions": {
+        "en": {
+          "question": "What had scientists long thought the buried Amazon “indigenous breads” were?",
+          "options": ["An underground fungus", "Clay cooking pots", "Hardened tree resin"]
+        },
+        "tr": {
+          "question": "Bilim insanları Amazon’daki gömülü “yerli ekmekleri”ni uzun süre ne sanmıştı?",
+          "options": ["Toprak altı mantarı", "Kil pişirme kapları", "Sertleşmiş ağaç reçinesi"]
+        }
+      }
+    },
+    {
+      "storyId": "90bdb4520c54efc9",
+      "answer": 2,
+      "versions": {
+        "en": {
+          "question": "Which government joined France and the UK in doubting that the US strike on Cuba was lawful?",
+          "options": ["Spain", "Italy", "Germany"]
+        },
+        "tr": {
+          "question": "ABD’nin Küba saldırısının hukuka uygunluğundan şüphe eden Fransa ve İngiltere’ye hangi hükümet katıldı?",
+          "options": ["İspanya", "İtalya", "Almanya"]
+        }
+      }
     }
   ]
 }
