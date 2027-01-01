@@ -1,0 +1,1443 @@
+{
+  "version": 2,
+  "slot": "late",
+  "publishAt": "2027-01-01T22:30:00+03:00",
+  "writtenAt": "2027-01-01T21:56:15+03:00",
+  "quiz": [
+    {
+      "storyId": "06c070b6a5a90ece",
+      "answer": 1,
+      "versions": {
+        "en": {
+          "question": "What share of Türkiye’s broiler farms are members of the union that stopped production, according to the ministry?",
+          "options": ["1.1%", "7.6%", "70%"]
+        },
+        "tr": {
+          "question": "Bakanlığa göre üretimi durduran birliğin üyeleri, Türkiye’deki etlik kanatlı işletmelerinin yüzde kaçı?",
+          "options": ["%1,1", "%7,6", "%70"]
+        }
+      }
+    },
+    {
+      "storyId": "218057cd2064188d",
+      "answer": 2,
+      "versions": {
+        "en": {
+          "question": "Films and books from which year entered the US public domain on 1 January 2027?",
+          "options": ["1926", "1934", "1931"]
+        },
+        "tr": {
+          "question": "1 Ocak 2027’de hangi yılın film ve kitapları ABD’de kamu malına geçti?",
+          "options": ["1926", "1934", "1931"]
+        }
+      }
+    },
+    {
+      "storyId": "09a2cd561a53861a",
+      "answer": 0,
+      "versions": {
+        "en": {
+          "question": "Which country brought in a lifetime tobacco sales ban by birth date before the UK?",
+          "options": ["The Maldives", "New Zealand", "Ireland"]
+        },
+        "tr": {
+          "question": "Doğum tarihine göre ömür boyu tütün satışı yasağını İngiltere’den önce hangi ülke uyguladı?",
+          "options": ["Maldivler", "Yeni Zelanda", "İrlanda"]
+        }
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": "06c070b6a5a90ece",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": true,
+      "versions": {
+        "en": {
+          "shortTitle": "Chicken farmers stop production nationwide",
+          "title": "Chicken farmers halt production; ministry says supply will not be hit",
+          "summary": {
+            "what": "The Turkish Poultry Meat Producers’ Union said its members stopped raising chickens from 1 January, saying they have had no price rise since January 2025.",
+            "why": "The farmers want a say in what they are paid; the agriculture ministry says union members hold only 1.1% of registered broiler capacity, so supply will not be cut.",
+            "next": "The ministry says it is watching prices with other agencies to stop unjustified rises; the union says it has had no answer from Ankara."
+          },
+          "body": [
+            {
+              "subhead": "Why the farmers stopped",
+              "blocks": [
+                {
+                  "text": "Abdullah Koç, head of the Turkish Poultry Meat Producers’ Central Union, said farmers decided at a meeting of about 1,500 producers in Bolu on 26 December to stop production across Türkiye from 1 January, Habertürk reported. He said more than 70% of producers were taking part and that the number was growing every day."
+                },
+                {
+                  "text": "Koç said the farmers have had no increase in what they are paid since January 2025. In the current system the companies supply the chicks and the feed, while the farmers pay for bedding, labour and electricity, so they do not know what they will earn at the end of a cycle and are making a loss, he said. He argued that the fate of 7,800 farms and 16,000 coops depends on 16 companies."
+                },
+                {
+                  "quote": "For four months we have been calling on every stakeholder in the sector and the relevant bodies of our state. We say we cannot go on producing, the knife has hit the bone.",
+                  "speaker": "Abdullah Koç, head of the poultry producers’ union",
+                  "sourceId": "haberturk",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "What they want",
+              "blocks": [
+                {
+                  "text": "The union wants a move to written contract farming rules, fees announced in advance and a council or table chaired by the state to set production terms, Euronews Türkçe reported. Koç said the union applied to the agriculture ministry, parliament’s agriculture committee and the presidency, asking for a new regulation by New Year, but had no reply. He also said a 2017 regulation was not being enforced. Onedio noted that the trade ministry stopped chicken exports in February 2026, citing price rises of up to 15% before Ramadan."
+                }
+              ]
+            },
+            {
+              "subhead": "The ministry’s answer",
+              "blocks": [
+                {
+                  "text": "The agriculture ministry said on social media that, at the current level of participation, the move was not expected to cut supply or hurt consumers, Anadolu Ajansı reported. It said the union does not represent the whole sector: its members are 7.6% of all broiler farms, with 1.1% of registered broiler capacity and about 2.6% of the birds now in coops."
+                },
+                {
+                  "text": "About 155.5 million birds were on commercial broiler farms in December, and chick placements and slaughter were 1% higher than a year earlier, the ministry said, according to Anadolu Ajansı and Cumhuriyet. It added that it was watching the market with other agencies so the farmers’ statements are not used as an excuse for unjustified price rises."
+                },
+                {
+                  "quote": "There is no situation that should make our citizens worry about the supply of white meat.",
+                  "speaker": "Ministry of Agriculture and Forestry",
+                  "sourceId": "aa-tr",
+                  "translated": true
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Farmers taking part, union says",
+              "value": "70%+",
+              "source": "Poultry producers’ union, via Habertürk"
+            },
+            {
+              "label": "Union share of all broiler farms",
+              "value": "7.6%",
+              "source": "Agriculture ministry, via Anadolu Ajansı"
+            },
+            {
+              "label": "Union share of broiler capacity",
+              "value": "1.1%",
+              "source": "Agriculture ministry, via Anadolu Ajansı"
+            },
+            {
+              "label": "Birds on broiler farms in December",
+              "value": "155.5m",
+              "source": "Agriculture ministry, via Anadolu Ajansı"
+            },
+            {
+              "label": "Farms and coops in the sector",
+              "value": "7,800 / 16,000",
+              "source": "Poultry producers’ union"
+            }
+          ],
+          "terms": [
+            {
+              "term": "contract farming",
+              "note": "A system in which a company supplies chicks and feed and buys back the grown birds, paying the farmer a fee per cycle."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Tavuk yetiştiricileri üretimi durdurdu",
+          "title": "Tavuk yetiştiricileri üretimi durdurdu, bakanlık arzda kesinti beklemiyor",
+          "summary": {
+            "what": "Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliği, üyelerinin 1 Ocak’tan itibaren üretimi durdurduğunu açıkladı; Ocak 2025’ten bu yana zam alamadıklarını söylüyorlar.",
+            "why": "Yetiştiriciler alacakları ücrette söz hakkı istiyor; Tarım Bakanlığı ise birlik üyelerinin kayıtlı kapasitenin yalnızca %1,1’ine sahip olduğunu, arzın kesilmeyeceğini söylüyor.",
+            "next": "Bakanlık haksız fiyat artışlarına karşı piyasayı diğer kurumlarla izlediğini açıkladı; birlik ise Ankara’dan hâlâ yanıt alamadığını söylüyor."
+          },
+          "body": [
+            {
+              "subhead": "Üretim neden durdu",
+              "blocks": [
+                {
+                  "text": "Habertürk’e göre Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliği Başkanı Abdullah Koç, 26 Aralık’ta Bolu’da yaklaşık 1.500 üreticinin katıldığı toplantıda 1 Ocak’tan itibaren Türkiye genelinde üretim yapmama kararı aldıklarını söyledi. Koç, katılımın %70’in üzerinde olduğunu ve her gün arttığını belirtti."
+                },
+                {
+                  "text": "Koç’a göre yetiştiriciler Ocak 2025’ten bu yana fiyat artışı alamadı. Mevcut sistemde civciv ve yemi firmalar veriyor; altlık, işçilik ve elektrik giderlerini ise kümes sahipleri karşılıyor. Bu yüzden üreticiler dönem sonunda ne kazanacaklarını bilmiyor ve zarar ediyor. Koç, 7.800 işletme ile 16 bin kümesin kaderinin 16 firmanın “iki dudağı arasında” olduğunu savundu."
+                },
+                {
+                  "quote": "Dört aydan beri sektörün bütün paydaşlarına ve devletimizin ilgili organlarına üretici olarak sesleniyoruz. ‘Üretime devam edemiyoruz, artık bıçak kemiğe dayandı’ diyoruz.",
+                  "speaker": "Birlik Başkanı Abdullah Koç",
+                  "sourceId": "haberturk"
+                }
+              ]
+            },
+            {
+              "subhead": "Yetiştiriciler ne istiyor",
+              "blocks": [
+                {
+                  "text": "Euronews Türkçe’ye göre birlik, sözleşmeli üretim modelinin yazılı kurallara bağlanmasını, yetiştirme bedellerinin önceden ilan edilmesini ve üretim şartlarını belirlemek için devlet başkanlığında bir konsey ya da masa kurulmasını istiyor. Koç, yılbaşına kadar düzenleme yapılması için Tarım ve Orman Bakanlığı’na, TBMM Tarım Komisyonu’na ve Cumhurbaşkanlığı’na başvurduklarını, ancak yanıt alamadıklarını söyledi; 2017 yönetmeliğine de uyulmadığını öne sürdü. Onedio, Ticaret Bakanlığı’nın Şubat 2026’da ramazan öncesi %15’e varan fiyat artışını gerekçe göstererek tavuk ihracatını durdurduğunu hatırlattı."
+                }
+              ]
+            },
+            {
+              "subhead": "Bakanlığın yanıtı",
+              "blocks": [
+                {
+                  "text": "Anadolu Ajansı’na göre Tarım ve Orman Bakanlığı sosyal medyadan yaptığı açıklamada, mevcut katılım düzeyiyle girişimin arzda kesintiye ya da tüketiciyi etkileyecek bir daralmaya yol açmasının beklenmediğini bildirdi. Bakanlık, birliğin sektörün tamamını temsil etmediğini vurguladı: üye işletmeler toplam etlik kanatlı işletmelerinin %7,6’sı, kayıtlı etlik tavuk kapasitesinin %1,1’i ve kümeslerdeki hayvanların yaklaşık %2,6’sı."
+                },
+                {
+                  "text": "Anadolu Ajansı ve Cumhuriyet’e göre bakanlık, aralıkta ticari etlik tavuk işletmelerinde yaklaşık 155,5 milyon hayvan bulunduğunu, civciv girişleri ve kesimlerin geçen yılın aynı dönemine göre %1 yüksek olduğunu açıkladı. Açıklamalar gerekçe gösterilerek haksız fiyat artışı yaşanmaması için piyasanın ilgili kurumlarla izlendiğini de ekledi."
+                },
+                {
+                  "quote": "Vatandaşlarımızın beyaz et tedariki konusunda endişe duymasını gerektiren bir durum bulunmamaktadır.",
+                  "speaker": "Tarım ve Orman Bakanlığı",
+                  "sourceId": "aa-tr"
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Katılım (birliğe göre)",
+              "value": "%70+",
+              "source": "Kanatlı üreticileri birliği, Habertürk aracılığıyla"
+            },
+            {
+              "label": "Birliğin işletmelerdeki payı",
+              "value": "%7,6",
+              "source": "Tarım Bakanlığı, AA aracılığıyla"
+            },
+            {
+              "label": "Birliğin kapasitedeki payı",
+              "value": "%1,1",
+              "source": "Tarım Bakanlığı, AA aracılığıyla"
+            },
+            {
+              "label": "Aralıkta işletmelerdeki tavuk",
+              "value": "155,5 milyon",
+              "source": "Tarım Bakanlığı, AA aracılığıyla"
+            },
+            {
+              "label": "Sektördeki işletme ve kümes",
+              "value": "7.800 / 16.000",
+              "source": "Kanatlı üreticileri birliği"
+            }
+          ],
+          "terms": [
+            {
+              "term": "sözleşmeli üretim",
+              "note": "Firmanın civciv ve yemi verip büyüyen tavukları geri aldığı, yetiştiriciye dönem başına ücret ödediği sistem."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2027-01-01T12:46:44.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T15:27:41.000Z",
+          "sourceId": "aa-tr"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2027-01-01T15:27:41.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T15:38:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T18:25:27.000Z",
+          "sourceId": "euronews-tr"
+        }
+      ],
+      "image": {
+        "url": "https://im.haberturk.com/l/2027/01/01/ver1798807590/3939440/jpg/1920x1080",
+        "sourceId": "haberturk",
+        "sourceName": "Habertürk",
+        "articleUrl": "https://www.haberturk.com/ekonomi/tavuk-eti-ureticilerinden-uretimi-durdurma-karari-3939440"
+      },
+      "sources": [
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/ekonomi/tavuk-eti-ureticilerinden-uretimi-durdurma-karari-3939440",
+          "confirms": true
+        },
+        {
+          "sourceId": "onedio",
+          "url": "https://onedio.com/haber/tavuk-eti-ureticileri-artan-maliyetler-nedeniyle-turkiye-genelinde-uretimi-durdurma-karari-aldi-1407319",
+          "confirms": false
+        },
+        {
+          "sourceId": "aa-tr",
+          "url": "https://www.aa.com.tr/tr/ekonomi/tarim-ve-orman-bakanligindan-beyaz-et-uretimi-ve-arzina-iliskin-aciklama/4178163",
+          "confirms": true
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/bakanliktan-beyaz-et-aciklamasi-tavuk-uretiminde-kesinti-beklenmiyor-2569899",
+          "confirms": true
+        },
+        {
+          "sourceId": "bloomberg-ht",
+          "url": "https://www.bloomberght.com/tarim-bakanligi-ndan-beyaz-et-uretiminin-durdurulmasi-ile-ilgili-aciklama-3799427",
+          "confirms": false
+        },
+        {
+          "sourceId": "sozcu",
+          "url": "https://www.sozcu.com.tr/tarim-ve-orman-bakanligi-ndan-beyaz-et-aciklamasi-p395520",
+          "confirms": false
+        },
+        {
+          "sourceId": "euronews-tr",
+          "url": "https://tr.euronews.com/2027/01/01/tavuk-eti-yetistiricileri-uretimi-durdurdu-bakanliktan-aciklama-geldi",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2027-01-01T22:30:00+03:00",
+      "updatedAt": "2027-01-01T22:30:00+03:00"
+    },
+    {
+      "id": "ae701f8c962c42ba",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Gebze–Darıca metro due in spring",
+          "title": "Kocaeli’s first metro, Gebze–Darıca, to open in spring, mayor says",
+          "summary": {
+            "what": "Kocaeli mayor Tahir Büyükakın said the Gebze–Darıca metro line is due to open in the spring of 2027, with President Erdoğan expected at the opening.",
+            "why": "The line should take 50,000 to 55,000 cars off the roads in Gebze, Darıca, Çayırova and Dilovası, one of Türkiye’s most congested industrial belts.",
+            "next": "Work continues on a second line, Körfezray, where 14km of a planned 54km of tunnel has now been dug."
+          },
+          "body": [
+            {
+              "subhead": "A date for the first line",
+              "blocks": [
+                {
+                  "text": "Tahir Büyükakın, mayor of the Kocaeli metropolitan municipality, gave the opening schedule for the Gebze–Darıca metro at the launch of a new shared public transport system for the western side of the province, Habertürk and Sabah reported. The line is meant to enter service in the spring, and the opening is planned with President Recep Tayyip Erdoğan, he said."
+                },
+                {
+                  "text": "The line serves Gebze, Darıca, Çayırova and Dilovası. It will link the Gebze Organised Industrial Zone with the Darıca seafront and serve 11 stations over 15.4km, Onedio reported, adding that it was once due to carry passengers from the end of 2023. It will be Kocaeli’s first metro."
+                }
+              ]
+            },
+            {
+              "subhead": "Too many cars for the roads",
+              "blocks": [
+                {
+                  "text": "Büyükakın said the line could take about 50,000 to 55,000 vehicles off the roads, NTV and Sözcü reported. Population growth and private car use are putting more pressure on transport in Kocaeli, and road capacity cannot be expanded at the same rate, he said, so more people need to use public transport."
+                },
+                {
+                  "quote": "Projections prepared in 2010 foresee the total number of journeys in the city quadrupling by 2035. We need to build a smart system and increase the number of people using public transport.",
+                  "speaker": "Tahir Büyükakın, mayor of Kocaeli",
+                  "sourceId": "sozcu",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Körfezray reaches its first exit",
+              "blocks": [
+                {
+                  "text": "The province’s other big rail project, Körfezray, runs on a different route and is meant to give the busy D-100 highway a rail alternative, Sabah reported. Last week its tunnel boring machine reached Derince Millet Bahçesi station, the project’s first tunnel breakthrough, completing 14km of a planned 54km of tunnelling. Onedio said the machine dug the 3,606-metre stretch from SEKA State Hospital station in 366 days, about 26% of the total."
+                },
+                {
+                  "text": "The underground line is planned to be about 28.5km long, starting from the Tüpraş–Petkim area and linking Körfez, Derince, İzmit and Kartepe through 19 stations, with trains designed for 80km/h. It aims to carry about 300,000 passengers a day in its first year and may later be extended to Cengiz Topel Airport, Habertürk reported."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Cars off the roads, mayor says",
+              "value": "50–55k",
+              "source": "Tahir Büyükakın, via Sözcü"
+            },
+            {
+              "label": "Gebze–Darıca line length",
+              "value": "15.4km",
+              "source": "Onedio"
+            },
+            {
+              "label": "Stations on the line",
+              "value": "11",
+              "source": "Onedio"
+            },
+            {
+              "label": "Körfezray tunnel dug so far",
+              "value": "14 of 54km",
+              "source": "Kocaeli municipality, via Sabah"
+            },
+            {
+              "label": "Körfezray daily passengers, year one",
+              "value": "300,000",
+              "source": "Habertürk"
+            }
+          ],
+          "place": {
+            "name": "Gebze",
+            "lat": 40.8,
+            "lon": 29.43,
+            "region": "Kocaeli, Türkiye"
+          },
+          "terms": [
+            {
+              "term": "tunnel boring machine",
+              "note": "A giant rotating drill that digs a tunnel and lines it with concrete segments as it moves forward."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Gebze-Darıca metrosu baharda açılıyor",
+          "title": "Kocaeli’nin ilk metrosu Gebze-Darıca baharda açılacak",
+          "summary": {
+            "what": "Kocaeli Büyükşehir Belediye Başkanı Tahir Büyükakın, Gebze-Darıca Metro Hattı’nın 2027 baharında hizmete girmesinin ve açılışa Cumhurbaşkanı Erdoğan’ın katılmasının planlandığını söyledi.",
+            "why": "Hattın Gebze, Darıca, Çayırova ve Dilovası’nda 50-55 bin aracı trafikten çekmesi bekleniyor; bölge ülkenin en sıkışık sanayi kuşaklarından biri.",
+            "next": "İkinci raylı sistem Körfezray’da çalışmalar sürüyor; planlanan 54 kilometrelik tünelin 14 kilometresi kazıldı."
+          },
+          "body": [
+            {
+              "subhead": "İlk hatta tarih belli oldu",
+              "blocks": [
+                {
+                  "text": "Habertürk ve Sabah’a göre Kocaeli Büyükşehir Belediye Başkanı Tahir Büyükakın, 41B Batı Yakası Ortak Havuz Sistemi’nin tanıtım programında Gebze-Darıca Metro Hattı’nın açılış takvimini açıkladı. Büyükakın, hattın bahar aylarında hizmete alınmasının hedeflendiğini, açılışın Cumhurbaşkanı Recep Tayyip Erdoğan’ın katılımıyla yapılmasının planlandığını söyledi."
+                },
+                {
+                  "text": "Hat Gebze, Darıca, Çayırova ve Dilovası’nı kapsıyor. Onedio’ya göre Gebze Organize Sanayi Bölgesi’ni Darıca sahiline bağlayacak hat, 15,4 kilometrede 11 istasyona hizmet verecek; daha önce 2023 sonunda yolcu taşımaya başlaması planlanıyordu. Hat, Kocaeli’nin ilk metrosu olacak."
+                }
+              ]
+            },
+            {
+              "subhead": "Yollar araçlara yetmiyor",
+              "blocks": [
+                {
+                  "text": "NTV ve Sözcü’ye göre Büyükakın, hattın devreye girmesiyle yaklaşık 50-55 bin aracın trafikten çekilebileceğini söyledi. Kocaeli’de nüfus artışı ve özel araç kullanımının ulaşım üzerindeki baskıyı artırdığını, yol kapasitesini aynı oranda büyütmenin mümkün olmadığını, bu yüzden toplu taşımanın yaygınlaşması gerektiğini vurguladı."
+                },
+                {
+                  "quote": "2010 yılında hazırlanan projeksiyonlar, 2035 yılına kadar kentteki toplam yolculuk sayısının dört katına çıkmasını öngörüyor. Akıllı bir sistem kurmamız ve toplu taşımayı kullananların sayısını artırmamız gerekiyor.",
+                  "speaker": "Kocaeli Büyükşehir Belediye Başkanı Tahir Büyükakın",
+                  "sourceId": "sozcu"
+                }
+              ]
+            },
+            {
+              "subhead": "Körfezray’da ilk tünel çıkışı",
+              "blocks": [
+                {
+                  "text": "Sabah’a göre kentin diğer büyük raylı sistem projesi Körfezray farklı bir güzergâhta ilerliyor ve D-100 trafiğine raylı bir alternatif sunmayı hedefliyor. Geçen hafta tünel açma makinesi Derince Millet Bahçesi İstasyonu’na ulaştı ve projedeki ilk tünel çıkışı gerçekleşti; böylece planlanan 54 kilometrelik tünelin 14 kilometresi tamamlandı. Onedio’ya göre makine, SEKA Devlet Hastanesi istasyonundan itibaren 3.606 metrelik bölümü 366 günde kazdı; bu, toplamın yaklaşık %26’sı."
+                },
+                {
+                  "text": "Habertürk’e göre yaklaşık 28,5 kilometrelik hat Tüpraş-Petkim bölgesinden başlayıp Körfez, Derince, İzmit ve Kartepe’yi 19 istasyonla yer altından bağlayacak, trenler saatte 80 kilometre hıza göre tasarlandı. İlk yıl günde yaklaşık 300 bin yolcu taşınması hedefleniyor; hattın ileride Cengiz Topel Havalimanı’na uzatılması planlanıyor."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Trafikten çekilecek araç",
+              "value": "50-55 bin",
+              "source": "Tahir Büyükakın, Sözcü aracılığıyla"
+            },
+            {
+              "label": "Gebze-Darıca hattının uzunluğu",
+              "value": "15,4 km",
+              "source": "Onedio"
+            },
+            {
+              "label": "Hattaki istasyon",
+              "value": "11",
+              "source": "Onedio"
+            },
+            {
+              "label": "Körfezray’da kazılan tünel",
+              "value": "54 km’nin 14’ü",
+              "source": "Kocaeli Büyükşehir, Sabah aracılığıyla"
+            },
+            {
+              "label": "Körfezray ilk yıl günlük yolcu",
+              "value": "300 bin",
+              "source": "Habertürk"
+            }
+          ],
+          "place": {
+            "name": "Gebze",
+            "lat": 40.8,
+            "lon": 29.43,
+            "region": "Kocaeli, Türkiye"
+          },
+          "terms": [
+            {
+              "term": "tünel açma makinesi",
+              "note": "Tüneli kazarken duvarlarını beton parçalarla da kaplayan dev döner matkap; kısaca TBM denir."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2027-01-01T11:12:05.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T11:58:08.000Z",
+          "sourceId": "sabah"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2027-01-01T11:58:08.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T12:20:03.000Z",
+          "sourceId": "ntv"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T13:57:08.000Z",
+          "sourceId": "sozcu"
+        }
+      ],
+      "image": {
+        "url": "https://im.haberturk.com/l/2027/01/01/ver1798801912/3939410/jpg/1920x1080",
+        "sourceId": "haberturk",
+        "sourceName": "Habertürk",
+        "articleUrl": "https://www.haberturk.com/ekonomi/gebze-darica-metro-hatti-icin-bahar-plani-3939410"
+      },
+      "sources": [
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/ekonomi/gebze-darica-metro-hatti-icin-bahar-plani-3939410",
+          "confirms": true
+        },
+        {
+          "sourceId": "sabah",
+          "url": "https://www.sabah.com.tr/ekonomi/gebze-darica-metro-hatti-icin-bahar-plani-cumhurbaskani-erdoganin-katilimi-planlaniyor-7734265",
+          "confirms": true
+        },
+        {
+          "sourceId": "ntv",
+          "url": "https://www.ntv.com.tr/turkiye/belediye-baskani-tarih-verdi-bir-ile-daha-metro-geliyor-1758286",
+          "confirms": true
+        },
+        {
+          "sourceId": "sozcu",
+          "url": "https://www.sozcu.com.tr/55-bin-araci-trafikten-cekecek-yeni-metro-icin-tarih-verildi-p395506",
+          "confirms": true
+        },
+        {
+          "sourceId": "onedio",
+          "url": "https://onedio.com/haber/kocaeli-nin-ilk-metrosunun-ne-zaman-acilacagi-aciklandi-hedef-55-bin-araci-trafikten-cekmek-1407348",
+          "confirms": false
+        }
+      ],
+      "publishedAt": "2027-01-01T22:30:00+03:00",
+      "updatedAt": "2027-01-01T22:30:00+03:00"
+    },
+    {
+      "id": "84992e71ae9fb144",
+      "section": "tech",
+      "sourceLanguage": "en",
+      "label": "single-source",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Anthropic admits sharing chat titles",
+          "title": "Anthropic says it ‘unintentionally’ sent chat titles and locations to Sift",
+          "summary": {
+            "what": "Anthropic said its Claude apps sent chat, project and artifact titles to the fraud-prevention firm Sift for more than two years, from June 2024 to December 2026.",
+            "why": "Chat titles are often automatic summaries but can quote prompts word for word, and the mobile app may also have shared users’ location for ten months.",
+            "next": "Anthropic says it is working with Sift to delete the data and will publish privacy principles and audit its vendors and data collection."
+          },
+          "body": [
+            {
+              "subhead": "What was sent",
+              "blocks": [
+                {
+                  "text": "Anthropic said on Friday that it “unintentionally” sent the titles of Claude chats, as well as location data, to Sift, a third-party fraud-prevention platform, for more than two years, The Verge reported, citing the company’s update and earlier reports by Axios and Business Insider. Anthropic uses Sift to detect fake accounts and fraud; Sift’s website says it collects information about how users interact with a platform."
+                },
+                {
+                  "text": "According to the company, chat, project and artifact titles from Claude’s web and desktop apps were shared for users on all plans from June 2024 to December 2026. Claude Code on desktop and Claude Duet on the web and desktop were also affected for parts of 2026. Anthropic said chat titles are often “short summaries automatically generated by Claude”, but that “they can also quote prompts word-for-word.”"
+                },
+                {
+                  "quote": "Sift doesn’t need all this data, and we shouldn’t have sent it.",
+                  "speaker": "Anthropic, in its update",
+                  "sourceId": "the-verge"
+                }
+              ]
+            },
+            {
+              "subhead": "Locations and web addresses too",
+              "blocks": [
+                {
+                  "text": "The Claude mobile app may have shared location information with Sift between September 2025 and July 2026 if users had given it location access, Anthropic said. It also shared the web addresses of pre-filled prompts, which may have revealed what a chat was about. The company said it is working with Sift to delete all of the data, and that Sift “assured” it the information is not being used for training. Anthropic declined to comment further when contacted by The Verge."
+                }
+              ]
+            },
+            {
+              "subhead": "The second privacy row in days",
+              "blocks": [
+                {
+                  "text": "The admission comes days after Anthropic removed a module called “Umber Finch” from the Claude desktop app that gathered information about users’ devices in the background, The Verge said. Axios reported that the company also recently removed a tool called “Glistening Summit”, which also appeared to collect device information. Around the same time, users found that the Claude app was sending information to Sift, which led to the disclosure."
+                },
+                {
+                  "text": "Anthropic’s chief technology officer, Rahul Patil, said on X that he had been “going deep with the team on all the questions around user privacy and our anti-fraud systems” and that the company had “found some mistakes”. He said Anthropic would publish a set of privacy principles and audit both its relationships with vendors and its data collection practices."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Chat titles shared from",
+              "value": "June 2024",
+              "source": "Anthropic, via The Verge"
+            },
+            {
+              "label": "Chat titles shared until",
+              "value": "Dec 2026",
+              "source": "Anthropic, via The Verge"
+            },
+            {
+              "label": "Mobile location sharing from",
+              "value": "Sept 2025",
+              "source": "Anthropic, via The Verge"
+            },
+            {
+              "label": "Mobile location sharing until",
+              "value": "July 2026",
+              "source": "Anthropic, via The Verge"
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Anthropic sohbet başlıklarını paylaştığını açıkladı",
+          "title": "Anthropic, sohbet başlıklarını ve konumları Sift’e “istemeden” gönderdiğini açıkladı",
+          "summary": {
+            "what": "Anthropic, Claude uygulamalarının sohbet, proje ve artifact başlıklarını Haziran 2024’ten Aralık 2026’ya kadar dolandırıcılık önleme firması Sift’e gönderdiğini açıkladı.",
+            "why": "Sohbet başlıkları çoğu zaman otomatik özet olsa da istemleri kelimesi kelimesine aktarabiliyor; mobil uygulama da on ay boyunca kullanıcı konumunu paylaşmış olabilir.",
+            "next": "Anthropic, verileri silmek için Sift ile çalıştığını, gizlilik ilkeleri yayımlayacağını ve tedarikçileriyle veri toplama pratiklerini denetleyeceğini söyledi."
+          },
+          "body": [
+            {
+              "subhead": "Neler gönderildi",
+              "blocks": [
+                {
+                  "text": "The Verge’ün şirketin güncellemesine ve Axios ile Business Insider’ın önceki haberlerine dayanarak aktardığına göre Anthropic cuma günü, Claude sohbetlerinin başlıklarını ve konum verilerini iki yılı aşkın süre boyunca üçüncü taraf dolandırıcılık önleme platformu Sift’e “istemeden” gönderdiğini açıkladı. Anthropic, Sift’i sahte hesapları ve dolandırıcılığı tespit etmek için kullanıyor; Sift’in sitesine göre firma, kullanıcıların bir platformla nasıl etkileşime girdiğine dair bilgi topluyor."
+                },
+                {
+                  "text": "Şirkete göre Claude’un web ve masaüstü uygulamalarındaki sohbet, proje ve artifact başlıkları, Haziran 2024’ten Aralık 2026’ya kadar tüm planlardaki kullanıcılar için paylaşıldı. 2026’nın bazı dönemlerinde masaüstündeki Claude Code ile web ve masaüstündeki Claude Duet de etkilendi. Anthropic, sohbet başlıklarının çoğu zaman “Claude’un otomatik ürettiği kısa özetler” olduğunu, ancak “istemleri kelimesi kelimesine de aktarabildiğini” belirtti."
+                },
+                {
+                  "quote": "Sift’in bu verilerin hepsine ihtiyacı yok ve bunları göndermemeliydik.",
+                  "speaker": "Anthropic, güncellemesinde",
+                  "sourceId": "the-verge",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Konumlar ve web adresleri de",
+              "blocks": [
+                {
+                  "text": "Anthropic’e göre Claude mobil uygulaması, kullanıcı konum izni verdiyse Eylül 2025 ile Temmuz 2026 arasında konum bilgisini Sift ile paylaşmış olabilir. Şirket ayrıca önceden doldurulmuş istemlerin web adreslerini de paylaştı; bu adresler sohbetin konusunu ele vermiş olabilir. Anthropic, tüm verileri silmek için Sift ile çalıştığını ve Sift’in verileri eğitim için kullanmadığına dair “güvence verdiğini” söyledi. The Verge’ün sorularına ise ek yorum yapmadı."
+                }
+              ]
+            },
+            {
+              "subhead": "Günler içinde ikinci gizlilik krizi",
+              "blocks": [
+                {
+                  "text": "The Verge’e göre bu itiraf, Anthropic’in Claude masaüstü uygulamasından arka planda kullanıcı cihazları hakkında bilgi toplayan “Umber Finch” adlı modülü kaldırmasından yalnızca günler sonra geldi. Axios, şirketin yine cihaz bilgisi topladığı anlaşılan “Glistening Summit” adlı bir aracı da yakın zamanda kaldırdığını bildirdi. Aynı dönemde kullanıcılar Claude uygulamasının Sift’e bilgi gönderdiğini fark etti ve açıklama bunun ardından geldi."
+                },
+                {
+                  "text": "Anthropic’in teknoloji direktörü Rahul Patil, X’te ekiple birlikte “kullanıcı gizliliği ve dolandırıcılık önleme sistemlerimizle ilgili tüm soruları derinlemesine incelediğini” ve şirketin “bazı hatalar bulduğunu” yazdı. Patil, Anthropic’in bir dizi gizlilik ilkesi yayımlayacağını, tedarikçi ilişkilerini ve veri toplama pratiklerini denetleyeceğini söyledi."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Başlık paylaşımının başlangıcı",
+              "value": "Haziran 2024",
+              "source": "Anthropic, The Verge aracılığıyla"
+            },
+            {
+              "label": "Başlık paylaşımının sonu",
+              "value": "Aralık 2026",
+              "source": "Anthropic, The Verge aracılığıyla"
+            },
+            {
+              "label": "Mobil konum paylaşımı başlangıcı",
+              "value": "Eylül 2025",
+              "source": "Anthropic, The Verge aracılığıyla"
+            },
+            {
+              "label": "Mobil konum paylaşımı sonu",
+              "value": "Temmuz 2026",
+              "source": "Anthropic, The Verge aracılığıyla"
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2027-01-01T16:56:47.000Z",
+          "sourceId": "the-verge"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "the-verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2027-01-01T22:30:00+03:00",
+      "updatedAt": "2027-01-01T22:30:00+03:00"
+    },
+    {
+      "id": "218057cd2064188d",
+      "section": "tech",
+      "sourceLanguage": "en",
+      "label": "single-source",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "1931 Dracula and Frankenstein go free",
+          "title": "Lugosi’s Dracula and Karloff’s Frankenstein enter the US public domain",
+          "summary": {
+            "what": "Films, books, songs and art from 1931, and sound recordings from 1926, became free to reuse in the US on 1 January, including the Dracula and Frankenstein films.",
+            "why": "Repeated extensions kept such works locked up for decades; the novels were already free, but the films add new material, from Karloff’s “It’s alive!” to Lugosi’s vampire.",
+            "next": "Universal still holds trademarks on the characters, which can stop products that mislead buyers about who made them, but not copying or adapting the films."
+          },
+          "body": [
+            {
+              "subhead": "A year for monsters",
+              "blocks": [
+                {
+                  "text": "Several notable films, books, songs and artworks from 1931, as well as sound recordings from 1926, entered the public domain in the US on New Year’s Day and are now free to reuse and repurpose, The Verge reported. It called 2027 “a big year for monsters”: the screen versions of Dracula, Frankenstein and Dr Jekyll and Mr Hyde are all on the list, drawn up by Duke Law School’s Center for the Study of the Public Domain and copyright lawyer Aaron Moss."
+                },
+                {
+                  "text": "The source novels, Bram Stoker’s Dracula from 1897, Mary Shelley’s Frankenstein from 1818 and Robert Louis Stevenson’s 1886 novella, were already free, but the films add material of their own. Tod Browning’s 1931 Dracula introduced Bela Lugosi as the vampire, and James Whale’s Frankenstein, starring Boris Karloff, added lines like “It’s alive!” to Shelley’s story."
+                }
+              ]
+            },
+            {
+              "subhead": "What trademarks can still stop",
+              "blocks": [
+                {
+                  "text": "Companies like Universal still own trademarks linked to the Dracula and Frankenstein characters. According to Moss, those marks “can’t be used simply to stop people from copying or adapting public domain works”, though they can still “prevent uses that mislead consumers about who made or endorsed a product.”"
+                },
+                {
+                  "text": "The works could have been free much earlier. Copyright once lasted up to 56 years, 28 years plus 28 more if renewed, The Verge noted. The 1976 Copyright Act stretched that to as much as 75 years, and in 1998, just as works from 1923 were about to expire, the Sonny Bono Copyright Term Extension added another 20. Published works only began entering the public domain again in 2019, after a two-decade pause."
+                }
+              ]
+            },
+            {
+              "subhead": "Babar, Pluto and a melting clock",
+              "blocks": [
+                {
+                  "text": "The 1931 book Histoire de Babar, the first appearance of Babar the elephant, is now free, as is the animated short The Moose Hunt, in which Mickey Mouse’s dog is first called Pluto. Donald Duck is not: Duke points out that a character with that name appeared in a 1931 book, but Disney’s own Donald arrived only in 1934. Early Dr Seuss work, the illustrated books Boners and More Boners, is also on the list."
+                },
+                {
+                  "text": "Art from 1931 joins too, including Salvador Dalí’s melting-clocks painting The Persistence of Memory and Paul Landowski’s Christ the Redeemer statue in Rio de Janeiro. The Verge noted that Steamboat Willie and Winnie-the-Pooh quickly got slasher-film remakes once they were free, but that Dracula and Frankenstein are already horror icons."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Year of films and books now free",
+              "value": "1931",
+              "source": "Duke Law School, via The Verge"
+            },
+            {
+              "label": "Year of sound recordings now free",
+              "value": "1926",
+              "source": "Duke Law School, via The Verge"
+            },
+            {
+              "label": "Old maximum copyright term",
+              "value": "56 years",
+              "source": "The Verge"
+            },
+            {
+              "label": "Extension added in 1998",
+              "value": "20 years",
+              "source": "The Verge"
+            }
+          ],
+          "terms": [
+            {
+              "term": "public domain",
+              "note": "Works whose copyright has expired, so anyone may copy, adapt or sell them without permission or payment."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "1931 yapımı Drakula ve Frankenstein serbest",
+          "title": "Lugosi’nin Drakula’sı ve Karloff’un Frankenstein’ı ABD’de telifsiz kaldı",
+          "summary": {
+            "what": "1931 yapımı filmler, kitaplar, şarkılar ve sanat eserleri ile 1926 ses kayıtları 1 Ocak’ta ABD’de serbestçe kullanılabilir hale geldi; listede Drakula ve Frankenstein filmleri de var.",
+            "why": "Art arda uzatmalar bu eserleri onlarca yıl kilit altında tuttu; romanlar zaten serbestti, ancak filmler Karloff’un “It’s alive!” repliğinden Lugosi’nin vampirine yeni malzeme katıyor.",
+            "next": "Universal karakterlerin ticari markalarını elinde tutuyor; bu markalar tüketiciyi yanıltan ürünleri durdurabilir, ama filmlerin kopyalanmasını ya da uyarlanmasını engelleyemez."
+          },
+          "body": [
+            {
+              "subhead": "Canavarların yılı",
+              "blocks": [
+                {
+                  "text": "The Verge’e göre 1931’den pek çok önemli film, kitap, şarkı ve sanat eseri ile 1926’dan ses kayıtları yılbaşında ABD’de kamu malı statüsüne geçti; artık serbestçe kullanılıp yeniden işlenebiliyor. Site 2027’yi “canavarlar için büyük bir yıl” olarak niteledi: Duke Hukuk Fakültesi’nin Kamu Malı Araştırmaları Merkezi ile telif avukatı Aaron Moss’un listelerinde Drakula, Frankenstein ve Dr. Jekyll ile Bay Hyde’ın sinema uyarlamaları yer alıyor."
+                },
+                {
+                  "text": "Kaynak eserler, yani Bram Stoker’ın 1897 tarihli Drakula’sı, Mary Shelley’nin 1818 tarihli Frankenstein’ı ve Robert Louis Stevenson’ın 1886 tarihli kısa romanı zaten serbestti; ancak filmler kendi malzemelerini ekliyor. Tod Browning’in 1931 yapımı Drakula’sı Bela Lugosi’yi vampir olarak tanıttı; James Whale’in Boris Karloff’lu Frankenstein’ı da Shelley’nin hikâyesine “It’s alive!” (“Yaşıyor!”) gibi replikler kattı."
+                }
+              ]
+            },
+            {
+              "subhead": "Ticari markalar neyi durdurabilir",
+              "blocks": [
+                {
+                  "text": "Universal gibi şirketler Drakula ve Frankenstein karakterlerine bağlı ticari markaların sahibi olmayı sürdürüyor. Moss’a göre bu markalar “insanların kamu malı eserleri kopyalamasını ya da uyarlamasını durdurmak için kullanılamaz”; ancak “bir ürünü kimin yaptığı ya da desteklediği konusunda tüketiciyi yanıltan kullanımları engelleyebilir.”"
+                },
+                {
+                  "text": "Bu eserler çok daha önce serbest kalabilirdi. The Verge’ün hatırlattığına göre telif koruması eskiden en fazla 56 yıl sürüyordu: 28 yıl, yenilenirse 28 yıl daha. 1976 Telif Hakkı Yasası bunu 75 yıla kadar uzattı; 1998’de, 1923 eserlerinin süresi dolmak üzereyken Sonny Bono Telif Süresi Uzatma Yasası 20 yıl daha ekledi. Yayımlanmış eserler ancak 2019’da, yirmi yıllık bir aradan sonra yeniden kamu malına geçmeye başladı."
+                }
+              ]
+            },
+            {
+              "subhead": "Babar, Pluto ve eriyen saat",
+              "blocks": [
+                {
+                  "text": "Fil Babar’ın ilk kez göründüğü 1931 tarihli Histoire de Babar kitabı ve Mickey Mouse’un köpeğine ilk kez Pluto dendiği çizgi film The Moose Hunt da artık serbest. Donald Duck ise değil: Duke’a göre 1931’de bir kitapta aynı adlı bir karakter yer alsa da Disney’in asıl Donald’ı 1934’te ortaya çıktı. Dr. Seuss’un resimlediği ilk kitaplardan Boners ve More Boners da listede."
+                },
+                {
+                  "text": "1931 tarihli sanat eserleri arasında Salvador Dalí’nin eriyen saatli tablosu Belleğin Azmi ile Paul Landowski’nin Rio de Janeiro’daki Kurtarıcı İsa heykeli de var. The Verge, Steamboat Willie ve Winnie-the-Pooh’nun serbest kalır kalmaz korku filmi uyarlamalarına konu olduğunu, ancak Drakula ile Frankenstein’ın zaten korku ikonu olduğunu hatırlattı."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Serbest kalan film ve kitapların yılı",
+              "value": "1931",
+              "source": "Duke Hukuk Fakültesi, The Verge aracılığıyla"
+            },
+            {
+              "label": "Serbest kalan ses kayıtlarının yılı",
+              "value": "1926",
+              "source": "Duke Hukuk Fakültesi, The Verge aracılığıyla"
+            },
+            {
+              "label": "Eski azami telif süresi",
+              "value": "56 yıl",
+              "source": "The Verge"
+            },
+            {
+              "label": "1998’de eklenen süre",
+              "value": "20 yıl",
+              "source": "The Verge"
+            }
+          ],
+          "terms": [
+            {
+              "term": "kamu malı",
+              "note": "Telif süresi dolmuş eser; herkes izin almadan ve ücret ödemeden kopyalayabilir, uyarlayabilir, satabilir."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2027-01-01T14:00:00.000Z",
+          "sourceId": "the-verge"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "the-verge",
+          "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2027-01-01T22:30:00+03:00",
+      "updatedAt": "2027-01-01T22:30:00+03:00"
+    },
+    {
+      "id": "759557194f5026d3",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "continues": "7b4e041356f088d2",
+      "versions": {
+        "en": {
+          "shortTitle": "Trump: nothing imminent against Iran",
+          "title": "Trump says ‘nothing imminent’ on Iran as mystery blasts are reported",
+          "news": "Trump said no strike on Iran is imminent; both sides denied attacks after residents reported blasts near Bandar Abbas, Qeshm and Isfahan.",
+          "summary": {
+            "what": "Donald Trump said “nothing imminent” was planned against Iran after reports that he had weighed new strikes, though he accused Tehran of “misbehaving”.",
+            "why": "Residents reported explosions in Bandar Abbas, Qeshm and near Isfahan early on 1 January; the US military and Iran both denied any attack.",
+            "next": "Iran says it will host a regional summit in the coming days with the foreign ministers of Qatar, Saudi Arabia, Egypt, Türkiye and Pakistan."
+          },
+          "body": [
+            {
+              "subhead": "‘They’re misbehaving’",
+              "blocks": [
+                {
+                  "text": "US President Donald Trump said there was “nothing imminent” planned against Iran, after The New York Times, Axios and The Wall Street Journal reported that he had met his national security team on Wednesday to discuss resuming major combat operations, the BBC reported. Asked about the reports at a New Year’s Eve event at his Mar-a-Lago resort in Florida, he expressed frustration with Tehran."
+                },
+                {
+                  "quote": "Well I wouldn’t tell you, if I was gonna be doing it, so, but they’re misbehaving.",
+                  "speaker": "Donald Trump, US president",
+                  "sourceId": "bbc-world"
+                },
+                {
+                  "text": "Iran’s foreign minister, Abbas Araghchi, had warned that its forces were “locked and loaded to confront any new aggression”. Trump complained that Iran “even used my term ‘locked and loaded’”, Euronews reported. Asked whether Israel had carried out strikes, he replied: “You’ll be hearing about it.”"
+                }
+              ]
+            },
+            {
+              "subhead": "Blasts that nobody claims",
+              "blocks": [
+                {
+                  "text": "Residents posted videos they said showed explosions in Bandar Abbas and on Qeshm Island in southern Iran at about 02:20 local time on 1 January, and near Isfahan in the centre of the country, which has not been targeted since the major combat phase of the war ended, Euronews reported. US Central Command called the claims “fake news”. Iran’s state broadcaster IRIB and the Tasnim agency also denied any strikes, and the governor of Hormozgan said there were no casualties or damage in the south."
+                },
+                {
+                  "text": "Flight-tracking sites showed several US military tanker aircraft leaving Al-Udeid air base in Qatar on Thursday evening towards Israel and Greece, Euronews said. On Friday morning Iran said two oil tankers had hit sea mines in what it calls a “restricted” area of the Strait of Hormuz."
+                }
+              ]
+            },
+            {
+              "subhead": "A school, a war and a summit",
+              "blocks": [
+                {
+                  "text": "Araghchi spoke at the site of a primary school in the southern town of Minab, where more than 150 people, including 120 children, were killed on the first day of the war on 28 February in what Iranian authorities and UN investigators say was a US missile strike, the BBC reported. The US and Israel attacked Iran that month, killing Supreme Leader Ayatollah Ali Khamenei; a preliminary deal in June to end the war and reopen Hormuz collapsed within weeks."
+                },
+                {
+                  "quote": "Do not threaten us. We are ready for war, more ready than any time before.",
+                  "speaker": "Abbas Araghchi, Iran’s foreign minister",
+                  "sourceId": "euronews-en"
+                },
+                {
+                  "text": "Qatar’s emir, Sheikh Tamim bin Hamad Al Thani, spoke to Trump by phone on Thursday about de-escalation and freedom of navigation, his office said. Iran’s foreign ministry spokesman Esmaeil Baghaei said the planned regional summit would focus on “common threats and challenges”; the United Arab Emirates will reportedly not take part, Euronews said."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Reported blasts, local time",
+              "value": "02:20",
+              "source": "Residents, via Euronews"
+            },
+            {
+              "label": "Tankers Iran says hit mines",
+              "value": "2",
+              "source": "Iran, via Euronews"
+            },
+            {
+              "label": "Children killed at Minab school",
+              "value": "120",
+              "source": "Iranian authorities, UN investigators, via BBC"
+            },
+            {
+              "label": "Ministers invited to Iran’s summit",
+              "value": "5",
+              "source": "Iran foreign ministry, via Euronews"
+            }
+          ],
+          "place": {
+            "name": "Bandar Abbas",
+            "lat": 27.18,
+            "lon": 56.27,
+            "region": "Hormozgan, Iran"
+          },
+          "terms": [
+            {
+              "term": "Central Command",
+              "note": "The US military command that runs operations across the Middle East, often called CENTCOM."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Trump: İran’a yakın saldırı yok",
+          "title": "Trump İran için “yakın bir şey yok” dedi, esrarengiz patlamalar bildirildi",
+          "news": "Trump İran’a yakın bir saldırı planlanmadığını söyledi; Bender Abbas, Keşm ve İsfahan yakınındaki patlamaların ardından iki taraf da saldırıyı yalanladı.",
+          "summary": {
+            "what": "Donald Trump, yeni saldırıları değerlendirdiğine dair haberlerin ardından İran’a karşı “yakın bir şey” planlanmadığını söyledi, ama Tahran’ı “yaramazlık yapmakla” suçladı.",
+            "why": "Sakinler 1 Ocak sabahı Bender Abbas, Keşm ve İsfahan yakınında patlamalar bildirdi; ABD ordusu da İran da saldırı olduğunu yalanladı.",
+            "next": "İran önümüzdeki günlerde Katar, Suudi Arabistan, Mısır, Türkiye ve Pakistan dışişleri bakanlarıyla bölgesel bir zirveye ev sahipliği yapacağını açıkladı."
+          },
+          "body": [
+            {
+              "subhead": "“Yaramazlık yapıyorlar”",
+              "blocks": [
+                {
+                  "text": "BBC’ye göre ABD Başkanı Donald Trump, The New York Times, Axios ve The Wall Street Journal’ın çarşamba günü ulusal güvenlik ekibiyle büyük çaplı askeri operasyonlara yeniden başlamayı görüştüğünü yazmasının ardından İran’a karşı “yakın bir şey” planlanmadığını söyledi. Florida’daki Mar-a-Lago tesisinde bir yılbaşı etkinliğinde haberlerle ilgili sorulan Trump, Tahran’a duyduğu rahatsızlığı dile getirdi."
+                },
+                {
+                  "quote": "Yapacak olsam bile size söylemezdim, ama yaramazlık yapıyorlar.",
+                  "speaker": "ABD Başkanı Donald Trump",
+                  "sourceId": "bbc-world",
+                  "translated": true
+                },
+                {
+                  "text": "İran Dışişleri Bakanı Abbas Arakçi, ülkesinin silahlı kuvvetlerinin “her yeni saldırıya karşı tetikte” (“locked and loaded”) olduğunu söylemişti. Euronews’e göre Trump, İran’ın “benim ‘locked and loaded’ sözümü bile kullandığından” yakındı. İsrail’in saldırı düzenleyip düzenlemediği sorulunca da “Duyacaksınız” yanıtını verdi."
+                }
+              ]
+            },
+            {
+              "subhead": "Kimsenin üstlenmediği patlamalar",
+              "blocks": [
+                {
+                  "text": "Euronews’e göre sakinler, 1 Ocak’ta yerel saatle 02.20 civarında güneydeki Bender Abbas’ta ve Keşm Adası’nda, ayrıca savaşın büyük çatışma evresi sona erdiğinden beri hedef alınmayan orta İran’daki İsfahan yakınında patlamalar gösterdiğini söyledikleri videolar paylaştı. ABD Merkez Kuvvetler Komutanlığı iddiaları “sahte haber” olarak niteledi. İran devlet televizyonu IRIB ve Tesnim ajansı da saldırı olmadığını bildirdi; Hürmüzgan valisi güneyde can kaybı ya da hasar olmadığını söyledi."
+                },
+                {
+                  "text": "Euronews’e göre uçuş takip siteleri, perşembe akşamı birkaç ABD askeri tanker uçağının Katar’daki El Udeyd üssünden İsrail ve Yunanistan yönüne kalktığını gösterdi. İran cuma sabahı, Hürmüz Boğazı’nda “kısıtlı” dediği bölgede iki petrol tankerinin deniz mayınına çarptığını açıkladı."
+                }
+              ]
+            },
+            {
+              "subhead": "Bir okul, bir savaş ve bir zirve",
+              "blocks": [
+                {
+                  "text": "BBC’ye göre Arakçi, İranlı yetkililer ve BM müfettişlerinin ABD füzesiyle vurulduğunu söylediği, savaşın ilk günü olan 28 Şubat’ta 120’si çocuk 150’den fazla kişinin öldüğü güneydeki Minab kasabasındaki ilkokulun bulunduğu yerde konuştu. ABD ve İsrail o ay İran’a saldırmış, Dini Lider Ayetullah Ali Hamaney öldürülmüştü; haziranda savaşı bitirip Hürmüz’ü yeniden açmak için varılan ön anlaşma birkaç hafta içinde çöktü."
+                },
+                {
+                  "quote": "Bizi tehdit etmeyin. Savaşa hazırız, her zamankinden daha hazırız.",
+                  "speaker": "İran Dışişleri Bakanı Abbas Arakçi",
+                  "sourceId": "euronews-en",
+                  "translated": true
+                },
+                {
+                  "text": "Emirlik ofisine göre Katar Emiri Şeyh Temim bin Hamed Al Sani, perşembe günü Trump ile telefonda gerginliğin azaltılmasını ve deniz seyrüsefer serbestliğini görüştü. İran Dışişleri Bakanlığı Sözcüsü İsmail Bekayi, planlanan bölgesel zirvenin “ortak tehditler ve sorunlara” odaklanacağını söyledi; Euronews’e göre Birleşik Arap Emirlikleri’nin toplantıya katılmayacağı bildiriliyor."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Bildirilen patlamalar, yerel saat",
+              "value": "02.20",
+              "source": "Sakinler, Euronews aracılığıyla"
+            },
+            {
+              "label": "İran’a göre mayına çarpan tanker",
+              "value": "2",
+              "source": "İran, Euronews aracılığıyla"
+            },
+            {
+              "label": "Minab okulunda ölen çocuk",
+              "value": "120",
+              "source": "İranlı yetkililer ve BM, BBC aracılığıyla"
+            },
+            {
+              "label": "Zirveye çağrılan bakan",
+              "value": "5",
+              "source": "İran Dışişleri, Euronews aracılığıyla"
+            }
+          ],
+          "place": {
+            "name": "Bender Abbas",
+            "lat": 27.18,
+            "lon": 56.27,
+            "region": "Hürmüzgan, İran"
+          },
+          "terms": [
+            {
+              "term": "Merkez Kuvvetler Komutanlığı",
+              "note": "ABD ordusunun Orta Doğu’daki operasyonları yöneten komutanlığı; kısaca CENTCOM."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2027-01-01T06:13:43.000Z",
+          "sourceId": "bbc-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T12:12:48.000Z",
+          "sourceId": "euronews-en"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2027-01-01T12:12:48.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg",
+        "sourceId": "bbc-world",
+        "sourceName": "BBC News World",
+        "articleUrl": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "euronews-en",
+          "url": "https://www.euronews.com/2027/01/01/mystery-explosions-rock-iran-on-new-years-night-as-trump-accuses-tehran-of-misbehaving",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2027-01-01T22:30:00+03:00",
+      "updatedAt": "2027-01-01T22:30:00+03:00"
+    },
+    {
+      "id": "09a2cd561a53861a",
+      "section": "world",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "UK bans tobacco for post-2008 births",
+          "title": "UK bans tobacco sales for life to anyone born from 2009",
+          "summary": {
+            "what": "From 1 January it is an offence in the UK to sell tobacco to anyone born on or after 1 January 2009, so they can never legally buy cigarettes.",
+            "why": "Smoking causes about 75,000 deaths a year in the UK, and the government says the ban will prevent 155,000 deaths by 2100.",
+            "next": "Shops face on-the-spot fines of £200, or up to £2,500 if prosecuted; a ban on tobacco and vape advertising is planned for June."
+          },
+          "body": [
+            {
+              "subhead": "A line drawn at a birthday",
+              "blocks": [
+                {
+                  "text": "The Tobacco and Vapes Act, which received royal assent on 29 April 2026, took effect on New Year’s Day, making it an offence to sell tobacco products to anyone born on or after 1 January 2009, Onedio and Anadolu Ajansı reported. It applies in England, Wales, Scotland and Northern Ireland. Someone born on 31 December 2008 can buy cigarettes legally for life; someone born a day later never can, Cumhuriyet noted. The first people affected are those turning 18 on Friday, who would otherwise have been able to buy cigarettes for the first time, Euronews said."
+                },
+                {
+                  "text": "The ban also covers rolling and pipe tobacco, snuff, herbal cigarettes and rolling papers, and applies to online sales. Adults who buy these for someone born in 2009 or later also commit an offence. Smoking itself is not made a crime, Euronews reported. Anadolu Ajansı said e-cigarettes are outside this ban; their sale to under-18s was already banned in October."
+                }
+              ]
+            },
+            {
+              "subhead": "Why ministers did it",
+              "blocks": [
+                {
+                  "text": "Health Secretary Yvette Cooper called it a historic milestone, according to Anadolu Ajansı and Euronews. The UK’s chief medical officer, Sir Chris Whitty, described smoking as the biggest preventable health disaster of the last 150 years outside war."
+                },
+                {
+                  "text": "Whitty said most young people who start smoking later wish they had never started and want to quit, but nicotine addiction takes away their choice. Today marks the start of a smoke-free generation that will be protected from smoking’s serious harms in years to come, he said, according to Anadolu Ajansı."
+                },
+                {
+                  "text": "Official figures show the adult smoking rate fell from about 20% in 2011 to 9.8% in 2025, with about 5 million smokers, Anadolu Ajansı reported. A 2026 survey by the charity ASH found 18% of 11 to 17-year-olds had tried cigarettes and 19% vapes, Euronews said. Cancer Research UK says about 360 people aged 18 to 25 start smoking every day, according to Hürriyet."
+                }
+              ]
+            },
+            {
+              "subhead": "Fines, doubts and a first in Europe",
+              "blocks": [
+                {
+                  "text": "Retailers face a fixed fine of £200, rising to up to £2,500 if prosecuted, Hürriyet and Cumhuriyet reported. Shops must now check birth years, not just whether a customer is over 18. Tobacco companies and retailers warn the ban could fuel the illicit trade, Hürriyet said."
+                },
+                {
+                  "text": "The UK is the first European country and the second in the world, after the Maldives, to bring in such a ban, Euronews and Anadolu Ajansı reported; the Maldives banned sales to anyone born after 1 January 2007 in 2025. New Zealand passed a similar law in 2022 but withdrew it two years later before it took effect, Cumhuriyet said."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Born on or after",
+              "value": "1 Jan 2009",
+              "source": "Tobacco and Vapes Act, via Anadolu Ajansı"
+            },
+            {
+              "label": "Smoking deaths a year",
+              "value": "75,000",
+              "source": "UK government, via Anadolu Ajansı"
+            },
+            {
+              "label": "Deaths prevented by 2100",
+              "value": "155,000",
+              "source": "UK government, via Anadolu Ajansı"
+            },
+            {
+              "label": "Fixed fine for retailers",
+              "value": "£200",
+              "source": "Euronews"
+            },
+            {
+              "label": "Maximum fine if prosecuted",
+              "value": "£2,500",
+              "source": "Hürriyet, Cumhuriyet"
+            }
+          ],
+          "keyNumber": {
+            "label": "Adult smoking rate",
+            "unit": "%",
+            "before": 20,
+            "after": 9.8,
+            "source": "ONS, via Anadolu Ajansı"
+          },
+          "terms": [
+            {
+              "term": "royal assent",
+              "note": "The monarch’s formal approval that turns a bill passed by Parliament into law."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "İngiltere’de 2009 doğumlulara sigara yasak",
+          "title": "İngiltere’de 2009 ve sonrası doğanlara ömür boyu sigara satışı yasaklandı",
+          "summary": {
+            "what": "Birleşik Krallık’ta 1 Ocak’tan itibaren 1 Ocak 2009 ve sonrasında doğanlara tütün satmak suç; bu kişiler yasal yoldan hiçbir zaman sigara alamayacak.",
+            "why": "Sigara ülkede yılda yaklaşık 75 bin ölüme yol açıyor; hükümet yasağın 2100’e kadar 155 bin ölümü önleyeceğini öngörüyor.",
+            "next": "Satıcılara 200 sterlin, dava açılırsa 2.500 sterline kadar ceza öngörülüyor; tütün ve e-sigara reklamlarının haziranda yasaklanması planlanıyor."
+          },
+          "body": [
+            {
+              "subhead": "Sınır bir doğum gününe çekildi",
+              "blocks": [
+                {
+                  "text": "Onedio ve Anadolu Ajansı’na göre 29 Nisan 2026’da kraliyet onayı alan Tütün ve Elektronik Sigara Yasası yılbaşında yürürlüğe girdi; artık 1 Ocak 2009 ve sonrasında doğan birine tütün ürünü satmak suç. Yasa İngiltere, Galler, İskoçya ve Kuzey İrlanda’da geçerli. Cumhuriyet’in belirttiğine göre 31 Aralık 2008’de doğan biri ömür boyu yasal olarak sigara alabilirken, bir gün sonra doğan biri hiçbir zaman alamayacak. Euronews’e göre yasadan ilk etkilenenler, cuma günü 18 yaşına giren ve yasa olmasa ilk kez sigara alabilecek olan gençler."
+                },
+                {
+                  "text": "Yasak sarma ve pipo tütünü, enfiye, bitkisel sigara ve sigara kâğıdını da kapsıyor, internet satışlarında da geçerli. 2009 ve sonrasında doğan biri adına bu ürünleri satın alan yetişkinler de suç işlemiş sayılıyor. Euronews’e göre sigara içmek ise suç sayılmıyor. Anadolu Ajansı’na göre elektronik sigaralar bu yasağın dışında; 18 yaş altına e-sigara satışı ekimde yasaklanmıştı."
+                }
+              ]
+            },
+            {
+              "subhead": "Hükümet neden bu adımı attı",
+              "blocks": [
+                {
+                  "text": "Anadolu Ajansı ve Euronews’e göre Sağlık Bakanı Yvette Cooper düzenlemeyi tarihi bir dönüm noktası olarak niteledi. Ülkenin başsağlık danışmanı Prof. Sir Chris Whitty de sigarayı son 150 yılda savaşlar dışındaki en büyük önlenebilir sağlık felaketi olarak tanımladı."
+                },
+                {
+                  "text": "Anadolu Ajansı’na göre Whitty, sigaraya başlayan gençlerin çoğunun sonradan hiç başlamamış olmayı dilediğini ve bırakmak istediğini, ancak nikotin bağımlılığının onları seçim şansından yoksun bıraktığını söyledi. Whitty’ye göre bugün, ilerleyen yıllarda sigaranın ciddi zararlarından korunacak dumansız bir neslin başlangıcı."
+                },
+                {
+                  "text": "Anadolu Ajansı’na göre resmi verilerde yetişkinler arasında sigara kullanım oranı 2011’deki yaklaşık %20’den 2025’te %9,8’e geriledi; ülkede yaklaşık 5 milyon kişi sigara içiyor. Euronews’e göre ASH adlı kuruluşun 2026 araştırmasında 11-17 yaş grubundaki gençlerin %18’i sigarayı, %19’u e-sigarayı denemiş. Hürriyet’e göre Cancer Research UK, her gün 18-25 yaş arası 360 kişinin sigaraya başladığını söylüyor."
+                }
+              ]
+            },
+            {
+              "subhead": "Cezalar, kaygılar ve Avrupa’da bir ilk",
+              "blocks": [
+                {
+                  "text": "Hürriyet ve Cumhuriyet’e göre kurala uymayan satıcılar 200 sterlin sabit cezayla, dava açılırsa 2.500 sterline kadar cezayla karşılaşacak. Dükkânlar artık yalnızca müşterinin 18 yaşından büyük olup olmadığına değil, doğum yılına da bakmak zorunda. Hürriyet’e göre tütün şirketleri ve perakendeciler yasağın kaçak tütün ticaretini körükleyebileceği uyarısında bulunuyor."
+                },
+                {
+                  "text": "Euronews ve Anadolu Ajansı’na göre Birleşik Krallık, bu uygulamayı başlatan Avrupa’daki ilk, Maldivler’den sonra dünyadaki ikinci ülke oldu; Maldivler 2025’te 1 Ocak 2007’den sonra doğanlara sigara satışını yasaklamıştı. Cumhuriyet’e göre Yeni Zelanda 2022’de benzer bir yasayı kabul etmiş, ancak yürürlüğe girmeden iki yıl sonra geri çekmişti."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Bu tarihte ve sonrasında doğanlar",
+              "value": "1 Ocak 2009",
+              "source": "Tütün ve Elektronik Sigara Yasası, AA aracılığıyla"
+            },
+            {
+              "label": "Yıllık sigara kaynaklı ölüm",
+              "value": "75 bin",
+              "source": "İngiltere hükümeti, AA aracılığıyla"
+            },
+            {
+              "label": "2100’e kadar önlenecek ölüm",
+              "value": "155 bin",
+              "source": "İngiltere hükümeti, AA aracılığıyla"
+            },
+            {
+              "label": "Satıcıya sabit ceza",
+              "value": "200 sterlin",
+              "source": "Euronews"
+            },
+            {
+              "label": "Dava açılırsa azami ceza",
+              "value": "2.500 sterlin",
+              "source": "Hürriyet, Cumhuriyet"
+            }
+          ],
+          "keyNumber": {
+            "label": "Yetişkinlerde sigara kullanım oranı",
+            "unit": "%",
+            "before": 20,
+            "after": 9.8,
+            "source": "ONS, AA aracılığıyla"
+          },
+          "terms": [
+            {
+              "term": "kraliyet onayı",
+              "note": "Parlamentodan geçen tasarının yasa olması için hükümdarın verdiği resmi onay."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2027-01-01T07:48:37.000Z",
+          "sourceId": "onedio"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T11:35:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T11:59:02.000Z",
+          "sourceId": "euronews-tr"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2027-01-01T11:59:02.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T13:05:10.000Z",
+          "sourceId": "hurriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T15:36:57.000Z",
+          "sourceId": "aa-tr"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T16:02:32.000Z",
+          "sourceId": "diken"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T16:58:35.000Z",
+          "sourceId": "haberturk"
+        }
+      ],
+      "image": {
+        "url": "https://media.cumhuriyet.com.tr/Archive/4cb67d7a-fec2-446b-8dea-ac9d059e9487.jpg",
+        "sourceId": "cumhuriyet",
+        "sourceName": "Cumhuriyet",
+        "articleUrl": "https://www.cumhuriyet.com.tr/dunya/ingiltere-de-dogum-yili-tarifeli-sigara-yasagi-basladi-avrupa-da-ilk-adim-2569826"
+      },
+      "sources": [
+        {
+          "sourceId": "onedio",
+          "url": "https://onedio.com/haber/ingiltere-de-2009-ve-sonrasinda-doganlara-omur-boyu-sigara-yasagi-basladi-1407261",
+          "confirms": false
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/dunya/ingiltere-de-dogum-yili-tarifeli-sigara-yasagi-basladi-avrupa-da-ilk-adim-2569826",
+          "confirms": true
+        },
+        {
+          "sourceId": "euronews-tr",
+          "url": "https://tr.euronews.com/2027/01/01/ingilterede-2009-ve-sonrasinda-doganlara-sigara-satisi-yasaklandi",
+          "confirms": true
+        },
+        {
+          "sourceId": "hurriyet",
+          "url": "https://www.hurriyet.com.tr/dunya/avrupada-bir-ilk-omur-boyu-yasak-basladi-43434569",
+          "confirms": true
+        },
+        {
+          "sourceId": "aa-tr",
+          "url": "https://www.aa.com.tr/tr/dunya/ingilterede-2009-ve-sonrasinda-doganlara-sigara-satisi-yasagi-yururluge-girdi/4178170",
+          "confirms": true
+        },
+        {
+          "sourceId": "diken",
+          "url": "https://www.diken.com.tr/britanyada-2009-sonrasi-doganlara-omur-boyu-sigara-yasagi-basladi/",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/dunya/birlesik-krallik-ta-2009-ve-sonrasi-doganlara-tutun-satisi-yasagi-yururlukte-3939485",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2027-01-01T22:30:00+03:00",
+      "updatedAt": "2027-01-01T22:30:00+03:00"
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401910238",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Milwaukee Bucks",
+        "short": "Bucks",
+        "ours": false,
+        "team": "milwaukee-bucks"
+      },
+      "away": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "startsAt": "2027-01-02T01:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910238"
+      }
+    },
+    {
+      "id": "espn-401910239",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "away": {
+        "name": "Dallas Mavericks",
+        "short": "Mavericks",
+        "ours": false,
+        "team": "dallas-mavericks"
+      },
+      "startsAt": "2027-01-02T01:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910239"
+      }
+    }
+  ]
+}
