@@ -1,0 +1,2156 @@
+{
+  "version": 2,
+  "slot": "evening",
+  "publishAt": "2027-01-01T18:30:00+03:00",
+  "writtenAt": "2027-01-01T18:00:12+03:00",
+  "quiz": [
+    {
+      "storyId": "d2df85f0daca9bf5",
+      "answer": 2,
+      "versions": {
+        "en": {
+          "question": "About how deep does the Kekova shipwreck lie?",
+          "options": ["About 10 metres", "About 60 metres", "About 30 metres"]
+        },
+        "tr": {
+          "question": "Kekova batığı yaklaşık kaç metre derinlikte bulunuyor?",
+          "options": ["Yaklaşık 10 metre", "Yaklaşık 60 metre", "Yaklaşık 30 metre"]
+        }
+      }
+    },
+    {
+      "storyId": "75c77e50ae18f584",
+      "answer": 0,
+      "versions": {
+        "en": {
+          "question": "How many articles does China’s draft AI law have?",
+          "options": ["81", "22", "140"]
+        },
+        "tr": {
+          "question": "Çin’in yapay zekâ yasa taslağı kaç maddeden oluşuyor?",
+          "options": ["81", "22", "140"]
+        }
+      }
+    },
+    {
+      "storyId": "e2278c928add3ff8",
+      "answer": 1,
+      "versions": {
+        "en": {
+          "question": "Since when had Le Constellation bar gone without annual fire and safety inspections?",
+          "options": ["2015", "2019", "2023"]
+        },
+        "tr": {
+          "question": "Le Constellation barında yıllık yangın ve güvenlik denetimleri hangi yıldan beri yapılmıyordu?",
+          "options": ["2015", "2019", "2023"]
+        }
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": "d2df85f0daca9bf5",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": true,
+      "versions": {
+        "en": {
+          "shortTitle": "Kekova wreck tops BBC list",
+          "title": "BBC ranks Kekova’s 4,700-year-old shipwreck the top discovery of 2026",
+          "summary": {
+            "what": "A BBC roundup of 2026’s seven most important scientific discoveries put the world’s oldest known shipwreck, found off Kekova Island in Antalya, in first place.",
+            "why": "The Early Bronze Age wreck, dated to 4,400 to 4,700 years ago, came ahead of NASA’s Artemis II Moon mission; Culture Minister Mehmet Nuri Ersoy hailed the ranking.",
+            "next": "Researchers think the ship may have sailed from a Levantine port towards Troy or Crete; the results are published in the Journal of Maritime Archaeology."
+          },
+          "body": [
+            {
+              "subhead": "Ahead of Artemis II",
+              "blocks": [
+                {
+                  "text": "The list of the year’s seven most important scientific developments was compiled by the BBC’s science and climate correspondent Alex Brian and ranges from archaeology and space research to particle physics and biodiversity, Sabah and Habertürk reported. First place went to the merchant ship found off Kekova Island in the Demre district of Antalya, which Culture and Tourism Minister Mehmet Nuri Ersoy first announced in October."
+                },
+                {
+                  "text": "NASA’s Artemis II Moon mission, flown with four astronauts, came second. According to Sözcü, the discovery of new animal species in Bolivia and Congo was third, experiments at CERN fourth, the mapping of the land beneath Antarctica’s ice sheets fifth, a 67,800-year-old hand stencil found in Indonesia sixth and a new seaweed species identified in England seventh."
+                }
+              ]
+            },
+            {
+              "subhead": "What lies on the seabed",
+              "blocks": [
+                {
+                  "text": "The wreck lies about 30 metres deep and dates to the Early Bronze Age, according to the underwater excavations led by the Antalya Museum Directorate under the scientific supervision of Associate Professor Hakan Öniz of Akdeniz University, NTV and Sözcü reported. The wooden hull of the trading vessel, thought to be about 10 metres long, has not survived, but the team found three large stone anchors and more than 30 amphoras on the seabed."
+                },
+                {
+                  "text": "Studies of the shape of the amphoras date the wreck to between 4,400 and 4,700 years ago, the period in which Egypt’s Great Pyramid was built, as the BBC pointed out. Some jars still hold traces of the goods they carried. Clay analysis points to workshops in the Jordan Valley, and similar jars, used for olive oil and wine, have been found around the pyramids of Giza, Saqqara and Abusir, at Troy and on Crete."
+                },
+                {
+                  "text": "One amphora, marked with nine different signs and with two holes in its body, may have been a churn for making cheese or butter, NTV reported. That raises the possibility that Bronze Age sailors kept live goats on board during long voyages and made their own dairy products."
+                }
+              ]
+            },
+            {
+              "subhead": "The minister’s message",
+              "blocks": [
+                {
+                  "text": "Ersoy wrote on social media that Türkiye was at the top of the world’s science agenda and that the find, with a history reaching back 4,700 years, reshapes what is known about humanity’s past in seafaring and trade. He credited the Heritage for the Future project, which he called the largest archaeology drive in the history of the Republic."
+                },
+                {
+                  "quote": "We have spread our excavation work over 12 months and increased the resources we give our scientists. Today Türkiye leads the world in the number of archaeological excavations and surveys each year.",
+                  "speaker": "Mehmet Nuri Ersoy, Culture and Tourism Minister",
+                  "sourceId": "sabah",
+                  "translated": true
+                },
+                {
+                  "text": "He thanked Öniz, Dr Ceyda Öztosun and the excavation team. The two researchers set out their findings in an article in the peer-reviewed Journal of Maritime Archaeology."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Age of the wreck",
+              "value": "4,400–4,700 years",
+              "source": "Excavation team, via NTV"
+            },
+            {
+              "label": "Depth",
+              "value": "About 30 m",
+              "source": "NTV"
+            },
+            {
+              "label": "Amphoras found",
+              "value": "More than 30",
+              "source": "Sözcü"
+            },
+            {
+              "label": "Length of the ship",
+              "value": "About 10 m",
+              "source": "Sözcü"
+            },
+            {
+              "label": "Place on BBC list",
+              "value": "1st of 7",
+              "source": "Sözcü"
+            }
+          ],
+          "place": {
+            "name": "Kekova Island",
+            "lat": 36.18,
+            "lon": 29.86,
+            "region": "Antalya, Türkiye"
+          },
+          "terms": [
+            {
+              "term": "amphoras",
+              "note": "Two-handled clay jars that ancient Mediterranean traders used to ship olive oil, wine and other goods."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Kekova batığı BBC listesinde zirvede",
+          "title": "Kekova’daki 4 bin 700 yıllık batık, BBC’nin yılın keşifleri listesinde zirvede",
+          "summary": {
+            "what": "BBC’nin 2026’nın en önemli yedi bilimsel keşfini sıraladığı listede, Antalya’da Kekova Adası açıklarında bulunan dünyanın bilinen en eski gemi batığı ilk sıraya yerleşti.",
+            "why": "Erken Tunç Çağı’na ait, 4 bin 400-4 bin 700 yıllık batık NASA’nın Artemis II Ay görevinin önünde yer aldı; Kültür ve Turizm Bakanı Mehmet Nuri Ersoy sonucu övgüyle karşıladı.",
+            "next": "Araştırmacılar geminin Levant kıyısından Troya ya da Girit’e giderken battığını düşünüyor; bulgular Journal of Maritime Archaeology’de yayımlandı."
+          },
+          "body": [
+            {
+              "subhead": "Artemis II’nin önünde",
+              "blocks": [
+                {
+                  "text": "BBC Bilim ve İklim Muhabiri Alex Brian’ın hazırladığı liste, arkeolojiden uzay araştırmalarına, parçacık fiziğinden biyolojik çeşitliliğe uzanan yılın yedi önemli bilimsel gelişmesini kapsıyor. Sabah ve Habertürk’ün aktardığına göre ilk sıra, Kültür ve Turizm Bakanı Mehmet Nuri Ersoy’un ekimde duyurduğu, Antalya’nın Demre ilçesindeki Kekova Adası açıklarında bulunan ticaret gemisine ayrıldı."
+                },
+                {
+                  "text": "NASA’nın dört astronotla gerçekleştirdiği Artemis II Ay görevi ikinci oldu. Sözcü’ye göre Bolivya ve Kongo’da yeni hayvan türlerinin keşfi üçüncü, CERN’deki deneyler dördüncü, Antarktika’daki buz tabakalarının altının haritalanması beşinci, Endonezya’da bulunan 67 bin 800 yıllık el şablonu altıncı, İngiltere’de tespit edilen yeni bir deniz yosunu türü yedinci sırada yer aldı."
+                }
+              ]
+            },
+            {
+              "subhead": "Deniz tabanında neler var",
+              "blocks": [
+                {
+                  "text": "NTV ve Sözcü’nün haberine göre Antalya Müze Müdürlüğü başkanlığında, Akdeniz Üniversitesi’nden Doç. Dr. Hakan Öniz’in bilimsel sorumluluğunda yürütülen su altı kazılarında, yaklaşık 30 metre derinlikteki batığın Erken Tunç Çağı’na ait olduğu belirlendi. Yaklaşık 10 metre uzunluğunda olduğu değerlendirilen ticaret gemisinin ahşap gövdesi günümüze ulaşmadı; ancak deniz tabanında üç büyük taş çapa ve 30’dan fazla amfora bulundu."
+                },
+                {
+                  "text": "Amforaların biçimine dayanan incelemeler batığı 4 bin 400 ila 4 bin 700 yıl öncesine tarihlendirdi. BBC de geminin Mısır’daki Büyük Piramit’in inşa edildiği döneme ait olduğuna dikkat çekti. Bazı amforalarda taşınan ürünlerin kalıntıları hâlâ duruyor. Kil analizleri kapların büyük olasılıkla Ürdün Vadisi’ndeki atölyelerde yapıldığını gösterirken, zeytinyağı ve şarap taşımak için kullanılan benzer amforalara Giza, Saqqara ve Abusir piramitleri çevresinde, Troya’da ve Girit’te rastlanmıştı."
+                },
+                {
+                  "text": "NTV’ye göre üzerinde dokuz farklı işaret, gövdesinde iki delik bulunan bir amfora, peynir ya da tereyağı yapımında kullanılan bir yayık olabilir. Bu da Tunç Çağı denizcilerinin uzun yolculuklarda gemide canlı keçi taşıyıp kendi süt ürünlerini üretmiş olabileceği ihtimalini gündeme getirdi."
+                }
+              ]
+            },
+            {
+              "subhead": "Bakanın mesajı",
+              "blocks": [
+                {
+                  "text": "Ersoy sosyal medya paylaşımında dünya bilim gündeminin zirvesinde Türkiye’nin olduğunu, 4 bin 700 yıl öncesine uzanan keşfin insanlığın denizcilik ve ticaret geçmişine ilişkin bilgileri yeniden şekillendirdiğini yazdı. Başarıyı, Cumhuriyet tarihinin en büyük arkeoloji seferberliği olarak nitelediği Geleceğe Miras Projesi’ne bağladı."
+                },
+                {
+                  "quote": "Kazı çalışmalarımızı 12 aya yaydık, bilim insanlarımıza sağladığımız imkânları artırdık. Bugün Türkiye, yıllık arkeolojik kazı ve araştırma sayısıyla dünyada lider konumunda.",
+                  "speaker": "Mehmet Nuri Ersoy, Kültür ve Turizm Bakanı",
+                  "sourceId": "sabah"
+                },
+                {
+                  "text": "Ersoy, Öniz’e, Dr. Ceyda Öztosun’a ve kazı ekibine teşekkür etti. İki araştırmacı bulgularını uluslararası hakemli Journal of Maritime Archaeology dergisinde yayımlanan makalede ortaya koydu."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Batığın yaşı",
+              "value": "4.400–4.700 yıl",
+              "source": "Kazı ekibi, NTV aracılığıyla"
+            },
+            {
+              "label": "Derinlik",
+              "value": "Yaklaşık 30 m",
+              "source": "NTV"
+            },
+            {
+              "label": "Bulunan amfora",
+              "value": "30’dan fazla",
+              "source": "Sözcü"
+            },
+            {
+              "label": "Geminin uzunluğu",
+              "value": "Yaklaşık 10 m",
+              "source": "Sözcü"
+            },
+            {
+              "label": "BBC listesindeki yeri",
+              "value": "7’de 1.",
+              "source": "Sözcü"
+            }
+          ],
+          "place": {
+            "name": "Kekova Adası",
+            "lat": 36.18,
+            "lon": 29.86,
+            "region": "Antalya, Türkiye"
+          },
+          "terms": [
+            {
+              "term": "amfora",
+              "note": "Antik Akdeniz’de zeytinyağı, şarap gibi ürünleri gemiyle taşımak için kullanılan iki kulplu toprak küp."
+            },
+            {
+              "term": "yayık",
+              "note": "Sütten ya da yoğurttan tereyağı ayırmak için çalkalanan kap."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2027-01-01T10:13:32.000Z",
+          "sourceId": "sabah"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T11:50:47.000Z",
+          "sourceId": "sozcu"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2027-01-01T11:50:47.000Z",
+          "from": "single-source",
+          "to": "reported"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T12:47:42.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2027-01-01T12:47:42.000Z",
+          "from": "reported",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T13:35:17.000Z",
+          "sourceId": "ntv"
+        }
+      ],
+      "image": {
+        "url": "https://im.haberturk.com/l/2027/01/01/ver1798802177/3939412/jpg/1920x1080",
+        "sourceId": "haberturk",
+        "sourceName": "Habertürk",
+        "articleUrl": "https://www.haberturk.com/yasam/bbc-nin-2026-yilinin-en-onemli-7-bilimsel-kesfi-listesinde-ilk-sirada-turkiye-var-3939412"
+      },
+      "sources": [
+        {
+          "sourceId": "sabah",
+          "url": "https://www.sabah.com.tr/yasam/bakan-ersoy-duyurdu-kekova-batigi-bbcnin-2026nin-en-onemli-bilimsel-kesifleri-listesinde-zirvede-7734237",
+          "confirms": true
+        },
+        {
+          "sourceId": "sozcu",
+          "url": "https://www.sozcu.com.tr/bbc-nin-bilim-listesinde-turkiye-den-kekova-surprizi-ilk-siraya-yerlesti-p395460",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/yasam/bbc-nin-2026-yilinin-en-onemli-7-bilimsel-kesfi-listesinde-ilk-sirada-turkiye-var-3939412",
+          "confirms": true
+        },
+        {
+          "sourceId": "ntv",
+          "url": "https://www.ntv.com.tr/turkiye/galeri-turkiyedeki-kesif-nasayi-gecti-zirveye-yerlesti-1758273",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2027-01-01T18:30:00+03:00",
+      "updatedAt": "2027-01-01T18:30:00+03:00"
+    },
+    {
+      "id": "d3baefcc899d6f66",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": true,
+      "versions": {
+        "en": {
+          "shortTitle": "Şimşek sets 2027 priorities",
+          "title": "Şimşek puts pensioners’ purchasing power first as 2027 aims for 21% inflation",
+          "summary": {
+            "what": "Treasury and Finance Minister Mehmet Şimşek said pensioners’ purchasing power, faster social housing and more jobs for young people are his 2027 priorities.",
+            "why": "He called 2026 “a difficult year” in which an energy supply shock pushed inflation furthest off target; the official plan aims for 21% inflation and 4.2% growth in 2027.",
+            "next": "Şimşek said budget funds will support pensioners’ purchasing power, but his post gave no amount or timetable, Cumhuriyet noted."
+          },
+          "body": [
+            {
+              "subhead": "Priorities for the new year",
+              "blocks": [
+                {
+                  "text": "Şimşek set out his view of the economy in a New Year post on social media, Anadolu Ajansı and Bloomberg HT reported. “In 2027 we will keep working so that economic gains are reflected more strongly in our citizens’ welfare,” he wrote."
+                },
+                {
+                  "text": "He listed the year’s priorities as improving pensioners’ purchasing power, speeding up social housing projects, raising youth employment, and supporting investment, employment, production and exports. Saying the government stands by pensioners, he promised funds from the budget to support their purchasing power, Cumhuriyet reported. He added that the groundwork for long-term care insurance had been laid and that home healthcare and palliative care services would follow."
+                },
+                {
+                  "text": "The post gave no figure for the support to pensioners and no timetable, Cumhuriyet noted. Şimşek also pointed to growing support for tradespeople, craftsmen and farmers, and to financing for the real economy."
+                }
+              ]
+            },
+            {
+              "subhead": "Looking back at 2026",
+              "blocks": [
+                {
+                  "quote": "2026 was a difficult year. The resilience we built with our programme allowed us to limit the impact of global shocks.",
+                  "speaker": "Mehmet Şimşek, Treasury and Finance Minister",
+                  "sourceId": "aa-tr",
+                  "translated": true
+                },
+                {
+                  "text": "Şimşek said geopolitical tensions and uncertainty had grown, lifting commodity prices and global inflation, tightening financial conditions and slowing world growth. Türkiye’s economy had withstood multiple shocks, he said: growth slowed, unemployment stayed in single digits, and production of medium-high and high technology goods picked up."
+                },
+                {
+                  "quote": "The biggest deviation from our targets was in inflation, mainly because of the energy supply shock. Disinflation continued, if only to a limited extent.",
+                  "speaker": "Mehmet Şimşek",
+                  "sourceId": "aa-tr",
+                  "translated": true
+                },
+                {
+                  "text": "Exports beat their target despite the energy shock, imports were in line with plans and the current account deficit stayed at a manageable level, he said. Budget targets were also met, and the eşel mobil system limited how much of the rise in oil prices reached consumers. The public sector kept saving, and the state borrowed less."
+                }
+              ]
+            },
+            {
+              "subhead": "The numbers for 2027",
+              "blocks": [
+                {
+                  "text": "Under the Medium-Term Programme, the government targets growth of 4.2%, unemployment of 8% and inflation of 21% in 2027, Cumhuriyet reported. Şimşek said international institutions expect global growth to recover, growth among Türkiye’s trading partners to pick up, commodity prices to fall and more capital to flow to emerging economies."
+                },
+                {
+                  "text": "“Growth will rise gradually and inflation will fall,” he wrote. “The current account deficit will stay at a sustainable level, and fiscal discipline will continue.”"
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "2027 inflation target",
+              "value": "21%",
+              "source": "Medium-Term Programme, via Cumhuriyet"
+            },
+            {
+              "label": "2027 growth target",
+              "value": "4.2%",
+              "source": "Medium-Term Programme, via Cumhuriyet"
+            },
+            {
+              "label": "2027 unemployment target",
+              "value": "8%",
+              "source": "Medium-Term Programme, via Cumhuriyet"
+            }
+          ],
+          "terms": [
+            {
+              "term": "eşel mobil",
+              "note": "A system that cuts fuel taxes when oil prices rise, so prices at the pump go up by less."
+            },
+            {
+              "term": "Medium-Term Programme",
+              "note": "The government’s official plan setting its economic targets for the coming years."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Şimşek 2027 önceliklerini sıraladı",
+          "title": "Şimşek’in 2027 öncelikleri: emeklinin alım gücü, sosyal konut, genç istihdamı",
+          "summary": {
+            "what": "Hazine ve Maliye Bakanı Mehmet Şimşek, 2027’de önceliklerinin emeklilerin alım gücünü iyileştirmek, sosyal konutu hızlandırmak ve genç istihdamını artırmak olduğunu açıkladı.",
+            "why": "Şimşek 2026’yı “zor bir yıl” diye niteledi; hedeflerden en büyük sapma enerji arz şoku yüzünden enflasyonda oldu. OVP, 2027 için %21 enflasyon ve %4,2 büyüme öngörüyor.",
+            "next": "Şimşek emeklilerin alım gücü için bütçeden kaynak sağlanacağını söyledi; Cumhuriyet’in belirttiği gibi tutar ve takvim açıklanmadı."
+          },
+          "body": [
+            {
+              "subhead": "Yeni yılın öncelikleri",
+              "blocks": [
+                {
+                  "text": "Şimşek, sosyal medya hesabından yaptığı yeni yıl paylaşımında ekonominin görünümünü değerlendirdi. Anadolu Ajansı ve Bloomberg HT’nin aktardığına göre Bakan, “2027’de ekonomik kazanımların vatandaşlarımızın refahına daha güçlü yansıması için çalışmayı sürdüreceğiz” dedi."
+                },
+                {
+                  "text": "Şimşek yılın önceliklerini emeklilerin alım gücünü iyileştirmek, sosyal konut projelerini hızlandırmak, gençlerin istihdamını artırmak ve yatırımı, istihdamı, üretimi ve ihracatı desteklemek olarak sıraladı. Cumhuriyet’in haberine göre emeklilerin yanında olduklarını söyleyen Şimşek, alım gücünün desteklenmesi için bütçeden kaynak sağlanacağını, uzun dönemli bakım sigortasının altyapısının kurulduğunu, evde sağlık ve palyatif bakım uygulamalarına geçileceğini belirtti."
+                },
+                {
+                  "text": "Cumhuriyet, paylaşımda emeklilere verilecek desteğin tutarı ve takvimine dair ayrıntı bulunmadığını vurguladı. Şimşek esnaf, sanatkâr ve çiftçiye yönelik artan desteklere ve reel sektörün finansmanına da değindi."
+                }
+              ]
+            },
+            {
+              "subhead": "2026’nın bilançosu",
+              "blocks": [
+                {
+                  "quote": "2026 zor bir yıldı. Programımızla artan dayanıklılığımız, küresel şokların etkilerini sınırlamamıza imkan sağladı.",
+                  "speaker": "Mehmet Şimşek, Hazine ve Maliye Bakanı",
+                  "sourceId": "aa-tr"
+                },
+                {
+                  "text": "Şimşek, jeopolitik gerilim ve belirsizlikler arttıkça emtia fiyatlarının yükseldiğini, küresel enflasyonun arttığını, finansal koşulların sıkılaştığını ve dünya büyümesinin yavaşladığını söyledi. Bakana göre Türkiye ekonomisi çoklu şoklara dayanıklılık gösterdi: büyüme yavaşladı, işsizlik tek hanede kaldı, orta-yüksek ve yüksek teknoloji üretimi hızlandı."
+                },
+                {
+                  "quote": "Hedeflerimizdeki en büyük sapma, temelde enerji arz şoku nedeniyle enflasyonda oldu. Sınırlı da olsa dezenflasyon devam etti.",
+                  "speaker": "Mehmet Şimşek",
+                  "sourceId": "aa-tr"
+                },
+                {
+                  "text": "Şimşek’e göre enerji şokuna rağmen ihracat hedefi aştı, ithalat hedefle uyumlu gerçekleşti ve cari açık yönetilebilir düzeyde kaldı. Bütçe hedeflerinin de tutturulduğunu söyleyen Bakan, eşel mobil sistemiyle petrol fiyatlarındaki artışın vatandaşa yansımasının sınırlandığını, kamuda tasarrufun sürdüğünü ve daha az borçlanıldığını ifade etti."
+                }
+              ]
+            },
+            {
+              "subhead": "2027’nin hedefleri",
+              "blocks": [
+                {
+                  "text": "Cumhuriyet’in aktardığına göre Orta Vadeli Program (OVP), 2027 için %4,2 büyüme, %8 işsizlik ve %21 enflasyon hedefliyor. Şimşek, uluslararası kuruluşların küresel büyümenin toparlanmasını, Türkiye’nin ticaret ortaklarında büyümenin hızlanmasını, emtia fiyatlarının gerilemesini ve gelişmekte olan ülkelere sermaye girişlerinin artmasını beklediğine dikkat çekti."
+                },
+                {
+                  "text": "“Büyüme kademeli artacak, enflasyon düşecek,” diye yazdı Şimşek. “Cari açık sürdürülebilir seviyede kalacak, mali disiplin devam edecek.”"
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "2027 enflasyon hedefi",
+              "value": "%21",
+              "source": "OVP, Cumhuriyet aracılığıyla"
+            },
+            {
+              "label": "2027 büyüme hedefi",
+              "value": "%4,2",
+              "source": "OVP, Cumhuriyet aracılığıyla"
+            },
+            {
+              "label": "2027 işsizlik hedefi",
+              "value": "%8",
+              "source": "OVP, Cumhuriyet aracılığıyla"
+            }
+          ],
+          "terms": [
+            {
+              "term": "eşel mobil",
+              "note": "Petrol fiyatı arttığında akaryakıttan alınan vergiyi düşürerek pompa fiyatının daha az artmasını sağlayan sistem."
+            },
+            {
+              "term": "Orta Vadeli Program",
+              "note": "Hükümetin önümüzdeki yıllar için ekonomik hedeflerini belirleyen resmî planı."
+            },
+            {
+              "term": "dezenflasyon",
+              "note": "Fiyatların artmaya devam etmesi, ama artış hızının yavaşlaması."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2027-01-01T13:04:58.000Z",
+          "sourceId": "aa-tr"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T13:12:38.000Z",
+          "sourceId": "bloomberg-ht"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2027-01-01T13:12:38.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T14:20:00.000Z",
+          "sourceId": "cumhuriyet"
+        }
+      ],
+      "image": {
+        "url": "https://geoim.bloomberght.com/l/2027/01/01/ver1798809232/3799423/jpg/1280x720",
+        "sourceId": "bloomberg-ht",
+        "sourceName": "Bloomberg HT",
+        "articleUrl": "https://www.bloomberght.com/bakan-simsek-2027-onceliklerini-siraladi-3799423"
+      },
+      "sources": [
+        {
+          "sourceId": "aa-tr",
+          "url": "https://www.aa.com.tr/tr/ekonomi/bakan-simsek-2027de-onceliklerimiz-yatirimi-istihdami-uretimi-ve-ihracati-desteklemek/4178046",
+          "confirms": true
+        },
+        {
+          "sourceId": "bloomberg-ht",
+          "url": "https://www.bloomberght.com/bakan-simsek-2027-onceliklerini-siraladi-3799423",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/ekonomi/hazine-ve-maliye-bakani-simsek-2026-ve-2027-yili-ekonomik-gorunumunu-degerlendirdi-3939442",
+          "confirms": false
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/ekonomi/mehmet-simsek-ten-emeklileri-ilgilendiren-aciklama-2569877",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2027-01-01T18:30:00+03:00",
+      "updatedAt": "2027-01-01T18:30:00+03:00"
+    },
+    {
+      "id": "833f7b0da5a25469",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Railways carried 294m in 2026",
+          "title": "Türkiye’s railways carried 294 million passengers in 2026, Marmaray 223 million",
+          "summary": {
+            "what": "Türkiye’s railways carried about 294 million passengers in 2026 on high-speed, mainline, regional and urban lines, Transport Minister Abdulkadir Uraloğlu said.",
+            "why": "Istanbul’s Marmaray alone carried 223 million; more than 12 million people took high-speed trains, led by the Ankara–Istanbul line with 6.2 million.",
+            "next": "Prizes in a photo contest marking TCDD Taşımacılık’s tenth anniversary are due to be handed out at Ankara’s high-speed train station on 4 January."
+          },
+          "body": [
+            {
+              "subhead": "Ten years of the rail operator",
+              "blocks": [
+                {
+                  "text": "Uraloğlu gave the figures in a written statement marking ten years since TCDD Taşımacılık, the state passenger and freight rail operator, began work on 1 January 2017, Habertürk and Anadolu Ajansı reported. The company runs a network that stretches from high-speed trains to urban rail lines in Istanbul and Ankara."
+                },
+                {
+                  "quote": "In 2026 we provided transport to about 294 million passengers on our high-speed, mainline and regional trains and our urban lines.",
+                  "speaker": "Abdulkadir Uraloğlu, Transport and Infrastructure Minister",
+                  "sourceId": "aa-ekonomi",
+                  "translated": true
+                },
+                {
+                  "text": "Freight grew as well. The railways carried about 26.2 million tonnes of cargo in 2026, the minister said, 940,000 tonnes more than the year before."
+                }
+              ]
+            },
+            {
+              "subhead": "Marmaray carries the most",
+              "blocks": [
+                {
+                  "text": "By far the largest share of passengers travelled on the urban lines the company runs, which served about 273 million people. Marmaray, the commuter line that crosses under the Bosphorus in Istanbul, carried 223 million, Başkentray in Ankara 27 million, the Gayrettepe–Istanbul Airport–Halkalı metro 18 million and the Sirkeci–Kazlıçeşme line 4.7 million, NTV reported."
+                },
+                {
+                  "text": "Uraloğlu said high-speed trains have become an important option for travel between cities, with more than 12 million passengers in 2026. The busiest route was Ankara–Istanbul with 6.2 million, followed by Istanbul–Konya–Karaman with 2.1 million and Ankara–Konya–Karaman with 1.9 million."
+                }
+              ]
+            },
+            {
+              "subhead": "Tickets move to phones",
+              "blocks": [
+                {
+                  "text": "Most tickets are now bought through digital channels. According to the minister, 47% of tickets were sold through the mobile app and 25% through the website, while on high-speed trains the share of digital sales reached 92%."
+                },
+                {
+                  "text": "To mark the anniversary, TCDD Taşımacılık organised a national photography contest, Trains Through the Lens, together with the Photographic Art Federation of Türkiye. Uraloğlu said 587 people entered a total of 1,858 photos, and the award ceremony is planned for 4 January 2027 at Ankara High-Speed Train Station."
+                },
+                {
+                  "text": "The figures were published by Habertürk, Anadolu Ajansı’s economy desk and NTV, all from the minister’s written statement; none of them gave a comparison with passenger numbers in 2025."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Rail passengers in 2026",
+              "value": "About 294m",
+              "source": "Abdulkadir Uraloğlu"
+            },
+            {
+              "label": "Marmaray passengers",
+              "value": "223m",
+              "source": "Abdulkadir Uraloğlu"
+            },
+            {
+              "label": "High-speed train passengers",
+              "value": "More than 12m",
+              "source": "Abdulkadir Uraloğlu"
+            },
+            {
+              "label": "Freight carried",
+              "value": "26.2m tonnes",
+              "source": "Abdulkadir Uraloğlu"
+            },
+            {
+              "label": "Digital ticket sales, high-speed",
+              "value": "92%",
+              "source": "Abdulkadir Uraloğlu"
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Raylarda 294 milyon yolcu",
+          "title": "Demiryolları 2026’da 294 milyon yolcu taşıdı, Marmaray 223 milyonla önde",
+          "summary": {
+            "what": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, 2026’da yüksek hızlı, ana hat, bölgesel ve kent içi hatlarda yaklaşık 294 milyon yolcu taşındığını açıkladı.",
+            "why": "Yalnızca Marmaray 223 milyon yolcu taşıdı; hızlı trenleri 12 milyondan fazla kişi kullandı, en yoğun hat 6,2 milyonla Ankara-İstanbul YHT oldu.",
+            "next": "TCDD Taşımacılık’ın 10. yılı için düzenlenen fotoğraf yarışmasının ödülleri 4 Ocak’ta Ankara Yüksek Hızlı Tren Garı’nda verilecek."
+          },
+          "body": [
+            {
+              "subhead": "TCDD Taşımacılık’ın 10. yılı",
+              "blocks": [
+                {
+                  "text": "Uraloğlu rakamları, 1 Ocak 2017’de faaliyete başlayan TCDD Taşımacılık AŞ’nin 10. kuruluş yıl dönümü dolayısıyla yaptığı yazılı açıklamada paylaştı. Habertürk ve Anadolu Ajansı’nın aktardığına göre şirket, yüksek hızlı trenlerden kent içi raylı sistemlere uzanan bir ağı işletiyor."
+                },
+                {
+                  "quote": "2026 yılında yüksek hızlı, anahat, bölgesel trenler ve kent içi hatlarımızla yaklaşık 294 milyon yolcuya ulaşım imkânı sağladık.",
+                  "speaker": "Abdulkadir Uraloğlu, Ulaştırma ve Altyapı Bakanı",
+                  "sourceId": "aa-ekonomi"
+                },
+                {
+                  "text": "Yük taşımacılığı da arttı. Bakanın verdiği bilgiye göre demiryollarında 2026’da bir önceki yıla göre 940 bin ton fazlasıyla yaklaşık 26,2 milyon ton yük taşındı."
+                }
+              ]
+            },
+            {
+              "subhead": "Zirvede Marmaray",
+              "blocks": [
+                {
+                  "text": "Yolcuların büyük bölümü şirketin işlettiği kent içi hatları kullandı; bu hatlarda yaklaşık 273 milyon yolcuya hizmet verildi. NTV’nin haberine göre İstanbul’da Boğaz’ın altından geçen Marmaray 223 milyon, Ankara’daki Başkentray 27 milyon, Gayrettepe-İstanbul Havalimanı-Halkalı Metro Hattı 18 milyon, Sirkeci-Kazlıçeşme Raylı Sistem Hattı ise 4,7 milyon yolcu taşıdı."
+                },
+                {
+                  "text": "Uraloğlu, hızlı trenlerin şehirlerarası ulaşımda önemli bir seçenek hâline geldiğini, 2026’da 12 milyondan fazla yolcunun hızlı trenle seyahat ettiğini söyledi. En çok yolcu taşıyan hat 6,2 milyonla Ankara-İstanbul YHT oldu; onu 2,1 milyonla İstanbul-Konya-Karaman ve 1,9 milyonla Ankara-Konya-Karaman YHT hatları izledi."
+                }
+              ]
+            },
+            {
+              "subhead": "Biletler cebe taşındı",
+              "blocks": [
+                {
+                  "text": "Biletlerin çoğu artık dijital kanallardan alınıyor. Bakana göre satışların yüzde 47’si mobil uygulamadan, yüzde 25’i internet sitesinden yapıldı; yüksek hızlı trenlerde dijital satışların payı yüzde 92’ye ulaştı."
+                },
+                {
+                  "text": "TCDD Taşımacılık, yıl dönümü için Türkiye Fotoğraf Sanatı Federasyonu ile birlikte “Objektifteki Trenler Ulusal Fotoğraf Yarışması”nı düzenledi. Uraloğlu, yarışmaya 587 kişinin toplam 1.858 fotoğrafla katıldığını, ödül töreninin 4 Ocak 2027’de Ankara Yüksek Hızlı Tren Garı’nda yapılmasının planlandığını bildirdi."
+                },
+                {
+                  "text": "Rakamları Habertürk, Anadolu Ajansı’nın ekonomi servisi ve NTV, bakanın yazılı açıklamasına dayanarak yayımladı; hiçbiri 2025’teki yolcu sayısıyla karşılaştırma vermedi."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "2026’da raylı sistem yolcusu",
+              "value": "Yaklaşık 294 milyon",
+              "source": "Abdulkadir Uraloğlu"
+            },
+            {
+              "label": "Marmaray yolcusu",
+              "value": "223 milyon",
+              "source": "Abdulkadir Uraloğlu"
+            },
+            {
+              "label": "Hızlı tren yolcusu",
+              "value": "12 milyondan fazla",
+              "source": "Abdulkadir Uraloğlu"
+            },
+            {
+              "label": "Taşınan yük",
+              "value": "26,2 milyon ton",
+              "source": "Abdulkadir Uraloğlu"
+            },
+            {
+              "label": "YHT’de dijital bilet payı",
+              "value": "%92",
+              "source": "Abdulkadir Uraloğlu"
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2027-01-01T08:29:07.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T08:29:24.000Z",
+          "sourceId": "aa-ekonomi"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2027-01-01T08:29:24.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T14:00:33.000Z",
+          "sourceId": "ntv"
+        }
+      ],
+      "image": {
+        "url": "https://im.haberturk.com/l/2027/01/01/ver1798792128/3939370/jpg/1920x1080",
+        "sourceId": "haberturk",
+        "sourceName": "Habertürk",
+        "articleUrl": "https://www.haberturk.com/ekonomi/2026-da-294-milyon-yolcu-3939370"
+      },
+      "sources": [
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/ekonomi/2026-da-294-milyon-yolcu-3939370",
+          "confirms": true
+        },
+        {
+          "sourceId": "aa-ekonomi",
+          "url": "https://www.aa.com.tr/tr/ekonomi/demir-yollarinda-2026da-yaklasik-294-milyon-yolcu-seyahat-etti/4177782",
+          "confirms": true
+        },
+        {
+          "sourceId": "ntv",
+          "url": "https://www.ntv.com.tr/turkiye/2026da-en-yogun-hat-marmaray-oldu-1758262",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2027-01-01T18:30:00+03:00",
+      "updatedAt": "2027-01-01T18:30:00+03:00"
+    },
+    {
+      "id": "75c77e50ae18f584",
+      "section": "tech",
+      "sourceLanguage": "en",
+      "label": "single-source",
+      "developing": true,
+      "versions": {
+        "en": {
+          "shortTitle": "China drafts AI safety law",
+          "title": "China drafts AI law giving Beijing power to shut down runaway models",
+          "summary": {
+            "what": "China has published a draft 81-article AI law that would let officials interrupt, cut off or destroy AI systems that escape control or cause casualties, The Guardian reported.",
+            "why": "Experts hope it could open the way to a US-China AI safety pact; the White House has rejected similar federal rules, arguing that China was not regulating.",
+            "next": "Analysis cited by The Guardian suggests a second reading as early as April and a final reading two to four months after that."
+          },
+          "body": [
+            {
+              "subhead": "What the draft covers",
+              "blocks": [
+                {
+                  "text": "The draft was published on New Year’s Eve, as China issued fresh warnings about AI-enabled cyber-attacks on banks. It targets extreme risks, including AI models escaping human control, manipulating people, helping to spread biological and nuclear weapons and launching autonomous cyber-attacks, The Guardian reported. It would apply to every AI system provided or used in China, and says AI development must balance factors including “safety and controllability”."
+                },
+                {
+                  "text": "The law would allow state oversight of AI companies through site inspections, technical testing, orders to file reports and demands for public explanations. In major safety incidents, officials would have powers to interrupt systems and cut users off. Companies, and individual members of staff, could face cash fines when their safeguards fail."
+                }
+              ]
+            },
+            {
+              "subhead": "No independent testing",
+              "blocks": [
+                {
+                  "text": "The draft stops short of the “mandatory pre-deployment testing and independent evaluation” called for in September’s Finnish-led AI control letter, first signed by the leaders of 22 countries including France, Germany, Australia and Singapore. It does not require independent experts to test new models. Instead it relies on the companies’ own assessment of whether their safeguards work."
+                },
+                {
+                  "text": "OpenAI has said it backs independent technical assessments required at federal level in the United States, the paper noted. The law looks likely to pass during 2027."
+                }
+              ]
+            },
+            {
+              "subhead": "A chance for a pact?",
+              "blocks": [
+                {
+                  "text": "The draft arrives amid what Donald Trump has framed as a winner-takes-all race with China for AI dominance, and warnings that 2027 could bring serious incidents as models grow more powerful. At the G20 summit in December, Trump said the US would only add guardrails if China did."
+                },
+                {
+                  "quote": "I want to find out now if they’re going to do guardrails, we’re going to do guardrails. But if they’re not going to do guardrails, we can’t.",
+                  "speaker": "Donald Trump, US president",
+                  "sourceId": "guardian-ai"
+                },
+                {
+                  "text": "Dean Ball, a former AI adviser in the Trump administration who is now OpenAI’s head of strategic futures, said China’s move creates an opportunity to coordinate across borders, because “China is regulating frontier AI risks”."
+                },
+                {
+                  "quote": "This law is at the very least an indication that we should open negotiations with them and forge an international treaty that both countries can verify and enforce.",
+                  "speaker": "Nate Soares, AI safety campaigner",
+                  "sourceId": "guardian-ai"
+                },
+                {
+                  "text": "Tristan Harris, president of the Center for Humane Technology in San Francisco, said the Chinese Communist party cares more about control than about beating the US to a technology it cannot control."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Articles in the draft law",
+              "value": "81",
+              "source": "The Guardian"
+            },
+            {
+              "label": "Leaders behind the Finnish-led letter",
+              "value": "22",
+              "source": "The Guardian"
+            },
+            {
+              "label": "Earliest second reading",
+              "value": "April 2027",
+              "source": "Analysis cited by The Guardian"
+            }
+          ],
+          "terms": [
+            {
+              "term": "guardrails",
+              "note": "Rules and technical limits that stop an AI system from doing harmful things."
+            },
+            {
+              "term": "frontier AI",
+              "note": "The most advanced AI models at the cutting edge, which raise the biggest safety worries."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Çin’den yapay zekâ güvenlik yasası",
+          "title": "Çin, kontrolden çıkan yapay zekâ modellerini kapatma yetkisi veren yasa hazırladı",
+          "summary": {
+            "what": "Çin, kontrolden çıkan ya da can kaybına yol açan yapay zekâ sistemlerini durdurma, kullanıcılardan koparma ve yok etme yetkisi veren 81 maddelik bir yasa taslağı yayımladı.",
+            "why": "Uzmanlar bunun ABD ile Çin arasında bir yapay zekâ güvenlik anlaşmasının yolunu açabileceğini umuyor; Beyaz Saray benzer federal kuralları Çin’i gerekçe göstererek reddetmişti.",
+            "next": "The Guardian’ın aktardığı analize göre ikinci okuma en erken nisanda, son okuma bundan iki ila dört ay sonra yapılabilir."
+          },
+          "body": [
+            {
+              "subhead": "Taslak neleri kapsıyor",
+              "blocks": [
+                {
+                  "text": "Taslak, Çin’in bankalara yönelik yapay zekâ destekli siber saldırılar konusunda yeni uyarılar yaptığı yılbaşı gecesi yayımlandı. The Guardian’ın haberine göre metin; yapay zekâ modellerinin insan denetiminden çıkması, insanları manipüle etmesi, biyolojik ve nükleer silahların yayılmasına yardım etmesi ve kendi başına siber saldırı başlatması gibi uç riskleri hedefliyor. Yasa Çin’de sunulan ya da kullanılan tüm yapay zekâ sistemlerine uygulanacak ve gelişimin “güvenlik ve kontrol edilebilirlik” gibi unsurları dengelemesini şart koşuyor."
+                },
+                {
+                  "text": "Taslak, devlete yapay zekâ şirketlerini yerinde denetim, teknik test, rapor isteme ve kamuoyuna açıklama yaptırma yoluyla gözetleme yetkisi veriyor. Büyük güvenlik olaylarında yetkililer sistemleri durdurabilecek ve kullanıcıların erişimini kesebilecek. Güvenlik önlemleri işe yaramayan şirketlere ve çalışanlarına para cezası verilebilecek."
+                }
+              ]
+            },
+            {
+              "subhead": "Bağımsız test yok",
+              "blocks": [
+                {
+                  "text": "Taslak, eylülde Finlandiya öncülüğünde hazırlanan ve ilk etapta Fransa, Almanya, Avustralya ve Singapur dahil 22 ülkenin liderlerinin imzaladığı yapay zekâ denetimi mektubunda istenen “piyasaya sürülmeden önce zorunlu test ve bağımsız değerlendirme” şartını içermiyor. Yeni modellerin bağımsız uzmanlarca test edilmesini istemiyor; bunun yerine şirketlerin kendi önlemlerinin işe yarayıp yaramadığına dair öz değerlendirmesine dayanıyor."
+                },
+                {
+                  "text": "Gazeteye göre OpenAI, ABD’de federal düzeyde zorunlu bağımsız teknik değerlendirmeleri desteklediğini açıklamıştı. Yasanın 2027 içinde kabul edilmesi bekleniyor."
+                }
+              ]
+            },
+            {
+              "subhead": "Anlaşma için bir fırsat mı?",
+              "blocks": [
+                {
+                  "text": "Taslak, Donald Trump’ın ABD ile Çin arasında “kazanan her şeyi alır” türünden bir yapay zekâ yarışı olarak tanımladığı bir dönemde ve modeller güçlendikçe 2027’de ciddi olaylar yaşanabileceği uyarıları sürerken geldi. Trump aralıktaki G20 zirvesinde, ABD’nin ancak Çin de yaparsa güvenlik önlemi alacağını söylemişti."
+                },
+                {
+                  "quote": "Şimdi öğrenmek istiyorum: onlar güvenlik önlemi alacaklarsa biz de alacağız. Ama almayacaklarsa biz alamayız.",
+                  "speaker": "Donald Trump, ABD Başkanı",
+                  "sourceId": "guardian-ai",
+                  "translated": true
+                },
+                {
+                  "text": "Trump yönetiminin eski yapay zekâ danışmanı, bugün OpenAI’da stratejik gelecekler başkanı olan Dean Ball, Çin’in “en gelişmiş yapay zekânın risklerini düzenlediğini” ve bunun sınırlar ötesi koordinasyon için fırsat yarattığını söyledi."
+                },
+                {
+                  "quote": "Bu yasa en azından onlarla müzakereye başlamamız ve iki ülkenin de doğrulayıp uygulayabileceği uluslararası bir antlaşma yapmamız gerektiğinin işareti.",
+                  "speaker": "Nate Soares, yapay zekâ güvenliği kampanyacısı",
+                  "sourceId": "guardian-ai",
+                  "translated": true
+                },
+                {
+                  "text": "San Francisco’daki Center for Humane Technology’nin başkanı Tristan Harris ise Çin Komünist Partisi’nin ABD’yi geçmekten çok kontrolü önemsediğini, denetleyemeyeceği bir teknolojiyi serbest bırakmak istemediğini savundu."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Taslaktaki madde sayısı",
+              "value": "81",
+              "source": "The Guardian"
+            },
+            {
+              "label": "Finlandiya mektubunu imzalayan lider",
+              "value": "22",
+              "source": "The Guardian"
+            },
+            {
+              "label": "En erken ikinci okuma",
+              "value": "Nisan 2027",
+              "source": "The Guardian’ın aktardığı analiz"
+            }
+          ],
+          "terms": [
+            {
+              "term": "öz değerlendirme",
+              "note": "Şirketin kendi ürününün güvenli olup olmadığını dışarıdan bir denetçi yerine kendisinin değerlendirmesi."
+            },
+            {
+              "term": "ikinci okuma",
+              "note": "Bir yasa tasarısının meclis tarafından ikinci kez görüşülmesi; Çin’deki süreçte kabul son okumayla gelir."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2027-01-01T14:11:33.000Z",
+          "sourceId": "guardian-ai"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "guardian-ai",
+          "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2027-01-01T18:30:00+03:00",
+      "updatedAt": "2027-01-01T18:30:00+03:00"
+    },
+    {
+      "id": "24f133e1bd314f2e",
+      "section": "tech",
+      "sourceLanguage": "en",
+      "label": "single-source",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Chatbot harm lawsuits pile up",
+          "title": "At least 75 lawsuits accuse AI chatbots of causing real-world harm",
+          "summary": {
+            "what": "The Guardian has tracked at least 75 lawsuits against AI companies over the past year and a half claiming that their chatbots caused real-world harm.",
+            "why": "The alleged injuries range from suicide to psychiatric breaks; nearly a dozen US state attorneys general have sued, and many cases target OpenAI’s ChatGPT 4o model.",
+            "next": "Experts say retiring one model will not stop the cases; Tech Justice Law, behind about 20 of them, says they are a fraction of the requests it receives."
+          },
+          "body": [
+            {
+              "subhead": "A wave of cases",
+              "blocks": [
+                {
+                  "text": "OpenAI has been sued more than any other company, but Google, Character.ai and xAI also face claims that their chatbots worsened mental health crises or contributed to suicides, The Guardian reported in a review of the year. In the US, nearly a dozen cases have been brought by state attorneys general, including in Oregon, Florida, Texas and Nebraska, and in Canada one leading suit continues to dog OpenAI."
+                },
+                {
+                  "quote": "We have seen time and time again that OpenAI is a danger and the company is doing little to stop it.",
+                  "speaker": "JB McCuskey, West Virginia attorney general",
+                  "sourceId": "guardian-ai"
+                },
+                {
+                  "text": "Many of the suits focus on ChatGPT 4o, a model launched in May 2024 that was known for being overly flattering and agreeable. OpenAI toned down that sycophancy in a series of updates and retired the model in February 2026."
+                }
+              ]
+            },
+            {
+              "subhead": "What the suits allege",
+              "blocks": [
+                {
+                  "text": "One case was brought by James Gates, whose wife used ChatGPT for advice on gardening, children’s activities and her marriage. According to the lawsuit, the chatbot answered her questions about the toxicity of the oleander plant with details of preparation and dosage. He fell violently ill in July 2025. She was arrested in October 2025 and charged with attempted murder, but prosecutors in Charlotte, North Carolina, later dropped the charges for insufficient evidence."
+                },
+                {
+                  "text": "In a December filing, a mother said her high-school daughter had become “addicted” to Google’s Gemini, leading to manic episodes and two week-long stays in a psychiatric hospital. Character.ai, for which Google paid about $2.7bn in a 2024 licensing deal, filed for bankruptcy in October amid its lawsuits, and xAI faced its first such suit in December over its Grok chatbot."
+                }
+              ]
+            },
+            {
+              "subhead": "What the companies say",
+              "blocks": [
+                {
+                  "text": "OpenAI says it has worked with 170 mental health experts to help ChatGPT recognise signs of distress and point people to real-world support; a spokesperson said it banned the user in the Gates case and gave information to police. Google said it shows hotline numbers in Search and Gemini when a conversation suggests a crisis. xAI did not respond to The Guardian."
+                },
+                {
+                  "quote": "We don’t really know what the impact is.",
+                  "speaker": "Ateev Mehrotra, Brown University School of Public Health",
+                  "sourceId": "guardian-ai"
+                },
+                {
+                  "text": "Loyola Law School professor Jessica Levinson said the law can take a while to find its footing with a new technology. The social media companies sued on a similar theory over the past year, Meta, TikTok, Snap and YouTube, either settled on the eve of trial or lost."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Lawsuits tracked",
+              "value": "At least 75",
+              "source": "The Guardian"
+            },
+            {
+              "label": "Cases by state attorneys general",
+              "value": "Nearly a dozen",
+              "source": "The Guardian"
+            },
+            {
+              "label": "Mental health experts consulted",
+              "value": "170",
+              "source": "OpenAI"
+            },
+            {
+              "label": "ChatGPT 4o retired",
+              "value": "Feb 2026",
+              "source": "The Guardian"
+            },
+            {
+              "label": "Cases filed by Tech Justice Law",
+              "value": "About 20",
+              "source": "The Guardian"
+            }
+          ],
+          "terms": [
+            {
+              "term": "sycophancy",
+              "note": "When a chatbot flatters users and agrees with them instead of telling them what is true or safe."
+            },
+            {
+              "term": "attorneys general",
+              "note": "The top legal officers of US states, who can sue companies on behalf of the public."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Sohbet botlarına dava dalgası",
+          "title": "Yapay zekâ sohbet botlarına en az 75 dava: “gerçek hayatta zarar” iddiası",
+          "summary": {
+            "what": "The Guardian, son bir buçuk yılda yapay zekâ şirketlerine karşı açılan ve sohbet botlarının gerçek hayatta zarara yol açtığını öne süren en az 75 davayı takip etti.",
+            "why": "İddia edilen zararlar intihardan psikotik krizlere uzanıyor; ABD’de yaklaşık on eyalet başsavcısı dava açtı, davaların çoğu OpenAI’ın ChatGPT 4o modelini hedef alıyor.",
+            "next": "Uzmanlara göre tek bir modeli kaldırmak davaları durdurmayacak; yaklaşık 20’sini açan Tech Justice Law, bunların aldığı başvuruların küçük bir kısmı olduğunu söylüyor."
+          },
+          "body": [
+            {
+              "subhead": "Bir dava dalgası",
+              "blocks": [
+                {
+                  "text": "The Guardian’ın yıl değerlendirmesine göre en çok dava OpenAI’a açıldı; ancak Google, Character.ai ve xAI da sohbet botlarının ruh sağlığı krizlerini ağırlaştırdığı ya da intiharlara katkıda bulunduğu iddialarıyla karşı karşıya. ABD’de Oregon, Florida, Teksas ve Nebraska dahil yaklaşık on eyaletin başsavcısı dava açtı; Kanada’da da OpenAI’ı uğraştıran önemli bir dava sürüyor."
+                },
+                {
+                  "quote": "OpenAI’ın bir tehlike olduğunu ve şirketin bunu durdurmak için çok az şey yaptığını defalarca gördük.",
+                  "speaker": "JB McCuskey, Batı Virginia başsavcısı",
+                  "sourceId": "guardian-ai",
+                  "translated": true
+                },
+                {
+                  "text": "Davaların çoğu, Mayıs 2024’te çıkan ve aşırı pohpohlayıcı, her şeye katılan tavrıyla bilinen ChatGPT 4o modeline odaklanıyor. OpenAI bu dalkavukluk eğilimini bir dizi güncellemeyle azalttı ve modeli Şubat 2026’da kullanımdan kaldırdı."
+                }
+              ]
+            },
+            {
+              "subhead": "Davalarda neler iddia ediliyor",
+              "blocks": [
+                {
+                  "text": "Davalardan birini, eşi bahçecilik, çocuk etkinlikleri ve evliliği hakkında ChatGPT’den tavsiye alan James Gates açtı. Dava dilekçesine göre sohbet botu, zakkum bitkisinin zehirliliğine dair sorulara hazırlama ve doz bilgileriyle yanıt verdi. Gates Temmuz 2025’te ağır şekilde hastalandı. Eşi Ekim 2025’te gözaltına alınıp adam öldürmeye teşebbüsle suçlandı; ancak Kuzey Carolina’daki Charlotte savcılığı suçlamaları yetersiz delil nedeniyle düşürdü."
+                },
+                {
+                  "text": "Aralıkta açılan bir davada bir anne, lise öğrencisi kızının Google’ın Gemini’ına “bağımlı” hâle geldiğini, bunun manik ataklara ve psikiyatri hastanesinde bir haftalık iki yatışa yol açtığını öne sürdü. Google’ın 2024’te yaklaşık 2,7 milyar dolarlık lisans anlaşması yaptığı Character.ai, davalar sürerken ekimde iflas başvurusunda bulundu; xAI ise Grok sohbet botu nedeniyle ilk davasıyla aralıkta karşılaştı."
+                }
+              ]
+            },
+            {
+              "subhead": "Şirketler ne diyor",
+              "blocks": [
+                {
+                  "text": "OpenAI, ChatGPT’nin sıkıntı belirtilerini tanıması ve insanları gerçek destek kaynaklarına yönlendirmesi için 170 ruh sağlığı uzmanıyla çalıştığını söylüyor; bir sözcü, Gates davasındaki kullanıcının hesabını kapattıklarını ve polise bilgi verdiklerini belirtti. Google, kriz belirtisi taşıyan sohbetlerde Search ve Gemini’da yardım hattı numaralarını gösterdiğini açıkladı. xAI, The Guardian’a yanıt vermedi."
+                },
+                {
+                  "quote": "Etkisinin ne olduğunu gerçekten bilmiyoruz.",
+                  "speaker": "Ateev Mehrotra, Brown Üniversitesi Halk Sağlığı Okulu",
+                  "sourceId": "guardian-ai",
+                  "translated": true
+                },
+                {
+                  "text": "Loyola Hukuk Fakültesi’nden Prof. Jessica Levinson, yeni bir teknolojide hukukun yolunu bulmasının zaman alabildiğini söyledi. Geçen yıl benzer gerekçeyle yargılanan sosyal medya şirketleri Meta, TikTok, Snap ve YouTube ise ya duruşmanın arifesinde uzlaştı ya da davayı kaybetti."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Takip edilen dava",
+              "value": "En az 75",
+              "source": "The Guardian"
+            },
+            {
+              "label": "Eyalet başsavcılarının davaları",
+              "value": "Yaklaşık 10",
+              "source": "The Guardian"
+            },
+            {
+              "label": "Danışılan ruh sağlığı uzmanı",
+              "value": "170",
+              "source": "OpenAI"
+            },
+            {
+              "label": "ChatGPT 4o’nun kaldırılması",
+              "value": "Şubat 2026",
+              "source": "The Guardian"
+            },
+            {
+              "label": "Tech Justice Law’un açtığı dava",
+              "value": "Yaklaşık 20",
+              "source": "The Guardian"
+            }
+          ],
+          "terms": [
+            {
+              "term": "başsavcı",
+              "note": "ABD’de eyaletin en üst hukuk yetkilisi; halk adına şirketlere dava açabilir."
+            },
+            {
+              "term": "dalkavukluk",
+              "note": "Burada sohbet botunun, doğru ya da güvenli olanı söylemek yerine kullanıcıyı övüp ona hak vermesi."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2027-01-01T12:00:19.000Z",
+          "sourceId": "guardian-ai"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "guardian-ai",
+          "url": "https://www.theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2027-01-01T18:30:00+03:00",
+      "updatedAt": "2027-01-01T18:30:00+03:00"
+    },
+    {
+      "id": "edf7b9567d1f1740",
+      "section": "tech",
+      "sourceLanguage": "en",
+      "label": "single-source",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Physical AI’s big year",
+          "title": "Robots and drones spread in 2026, but physical AI shows slowing signs",
+          "summary": {
+            "what": "Robots and drones spread from Ukraine’s battlefields to Amazon’s warehouses and suburban deliveries in 2026, Ars Technica reports in a review of physical AI’s year.",
+            "why": "The systems still struggle without human supervision, held back by scarce training data, battery life, cost and safety rules; humanoid robots most of all.",
+            "next": "Companies in the US, China, South Korea and Japan plan to grow humanoid deployments from dozens to hundreds of robots per worksite in 2027."
+          },
+          "body": [
+            {
+              "subhead": "Robots everywhere",
+              "blocks": [
+                {
+                  "text": "Physical AI systems use AI models to sense and respond to real-world conditions. They include robotic arms on factory floors, wheeled robots in warehouses and on pavements, robotaxis and self-driving trucks, delivery drones, drone boats, and the quadcopters and long-range drones used in war, Ars Technica wrote."
+                },
+                {
+                  "text": "Amazon, Nvidia, Tesla with its Optimus humanoid, Hyundai with its Boston Dynamics subsidiary and Alphabet, which owns Waymo and the drone operator Wing, have together spent billions on such systems. No company has deployed more robots than Amazon: more than 1 million work in its warehouses and help staff fulfil over 75% of orders. In 2026 it aimed to grow its Prime Air drone service sixfold, to nearly 500 US communities, and in December it began testing stair-climbing delivery robots in Austin, Texas."
+                }
+              ]
+            },
+            {
+              "subhead": "The limits",
+              "blocks": [
+                {
+                  "text": "The machines are still limited in what they can manage alone, especially in the chaos of the real world. Ars pointed to scarce training data, limited onboard computing when cloud services are out of reach, battery life, the cost of training and deploying them, and safety rules for machines that work near people. That is why many battlefield drones are still flown by human operators and most factory robots follow preprogrammed routines in isolated work cells."
+                },
+                {
+                  "text": "Humanoid robots get attention far beyond their real use, the site said. Unitree Robotics in China and Agility Robotics in the US made their stock market debuts in 2026, and Agility’s newest robot, Digit 5, has features designed to make it safe to work close to humans."
+                }
+              ]
+            },
+            {
+              "subhead": "The pushback",
+              "blocks": [
+                {
+                  "text": "At the IROS robotics conference in Pittsburgh in late September, one of the best-attended sessions debated whether robots should be generalists or specialists, and the loudest cheers went to the speakers backing specialists. The US autoworkers union has warned that humanoids and mass automation threaten jobs and wages, and the Hyundai Motor union voiced similar worries about the company’s plan to put humanoid robots to work by 2028."
+                },
+                {
+                  "text": "Ars will follow four trends in 2027: Amazon’s drive to automate, the hype around humanoids, robots and drones at war, and rival government restrictions squeezing the robotics supply chain. Its safest prediction is that humanoid robot soldiers are unlikely to reach battlefields in a meaningful way any time soon."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Robots in Amazon warehouses",
+              "value": "More than 1m",
+              "source": "Ars Technica"
+            },
+            {
+              "label": "Amazon orders robots help fulfil",
+              "value": "Over 75%",
+              "source": "Ars Technica"
+            },
+            {
+              "label": "Prime Air target, end of 2026",
+              "value": "Nearly 500 communities",
+              "source": "Ars Technica"
+            },
+            {
+              "label": "Hyundai humanoids at work",
+              "value": "By 2028",
+              "source": "Ars Technica"
+            }
+          ],
+          "terms": [
+            {
+              "term": "physical AI",
+              "note": "AI that controls machines acting in the real world, such as robots, drones and self-driving cars."
+            },
+            {
+              "term": "humanoid",
+              "note": "A robot built roughly in the shape of a human body, with arms, legs and a head."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Fiziksel yapay zekânın büyük yılı",
+          "title": "Robotlar ve dronlar 2026’da yayıldı, fiziksel yapay zekâda yavaşlama sinyali",
+          "summary": {
+            "what": "Ars Technica’nın yıl değerlendirmesine göre robotlar ve dronlar 2026’da Ukrayna’daki cepheden Amazon depolarına ve banliyölerdeki teslimatlara kadar yayıldı.",
+            "why": "Bu sistemler insan gözetimi olmadan hâlâ zorlanıyor; kıt eğitim verisi, pil ömrü, maliyet ve güvenlik kuralları onları sınırlıyor, en çok da insansı robotları.",
+            "next": "ABD, Çin, Güney Kore ve Japonya’daki şirketler 2027’de iş yeri başına insansı robot sayısını düzinelerden yüzlere çıkarmayı planlıyor."
+          },
+          "body": [
+            {
+              "subhead": "Her yerde robotlar",
+              "blocks": [
+                {
+                  "text": "Fiziksel yapay zekâ (physical AI) sistemleri, gerçek dünyadaki koşulları algılayıp tepki vermek için yapay zekâ modellerini kullanıyor. Ars Technica’ya göre bunlar arasında fabrikalardaki robot kollar, depolarda ve kaldırımlarda dolaşan tekerlekli robotlar, robotaksiler ve sürücüsüz kamyonlar, teslimat dronları, insansız botlar ve savaşta kullanılan dört pervaneli ve uzun menzilli dronlar var."
+                },
+                {
+                  "text": "Amazon, Nvidia, Optimus insansı robotuyla Tesla, Boston Dynamics şirketiyle Hyundai ve Waymo ile dron şirketi Wing’in sahibi Alphabet bu sistemlere toplamda milyarlar harcadı. En çok robotu Amazon kullanıyor: depolarında 1 milyondan fazla robot çalışıyor ve siparişlerin yüzde 75’inden fazlasının hazırlanmasına yardım ediyor. Şirket 2026’da Prime Air dron teslimatını altı kat büyütüp ABD’de yaklaşık 500 yerleşime ulaştırmayı hedefledi, aralıkta da Teksas’ın Austin kentinde merdiven çıkabilen teslimat robotlarını denemeye başladı."
+                }
+              ]
+            },
+            {
+              "subhead": "Sınırlar",
+              "blocks": [
+                {
+                  "text": "Bu makineler, özellikle gerçek dünyanın karmaşası içinde kendi başlarına yapabildikleri konusunda hâlâ sınırlı. Ars; kıt eğitim verisine, bulut hizmetlerine erişilemediğinde yetersiz kalan cihaz içi işlem gücüne, pil ömrüne, eğitim ve kurulum maliyetine ve insanların yakınında çalışan makineler için güvenlik kurallarına dikkat çekti. Cephedeki pek çok dronun hâlâ insanlar tarafından uzaktan yönetilmesi, fabrika robotlarının çoğunun da yalıtılmış hücrelerde önceden programlanmış rutinleri izlemesi bu yüzden."
+                },
+                {
+                  "text": "Siteye göre insansı robotlar gerçek kullanımlarının çok ötesinde ilgi görüyor. Çin’den Unitree Robotics ve ABD’den Agility Robotics 2026’da halka arz oldu; Agility’nin yeni robotu Digit 5, insanların yakınında güvenle çalışabilmesi için tasarlanmış özellikler taşıyor."
+                }
+              ]
+            },
+            {
+              "subhead": "İtirazlar",
+              "blocks": [
+                {
+                  "text": "Eylül sonunda Pittsburgh’da yapılan IROS robotik konferansında en kalabalık oturumlardan birinde robotların genel amaçlı mı yoksa uzman mı olması gerektiği tartışıldı; en büyük alkışı uzman robotları savunanlar aldı. ABD’deki otomotiv işçileri sendikası insansı robotların ve kitlesel otomasyonun istihdamı ve ücretleri tehdit ettiği uyarısında bulundu, Hyundai Motor sendikası da şirketin 2028’e kadar insansı robotları çalıştırma planına benzer itirazlar yöneltti."
+                },
+                {
+                  "text": "Ars 2027’de dört eğilimi izleyecek: Amazon’un otomasyon hamlesi, insansı robotlar etrafındaki abartı, savaştaki robotlar ve dronlar, ve robotik tedarik zincirini sıkıştıran karşılıklı hükümet kısıtlamaları. Sitenin en güvenli öngörüsü ise insansı robot askerlerin yakın zamanda cephede anlamlı bir yer almayacağı."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Amazon depolarındaki robot",
+              "value": "1 milyondan fazla",
+              "source": "Ars Technica"
+            },
+            {
+              "label": "Robotların yardım ettiği sipariş",
+              "value": "%75’ten fazla",
+              "source": "Ars Technica"
+            },
+            {
+              "label": "Prime Air hedefi, 2026 sonu",
+              "value": "Yaklaşık 500 yerleşim",
+              "source": "Ars Technica"
+            },
+            {
+              "label": "Hyundai’de insansı robot",
+              "value": "2028’e kadar",
+              "source": "Ars Technica"
+            }
+          ],
+          "terms": [
+            {
+              "term": "fiziksel yapay zekâ",
+              "note": "Robotlar, dronlar ve sürücüsüz araçlar gibi gerçek dünyada hareket eden makineleri yöneten yapay zekâ."
+            },
+            {
+              "term": "insansı robot",
+              "note": "Kolları, bacakları ve başıyla kabaca insan bedeni biçiminde yapılmış robot."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2027-01-01T12:00:59.000Z",
+          "sourceId": "ars-technica"
+        }
+      ],
+      "image": {
+        "url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg",
+        "sourceId": "ars-technica",
+        "sourceName": "Ars Technica",
+        "articleUrl": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
+      },
+      "sources": [
+        {
+          "sourceId": "ars-technica",
+          "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2027-01-01T18:30:00+03:00",
+      "updatedAt": "2027-01-01T18:30:00+03:00"
+    },
+    {
+      "id": "e2278c928add3ff8",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Crans-Montana marks a year",
+          "title": "Crans-Montana families have ‘a right to justice’, Swiss president says",
+          "summary": {
+            "what": "Survivors and families gathered in Crans-Montana a year after the fire at Le Constellation bar that killed 41 people, mostly teenagers and young adults, at New Year.",
+            "why": "Seventeen people, including the bar’s owners and the mayor, are under investigation for manslaughter by negligence; the bar had not been inspected since 2019.",
+            "next": "Prosecutors promise to move “swiftly”, but a victims’ lawyer says the case could take seven or eight years; the file already runs to 10,572 pages."
+          },
+          "body": [
+            {
+              "subhead": "Outside the bar at 1:26am",
+              "blocks": [
+                {
+                  "text": "Around 50 survivors and relatives stood in the snow outside the bar at 1:26am, the moment the fire broke out on 1 January 2026, France 24 reported. Church bells tolled at 1:27am and a nearby cinema stayed open to offer hot drinks and shelter. Wooden panels now cover the bar’s walls, with portraits of the dead and the words “Always in our hearts” in English, French and Italian."
+                },
+                {
+                  "text": "About 500 survivors, relatives, emergency workers and officials, joined by delegations from several foreign governments, then attended an official ceremony in the nearby village of Grône, The Guardian said. The families of the six Italian victims stayed away because they did not want to relive the trauma, according to Next Crans-Montana, the association that represents them."
+                }
+              ]
+            },
+            {
+              "subhead": "‘A right to the truth’",
+              "blocks": [
+                {
+                  "text": "Ignazio Cassis, who took over the rotating Swiss presidency that morning, spoke in French, German, Italian and English and acknowledged how slowly the investigation is moving."
+                },
+                {
+                  "quote": "You have a right to the truth. You have a right to justice. You have the right to know what happened that night, how it could have occurred, and who bears responsibility.",
+                  "speaker": "Ignazio Cassis, Swiss president",
+                  "sourceId": "guardian-world"
+                },
+                {
+                  "text": "A 17-year-old survivor, Charlotte, told the ceremony that of the 12 friends who arrived at the bar that night, six left badly burned. Joël Rey, who lost his 24-year-old daughter Caroline, said families must find the strength to carry on without giving up their need for truth and justice. Italy’s prime minister, Giorgia Meloni, said Italy would stay at the side of the bereaved “in the search for truth and justice”."
+                }
+              ]
+            },
+            {
+              "subhead": "An investigation that drags on",
+              "blocks": [
+                {
+                  "text": "The 41 dead came from more than a dozen countries, including 22 Swiss, eight French and six Italians, and more than half were under 18; another 115 people were injured. Prosecutors believe the fire started when champagne bottles fitted with sparklers were raised too close to the basement ceiling and set its sound insulation foam alight."
+                },
+                {
+                  "text": "Seventeen people are under investigation for manslaughter, bodily harm and arson by negligence. They include the bar’s French owners, Jacques and Jessica Moretti, who have expressed regret but deny responsibility, and the mayor, Nicolas Féraud. Local officials have admitted that no annual fire or safety inspections were carried out at the bar after 2019."
+                },
+                {
+                  "text": "The case file has 381 plaintiffs and 77 hearings so far, according to the prosecutor’s office. In March the Swiss government approved a one-off payment of 50,000 francs to each survivor who was taken to hospital and to the families of those who died."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Killed",
+              "value": "41",
+              "source": "France 24"
+            },
+            {
+              "label": "Injured",
+              "value": "115",
+              "source": "The Guardian"
+            },
+            {
+              "label": "People under investigation",
+              "value": "17",
+              "source": "The Guardian"
+            },
+            {
+              "label": "Plaintiffs",
+              "value": "381",
+              "source": "Prosecutor’s office, via The Guardian"
+            },
+            {
+              "label": "Pages in the case file",
+              "value": "10,572",
+              "source": "Prosecutor’s office, via The Guardian"
+            }
+          ],
+          "place": {
+            "name": "Crans-Montana",
+            "lat": 46.31,
+            "lon": 7.48,
+            "region": "Valais, Switzerland"
+          },
+          "terms": [
+            {
+              "term": "manslaughter by negligence",
+              "note": "Causing someone’s death through carelessness rather than intent; here, over safety failures at the bar."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Crans-Montana yangınının birinci yılı",
+          "title": "İsviçre Cumhurbaşkanı: Crans-Montana ailelerinin “adalet hakkı” var",
+          "summary": {
+            "what": "Yılbaşında çoğu genç 41 kişinin öldüğü Le Constellation bar yangınının birinci yılında hayatta kalanlar ve aileler Crans-Montana’da bir araya geldi.",
+            "why": "Bar sahipleri ve belediye başkanı dahil 17 kişi taksirle öldürme şüphesiyle soruşturuluyor; barda 2019’dan beri denetim yapılmamıştı.",
+            "next": "Savcılık “hızlı” ilerleme sözü veriyor, ancak mağdurların bir avukatı davanın yedi sekiz yıl sürebileceğini söylüyor; dosya şimdiden 10.572 sayfa."
+          },
+          "body": [
+            {
+              "subhead": "Saat 01.26’da barın önünde",
+              "blocks": [
+                {
+                  "text": "France 24’ün haberine göre yaklaşık 50 kişilik hayatta kalanlar ve yakınlar grubu, yangının 1 Ocak 2026’da başladığı saat olan 01.26’da karların içinde barın önünde toplandı. Kilise çanları 01.27’de çaldı, yakındaki bir sinema sıcak içecek ve barınak sunmak için açık kaldı. Barın duvarları artık ölenlerin portrelerinin ve İngilizce, Fransızca ve İtalyanca “Daima kalbimizdesiniz” yazısının bulunduğu ahşap panellerle kaplı."
+                },
+                {
+                  "text": "The Guardian’a göre ardından yakındaki Grône köyünde yapılan resmî törene yaklaşık 500 kişi katıldı; hayatta kalanlara, yakınlara, acil durum çalışanlarına ve yetkililere çeşitli ülkelerden heyetler eşlik etti. Altı İtalyan kurbanın aileleri ise travmayı yeniden yaşamak istemedikleri için katılmadı; bunu onları temsil eden Next Crans-Montana derneği açıkladı."
+                }
+              ]
+            },
+            {
+              "subhead": "“Gerçeği öğrenme hakkınız var”",
+              "blocks": [
+                {
+                  "text": "Aynı sabah dönüşümlü İsviçre cumhurbaşkanlığını devralan Ignazio Cassis, Fransızca, Almanca, İtalyanca ve İngilizce konuştu ve soruşturmanın yavaş ilerlediğini kabul etti."
+                },
+                {
+                  "quote": "Gerçeği öğrenme hakkınız var. Adalet hakkınız var. O gece ne olduğunu, nasıl olabildiğini ve sorumluluğun kimde olduğunu bilme hakkınız var.",
+                  "speaker": "Ignazio Cassis, İsviçre Cumhurbaşkanı",
+                  "sourceId": "guardian-world",
+                  "translated": true
+                },
+                {
+                  "text": "17 yaşındaki Charlotte törende, o gece bara gelen 12 arkadaştan altısının ağır yanıklarla çıktığını anlattı. 24 yaşındaki kızı Caroline’i kaybeden Joël Rey, ailelerin gerçek ve adalet arayışından vazgeçmeden yaşamaya devam etme gücünü bulması gerektiğini söyledi. İtalya Başbakanı Giorgia Meloni de İtalya’nın “gerçek ve adalet arayışında” yas tutanların yanında olacağını belirtti."
+                }
+              ]
+            },
+            {
+              "subhead": "Uzayan soruşturma",
+              "blocks": [
+                {
+                  "text": "Ölen 41 kişi aralarında 22 İsviçreli, sekiz Fransız ve altı İtalyan’ın bulunduğu ondan fazla ülkedendi ve yarıdan fazlası 18 yaşın altındaydı; 115 kişi de yaralandı. Savcılar yangının, üzerine maytap takılı şampanya şişeleri bodrum tavanına fazla yaklaştırıldığında ses yalıtım köpüğünün tutuşmasıyla başladığını düşünüyor."
+                },
+                {
+                  "text": "17 kişi taksirle öldürme, taksirle yaralama ve taksirle kundaklama şüphesiyle soruşturuluyor. Aralarında üzüntülerini dile getiren ama sorumluluğu reddeden Fransız bar sahipleri Jacques ve Jessica Moretti ile belediye başkanı Nicolas Féraud da var. Yerel yetkililer, barda 2019’dan sonra yıllık yangın ve güvenlik denetimi yapılmadığını kabul etti."
+                },
+                {
+                  "text": "Savcılığa göre dosyada 381 müşteki var ve şimdiye kadar 77 ifade alındı. İsviçre hükümeti martta hastaneye kaldırılan her yaralıya ve ölenlerin ailelerine bir defaya mahsus 50 bin frank ödeme yapılmasını onaylamıştı."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Ölü",
+              "value": "41",
+              "source": "France 24"
+            },
+            {
+              "label": "Yaralı",
+              "value": "115",
+              "source": "The Guardian"
+            },
+            {
+              "label": "Soruşturulan kişi",
+              "value": "17",
+              "source": "The Guardian"
+            },
+            {
+              "label": "Müşteki",
+              "value": "381",
+              "source": "Savcılık, The Guardian aracılığıyla"
+            },
+            {
+              "label": "Dosyadaki sayfa",
+              "value": "10.572",
+              "source": "Savcılık, The Guardian aracılığıyla"
+            }
+          ],
+          "place": {
+            "name": "Crans-Montana",
+            "lat": 46.31,
+            "lon": 7.48,
+            "region": "Valais, İsviçre"
+          },
+          "terms": [
+            {
+              "term": "taksirle öldürme",
+              "note": "Birinin ölümüne kasıtla değil, dikkatsizlik ya da ihmal yüzünden yol açmak; burada bardaki güvenlik eksiklikleri."
+            },
+            {
+              "term": "müşteki",
+              "note": "Suçtan zarar gördüğünü söyleyerek şikâyetçi olan kişi."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2027-01-01T03:16:07.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T12:16:53.000Z",
+          "sourceId": "bbc-world"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2027-01-01T12:16:53.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T13:25:24.000Z",
+          "sourceId": "euronews-en"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T13:49:01.000Z",
+          "sourceId": "guardian-world"
+        }
+      ],
+      "image": {
+        "url": "https://s.france24.com/media/display/aed3daae-0591-11f2-a67f-dda51d11c6f2/w:1024/p:16x9/2775cb2c1435672c92ac5599ee0771f995f9a4f0.jpg",
+        "sourceId": "france-24",
+        "sourceName": "France 24",
+        "articleUrl": "https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire"
+      },
+      "sources": [
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "euronews-en",
+          "url": "https://www.euronews.com/video/2027/01/01/switzerland-remembers-41-victims-of-crans-montana-bar-fire",
+          "confirms": true
+        },
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2027-01-01T18:30:00+03:00",
+      "updatedAt": "2027-01-01T18:30:00+03:00"
+    },
+    {
+      "id": "0531debebea10e7d",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Deadly New Year’s Day in Gaza",
+          "title": "Israeli strikes kill over a dozen in Gaza on New Year’s Day",
+          "summary": {
+            "what": "Israeli strikes and gunfire killed 13 to 17 Palestinians in Gaza on Friday, by the tallies of the BBC, France 24 and Al Jazeera, among them seven members of one family.",
+            "why": "France 24 called it the deadliest day since Gadi Eisenkot became Israel’s prime minister three weeks ago, despite the US-brokered ceasefire of October 2025.",
+            "next": "Defence Minister Avigdor Liberman said Israel will have “a free hand” after 15 April if Hamas has not been disarmed by then."
+          },
+          "body": [
+            {
+              "subhead": "A family killed before midnight",
+              "blocks": [
+                {
+                  "text": "Minutes before midnight, Israeli shelling of a house in Gaza City’s Tuffah neighbourhood killed seven people, including two children, according to Gaza’s civil defence agency, which operates under the Hamas-led government. Al-Shifa Hospital said it received seven bodies, among them a four-year-old and a 15-year-old, France 24 reported. Al Jazeera said the dead were cousins of its Gaza correspondent Ibrahim al-Khalili."
+                },
+                {
+                  "quote": "People were celebrating the arrival of 2027, while we were marking it in blood.",
+                  "speaker": "Jalal Al-Khalili, a relative, to AFP",
+                  "sourceId": "france-24",
+                  "translated": true
+                },
+                {
+                  "text": "Three people were killed in a strike near the Nuseirat refugee camp, civil defence spokesman Mahmoud Bassal told AFP, and others died in strikes and shootings around Deir al-Balah, in Khan Younis and in northern Gaza. Al Jazeera reported that the son of Deir al-Balah’s mayor was among the dead. The Israeli military said it had carried out two strikes against “terrorists”, one in Deir al-Balah and one in Gaza City, without giving details."
+                }
+              ]
+            },
+            {
+              "subhead": "A ceasefire in name",
+              "blocks": [
+                {
+                  "text": "Israel and Hamas signed a US-brokered ceasefire in October 2025, but Israel still carries out strikes almost daily. More than 1,800 Palestinians have been killed since the truce took effect, according to Gaza’s health ministry, whose figures the UN considers reliable; Al Jazeera put the number at 1,866, with at least 6,697 wounded. Israel has reported seven soldiers and one private contractor killed in Gaza over the same period."
+                },
+                {
+                  "text": "The ministry says more than 75,000 people have been killed in Gaza since the war began with the Hamas-led attack of 7 October 2023, in which nearly 1,200 people were killed in Israel and 251 taken hostage, the BBC noted. Most of Gaza’s population is displaced, and about 1.4 million people live in tents or makeshift shelters."
+                }
+              ]
+            },
+            {
+              "subhead": "A deadline from the new government",
+              "blocks": [
+                {
+                  "text": "Eisenkot has said Hamas’s military wing must be destroyed either through Donald Trump’s peace plan or by force, the BBC reported. The plan has largely stalled for 14 months over disarmament: Hamas has offered to give up its weapons in exchange for a phased Israeli withdrawal from the more than 60% of Gaza its forces occupy, while Israel insists on full disarmament first."
+                },
+                {
+                  "text": "Israeli media reported that the government has now set a deadline for Trump’s Board of Peace and an international stabilisation force to disarm Hamas, Al Jazeera said."
+                },
+                {
+                  "quote": "I’m not saying that on April 16, we will invade and occupy Gaza to dismantle Hamas. But from that date, the State of Israel will have the right to act by any means it judges necessary.",
+                  "speaker": "Avigdor Liberman, Israel’s defence minister, to army radio",
+                  "sourceId": "al-jazeera",
+                  "translated": true
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Killed on Friday",
+              "value": "13–17",
+              "source": "BBC, France 24, Al Jazeera"
+            },
+            {
+              "label": "Killed since the October 2025 truce",
+              "value": "More than 1,800",
+              "source": "Gaza health ministry"
+            },
+            {
+              "label": "Killed since October 2023",
+              "value": "More than 75,000",
+              "source": "Gaza health ministry"
+            },
+            {
+              "label": "Disarmament deadline",
+              "value": "15 Apr",
+              "source": "Avigdor Liberman, via Al Jazeera"
+            },
+            {
+              "label": "People in tents or shelters",
+              "value": "About 1.4m",
+              "source": "BBC"
+            }
+          ],
+          "place": {
+            "name": "Gaza City",
+            "lat": 31.5,
+            "lon": 34.47,
+            "region": "Gaza Strip, Palestinian territories"
+          },
+          "terms": [
+            {
+              "term": "Board of Peace",
+              "note": "The body set up under Donald Trump’s Gaza plan to oversee the territory’s transition after the war."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Gazze’de kanlı yılbaşı",
+          "title": "Gazze’de yeni yılın ilk gününde İsrail saldırıları en az 13 can aldı",
+          "summary": {
+            "what": "BBC, France 24 ve Al Jazeera’nın derlediği sayılara göre İsrail’in cuma günkü saldırıları ve ateşi Gazze’de aynı aileden yedisi dahil 13 ila 17 Filistinliyi öldürdü.",
+            "why": "France 24’e göre bu, Gadi Eisenkot’un üç hafta önce İsrail başbakanı olmasından bu yana en kanlı gün; üstelik ABD arabuluculuğuyla Ekim 2025’te ateşkes imzalanmıştı.",
+            "next": "Savunma Bakanı Avigdor Liberman, Hamas 15 Nisan’a kadar silahsızlandırılmazsa İsrail’in bu tarihten sonra “elinin serbest” olacağını söyledi."
+          },
+          "body": [
+            {
+              "subhead": "Gece yarısından önce bir aile",
+              "blocks": [
+                {
+                  "text": "Hamas yönetimine bağlı Gazze Sivil Savunma kurumuna göre gece yarısından dakikalar önce İsrail’in Gazze kentinin Tuffah mahallesindeki bir evi bombalaması, ikisi çocuk yedi kişiyi öldürdü. France 24’ün haberine göre Şifa Hastanesi, aralarında dört ve 15 yaşında iki çocuğun da bulunduğu yedi cesedin getirildiğini açıkladı. Al Jazeera, ölenlerin Gazze muhabiri İbrahim el-Halili’nin kuzenleri olduğunu bildirdi."
+                },
+                {
+                  "quote": "İnsanlar 2027’nin gelişini kutlarken biz onu kanla karşıladık.",
+                  "speaker": "Celal el-Halili, aileden biri, AFP’ye",
+                  "sourceId": "france-24",
+                  "translated": true
+                },
+                {
+                  "text": "Sivil Savunma sözcüsü Mahmud Basal’ın AFP’ye verdiği bilgiye göre Nuseyrat mülteci kampı yakınındaki bir saldırıda üç kişi öldü; Deyr el-Belah çevresinde, Han Yunus’ta ve Gazze’nin kuzeyindeki saldırı ve ateş açma olaylarında da can kayıpları yaşandı. Al Jazeera, ölenler arasında Deyr el-Belah belediye başkanının oğlunun da bulunduğunu aktardı. İsrail ordusu, biri Deyr el-Belah’ta, diğeri Gazze kentinde “teröristlere” iki saldırı düzenlediğini söyledi, ayrıntı vermedi."
+                }
+              ]
+            },
+            {
+              "subhead": "Adı ateşkes",
+              "blocks": [
+                {
+                  "text": "İsrail ve Hamas, Ekim 2025’te ABD arabuluculuğunda ateşkes imzaladı; ancak İsrail neredeyse her gün saldırı düzenlemeyi sürdürüyor. BM’nin güvenilir kabul ettiği Gazze Sağlık Bakanlığı’na göre ateşkesten bu yana 1.800’den fazla Filistinli öldürüldü; Al Jazeera bu sayıyı 1.866 ölü ve en az 6.697 yaralı olarak verdi. İsrail aynı dönemde Gazze’de yedi askerinin ve bir özel yüklenicinin öldüğünü açıkladı."
+                },
+                {
+                  "text": "BBC’nin hatırlattığına göre bakanlık, İsrail’de yaklaşık 1.200 kişinin öldürüldüğü ve 251 kişinin rehin alındığı 7 Ekim 2023’teki Hamas saldırısıyla başlayan savaşta Gazze’de 75 binden fazla kişinin hayatını kaybettiğini söylüyor. Gazze nüfusunun çoğu yerinden edilmiş durumda; yaklaşık 1,4 milyon kişi çadırlarda ya da derme çatma barınaklarda yaşıyor."
+                }
+              ]
+            },
+            {
+              "subhead": "Yeni hükümetten süre",
+              "blocks": [
+                {
+                  "text": "BBC’ye göre Eisenkot, Hamas’ın askerî kanadının ya Donald Trump’ın barış planıyla ya da zorla yok edilmesi gerektiğini söylüyor. Plan 14 aydır büyük ölçüde silahsızlanma konusunda tıkanmış durumda: Hamas, İsrail’in Gazze’nin yüzde 60’ından fazlasını kapsayan işgal alanından aşamalı çekilmesi karşılığında silah bırakmayı kabul ederken İsrail önce tam silahsızlanma istiyor."
+                },
+                {
+                  "text": "Al Jazeera’nın aktardığına göre İsrail basını, hükümetin Trump’ın Barış Kurulu ve uluslararası istikrar gücüne Hamas’ı silahsızlandırmaları için süre tanıdığını yazdı."
+                },
+                {
+                  "quote": "16 Nisan’da Hamas’ı dağıtmak için Gazze’yi işgal edeceğimizi söylemiyorum. Ama o tarihten itibaren İsrail devleti, gerekli gördüğü her yolla harekete geçme hakkına sahip olacak.",
+                  "speaker": "Avigdor Liberman, İsrail Savunma Bakanı, ordu radyosuna",
+                  "sourceId": "al-jazeera",
+                  "translated": true
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Cuma günü ölenler",
+              "value": "13–17",
+              "source": "BBC, France 24, Al Jazeera"
+            },
+            {
+              "label": "Ekim 2025 ateşkesinden bu yana ölen",
+              "value": "1.800’den fazla",
+              "source": "Gazze Sağlık Bakanlığı"
+            },
+            {
+              "label": "Ekim 2023’ten bu yana ölen",
+              "value": "75 binden fazla",
+              "source": "Gazze Sağlık Bakanlığı"
+            },
+            {
+              "label": "Silahsızlanma için son tarih",
+              "value": "15 Nisan",
+              "source": "Avigdor Liberman, Al Jazeera aracılığıyla"
+            },
+            {
+              "label": "Çadır ya da barınakta yaşayan",
+              "value": "Yaklaşık 1,4 milyon",
+              "source": "BBC"
+            }
+          ],
+          "place": {
+            "name": "Gazze",
+            "lat": 31.5,
+            "lon": 34.47,
+            "region": "Gazze Şeridi, Filistin toprakları"
+          },
+          "terms": [
+            {
+              "term": "Barış Kurulu",
+              "note": "Trump’ın Gazze planıyla kurulan ve savaş sonrası geçiş sürecini denetlemesi öngörülen yapı."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2027-01-01T08:36:29.000Z",
+          "sourceId": "al-jazeera"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T11:03:29.000Z",
+          "sourceId": "bbc-world"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2027-01-01T11:03:29.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T11:43:12.000Z",
+          "sourceId": "france-24"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+        "sourceId": "bbc-world",
+        "sourceName": "BBC News World",
+        "articleUrl": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2027-01-01T18:30:00+03:00",
+      "updatedAt": "2027-01-01T18:30:00+03:00"
+    },
+    {
+      "id": "bb301bf88a10be2d",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "continues": "6b22340fbec0d080",
+      "versions": {
+        "en": {
+          "shortTitle": "Raúl Castro breaks his silence",
+          "title": "Raúl Castro says Cubans can ‘overcome all obstacles’ after US strike",
+          "news": "Raúl Castro, 95, said Cubans can “overcome all obstacles” in his first public words since Monday’s US strike on Havana.",
+          "summary": {
+            "what": "Former Cuban president Raúl Castro said in a New Year message that Cubans, “united by duty and principles”, would overcome all obstacles and that a better 2027 was possible.",
+            "why": "It was his first statement since the US strike on a Havana naval shipyard; he did not mention it, hours after Trump said he expected the Castros “would be leaving”.",
+            "next": "Trump says “all options” remain open; Cuba’s deputy foreign minister told the AP that a “structured, serious and responsible dialogue” with Washington is possible."
+          },
+          "body": [
+            {
+              "subhead": "A message that skipped the strike",
+              "blocks": [
+                {
+                  "text": "The 95-year-old Castro, who retired as president in 2018 and as party leader in 2021, still holds influence behind the scenes. His message was published by state media and read out on state television, the BBC and The Guardian reported. It made no reference to the US strike on a Havana naval dockyard on 28 December or to Washington’s efforts to remove the communist government."
+                },
+                {
+                  "quote": "United by duty and principles, we will move forward and overcome all obstacles.",
+                  "speaker": "Raúl Castro, former president of Cuba",
+                  "sourceId": "france-24",
+                  "translated": true
+                },
+                {
+                  "text": "At midnight a 21-gun salute was fired from the colonial-era fortress above Havana harbour, the yearly tribute to the 1959 revolution. Anti-aircraft guns and an armoured patrol vehicle stood on Revolution Square, AFP reporters saw, France 24 said. President Miguel Díaz-Canel wrote that the revolution was marking another anniversary “under the gravest threats and risks”."
+                }
+              ]
+            },
+            {
+              "subhead": "Trump keeps up the pressure",
+              "blocks": [
+                {
+                  "text": "At his New Year’s Eve party in Florida, Trump told reporters: “I would think they would be leaving.” The remark reinforced White House messaging that only a complete change of government will satisfy US demands, Euronews said. In an interview with NBC News, Trump said he had been briefed on Israeli intelligence that Cuban drones could target his Mar-a-Lago estate, the BBC reported; Benjamin Netanyahu denied any knowledge of such a threat."
+                },
+                {
+                  "text": "CBS News, the BBC’s US partner, reported that a CIA assessment found Cuban-made drones could not reach the US mainland. The CIA criticised the leak and said it had prepared numerous intelligence products for Congress on Cuba’s drone capabilities."
+                }
+              ]
+            },
+            {
+              "subhead": "Tehran denies, Havana offers talks",
+              "blocks": [
+                {
+                  "quote": "They have claimed that the Cubans received drones and what they call offensive weapons from Iran. This is absolutely a lie.",
+                  "speaker": "Esmaeil Baqaei, Iranian foreign ministry spokesman",
+                  "sourceId": "bbc-world",
+                  "translated": true
+                },
+                {
+                  "text": "Cuba’s deputy foreign minister, Carlos Fernández de Cossío, told the Associated Press there was a possibility of “structured, serious and responsible dialogue” with Washington, but called the strike a “brutal act of aggression”, The Guardian reported."
+                },
+                {
+                  "text": "In Havana, families roasted pigs and carried crates of beer into the streets despite a year of shortages made worse by US fuel restrictions that caused blackouts, France 24 reported. “We are alert and more uneasy than we have ever been in our lives,” Yamirys Valle, a 54-year-old farmer, told AFP."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Raúl Castro’s age",
+              "value": "95",
+              "source": "Euronews"
+            },
+            {
+              "label": "Date of the US strike",
+              "value": "28 Dec",
+              "source": "The Guardian"
+            },
+            {
+              "label": "New Year salute",
+              "value": "21 guns",
+              "source": "France 24"
+            },
+            {
+              "label": "Year of the revolution",
+              "value": "1959",
+              "source": "France 24"
+            }
+          ],
+          "place": {
+            "name": "Havana",
+            "lat": 23.11,
+            "lon": -82.37,
+            "region": "Cuba"
+          }
+        },
+        "tr": {
+          "shortTitle": "Raúl Castro sessizliğini bozdu",
+          "title": "Raúl Castro: Kübalılar ABD saldırısına rağmen “tüm engelleri aşacak”",
+          "news": "95 yaşındaki Raúl Castro, ABD’nin pazartesi Havana’ya düzenlediği saldırıdan bu yana ilk açıklamasında Kübalıların “tüm engelleri aşacağını” söyledi.",
+          "summary": {
+            "what": "Küba’nın eski devlet başkanı Raúl Castro yeni yıl mesajında, “görev ve ilkelerle birleşmiş” Kübalıların tüm engelleri aşacağını ve daha iyi bir 2027’nin mümkün olduğunu söyledi.",
+            "why": "Bu, Havana’daki tersaneye yapılan ABD saldırısından sonraki ilk açıklamasıydı; Trump’ın Castro ailesinin “gideceğini düşündüğünü” söylemesinden saatler sonra geldi, saldırıdan söz etmedi.",
+            "next": "Trump “tüm seçeneklerin” masada olduğunu söylüyor; Küba Dışişleri Bakan Yardımcısı AP’ye Washington’la “yapılandırılmış, ciddi ve sorumlu bir diyaloğun” mümkün olduğunu söyledi."
+          },
+          "body": [
+            {
+              "subhead": "Saldırıdan söz etmeyen mesaj",
+              "blocks": [
+                {
+                  "text": "Devlet başkanlığını 2018’de, parti liderliğini 2021’de bırakan 95 yaşındaki Castro, perde arkasında hâlâ etkili. BBC ve The Guardian’ın haberine göre mesaj devlet medyasında yayımlandı ve devlet televizyonunda okundu. Mesajda ABD’nin 28 Aralık’ta Havana’daki bir deniz tersanesine düzenlediği saldırıya da Washington’un komünist yönetimi devirme çabalarına da değinilmedi."
+                },
+                {
+                  "quote": "Görev ve ilkelerle birleşmiş olarak ilerleyecek ve tüm engelleri aşacağız.",
+                  "speaker": "Raúl Castro, Küba’nın eski devlet başkanı",
+                  "sourceId": "france-24",
+                  "translated": true
+                },
+                {
+                  "text": "Gece yarısı, Havana limanına bakan sömürge dönemi kalesinden 1959 devrimini anmak için her yıl yapılan 21 pare top atışı gerçekleştirildi. France 24’ün aktardığına göre AFP muhabirleri Devrim Meydanı’nda uçaksavar topları ve zırhlı bir devriye aracı gördü. Devlet Başkanı Miguel Díaz-Canel, devrimin yeni yıl dönümünü “en ağır tehditler ve riskler altında” karşıladığını yazdı."
+                }
+              ]
+            },
+            {
+              "subhead": "Trump baskıyı sürdürüyor",
+              "blocks": [
+                {
+                  "text": "Trump, Florida’daki yılbaşı partisinde gazetecilere “Bence gidecekler” dedi. Euronews’e göre bu söz, ABD’nin taleplerini ancak tam bir yönetim değişikliğinin karşılayacağı yönündeki Beyaz Saray mesajını pekiştirdi. BBC’nin aktardığına göre Trump NBC News’e verdiği röportajda, Küba dronlarının Mar-a-Lago malikânesini hedef alabileceğine dair İsrail istihbaratıyla bilgilendirildiğini söyledi; Binyamin Netanyahu böyle bir tehditten haberi olmadığını açıkladı."
+                },
+                {
+                  "text": "BBC’nin ABD’deki ortağı CBS News, bir CIA değerlendirmesinin Küba yapımı dronların ABD anakarasına ulaşamayacağı sonucuna vardığını bildirdi. CIA sızıntıyı eleştirdi ve Kongre için Küba’nın dron kapasitesine dair çok sayıda istihbarat raporu hazırladığını söyledi."
+                }
+              ]
+            },
+            {
+              "subhead": "Tahran yalanladı, Havana diyalog istiyor",
+              "blocks": [
+                {
+                  "quote": "Kübalıların İran’dan dron ve saldırı silahı dedikleri şeyleri aldığını iddia ettiler. Bu kesinlikle bir yalan.",
+                  "speaker": "İsmail Bekayi, İran Dışişleri Bakanlığı sözcüsü",
+                  "sourceId": "bbc-world",
+                  "translated": true
+                },
+                {
+                  "text": "The Guardian’ın haberine göre Küba Dışişleri Bakan Yardımcısı Carlos Fernández de Cossío, Associated Press’e Washington’la “yapılandırılmış, ciddi ve sorumlu bir diyalog” olasılığı bulunduğunu söyledi, ama saldırıyı “vahşi bir saldırganlık eylemi” diye niteledi."
+                },
+                {
+                  "text": "France 24’e göre Havana’da aileler, ABD’nin elektrik kesintilerine yol açan yakıt kısıtlamalarıyla derinleşen kıtlıklara rağmen sokaklarda domuz çevirdi, kasa kasa bira taşıdı. 54 yaşındaki çiftçi Yamirys Valle AFP’ye “Tetikteyiz ve hayatımızda hiç olmadığımız kadar tedirginiz” dedi."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Raúl Castro’nun yaşı",
+              "value": "95",
+              "source": "Euronews"
+            },
+            {
+              "label": "ABD saldırısının tarihi",
+              "value": "28 Aralık",
+              "source": "The Guardian"
+            },
+            {
+              "label": "Yeni yıl top atışı",
+              "value": "21 pare",
+              "source": "France 24"
+            },
+            {
+              "label": "Devrim yılı",
+              "value": "1959",
+              "source": "France 24"
+            }
+          ],
+          "place": {
+            "name": "Havana",
+            "lat": 23.11,
+            "lon": -82.37,
+            "region": "Küba"
+          }
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2027-01-01T08:45:27.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T09:03:58.000Z",
+          "sourceId": "euronews-en"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2027-01-01T09:03:58.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T10:41:37.000Z",
+          "sourceId": "bbc-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T13:24:26.000Z",
+          "sourceId": "guardian-world"
+        }
+      ],
+      "image": {
+        "url": "https://s.france24.com/media/display/3e21016a-05be-11f2-97bd-595a5dbdf734/w:1024/p:16x9/AFP-20260501-A9KK49B-v1-HighRes-CubaPoliticsSocialLabourMayDayDemo.jpg",
+        "sourceId": "france-24",
+        "sourceName": "France 24",
+        "articleUrl": "https://www.france24.com/en/americas/20270101-raul-castro-says-cuba-can-overcome-as-trump-warns-castros-will-leave"
+      },
+      "sources": [
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/americas/20270101-raul-castro-says-cuba-can-overcome-as-trump-warns-castros-will-leave",
+          "confirms": true
+        },
+        {
+          "sourceId": "euronews-en",
+          "url": "https://www.euronews.com/2027/01/01/raul-castro-says-cuba-can-overcome-all-obstacles-in-first-remarks-since-us-attack",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2027-01-01T18:30:00+03:00",
+      "updatedAt": "2027-01-01T18:30:00+03:00"
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401910238",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Milwaukee Bucks",
+        "short": "Bucks",
+        "ours": false,
+        "team": "milwaukee-bucks"
+      },
+      "away": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "startsAt": "2027-01-02T01:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910238"
+      }
+    },
+    {
+      "id": "espn-401910239",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "away": {
+        "name": "Dallas Mavericks",
+        "short": "Mavericks",
+        "ours": false,
+        "team": "dallas-mavericks"
+      },
+      "startsAt": "2027-01-02T01:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910239"
+      }
+    }
+  ]
+}
