@@ -261,7 +261,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b3724b397324a74a9898421.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b373f4597324a74a989848b.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/live-galata-koprusunde-tarihi-bulusma-istanbul-bir-kez-daha-gazzenin-sesi-43434076"
@@ -824,7 +824,6 @@
       "continues": "522e197b0281db5d",
       "versions": {
         "en": {
-          "news": "Ukraine says Russia killed six civilians during the New Year truce; an AFP analysis finds Russia gained under 70 sq km in all of 2026.",
           "shortTitle": "Truce mostly holds into 2027",
           "title": "New Year truce largely holds; Kyiv says Russia killed six civilians",
           "summary": {
@@ -930,10 +929,10 @@
               "value": "7 Jan",
               "source": "Dmytro Lubinets, via France 24"
             }
-          ]
+          ],
+          "news": "Ukraine says Russia killed six civilians during the New Year truce; an AFP analysis finds Russia gained under 70 sq km in all of 2026."
         },
         "tr": {
-          "news": "Ukrayna, yeni yıl ateşkesinde Rusya’nın altı sivili öldürdüğünü açıkladı; AFP analizine göre Rusya 2026’da 70 km²’den az toprak kazandı.",
           "shortTitle": "Ateşkes 2027’ye büyük ölçüde sürdü",
           "title": "Yeni yıl ateşkesi büyük ölçüde sürüyor; Kiev’e göre altı sivil öldü",
           "summary": {
@@ -1040,7 +1039,8 @@
               "value": "7 Ocak",
               "source": "Dmitro Lubinets, France 24 aracılığıyla"
             }
-          ]
+          ],
+          "news": "Ukrayna, yeni yıl ateşkesinde Rusya’nın altı sivili öldürdüğünü açıkladı; AFP analizine göre Rusya 2026’da 70 km²’den az toprak kazandı."
         }
       },
       "timeline": [
@@ -1101,7 +1101,6 @@
       "continues": "90bdb4520c54efc9",
       "versions": {
         "en": {
-          "news": "Trump ordered the attorney general to see whether the 1954 Communist Control Act can be used against people and groups tied to Cuba’s government.",
           "shortTitle": "Trump invokes 1954 anti-communist law",
           "title": "Trump orders look at Cuba ties under 1954 Communist Control Act",
           "summary": {
@@ -1194,6 +1193,7 @@
             "lon": -77.04,
             "region": "Washington, DC, US"
           },
+          "news": "Trump ordered the attorney general to see whether the 1954 Communist Control Act can be used against people and groups tied to Cuba’s government.",
           "terms": [
             {
               "term": "red scare",
@@ -1206,7 +1206,6 @@
           ]
         },
         "tr": {
-          "news": "Trump, başsavcıdan 1954 tarihli Komünist Kontrol Yasası’nın Küba hükümetiyle bağlantılı kişi ve gruplara uygulanıp uygulanamayacağını incelemesini istedi.",
           "shortTitle": "Trump’tan 1954 tarihli antikomünist yasa",
           "title": "Trump, Küba bağlantıları için 1954 tarihli Komünist Kontrol Yasası’nı devreye soktu",
           "summary": {
@@ -1303,6 +1302,7 @@
             "lon": -77.04,
             "region": "Washington, ABD"
           },
+          "news": "Trump, başsavcıdan 1954 tarihli Komünist Kontrol Yasası’nın Küba hükümetiyle bağlantılı kişi ve gruplara uygulanıp uygulanamayacağını incelemesini istedi.",
           "terms": [
             {
               "term": "kızıl korku",
@@ -1367,7 +1367,6 @@
       "continues": "65ab8ee125fc1784",
       "versions": {
         "en": {
-          "news": "The Rose Parade was postponed over weather for the first time in its history, and a tornado with 75mph winds hit Altadena near Los Angeles.",
           "shortTitle": "Storm postpones the Rose Parade",
           "title": "Storm postpones Rose Parade for the first time as tornado hits Altadena",
           "summary": {
@@ -1463,6 +1462,7 @@
             "lon": -118.13,
             "region": "Los Angeles County, California, US"
           },
+          "news": "The Rose Parade was postponed over weather for the first time in its history, and a tornado with 75mph winds hit Altadena near Los Angeles.",
           "terms": [
             {
               "term": "El Niño",
@@ -1475,7 +1475,6 @@
           ]
         },
         "tr": {
-          "news": "Rose Parade tarihinde ilk kez hava koşulları nedeniyle ertelendi; Los Angeles yakınlarındaki Altadena’yı saatte 120 km rüzgârlı bir hortum vurdu.",
           "shortTitle": "Fırtına Rose Parade’i erteletti",
           "title": "Fırtına Rose Parade’i ilk kez erteletti, Altadena’yı hortum vurdu",
           "summary": {
@@ -1574,6 +1573,7 @@
             "lon": -118.13,
             "region": "Los Angeles County, Kaliforniya, ABD"
           },
+          "news": "Rose Parade tarihinde ilk kez hava koşulları nedeniyle ertelendi; Los Angeles yakınlarındaki Altadena’yı saatte 120 km rüzgârlı bir hortum vurdu.",
           "terms": [
             {
               "term": "El Niño",
@@ -1677,6 +1677,72 @@
           "question": "Rose Parade fırtına nedeniyle hangi güne ertelendi?",
           "options": ["2 Ocak Cumartesi", "3 Ocak Pazar", "9 Ocak Cumartesi"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401910238",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Milwaukee Bucks",
+        "short": "Bucks",
+        "ours": false,
+        "team": "milwaukee-bucks"
+      },
+      "away": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "startsAt": "2027-01-02T01:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910238"
+      }
+    },
+    {
+      "id": "espn-401910239",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "away": {
+        "name": "Dallas Mavericks",
+        "short": "Mavericks",
+        "ours": false,
+        "team": "dallas-mavericks"
+      },
+      "startsAt": "2027-01-02T01:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910239"
       }
     }
   ]
