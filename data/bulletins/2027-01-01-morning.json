@@ -350,13 +350,6 @@
               ]
             }
           ],
-          "keyNumber": {
-            "label": "Top of first income tax bracket",
-            "unit": "₺",
-            "before": 190000,
-            "after": 240000,
-            "source": "Anadolu Ajansı"
-          },
           "facts": [
             {
               "label": "First bracket (15%) up to",
@@ -384,6 +377,13 @@
               "source": "Anadolu Ajansı"
             }
           ],
+          "keyNumber": {
+            "label": "Top of first income tax bracket",
+            "unit": "₺",
+            "before": 190000,
+            "after": 240000,
+            "source": "Anadolu Ajansı"
+          },
           "terms": [
             {
               "term": "revaluation rate",
@@ -442,13 +442,6 @@
               ]
             }
           ],
-          "keyNumber": {
-            "label": "Gelir vergisi ilk dilim üst sınırı",
-            "unit": "₺",
-            "before": 190000,
-            "after": 240000,
-            "source": "Anadolu Ajansı"
-          },
           "facts": [
             {
               "label": "İlk dilim (%15) üst sınırı",
@@ -476,6 +469,13 @@
               "source": "Anadolu Ajansı"
             }
           ],
+          "keyNumber": {
+            "label": "Gelir vergisi ilk dilim üst sınırı",
+            "unit": "₺",
+            "before": 190000,
+            "after": 240000,
+            "source": "Anadolu Ajansı"
+          },
           "terms": [
             {
               "term": "yeniden değerleme oranı",
@@ -592,13 +592,6 @@
               ]
             }
           ],
-          "keyNumber": {
-            "label": "Fee to leave Türkiye",
-            "unit": "₺",
-            "before": 1250,
-            "after": 1590,
-            "source": "Bloomberg HT"
-          },
           "facts": [
             {
               "label": "Exit fee from 1 January",
@@ -626,6 +619,13 @@
               "source": "KGM"
             }
           ],
+          "keyNumber": {
+            "label": "Fee to leave Türkiye",
+            "unit": "₺",
+            "before": 1250,
+            "after": 1590,
+            "source": "Bloomberg HT"
+          },
           "terms": [
             {
               "term": "IMEI fee",
@@ -681,13 +681,6 @@
               ]
             }
           ],
-          "keyNumber": {
-            "label": "Yurt dışı çıkış harcı",
-            "unit": "₺",
-            "before": 1250,
-            "after": 1590,
-            "source": "Bloomberg HT"
-          },
           "facts": [
             {
               "label": "1 Ocak’tan itibaren çıkış harcı",
@@ -715,6 +708,13 @@
               "source": "KGM"
             }
           ],
+          "keyNumber": {
+            "label": "Yurt dışı çıkış harcı",
+            "unit": "₺",
+            "before": 1250,
+            "after": 1590,
+            "source": "Bloomberg HT"
+          },
           "terms": [
             {
               "term": "IMEI kayıt ücreti",
@@ -876,13 +876,6 @@
               ]
             }
           ],
-          "keyNumber": {
-            "label": "Highest altitude reached",
-            "unit": "ft",
-            "before": 10000,
-            "after": 15000,
-            "source": "Haluk Görgün"
-          },
           "facts": [
             {
               "label": "Altitude on second flight",
@@ -910,6 +903,13 @@
               "source": "Anadolu Ajansı"
             }
           ],
+          "keyNumber": {
+            "label": "Highest altitude reached",
+            "unit": "ft",
+            "before": 10000,
+            "after": 15000,
+            "source": "Haluk Görgün"
+          },
           "terms": [
             {
               "term": "flight envelope",
@@ -973,13 +973,6 @@
               ]
             }
           ],
-          "keyNumber": {
-            "label": "Ulaşılan en yüksek irtifa",
-            "unit": "feet",
-            "before": 10000,
-            "after": 15000,
-            "source": "Haluk Görgün"
-          },
           "facts": [
             {
               "label": "İkinci uçuşta irtifa",
@@ -1007,6 +1000,13 @@
               "source": "Anadolu Ajansı"
             }
           ],
+          "keyNumber": {
+            "label": "Ulaşılan en yüksek irtifa",
+            "unit": "feet",
+            "before": 10000,
+            "after": 15000,
+            "source": "Haluk Görgün"
+          },
           "terms": [
             {
               "term": "uçuş zarfı",
@@ -1054,7 +1054,7 @@
         }
       ],
       "image": {
-        "url": "https://image.hurimg.com/i/hurriyet/90/620x350/6b36c7904e6888bb3429d8f0.jpg",
+        "url": "https://image.hurimg.com/i/hurriyet/90/0x0/6b36c7904e6888bb3429d8f0.jpg",
         "sourceId": "hurriyet",
         "sourceName": "Hürriyet",
         "articleUrl": "https://www.hurriyet.com.tr/gundem/kaan-yilin-son-gununde-de-gokyuzundeydi-ilk-kez-inis-takimlari-kapali-uctu-43433875"
@@ -1574,13 +1574,6 @@
               ]
             }
           ],
-          "keyNumber": {
-            "label": "US tariff on Canadian cars",
-            "unit": "%",
-            "before": 25,
-            "after": 35,
-            "source": "White House"
-          },
           "facts": [
             {
               "label": "Rate Trump threatened in August",
@@ -1603,6 +1596,13 @@
               "source": "USTR, via Al Jazeera"
             }
           ],
+          "keyNumber": {
+            "label": "US tariff on Canadian cars",
+            "unit": "%",
+            "before": 25,
+            "after": 35,
+            "source": "White House"
+          },
           "terms": [
             {
               "term": "CUSMA",
@@ -1674,13 +1674,6 @@
               ]
             }
           ],
-          "keyNumber": {
-            "label": "Kanada otomobillerine ABD gümrük vergisi",
-            "unit": "%",
-            "before": 25,
-            "after": 35,
-            "source": "Beyaz Saray"
-          },
           "facts": [
             {
               "label": "Ağustosta tehdit edilen oran",
@@ -1703,6 +1696,13 @@
               "source": "USTR, Al Jazeera aracılığıyla"
             }
           ],
+          "keyNumber": {
+            "label": "Kanada otomobillerine ABD gümrük vergisi",
+            "unit": "%",
+            "before": 25,
+            "after": 35,
+            "source": "Beyaz Saray"
+          },
           "terms": [
             {
               "term": "CUSMA",
@@ -1785,7 +1785,6 @@
         "en": {
           "shortTitle": "Kashmir avalanche toll put at 65",
           "title": "Kashmir avalanche: 28 bodies recovered, minister puts death toll at 65",
-          "news": "Rescuers have recovered 28 bodies from GG Sheikh, a federal minister puts the toll at 65, and one child has been found alive.",
           "summary": {
             "what": "At least 60 people are feared dead after an avalanche buried GG Sheikh village in Kashmir’s Gurez valley; 28 bodies have been recovered so far.",
             "why": "Kashmir is in its worst winter storm in half a century, and snow is keeping helicopters from landing in the cut-off valley.",
@@ -1872,6 +1871,7 @@
             "lon": 74.84,
             "region": "Indian-administered Kashmir"
           },
+          "news": "Rescuers have recovered 28 bodies from GG Sheikh, a federal minister puts the toll at 65, and one child has been found alive.",
           "terms": [
             {
               "term": "Line of Control",
@@ -1886,7 +1886,6 @@
         "tr": {
           "shortTitle": "Keşmir çığında ölü sayısı 65",
           "title": "Keşmir’deki çığda 28 ceset çıkarıldı, bakana göre ölü sayısı 65",
-          "news": "GG Sheikh köyünden 28 ceset çıkarıldı; federal bakan ölü sayısını 65 olarak verdi, bir çocuk sağ bulundu.",
           "summary": {
             "what": "Keşmir’in Gurez vadisindeki GG Sheikh köyünü gömen çığda en az 60 kişinin öldüğünden korkuluyor; şimdiye kadar 28 ceset çıkarıldı.",
             "why": "Keşmir yarım yüzyılın en sert kışını yaşıyor; kar, dünyayla bağlantısı kesilen vadiye helikopterlerin inmesini engelliyor.",
@@ -1974,6 +1973,7 @@
             "lon": 74.84,
             "region": "Hindistan yönetimindeki Keşmir"
           },
+          "news": "GG Sheikh köyünden 28 ceset çıkarıldı; federal bakan ölü sayısını 65 olarak verdi, bir çocuk sağ bulundu.",
           "terms": [
             {
               "term": "Kontrol Hattı",
@@ -2325,6 +2325,72 @@
           "question": "Trump, Kanada otomobillerine uygulanan ABD gümrük vergisini kaça çıkardı?",
           "options": ["%25", "%35", "%50"]
         }
+      }
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401910238",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Milwaukee Bucks",
+        "short": "Bucks",
+        "ours": false,
+        "team": "milwaukee-bucks"
+      },
+      "away": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "startsAt": "2027-01-02T01:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910238"
+      }
+    },
+    {
+      "id": "espn-401910239",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "away": {
+        "name": "Dallas Mavericks",
+        "short": "Mavericks",
+        "ours": false,
+        "team": "dallas-mavericks"
+      },
+      "startsAt": "2027-01-02T01:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910239"
       }
     }
   ]
