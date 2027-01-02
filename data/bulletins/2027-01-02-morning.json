@@ -1680,5 +1680,129 @@
       "publishedAt": "2027-01-02T07:30:00+03:00",
       "updatedAt": "2027-01-02T07:30:00+03:00"
     }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401910238",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Milwaukee Bucks",
+        "short": "Bucks",
+        "ours": false,
+        "team": "milwaukee-bucks"
+      },
+      "away": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "startsAt": "2027-01-02T01:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910238"
+      },
+      "result": {
+        "home": 101,
+        "away": 113
+      },
+      "lines": [
+        {
+          "person": "adem-bona",
+          "points": 0,
+          "minutes": 12,
+          "rebounds": 4,
+          "assists": 1
+        }
+      ]
+    },
+    {
+      "id": "espn-401910239",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "away": {
+        "name": "Dallas Mavericks",
+        "short": "Mavericks",
+        "ours": false,
+        "team": "dallas-mavericks"
+      },
+      "startsAt": "2027-01-02T01:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910239"
+      },
+      "result": {
+        "home": 104,
+        "away": 114
+      },
+      "lines": [
+        {
+          "person": "alperen-sengun",
+          "points": 21,
+          "minutes": 34,
+          "rebounds": 7,
+          "assists": 3
+        }
+      ]
+    },
+    {
+      "id": "espn-401878728",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["ferdi-kadioglu", "altay-bayindir"],
+      "name": {
+        "en": "Ferdi Kadıoğlu, Altay Bayındır",
+        "tr": "Ferdi Kadıoğlu, Altay Bayındır"
+      },
+      "competition": {
+        "en": "Premier League",
+        "tr": "Premier Lig"
+      },
+      "home": {
+        "name": "Brighton & Hove Albion",
+        "short": "Brighton",
+        "ours": true,
+        "team": "brighton-hove-albion"
+      },
+      "away": {
+        "name": "Manchester United",
+        "short": "Man Utd",
+        "ours": true,
+        "team": "manchester-united"
+      },
+      "startsAt": "2027-01-02T12:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/eng.1/401878728"
+      }
+    }
   ]
 }
