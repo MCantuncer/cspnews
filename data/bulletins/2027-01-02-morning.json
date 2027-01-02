@@ -1,0 +1,1808 @@
+{
+  "version": 2,
+  "slot": "morning",
+  "publishAt": "2027-01-02T07:30:00+03:00",
+  "writtenAt": "2027-01-02T06:57:05+03:00",
+  "quiz": [
+    {
+      "storyId": "3a92d6ef2eba230c",
+      "answer": 1,
+      "versions": {
+        "en": {
+          "question": "Which Istanbul shopping mall did Turhan Çömez say Sayan Kaya visited?",
+          "options": ["Zorlu Center", "Akasya", "Kanyon"]
+        },
+        "tr": {
+          "question": "Turhan Çömez, Sayan Kaya’nın İstanbul’da hangi AVM’ye gittiğini öne sürdü?",
+          "options": ["Zorlu Center", "Akasya", "Kanyon"]
+        }
+      }
+    },
+    {
+      "storyId": "866a936d2cbc0478",
+      "answer": 2,
+      "versions": {
+        "en": {
+          "question": "How many users does Plaud say it has worldwide?",
+          "options": ["More than 1 million", "More than 10 million", "More than 3 million"]
+        },
+        "tr": {
+          "question": "Plaud dünya genelinde kaç kullanıcısı olduğunu söylüyor?",
+          "options": ["1 milyondan fazla", "10 milyondan fazla", "3 milyondan fazla"]
+        }
+      }
+    },
+    {
+      "storyId": "9d6566c1a32e5619",
+      "answer": 0,
+      "versions": {
+        "en": {
+          "question": "How many French households did Storm Eric leave without power?",
+          "options": ["About 550,000", "About 150,000", "About 1.5 million"]
+        },
+        "tr": {
+          "question": "Eric Fırtınası Fransa’da kaç haneyi elektriksiz bıraktı?",
+          "options": ["Yaklaşık 550 bin", "Yaklaşık 150 bin", "Yaklaşık 1,5 milyon"]
+        }
+      }
+    }
+  ],
+  "stories": [
+    {
+      "id": "3a92d6ef2eba230c",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Prosecutors deny Sayan Kaya mall claim",
+          "title": "Prosecutors deny ex-minister under house arrest went shopping, open inquiry",
+          "summary": {
+            "what": "İYİ Party’s Turhan Çömez claimed former minister Fatma Betül Sayan Kaya, under house arrest in the fund inquiry, was shopping at an Istanbul mall on New Year’s Day.",
+            "why": "Istanbul’s chief prosecutor said the claim was untrue, that her house arrest is tracked technically, and opened an investigation into the social media posts.",
+            "next": "Çömez has tabled 15 questions for Justice Minister Akın Gürlek, who said the posts could count as the crime of spreading disinformation."
+          },
+          "body": [
+            {
+              "subhead": "A question posted on X",
+              "blocks": [
+                {
+                  "text": "Turhan Çömez, a deputy parliamentary group chair of the opposition İYİ Party, asked on X on 1 January whether Sayan Kaya had gone to Akasya, a shopping mall in Istanbul, that afternoon. He claimed she had entered the Beymen store through a back door at 13:53 with her mother and bodyguards, Cumhuriyet and Diken reported."
+                },
+                {
+                  "quote": "Did you go through Beymen’s back door with your mother and bodyguards at 13:53 and do the first shopping of the new year? Weren’t you under house arrest?",
+                  "speaker": "Turhan Çömez, İYİ Party deputy group chair",
+                  "sourceId": "diken",
+                  "translated": true
+                },
+                {
+                  "text": "After the prosecutor’s denial, Çömez shared photographs taken in a shop that he said showed Sayan Kaya, Onedio and Diken reported. Diken noted that people on social media disagreed over whether the woman in the pictures was her."
+                }
+              ]
+            },
+            {
+              "subhead": "Prosecutors: “does not reflect the truth”",
+              "blocks": [
+                {
+                  "text": "The Istanbul Chief Public Prosecutor’s Office said the 6th Istanbul Criminal Judgeship of Peace had ordered on 24 November 2026 that Sayan Kaya must not leave her home, and that the measure is being tracked technically by the units responsible. Posts claiming she had broken her judicial control to visit a mall “do not reflect the truth” and are meant to mislead the public, it said, according to Sözcü and Cumhuriyet."
+                },
+                {
+                  "text": "Cumhuriyet, NTV and A Haber reported that the office then opened an investigation into the posts. Justice Minister Akın Gürlek answered Çömez on social media, calling the claim a provocation and saying the posts could fall under the crime of publicly spreading misleading information. He wrote that the ministry would follow the legal side of the posts, Cumhuriyet reported."
+                }
+              ]
+            },
+            {
+              "subhead": "Fifteen questions for the minister",
+              "blocks": [
+                {
+                  "text": "Çömez took the matter to parliament with a 15-question motion for Gürlek, Onedio reported. He asked whether the house arrest is still in force, whether Sayan Kaya wears an electronic tag, and whether any breach has been reported since 24 November."
+                },
+                {
+                  "text": "Sayan Kaya, a former family and social policy minister and former deputy chair of the governing AKP, was arrested on 6 November in the investigation into fund fraud on charges of breaching the Capital Markets Law and membership of a criminal organisation. She was released on 24 November on health grounds, under house arrest and a travel ban. Diken reported that she and her husband, İlyas Kaya, bought shares worth ₺163 million through a fund in April and took out ₺2.17 billion in September. In court she denied the charges and said they had returned the amount described as unlawful gain to the TMSF, the deposit insurance fund, Onedio reported."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Time of the alleged visit",
+              "value": "13:53",
+              "source": "Turhan Çömez"
+            },
+            {
+              "label": "Questions in Çömez’s motion",
+              "value": "15",
+              "source": "Onedio"
+            },
+            {
+              "label": "House arrest ordered",
+              "value": "24 Nov",
+              "source": "Istanbul prosecutor"
+            },
+            {
+              "label": "Shares bought in April",
+              "value": "₺163m",
+              "source": "Diken"
+            },
+            {
+              "label": "Taken out in September",
+              "value": "₺2.17bn",
+              "source": "Diken"
+            }
+          ],
+          "terms": [
+            {
+              "term": "judicial control",
+              "note": "Court-ordered conditions a suspect must follow while free pending trial, such as staying home or not travelling abroad."
+            },
+            {
+              "term": "Criminal Judgeship of Peace",
+              "note": "A Turkish court that rules on arrests, searches and other measures during an investigation, before any trial."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Başsavcılık AVM iddiasını yalanladı",
+          "title": "Başsavcılık, Sayan Kaya’nın AVM’ye gittiği iddiasını yalanladı, soruşturma açtı",
+          "summary": {
+            "what": "İYİ Partili Turhan Çömez, fon soruşturmasında ev hapsindeki eski bakan Fatma Betül Sayan Kaya’nın yılbaşı günü İstanbul’da AVM’de alışveriş yaptığını öne sürdü.",
+            "why": "İstanbul Cumhuriyet Başsavcılığı iddianın gerçeği yansıtmadığını, tedbirin teknik olarak takip edildiğini açıkladı ve paylaşımlarla ilgili soruşturma başlattı.",
+            "next": "Çömez, Adalet Bakanı Akın Gürlek’e 15 soruluk önerge verdi; Gürlek paylaşımların halkı yanıltıcı bilgiyi yayma suçu sayılabileceğini söyledi."
+          },
+          "body": [
+            {
+              "subhead": "X’te sorulan soru",
+              "blocks": [
+                {
+                  "text": "İYİ Parti Grup Başkanvekili Turhan Çömez, 1 Ocak’ta X hesabından Sayan Kaya’ya o gün İstanbul’daki Akasya AVM’ye gidip gitmediğini sordu. Cumhuriyet ve Diken’in aktardığına göre Çömez, eski bakanın saat 13.53’te annesi ve korumalarıyla Beymen mağazasına arka kapıdan girdiğini iddia etti."
+                },
+                {
+                  "quote": "Saat 13.53’te, annen ve korumalarınla birlikte Beymen’e arka kapıdan girip yeni yılın ilk alışverişini yaptın mı? E sen ev hapsinde değil miydin?",
+                  "speaker": "Turhan Çömez, İYİ Parti Grup Başkanvekili",
+                  "sourceId": "diken"
+                },
+                {
+                  "text": "Onedio ve Diken’e göre Çömez, başsavcılığın yalanlamasından sonra bir mağazada çekilen ve Sayan Kaya’ya ait olduğunu öne sürdüğü fotoğraflar paylaştı. Diken, sosyal medyada fotoğraftaki kişinin Sayan Kaya olup olmadığı konusunda farklı görüşler dile getirildiğini yazdı."
+                }
+              ]
+            },
+            {
+              "subhead": "Başsavcılık: “Gerçeği yansıtmıyor”",
+              "blocks": [
+                {
+                  "text": "Sözcü ve Cumhuriyet’in aktardığı açıklamada İstanbul Cumhuriyet Başsavcılığı, İstanbul 6. Sulh Ceza Hâkimliğinin 24 Kasım 2026 tarihli kararıyla Sayan Kaya hakkında konutu terk etmeme tedbiri uygulandığını ve tedbirin ilgili birimlerce teknik olarak takip edildiğini bildirdi. Adli kontrolü ihlal ederek AVM’ye gittiği yönündeki paylaşımların gerçeği yansıtmadığını ve kamuoyunu yanıltmaya yönelik olduğunu belirtti."
+                },
+                {
+                  "text": "Cumhuriyet, NTV ve A Haber’e göre başsavcılık ardından paylaşımlarla ilgili soruşturma başlattı. Adalet Bakanı Akın Gürlek de Çömez’e sosyal medyadan yanıt verdi; iddiayı provokasyon olarak nitelendirdi ve paylaşımların halkı yanıltıcı bilgiyi alenen yayma suçu kapsamında değerlendirilebileceğini söyledi. Cumhuriyet’in aktardığına göre Gürlek, paylaşımların hukuki boyutunun takipçisi olacaklarını yazdı."
+                }
+              ]
+            },
+            {
+              "subhead": "Bakana 15 soru",
+              "blocks": [
+                {
+                  "text": "Onedio’nun haberine göre Çömez konuyu Meclis’e taşıdı ve Gürlek’in yanıtlaması istemiyle 15 soruluk önerge verdi. Önergede ev hapsi kararının yürürlükte olup olmadığını, Sayan Kaya’ya elektronik kelepçe takılıp takılmadığını ve 24 Kasım’dan bu yana ihlal bildirimi yapılıp yapılmadığını sordu."
+                },
+                {
+                  "text": "Eski Aile ve Sosyal Politikalar Bakanı ve eski AKP Genel Başkan Yardımcısı Sayan Kaya, fon vurgunu soruşturmasında Sermaye Piyasası Kanunu’na muhalefet ve suç örgütüne üye olma suçlamalarıyla 6 Kasım’da tutuklanmıştı. 24 Kasım’da sağlık gerekçesiyle ev hapsi ve yurt dışı çıkış yasağıyla tahliye edildi. Diken’e göre Sayan Kaya ve eşi İlyas Kaya nisanda bir fon üzerinden 163 milyon liralık hisse almış, eylülde 2,17 milyar lira çekmişti. Onedio’ya göre Kaya mahkemede suçlamaları reddetmiş, haksız kazanç denilen tutarı TMSF’ye iade ettiklerini söylemişti."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "İddia edilen ziyaret saati",
+              "value": "13.53",
+              "source": "Turhan Çömez"
+            },
+            {
+              "label": "Önergedeki soru sayısı",
+              "value": "15",
+              "source": "Onedio"
+            },
+            {
+              "label": "Ev hapsi kararı",
+              "value": "24 Kas",
+              "source": "İstanbul Başsavcılığı"
+            },
+            {
+              "label": "Nisanda alınan hisse",
+              "value": "163 mn ₺",
+              "source": "Diken"
+            },
+            {
+              "label": "Eylülde çekilen tutar",
+              "value": "2,17 mr ₺",
+              "source": "Diken"
+            }
+          ],
+          "terms": [
+            {
+              "term": "adli kontrol",
+              "note": "Şüphelinin tutuklanmadan, ev hapsi ya da yurt dışı yasağı gibi şartlara uyarak serbest kalmasını sağlayan tedbir."
+            },
+            {
+              "term": "Sulh Ceza Hâkimliği",
+              "note": "Soruşturma sürerken tutuklama, arama ve adli kontrol gibi tedbirlere karar veren mahkeme."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2027-01-01T16:05:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T18:30:53.000Z",
+          "sourceId": "diken"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2027-01-01T18:30:53.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T18:59:32.000Z",
+          "sourceId": "sozcu"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T22:16:17.000Z",
+          "sourceId": "ntv"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T22:25:11.000Z",
+          "sourceId": "hurriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T22:30:25.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-02T02:40:22.000Z",
+          "sourceId": "a-haber"
+        }
+      ],
+      "image": {
+        "url": "https://media.cumhuriyet.com.tr/Archive/b01bde37-c862-4810-ab94-83abb9fa617e.jpg",
+        "sourceId": "cumhuriyet",
+        "sourceName": "Cumhuriyet",
+        "articleUrl": "https://www.cumhuriyet.com.tr/turkiye/comez-den-dikkat-ceken-iddia-ev-hapsindeki-fatma-betul-sayan-kaya-avm-de-mi-geziyor-2569908"
+      },
+      "sources": [
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/turkiye/comez-den-dikkat-ceken-iddia-ev-hapsindeki-fatma-betul-sayan-kaya-avm-de-mi-geziyor-2569908",
+          "confirms": true
+        },
+        {
+          "sourceId": "diken",
+          "url": "https://www.diken.com.tr/iyi-partili-comez-sayan-kaya-avmye-mi-gitti-diye-sordu-bassavcilik-yalanladi/",
+          "confirms": true
+        },
+        {
+          "sourceId": "sozcu",
+          "url": "https://www.sozcu.com.tr/bassavciliktan-fatma-betul-sayan-kaya-aciklamasi-p395535",
+          "confirms": true
+        },
+        {
+          "sourceId": "onedio",
+          "url": "https://onedio.com/haber/bassavciliktan-fatma-betul-sayan-kaya-nin-ev-hapsindeyken-avm-ye-gittigi-iddiasina-aciklama-1407374",
+          "confirms": false
+        },
+        {
+          "sourceId": "ntv",
+          "url": "https://www.ntv.com.tr/turkiye/fatma-betul-sayanin-avmde-goruldugunu-iddia-eden-paylasimlara-sorusturma-1758335",
+          "confirms": true
+        },
+        {
+          "sourceId": "hurriyet",
+          "url": "https://www.hurriyet.com.tr/gundem/adalet-bakani-gurlekten-iyi-parti-grup-baskanvekili-comeze-tepki-43434861",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/gundem/adalet-bakani-gurlek-ten-turhan-comez-e-sert-tepki-3939527",
+          "confirms": true
+        },
+        {
+          "sourceId": "a-haber",
+          "url": "https://www.ahaber.com.tr/gundem/2027/01/01/bassavciliktan-fatma-betul-sayan-kaya-iddialarina-yalanlama",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2027-01-02T07:30:00+03:00",
+      "updatedAt": "2027-01-02T07:30:00+03:00"
+    },
+    {
+      "id": "24a2cb0b731ffdbd",
+      "section": "turkey",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Five empty-arena games for both",
+          "title": "Galatasaray and Fenerbahçe each fined ₺4.5m over women’s cup final chaos",
+          "summary": {
+            "what": "The Turkish Basketball Federation ordered Galatasaray and Fenerbahçe to play five Women’s Turkish Cup games without fans and fined each ₺4.525 million.",
+            "why": "The final on 27 December was stopped twice after objects, flares and seats were thrown onto the court and had to be finished the next day in another city.",
+            "next": "The bans apply to both clubs’ Women’s Turkish Cup games; two club directors are barred from official duties for 30 days from 31 December."
+          },
+          "body": [
+            {
+              "subhead": "The same penalty for both clubs",
+              "blocks": [
+                {
+                  "text": "The federation’s disciplinary board announced its decisions on the Halkbank Women’s Turkish Cup final between Galatasaray Çağdaş Faktoring and Fenerbahçe Tarfin, AA and Habertürk reported. Each club got three games behind closed doors and a ₺2.675 million fine for the crowd trouble in the arena, plus two more games and ₺1.85 million for offensive chanting."
+                },
+                {
+                  "text": "Combined, each club must play five Women’s Turkish Cup games without spectators and pay ₺4.525 million, Cumhuriyet reported. The board said it took all its decisions unanimously. The closed-door games apply to both teams’ Women’s Turkish Cup matches, Onedio reported. According to the statement on the federation’s website, cited by AA, the final had been left unfinished because of the incidents."
+                }
+              ]
+            },
+            {
+              "subhead": "Two directors suspended",
+              "blocks": [
+                {
+                  "text": "The board also punished one director from each club, Galatasaray’s Mecit Mert Çetinkaya and Fenerbahçe’s Barış Karagöz. Each was first given a 60-day ban from official duties, halved to 30 days under article 12 of the basketball disciplinary rules, and fined ₺600,000, Cumhuriyet and Habertürk reported. The bans count from 31 December 2026, the date of the interim measure."
+                },
+                {
+                  "text": "Fines on the two clubs and their directors add up to ₺10.25 million, Cumhuriyet calculated."
+                }
+              ]
+            },
+            {
+              "subhead": "A final played over two days",
+              "blocks": [
+                {
+                  "text": "The final was played on 27 December at the Çayırova municipal sports complex in Kocaeli. It was first halted in the second quarter when objects were thrown from the stands, Onedio reported. It restarted, then stopped again with 1 minute 42 seconds left in the third quarter."
+                },
+                {
+                  "text": "When the referees asked for the stands to be cleared, flares and seats were thrown onto the court. The flares damaged the parquet, and the federation postponed the game to the next day."
+                },
+                {
+                  "text": "The rest of the game was played on 28 December at the Turkcell Basketball Development Centre in Istanbul, with Galatasaray leading 42–35. Fenerbahçe cut the gap to two points, but Galatasaray won 55–51. It was the club’s 12th Women’s Turkish Cup and its first since the 2013–14 season, Onedio reported."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Games without fans, each club",
+              "value": "5",
+              "source": "TBF via AA"
+            },
+            {
+              "label": "Fine for each club",
+              "value": "₺4.525m",
+              "source": "TBF via AA"
+            },
+            {
+              "label": "Directors’ bans",
+              "value": "30 days",
+              "source": "Habertürk"
+            },
+            {
+              "label": "Total fines",
+              "value": "₺10.25m",
+              "source": "Cumhuriyet"
+            },
+            {
+              "label": "Final score",
+              "value": "55–51",
+              "source": "Onedio"
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "İki kulübe 5’er maç seyircisiz",
+          "title": "Kadınlar Kupası finali olayları: Galatasaray ve Fenerbahçe’ye 4,5’er milyon lira ceza",
+          "summary": {
+            "what": "TBF Disiplin Kurulu, Galatasaray ve Fenerbahçe’ye 5’er Kadınlar Türkiye Kupası maçını seyircisiz oynama ve 4 milyon 525’er bin lira para cezası verdi.",
+            "why": "27 Aralık’taki final, sahaya yabancı madde, meşale ve koltuk atılması nedeniyle iki kez durmuş, ertesi gün başka bir şehirde tamamlanabilmişti.",
+            "next": "Seyircisiz oynama cezaları Kadınlar Türkiye Kupası maçlarında uygulanacak; iki yöneticinin 30 günlük hak mahrumiyeti 31 Aralık’tan itibaren geçerli."
+          },
+          "body": [
+            {
+              "subhead": "İki kulübe aynı ceza",
+              "blocks": [
+                {
+                  "text": "AA ve Habertürk’ün aktardığına göre Türkiye Basketbol Federasyonu Disiplin Kurulu, Galatasaray Çağdaş Faktoring ile Fenerbahçe Tarfin arasında oynanan Halkbank Kadınlar Türkiye Kupası finaliyle ilgili kararlarını açıkladı. Kurul, salon ve seyirci olayları nedeniyle iki kulübe 3’er maç seyircisiz oynama ve 2 milyon 675’er bin lira, çirkin ve kötü tezahürat nedeniyle de 2’şer maç seyircisiz oynama ve 1 milyon 850’şer bin lira ceza verdi."
+                },
+                {
+                  "text": "Cumhuriyet’e göre cezaların birleştirilmesiyle her iki kulüp de 5’er Kadınlar Türkiye Kupası maçını seyircisiz oynayacak ve 4 milyon 525’er bin lira ödeyecek. Kurul kararları oy birliğiyle aldığını bildirdi."
+                }
+              ]
+            },
+            {
+              "subhead": "İki yöneticiye hak mahrumiyeti",
+              "blocks": [
+                {
+                  "text": "Kurul, Galatasaray yöneticisi Mecit Mert Çetinkaya ile Fenerbahçe yöneticisi Barış Karagöz’ü de cezalandırdı. Cumhuriyet ve Habertürk’e göre iki yöneticiye verilen 60’ar günlük hak mahrumiyeti, Basketbol Disiplin Talimatı’nın 12. maddesi uyarınca yarı oranında indirilerek 30’ar güne düşürüldü; ayrıca 600’er bin lira para cezası kesildi. Cezalar, tedbir tarihi olan 31 Aralık 2026’dan itibaren işleyecek."
+                },
+                {
+                  "text": "Cumhuriyet’in hesabına göre iki kulübe ve yöneticilerine kesilen para cezalarının toplamı 10 milyon 250 bin liraya ulaştı."
+                }
+              ]
+            },
+            {
+              "subhead": "İki günde oynanan final",
+              "blocks": [
+                {
+                  "text": "Final 27 Aralık’ta Kocaeli’deki Çayırova Belediyesi Spor Kompleksi’nde oynandı. Onedio’ya göre maç, tribünlerden sahaya yabancı madde atılması nedeniyle ilk kez ikinci çeyrekte durdu. Yeniden başlayan karşılaşma, üçüncü çeyreğin bitimine 1 dakika 42 saniye kala bir kez daha kesildi."
+                },
+                {
+                  "text": "Hakemlerin tribünlerin boşaltılmasını istemesinin ardından sahaya meşale ve koltuk atıldı. Meşaleler parkeye zarar verince TBF maçı ertesi güne erteledi."
+                },
+                {
+                  "text": "Finalin kalan bölümü 28 Aralık’ta İstanbul’daki Turkcell Basketbol Gelişim Merkezi’nde, Galatasaray’ın 42-35 üstünlüğüyle devam etti. Fenerbahçe farkı 2 sayıya kadar indirdi, ancak sarı-kırmızılılar sahadan 55-51 galip ayrıldı. Onedio’ya göre Galatasaray kupayı 12. kez kazandı; son zaferi 2013-2014 sezonundaydı."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Kulüp başına seyircisiz maç",
+              "value": "5",
+              "source": "TBF, AA"
+            },
+            {
+              "label": "Kulüp başına para cezası",
+              "value": "4,525 mn ₺",
+              "source": "TBF, AA"
+            },
+            {
+              "label": "Yöneticilerin hak mahrumiyeti",
+              "value": "30 gün",
+              "source": "Habertürk"
+            },
+            {
+              "label": "Toplam para cezası",
+              "value": "10,25 mn ₺",
+              "source": "Cumhuriyet"
+            },
+            {
+              "label": "Final skoru",
+              "value": "55-51",
+              "source": "Onedio"
+            }
+          ],
+          "terms": [
+            {
+              "term": "hak mahrumiyeti",
+              "note": "Cezanın süresi boyunca yöneticinin resmi görev alamaması, maçlarda ve federasyon işlerinde kulübünü temsil edememesi."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2027-01-01T18:02:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T18:40:58.000Z",
+          "sourceId": "aa-spor"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2027-01-01T18:40:58.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T18:42:24.000Z",
+          "sourceId": "haberturk"
+        }
+      ],
+      "image": {
+        "url": "https://media.cumhuriyet.com.tr/Archive/ac8fb77b-f9ba-4759-af34-6cc0a3ac80f1.jpg",
+        "sourceId": "cumhuriyet",
+        "sourceName": "Cumhuriyet",
+        "articleUrl": "https://www.cumhuriyet.com.tr/spor/tbf-den-galatasaray-ve-fenerbahce-ye-dev-ceza-2569923"
+      },
+      "sources": [
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/spor/tbf-den-galatasaray-ve-fenerbahce-ye-dev-ceza-2569923",
+          "confirms": true
+        },
+        {
+          "sourceId": "aa-spor",
+          "url": "https://www.aa.com.tr/tr/spor/kadin-basketbol-derbisindeki-olaylarin-cezalari-aciklandi/4178264",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/spor/galatasaray-cagdas-faktoring-ile-fenerbahce-tarfin-in-cezasi-aciklandi-3939498",
+          "confirms": true
+        },
+        {
+          "sourceId": "hurriyet",
+          "url": "https://www.hurriyet.com.tr/sporarena/kadin-basketbol-derbisindeki-olaylarin-cezalari-aciklandi-43434778",
+          "confirms": false
+        },
+        {
+          "sourceId": "diken",
+          "url": "https://www.diken.com.tr/kadin-basketbolunda-galatasaray-ve-fenerbahceye-bes-mac-seyircisiz-oynama-cezasi/",
+          "confirms": false
+        },
+        {
+          "sourceId": "onedio",
+          "url": "https://onedio.com/haber/olayli-galatasaray-fenerbahce-kadin-basketbol-finalinin-cezalari-aciklandi-1407377",
+          "confirms": false
+        }
+      ],
+      "publishedAt": "2027-01-02T07:30:00+03:00",
+      "updatedAt": "2027-01-02T07:30:00+03:00"
+    },
+    {
+      "id": "c35898cec2f7c853",
+      "section": "tech",
+      "sourceLanguage": "tr",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Fifth US state declares cyber emergency",
+          "title": "Virginia becomes fifth US state to declare a cyber emergency",
+          "summary": {
+            "what": "Virginia Governor Abigail Spanberger declared a 45-day state of emergency over cyber-attacks on state agencies, following Maryland, Missouri, Kansas and Wyoming.",
+            "why": "Officials and researchers say AI-driven attack tools are speeding up the wave, which has hit unemployment and welfare systems in several states since December.",
+            "next": "Virginia can release up to $12 million in emergency funds, and its National Guard has been called up for cyber defence work."
+          },
+          "body": [
+            {
+              "subhead": "Attacks on Christmas Eve and Christmas Day",
+              "blocks": [
+                {
+                  "text": "Spanberger signed executive order 27 after attacks on Christmas Eve and Christmas Day hit an outside service provider hosting the state’s Department of Social Services and the Go Outdoors Virginia website, Diken reported, citing Axios. The attack on Social Services affected the CommonHelp portal, through which people reach welfare benefits, and the system that checks whether applicants qualify."
+                },
+                {
+                  "text": "The order, valid for 45 days, allows up to $12 million in emergency funding, puts the Virginia National Guard on active duty for cyber security operations and requires state agencies to coordinate through Virginia’s new Cyber Centre, Sabah and Diken reported."
+                }
+              ]
+            },
+            {
+              "subhead": "Four states went first",
+              "blocks": [
+                {
+                  "text": "Maryland Governor Wes Moore declared an emergency on 11 December, after attacks took the BEACON unemployment insurance portal offline on 8 December, and called in National Guard cyber specialists, Sabah reported. Missouri Governor Mike Kehoe used emergency powers, running until 31 March 2027, on 15 December after suspicious activity and attempts at unauthorised access in the state’s unemployment system."
+                },
+                {
+                  "text": "Kansas Governor Laura Kelly declared an emergency on 21 December after an attack on the state’s unemployment benefits system. Wyoming Governor Mark Gordon followed on 28 December, confirming that some personal information of state employees and residents had been stolen, and also brought in the National Guard, according to Sabah."
+                }
+              ]
+            },
+            {
+              "subhead": "AI speeds up the attackers",
+              "blocks": [
+                {
+                  "text": "Spanberger said AI technologies were increasing the speed and scale of cyber-attacks, Sabah reported. Her order notes that calls for help with cyber incidents worldwide have risen more than thirtyfold since 1 December, Diken reported. The surge is forcing governments to take emergency steps to keep payroll, unemployment benefits and welfare systems online."
+                },
+                {
+                  "text": "Government officials and security researchers say the wave has gathered pace because of autonomous, AI-powered attack tools that are spreading around the world, Diken reported. Experts quoted by Axios warned that it could be a sign of much larger disruptions in 2027."
+                },
+                {
+                  "text": "It is not yet known whether the attacks on the different states are linked, Sabah reported."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "States with cyber emergencies",
+              "value": "5",
+              "source": "Sabah"
+            },
+            {
+              "label": "Length of Virginia’s emergency",
+              "value": "45 days",
+              "source": "Diken"
+            },
+            {
+              "label": "Emergency funds allowed",
+              "value": "$12m",
+              "source": "Diken"
+            },
+            {
+              "label": "Rise in calls for help since 1 Dec",
+              "value": "30x",
+              "source": "Diken"
+            },
+            {
+              "label": "Missouri’s powers run until",
+              "value": "31 Mar",
+              "source": "Sabah"
+            }
+          ],
+          "terms": [
+            {
+              "term": "National Guard",
+              "note": "Each US state’s own reserve military force, which a governor can call up for emergencies at home."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "ABD’de beşinci eyalette siber OHAL",
+          "title": "Virginia, siber saldırılar nedeniyle OHAL ilan eden beşinci ABD eyaleti oldu",
+          "summary": {
+            "what": "Virginia Valisi Abigail Spanberger, eyalet kurumlarına yönelik siber saldırılar nedeniyle 45 günlük OHAL ilan etti; Maryland, Missouri, Kansas ve Wyoming daha önce aynı yola gitmişti.",
+            "why": "Yetkililer ve araştırmacılar, aralıktan bu yana işsizlik ve sosyal yardım sistemlerini vuran saldırı dalgasının yapay zekâ destekli araçlarla hızlandığını söylüyor.",
+            "next": "Virginia 12 milyon dolara kadar acil durum fonu ayırabilecek; Virginia Ulusal Muhafızları siber güvenlik operasyonları için göreve çağrıldı."
+          },
+          "body": [
+            {
+              "subhead": "Noel arifesinde ve Noel’de saldırı",
+              "blocks": [
+                {
+                  "text": "Diken’in Axios’a dayandırdığı habere göre Spanberger, eyaletin Sosyal Hizmetler Dairesi’ni ve Go Outdoors Virginia sitesini barındıran harici hizmet sağlayıcısına Noel arifesinde ve Noel günü düzenlenen saldırıların ardından 27 numaralı yürütme emrini imzaladı. Sosyal Hizmetler Dairesi’ne yönelik saldırı, sosyal yardımlara erişim sağlayan CommonHelp portalını ve başvuruların uygunluğunu değerlendiren sistemi etkiledi."
+                },
+                {
+                  "text": "Sabah ve Diken’e göre 45 gün geçerli olacak kararname, 12 milyon dolara kadar acil durum ödeneği ayrılmasına izin veriyor, Virginia Ulusal Muhafızları’nı siber güvenlik operasyonları için aktif göreve çağırıyor ve eyalet kurumlarının faaliyetlerini yeni Siber Merkez üzerinden koordine etmesini zorunlu kılıyor."
+                }
+              ]
+            },
+            {
+              "subhead": "Önce dört eyalet",
+              "blocks": [
+                {
+                  "text": "Sabah’ın haberine göre Maryland Valisi Wes Moore, BEACON işsizlik sigortası portalını 8 Aralık’ta çevrimdışı bırakan saldırıların ardından 11 Aralık’ta OHAL ilan etmiş ve Ulusal Muhafız siber güvenlik uzmanlarını devreye almıştı. Missouri Valisi Mike Kehoe ise 15 Aralık’ta işsizlik sistemindeki şüpheli faaliyetler ve yetkisiz erişim girişimleri üzerine 31 Mart 2027’ye kadar sürecek acil durum yetkilerini kullandı."
+                },
+                {
+                  "text": "Kansas Valisi Laura Kelly, işsizlik yardımı sistemine yönelik saldırının ardından 21 Aralık’ta OHAL ilan etti. Sabah’a göre Wyoming Valisi Mark Gordon da 28 Aralık’ta OHAL ilan etti, çalışanların ve vatandaşların bazı kişisel bilgilerinin çalındığını doğruladı ve Ulusal Muhafız desteğini devreye aldı."
+                }
+              ]
+            },
+            {
+              "subhead": "Yapay zekâ saldırganları hızlandırıyor",
+              "blocks": [
+                {
+                  "text": "Sabah’a göre Spanberger, yapay zekâ teknolojilerinin siber saldırıların hızını ve ölçeğini artırdığına dikkat çekti. Diken’in aktardığına göre kararnamede, 1 Aralık’tan bu yana dünya genelinde siber olaylara müdahale çağrılarının 30 kattan fazla arttığı belirtiliyor. Bu artış, kamu kurumlarını maaş ödemelerini, işsizlik yardımlarını ve sosyal destek sistemlerini çevrimiçi tutmak için acil önlemler almaya zorluyor."
+                },
+                {
+                  "text": "Diken’e göre hükümet yetkilileri ve siber güvenlik araştırmacıları, saldırı dalgasının dünyada yaygınlaşan otonom, yapay zekâ destekli saldırı araçları nedeniyle hız kazandığını söylüyor. Axios’un görüştüğü uzmanlar, bu dalganın 2027’de çok daha büyük aksaklıkların habercisi olabileceği uyarısında bulundu."
+                },
+                {
+                  "text": "Sabah’a göre farklı eyaletleri hedef alan saldırılar arasında bağlantı olup olmadığı henüz bilinmiyor."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Siber OHAL ilan eden eyalet",
+              "value": "5",
+              "source": "Sabah"
+            },
+            {
+              "label": "Virginia’daki OHAL süresi",
+              "value": "45 gün",
+              "source": "Diken"
+            },
+            {
+              "label": "Acil durum fonu",
+              "value": "12 mn $",
+              "source": "Diken"
+            },
+            {
+              "label": "1 Aralık’tan bu yana çağrı artışı",
+              "value": "30 kat",
+              "source": "Diken"
+            },
+            {
+              "label": "Missouri’deki yetkilerin sonu",
+              "value": "31 Mar",
+              "source": "Sabah"
+            }
+          ],
+          "terms": [
+            {
+              "term": "Ulusal Muhafız",
+              "note": "ABD’de her eyaletin kendi yedek askeri gücü; vali doğal afet ya da saldırı gibi acil durumlarda göreve çağırabiliyor."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2027-01-01T16:39:04.000Z",
+          "sourceId": "sabah"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T17:50:22.000Z",
+          "sourceId": "diken"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2027-01-01T17:50:22.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "sabah",
+          "url": "https://www.sabah.com.tr/dunya/abdde-siber-guvenlik-endiseleri-artiyor-5-eyalette-ohal-ilan-edildi-acil-durum-yetkileri-kullanildi-7734370",
+          "confirms": true
+        },
+        {
+          "sourceId": "diken",
+          "url": "https://www.diken.com.tr/abdde-bir-eyalet-daha-siber-acil-durum-ilan-etti/",
+          "confirms": true
+        },
+        {
+          "sourceId": "hurriyet",
+          "url": "https://www.hurriyet.com.tr/dunya/siber-saldirilar-abdyi-alarma-gecirdi-5-eyalette-ohal-ilan-edildi-43434774",
+          "confirms": false
+        }
+      ],
+      "publishedAt": "2027-01-02T07:30:00+03:00",
+      "updatedAt": "2027-01-02T07:30:00+03:00"
+    },
+    {
+      "id": "866a936d2cbc0478",
+      "section": "tech",
+      "sourceLanguage": "en",
+      "label": "single-source",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Hacker reached Plaud users’ recordings",
+          "title": "Plaud says a hacker accessed some users’ recordings, transcripts and AI summaries",
+          "summary": {
+            "what": "Plaud, a leading maker of AI voice recorders, says an unauthorised actor accessed recordings, transcriptions and AI summaries of some customers, The Verge reported.",
+            "why": "The devices record conversations, so people who never bought one may have had their words exposed, and they cannot opt out of being recorded.",
+            "next": "Plaud says it will contact affected customers, show which files may have been accessed in its app, and give them 90 extra days of service free."
+          },
+          "body": [
+            {
+              "subhead": "Detected on 15 December",
+              "blocks": [
+                {
+                  "text": "Plaud says it detected a “cybersecurity incident” on 15 December, in which “certain recordings, transcriptions, and AI summaries belonging to a subset of our customers” were accessed by an “unauthorized actor”, The Verge reported. The company has announced the breach on a support page."
+                },
+                {
+                  "text": "Plaud is one of the most popular brands of standalone AI voice recorders and note-takers, and may recently have passed half a billion dollars in total sales, according to The Verge. It sells AI pins, recorders the shape of a credit card and a new set of AI recording earbuds, and says it has more than 3 million users worldwide."
+                }
+              ]
+            },
+            {
+              "subhead": "Questions left unanswered",
+              "blocks": [
+                {
+                  "text": "Plaud is not saying how many customers are affected. Spokesperson Stella Hall declined to answer that question when The Verge asked. The company also would not say how long the intruder had access before it noticed, or what might have been done with the files."
+                },
+                {
+                  "text": "Plaud says it has “shut down the unauthorized access, notified law enforcement and hired independent cybersecurity experts”, is fully cooperating with the authorities, and that its service is now safe."
+                },
+                {
+                  "quote": "Plaud devices remain secure and Plaud’s global operations have continued without disruption. Our independent cybersecurity experts have also confirmed that the unauthorized access to our AWS cloud storage has been remediated.",
+                  "speaker": "Plaud, in its statement",
+                  "sourceId": "the-verge"
+                }
+              ]
+            },
+            {
+              "subhead": "What customers get, and who is left out",
+              "blocks": [
+                {
+                  "text": "Affected customers will hear from Plaud directly, the company says, and it will try to tell them which specific files the intruder might have accessed. “We expect to be able to deliver this information within the Plaud application in the near future,” it wrote. Those customers will also get 90 extra days of Plaud’s services for free."
+                },
+                {
+                  "text": "That offer only helps people who own a Plaud device. The Verge pointed out that anyone recorded by one may now have had a full recording, transcript or AI summary of what they said taken by the hacker, and that there is no way to opt out of being recorded by devices like these."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Breach detected",
+              "value": "15 Dec",
+              "source": "Plaud via The Verge"
+            },
+            {
+              "label": "Plaud users worldwide",
+              "value": "3m+",
+              "source": "Plaud via The Verge"
+            },
+            {
+              "label": "Free service offered",
+              "value": "90 days",
+              "source": "Plaud via The Verge"
+            },
+            {
+              "label": "Total sales, possibly",
+              "value": "$500m+",
+              "source": "The Verge"
+            }
+          ],
+          "terms": [
+            {
+              "term": "AWS",
+              "note": "Amazon Web Services, Amazon’s cloud service, where many companies store their customers’ data."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Plaud kayıtlarına hacker erişti",
+          "title": "Plaud: Bir hacker bazı kullanıcıların kayıtlarına, dökümlerine ve yapay zekâ özetlerine erişti",
+          "summary": {
+            "what": "The Verge’e göre yapay zekâlı ses kayıt cihazlarının önde gelen markası Plaud, yetkisiz birinin bazı müşterilerin kayıtlarına, dökümlerine ve yapay zekâ özetlerine eriştiğini açıkladı.",
+            "why": "Cihazlar konuşmaları kaydettiği için cihaz sahibi olmayan kişilerin sözleri de açığa çıkmış olabilir; bu kişilerin kaydedilmemeyi seçme imkânı yok.",
+            "next": "Plaud, etkilenen müşterilerle iletişime geçeceğini, hangi dosyalara erişilmiş olabileceğini uygulamada göstereceğini ve 90 gün ücretsiz hizmet vereceğini söylüyor."
+          },
+          "body": [
+            {
+              "subhead": "15 Aralık’ta fark edildi",
+              "blocks": [
+                {
+                  "text": "The Verge’in haberine göre Plaud, 15 Aralık’ta bir “siber güvenlik olayı” tespit ettiğini açıkladı. Şirkete göre “yetkisiz bir kişi”, “müşterilerimizin bir bölümüne ait bazı kayıtlara, dökümlere ve yapay zekâ özetlerine” erişti. Şirket ihlali bir destek sayfasında duyurdu."
+                },
+                {
+                  "text": "The Verge’e göre Plaud, bağımsız yapay zekâlı ses kayıt ve not alma cihazlarının en popüler markalarından biri ve toplam satışları kısa süre önce yarım milyar doları geçmiş olabilir. Şirket yapay zekâlı yaka cihazları, kredi kartı biçiminde kayıt cihazları ve yeni bir kayıt kulaklığı satıyor; dünya genelinde 3 milyondan fazla kullanıcısı olduğunu söylüyor."
+                }
+              ]
+            },
+            {
+              "subhead": "Yanıtsız sorular",
+              "blocks": [
+                {
+                  "text": "Plaud kaç müşterinin etkilendiğini açıklamıyor. Şirket sözcüsü Stella Hall, The Verge’in bu sorusunu yanıtlamayı reddetti. Şirket, saldırganın fark edilmeden önce ne kadar süre erişimi olduğunu ve dosyalarla ne yapılmış olabileceğini de söylemedi. The Verge, şirketin destek sayfasında okurların hak ettiği bazı yanıtların eksik olduğunu yazdı."
+                },
+                {
+                  "text": "Plaud, yetkisiz erişimi kapattığını, kolluk kuvvetlerine bildirdiğini ve bağımsız siber güvenlik uzmanları tuttuğunu, yetkililerle tam iş birliği yaptığını ve hizmetin artık güvenli olduğunu açıkladı."
+                },
+                {
+                  "quote": "Plaud cihazları güvenliğini koruyor ve Plaud’un küresel faaliyetleri kesintisiz sürüyor. Bağımsız siber güvenlik uzmanlarımız da AWS bulut depolamamıza yönelik yetkisiz erişimin giderildiğini doğruladı.",
+                  "speaker": "Plaud, açıklamasında",
+                  "sourceId": "the-verge",
+                  "translated": true
+                }
+              ]
+            },
+            {
+              "subhead": "Müşteriye telafi, kaydedilene yok",
+              "blocks": [
+                {
+                  "text": "Şirket, etkilenen müşterilere doğrudan ulaşacağını ve saldırganın erişmiş olabileceği dosyaları tek tek bildirmeye çalışacağını söylüyor. “Bu bilgiyi yakın gelecekte Plaud uygulamasında sunabilmeyi bekliyoruz” diye yazdı. Bu müşterilere ayrıca 90 gün ücretsiz Plaud hizmeti verilecek."
+                },
+                {
+                  "text": "Ancak bu teklif yalnızca cihaz sahiplerine yarıyor. The Verge, bir Plaud cihazıyla kaydedilen herkesin söylediklerinin tam kaydının, dökümünün ya da yapay zekâ özetinin artık bir hackerın elinde olabileceğini ve bu tür cihazlarca kaydedilmemeyi seçmenin bir yolu olmadığını hatırlattı."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "İhlalin fark edildiği tarih",
+              "value": "15 Ara",
+              "source": "Plaud, The Verge"
+            },
+            {
+              "label": "Dünya genelinde kullanıcı",
+              "value": "3 mn+",
+              "source": "Plaud, The Verge"
+            },
+            {
+              "label": "Ücretsiz hizmet",
+              "value": "90 gün",
+              "source": "Plaud, The Verge"
+            },
+            {
+              "label": "Olası toplam satış",
+              "value": "500 mn $+",
+              "source": "The Verge"
+            }
+          ],
+          "terms": [
+            {
+              "term": "AWS",
+              "note": "Amazon Web Services: Amazon’un bulut hizmeti; birçok şirket müşteri verilerini burada saklıyor."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2027-01-01T21:08:31.000Z",
+          "sourceId": "the-verge"
+        }
+      ],
+      "sources": [
+        {
+          "sourceId": "the-verge",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2027-01-02T07:30:00+03:00",
+      "updatedAt": "2027-01-02T07:30:00+03:00"
+    },
+    {
+      "id": "a54c7725cb83c457",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": true,
+      "versions": {
+        "en": {
+          "shortTitle": "US and Israel strike Iran again",
+          "title": "US and Israel launch new strikes on Iran; Tehran fires missiles at Israel",
+          "summary": {
+            "what": "The US and Israel began a major new wave of joint strikes on Iran overnight, and Iran answered with missiles fired at Israel, with explosions heard in Tel Aviv and Jerusalem.",
+            "why": "It ends a months-long lull in the 10-month war; Israel targeted supreme leader Mojtaba Khamenei, whose fate is unknown, the AP reported, citing four people.",
+            "next": "Democrats take over Congress on Sunday and vow to force an end to the war; Trump and key officials were due to hold a press conference on Saturday morning."
+          },
+          "body": [
+            {
+              "subhead": "“The long wait is over”",
+              "blocks": [
+                {
+                  "text": "Trump announced on Truth Social that the US had struck Iran in a “missile, aerial, and drone attack”, saying “the long wait is over”, Al Jazeera reported. He blamed “Iran’s increasingly brazen conduct” and claimed, without providing evidence, that Iran had plotted to kill him, his cabinet and lawmakers and planned to disperse aerosolised fentanyl over cities, France 24 reported. Iran has long denied having chemical weapons."
+                },
+                {
+                  "text": "Israel’s military called it a joint operation with the US, named Operation True Alliance. Prime Minister Gadi Eisenkot said the aim was to significantly degrade Iran’s nuclear and military capabilities over the long term, NPR reported. A US official told NPR the strikes were “Israeli-led and U.S.-assisted” and aimed at “dual-use facilities”."
+                },
+                {
+                  "text": "Al Jazeera’s correspondent reported explosions in 11 Iranian cities, including Tehran, Qom and Mashhad. Iran said its Fordow nuclear site had been hit but that there was no risk of radiation, The Guardian reported. Iranian state media said Saeed Jalili, a senior adviser to the supreme leader, was killed with members of his family. Trump told The New York Times there was a “50–50, maybe 70–30” chance that Khamenei had been killed."
+                }
+              ]
+            },
+            {
+              "subhead": "Missiles over Israel and the Gulf",
+              "blocks": [
+                {
+                  "text": "Iran’s armed forces said they had begun “a crushing and decisive response”. Sirens sounded in Tel Aviv around 1am, and interceptors hit incoming missiles about half an hour later, NPR reported; there were no immediate reports of casualties. Saudi Arabia said it intercepted five Iranian missiles, Jordan said it was responding to missiles that entered its airspace, and explosions were heard in Dubai."
+                },
+                {
+                  "quote": "The enemy chose to start this war, but by the grace of God, the timing and manner of its end will be in our hands.",
+                  "speaker": "Iran’s Revolutionary Guard",
+                  "sourceId": "france-24",
+                  "translated": true
+                },
+                {
+                  "text": "Iraq’s military said four sites were attacked, including a Popular Mobilization Forces headquarters in Baghdad’s Green Zone, France 24 reported. Iran, Iraq and Syria closed their airspace, and NetBlocks said Iran was in a near-total internet blackout."
+                }
+              ]
+            },
+            {
+              "subhead": "Congress and the region react",
+              "blocks": [
+                {
+                  "text": "The strikes came two days before a new Congress, controlled by Democrats after midterms in which the war proved deeply unpopular, is sworn in. Incoming Senate majority leader Chuck Schumer said Democrats would “use every constitutional tool at our disposal to rein him in”, and House Democratic leader Hakeem Jeffries promised binding legislation to end the war early next week, NPR reported."
+                },
+                {
+                  "text": "Foreign ministers of Türkiye, Qatar, Saudi Arabia, Egypt and Pakistan had been expected to meet in Tehran on Sunday to ease tensions, Cumhuriyet reported. Saudi Arabia called for an end to the escalation and a return to diplomacy after a call between Trump and Crown Prince Mohammed bin Salman, BBC Türkçe reported. The war began on 28 February with a US-Israeli attack that killed Ayatollah Ali Khamenei."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Iranian cities with explosions",
+              "value": "11",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Iranian missiles Saudi Arabia intercepted",
+              "value": "5",
+              "source": "NPR"
+            },
+            {
+              "label": "War began",
+              "value": "28 Feb",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Trump’s odds Khamenei was killed",
+              "value": "50–50",
+              "source": "The Guardian"
+            }
+          ],
+          "terms": [
+            {
+              "term": "dual-use facilities",
+              "note": "Sites that can serve both civilian and military purposes, such as factories or labs."
+            },
+            {
+              "term": "Popular Mobilization Forces",
+              "note": "A coalition of mainly Shia armed groups in Iraq, some backed by Iran, that is officially part of Iraq’s military."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "ABD ve İsrail İran’ı yeniden vurdu",
+          "title": "ABD ve İsrail İran’a yeni saldırılar başlattı, Tahran İsrail’e füze fırlattı",
+          "summary": {
+            "what": "ABD ve İsrail gece İran’a yeni ve kapsamlı ortak saldırılar başlattı; İran’ın İsrail’e fırlattığı füzelerin ardından Tel Aviv ve Kudüs’te patlama sesleri duyuldu.",
+            "why": "Saldırılar 10 aydır süren savaşta aylardır süren sükûneti bitirdi; AP’nin dört kaynağına göre İsrail dini lider Mücteba Hamaney’i hedef aldı, akıbeti bilinmiyor.",
+            "next": "Pazar günü Kongre’nin kontrolünü alacak Demokratlar savaşı durdurmaya söz verdi; Trump ve üst düzey yetkililerin cumartesi sabahı basın toplantısı yapması bekleniyordu."
+          },
+          "body": [
+            {
+              "subhead": "“Uzun bekleyiş sona erdi”",
+              "blocks": [
+                {
+                  "text": "Al Jazeera’ya göre Trump, Truth Social’da ABD’nin İran’a “füze, hava ve İHA saldırısı” düzenlediğini duyurdu ve “Uzun bekleyiş sona erdi” diye yazdı. France 24’e göre Trump saldırıları “İran’ın son aylarda giderek küstahlaşan tutumuyla” gerekçelendirdi ve kanıt sunmadan İran’ın kendisine, kabinesine ve milletvekillerine suikast planladığını, şehirlerin üzerine aerosol fentanil yaymayı tasarladığını öne sürdü. İran kimyasal silahı olduğunu uzun süredir reddediyor."
+                },
+                {
+                  "text": "İsrail ordusu operasyonu ABD ile ortak yürütülen “Gerçek İttifak Operasyonu” olarak adlandırdı. NPR’a göre Başbakan Gadi Eisenkot, amacın İran’ın nükleer ve askeri kapasitesini uzun vadede ciddi biçimde zayıflatmak olduğunu söyledi. Bir ABD’li yetkili NPR’a saldırıların “İsrail öncülüğünde ve ABD desteğiyle” yapıldığını ve “çift kullanımlı tesisleri” hedef aldığını anlattı."
+                },
+                {
+                  "text": "Al Jazeera muhabiri Tahran, Kum ve Meşhed dahil 11 İran kentinde patlama olduğunu bildirdi. The Guardian’a göre İran, Fordo nükleer tesisinin vurulduğunu ancak radyasyon riski bulunmadığını açıkladı. İran devlet medyası, dini liderin kıdemli danışmanı Said Celili’nin ailesinden kişilerle birlikte öldürüldüğünü duyurdu. Trump The New York Times’a Hamaney’in öldürülmüş olma ihtimalinin “50’ye 50, belki 70’e 30” olduğunu söyledi."
+                }
+              ]
+            },
+            {
+              "subhead": "İsrail ve Körfez üzerinde füzeler",
+              "blocks": [
+                {
+                  "text": "İran silahlı kuvvetleri “ezici ve kesin bir karşılık” vermeye başladığını açıkladı. NPR’a göre Tel Aviv’de saat 01.00 sularında sirenler çaldı, yaklaşık yarım saat sonra önleyici füzeler gelen füzeleri vurdu; ilk etapta can kaybı bildirilmedi. Suudi Arabistan beş İran füzesini düşürdüğünü, Ürdün hava sahasına giren füzelere karşılık verdiğini açıkladı; Dubai’de de patlama sesleri duyuldu."
+                },
+                {
+                  "quote": "Düşman bu savaşı başlatmayı seçti, ama Allah’ın izniyle savaşın ne zaman ve nasıl biteceği bizim elimizde olacak.",
+                  "speaker": "İran Devrim Muhafızları",
+                  "sourceId": "france-24",
+                  "translated": true
+                },
+                {
+                  "text": "France 24’e göre Irak ordusu, aralarında Bağdat’taki Yeşil Bölge’de bulunan bir Haşdi Şabi karargâhının da olduğu dört noktanın saldırıya uğradığını açıkladı. İran, Irak ve Suriye hava sahalarını kapattı; NetBlocks, İran’da internetin neredeyse tamamen kesildiğini bildirdi."
+                }
+              ]
+            },
+            {
+              "subhead": "Kongre ve bölgeden tepkiler",
+              "blocks": [
+                {
+                  "text": "Saldırılar, savaşın seçmen nezdinde büyük tepki çektiği ara seçimlerin ardından Demokratların kontrolüne geçen yeni Kongre’nin yemin etmesinden iki gün önce geldi. NPR’a göre Senato’nun yeni çoğunluk lideri Chuck Schumer, Trump’ı dizginlemek için “elimizdeki tüm anayasal araçları kullanacağız” dedi; Temsilciler Meclisi’ndeki Demokrat lider Hakeem Jeffries de savaşı bitirecek bağlayıcı yasayı önümüzdeki hafta başında getireceklerini söyledi."
+                },
+                {
+                  "text": "Cumhuriyet’e göre Türkiye, Katar, Suudi Arabistan, Mısır ve Pakistan dışişleri bakanlarının gerilimi düşürmek için pazar günü Tahran’da bir araya gelmesi bekleniyordu. BBC Türkçe’ye göre Trump’ın Veliaht Prens Muhammed bin Selman ile görüşmesinin ardından Suudi Arabistan gerilimin tırmandırılmasına son verilmesi ve diplomasiye dönülmesi çağrısı yaptı. Savaş, 28 Şubat’ta Ayetullah Ali Hamaney’i öldüren ABD-İsrail saldırısıyla başlamıştı."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Patlama olan İran kenti",
+              "value": "11",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Suudi Arabistan’ın düşürdüğü füze",
+              "value": "5",
+              "source": "NPR"
+            },
+            {
+              "label": "Savaşın başladığı tarih",
+              "value": "28 Şub",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Trump’a göre Hamaney’in ölüm ihtimali",
+              "value": "50’ye 50",
+              "source": "The Guardian"
+            }
+          ],
+          "terms": [
+            {
+              "term": "çift kullanımlı",
+              "note": "Hem sivil hem askeri amaçla kullanılabilen tesis ya da ürün; örneğin bazı fabrikalar ve laboratuvarlar."
+            },
+            {
+              "term": "Haşdi Şabi",
+              "note": "Irak’ta bir kısmı İran destekli, ağırlıkla Şii silahlı grupların oluşturduğu ve resmen Irak ordusuna bağlı koalisyon."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2027-01-01T22:35:00.000Z",
+          "sourceId": "cumhuriyet"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T23:14:56.000Z",
+          "sourceId": "al-jazeera"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T23:20:58.000Z",
+          "sourceId": "scmp-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T23:38:14.000Z",
+          "sourceId": "diken"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T23:48:46.000Z",
+          "sourceId": "npr-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-02T01:50:19.000Z",
+          "sourceId": "bbc-turkce"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-02T01:52:27.000Z",
+          "sourceId": "haberturk"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-02T02:04:40.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2027-01-02T02:04:40.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-02T02:14:50.000Z",
+          "sourceId": "guardian-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-02T02:50:26.000Z",
+          "sourceId": "aa-tr"
+        }
+      ],
+      "image": {
+        "url": "https://s.france24.com/media/display/ccca6762-0645-11f2-83e7-b345180e84f4/w:1024/p:16x9/AP27002024196837.jpg",
+        "sourceId": "france-24",
+        "sourceName": "France 24",
+        "articleUrl": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles"
+      },
+      "sources": [
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
+          "confirms": true
+        },
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+          "confirms": true
+        },
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/news/us/diplomacy/article/3380099/explosions-reported-iran-including-tehran-tensions-us-spike",
+          "confirms": true
+        },
+        {
+          "sourceId": "npr-world",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+          "confirms": true
+        },
+        {
+          "sourceId": "cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/dunya/iran-basini-meshed-kentinde-3-ayri-patlama-sesi-duyuldu-2569970",
+          "confirms": true
+        },
+        {
+          "sourceId": "diken",
+          "url": "https://www.diken.com.tr/abd-ve-israilden-irana-yeni-saldirilar-bircok-sehirde-patlama-sesleri/",
+          "confirms": true
+        },
+        {
+          "sourceId": "bbc-turkce",
+          "url": "https://www.bbc.com/turkce/articles/cjdxxvvpy11ro?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "haberturk",
+          "url": "https://www.haberturk.com/dunya/iran-in-meshed-kentinde-3-patlama-sesi-duyuldu-3939528",
+          "confirms": true
+        },
+        {
+          "sourceId": "aa-tr",
+          "url": "https://www.aa.com.tr/tr/dunya/tahranda-abd-ve-israilin-irana-yonelik-saldirilari-protesto-edildi/4178883",
+          "confirms": true
+        },
+        {
+          "sourceId": "bloomberg-ht",
+          "url": "https://www.bloomberght.com/abd-ve-israil-iran-a-saldirdi-3799430",
+          "confirms": false
+        }
+      ],
+      "publishedAt": "2027-01-02T07:30:00+03:00",
+      "updatedAt": "2027-01-02T07:30:00+03:00"
+    },
+    {
+      "id": "6dd555cc3a30172d",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "continues": "4a73ef52ba5c08bb",
+      "versions": {
+        "en": {
+          "shortTitle": "Kashmir avalanche toll reaches 72",
+          "title": "Kashmir avalanches killed 72, police say, as villagers describe days of digging",
+          "news": "Police now say avalanches in Kashmir’s Gurez valley killed 72 people, 47 of them in GG Sheikh; 10 people are still missing.",
+          "summary": {
+            "what": "Police in Indian-administered Kashmir said 72 bodies had been recovered from avalanches in the Gurez and Tulail areas, with 10 people missing, France 24 and the BBC reported.",
+            "why": "Villagers told the BBC they dug for survivors with bare hands for four days while cut-off phones and roads kept news of the disaster from reaching authorities.",
+            "next": "Forecasters expect more rain and snow next week; residents are being moved to safer places wherever possible."
+          },
+          "body": [
+            {
+              "subhead": "A second village hit",
+              "blocks": [
+                {
+                  "text": "Police said late on Friday that 72 bodies had been recovered and 10 people were still missing, France 24 reported. Of the dead, 47 were found in GG Sheikh, also known as Gund Gul Sheikh, where eight people are still missing. Officials later reported that another avalanche had struck Abdulahan, about 30km away, where 13 bodies were recovered and one person is missing."
+                },
+                {
+                  "text": "Rescuers had to cross snow up to 4 metres deep, an army official told The Guardian. The Indian air force evacuated 81 people from Gurez by helicopter on Friday morning, and seven injured people, including a child, were flown to Srinagar for treatment. The air force also opened a runway in neighbouring Ladakh for fixed-wing relief flights, France 24 reported."
+                }
+              ]
+            },
+            {
+              "subhead": "Four days with no word out",
+              "blocks": [
+                {
+                  "text": "Villagers told the BBC the avalanche struck on 27 December. Abdul Qayoom, 40, woke before dawn in the nearby village of Hussangam to what he thought was an earthquake. His village largely escaped, but GG Sheikh, 3km away, took the full force. When he and others reached it after hours in deep snow, they heard cries for help from beneath it and began digging with their hands and a few shovels."
+                },
+                {
+                  "quote": "Since mobile phones weren’t working, we couldn’t inform the administration. We decided to start the rescue ourselves.",
+                  "speaker": "Abdul Qayoom, resident of Hussangam",
+                  "sourceId": "bbc-world",
+                  "translated": true
+                },
+                {
+                  "text": "Qayoom said they gathered more than 50 people from nearby villages to help. The disaster was reported three days after it happened, when survivors reached a network signal, The Guardian said. Chief Minister Omar Abdullah said authorities knew Gurez had heavy snowfall but did not know where the avalanche struck until Thursday morning."
+                }
+              ]
+            },
+            {
+              "subhead": "Heaviest snow in decades",
+              "blocks": [
+                {
+                  "text": "“This is perhaps the heaviest snowfall since 1990, and we couldn’t have imagined such a high number of casualties,” Abdullah told reporters, France 24 reported. The region’s weather bureau said it received more than 37 centimetres of snow and rain, the most in 56 years, and the storm had killed at least 30 people before the avalanches."
+                },
+                {
+                  "text": "The meteorological office blamed a western disturbance drawing warm moisture from the Arabian Sea and forecast more rain and snow next week. Local authorities have issued weather warnings and are moving residents to safer areas where they can."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Bodies recovered",
+              "value": "72",
+              "source": "Police via France 24"
+            },
+            {
+              "label": "Still missing",
+              "value": "10",
+              "source": "Police via France 24"
+            },
+            {
+              "label": "Evacuated by helicopter",
+              "value": "81",
+              "source": "The Guardian"
+            },
+            {
+              "label": "Snow depth in places",
+              "value": "4 m",
+              "source": "The Guardian"
+            }
+          ],
+          "place": {
+            "name": "Gurez valley",
+            "lat": 34.63,
+            "lon": 74.84,
+            "region": "Indian-administered Kashmir"
+          },
+          "terms": [
+            {
+              "term": "western disturbance",
+              "note": "A storm system that moves in from the west and brings most of the winter rain and snow to northern India."
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Keşmir çığlarında ölü sayısı 72",
+          "title": "Polis: Keşmir’deki çığlarda 72 kişi öldü; köylüler günlerce kazdıklarını anlattı",
+          "news": "Polise göre Keşmir’in Gurez vadisindeki çığlarda 72 kişi öldü, bunların 47’si GG Sheikh köyünde; 10 kişi hâlâ kayıp.",
+          "summary": {
+            "what": "France 24 ve BBC’ye göre Hindistan yönetimindeki Keşmir’de polis, Gurez ve Tulail bölgelerindeki çığlardan 72 ceset çıkarıldığını, 10 kişinin kayıp olduğunu açıkladı.",
+            "why": "Köylüler BBC’ye, telefonlar ve yollar kesik olduğu için felaket haberi yetkililere ulaşmazken dört gün boyunca çıplak elle kazdıklarını anlattı.",
+            "next": "Meteoroloji gelecek hafta yeni yağmur ve kar bekliyor; mümkün olan yerlerde halk güvenli bölgelere taşınıyor."
+          },
+          "body": [
+            {
+              "subhead": "İkinci bir köy de vuruldu",
+              "blocks": [
+                {
+                  "text": "France 24’e göre polis cuma akşamı 72 ceset çıkarıldığını ve 10 kişinin hâlâ kayıp olduğunu açıkladı. Ölenlerin 47’si, Gund Gul Sheikh olarak da bilinen GG Sheikh köyünde bulundu; burada sekiz kişi hâlâ kayıp. Yetkililer daha sonra yaklaşık 30 kilometre uzaktaki Abdulahan köyünü de bir çığın vurduğunu, burada 13 ceset çıkarıldığını ve bir kişinin kayıp olduğunu bildirdi."
+                },
+                {
+                  "text": "Bir ordu yetkilisi The Guardian’a kurtarma ekiplerinin yer yer 4 metreyi bulan karı aşmak zorunda kaldığını söyledi. Hindistan hava kuvvetleri cuma sabahı Gurez’den 81 kişiyi helikopterle tahliye etti; aralarında bir çocuğun da bulunduğu yedi yaralı tedavi için Srinagar’a götürüldü. France 24’e göre hava kuvvetleri, sabit kanatlı yardım uçuşları için komşu Ladakh’ta bir pist de açtı."
+                }
+              ]
+            },
+            {
+              "subhead": "Dört gün boyunca haber çıkmadı",
+              "blocks": [
+                {
+                  "text": "Köylüler BBC’ye çığın 27 Aralık’ta düştüğünü anlattı. Yakındaki Hussangam köyünde yaşayan 40 yaşındaki Abdul Qayoom, şafaktan önce deprem sandığı bir sesle uyandı. Köyü büyük ölçüde kurtuldu, ancak 3 kilometre ötedeki GG Sheikh çığın tüm gücüne maruz kaldı. Qayoom ve diğerleri saatler süren yürüyüşün ardından köye vardıklarında karın altından yardım çığlıkları duydu ve elleriyle, birkaç kürekle kazmaya başladı."
+                },
+                {
+                  "quote": "Cep telefonları çalışmadığı için yetkililere haber veremedik. Kurtarmaya kendimiz başlamaya karar verdik.",
+                  "speaker": "Abdul Qayoom, Hussangam sakini",
+                  "sourceId": "bbc-world",
+                  "translated": true
+                },
+                {
+                  "text": "Qayoom, yardım için çevre köylerden 50’den fazla kişi topladıklarını söyledi. The Guardian’a göre felaket, hayatta kalanlar şebeke çeken bir yere ulaşınca, üç gün sonra duyulabildi. Başbakan Omar Abdullah, yetkililerin Gurez’e yoğun kar yağdığını bildiğini ama çığın nereye düştüğünü perşembe sabahına kadar öğrenemediğini söyledi."
+                }
+              ]
+            },
+            {
+              "subhead": "Son on yılların en yoğun karı",
+              "blocks": [
+                {
+                  "text": "France 24’e göre Abdullah gazetecilere “Bu belki de 1990’dan bu yana en yoğun kar yağışı; bu kadar çok can kaybını hayal edemezdik” dedi. Bölgenin meteoroloji bürosu, 56 yılın en yüksek değeri olan 37 santimetreden fazla kar ve yağmur düştüğünü açıkladı; fırtına çığlardan önce de en az 30 kişinin ölümüne yol açmıştı."
+                },
+                {
+                  "text": "Meteoroloji dairesi, Arap Denizi’nden sıcak nem çeken bir “western disturbance” sistemini sorumlu tuttu ve gelecek hafta yeni yağmur ve kar beklendiğini bildirdi. Yerel yetkililer hava uyarıları yayımladı ve mümkün olan yerlerde halkı güvenli bölgelere taşıyor."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Çıkarılan ceset",
+              "value": "72",
+              "source": "Polis, France 24"
+            },
+            {
+              "label": "Kayıp",
+              "value": "10",
+              "source": "Polis, France 24"
+            },
+            {
+              "label": "Helikopterle tahliye",
+              "value": "81",
+              "source": "The Guardian"
+            },
+            {
+              "label": "Yer yer kar kalınlığı",
+              "value": "4 m",
+              "source": "The Guardian"
+            }
+          ],
+          "place": {
+            "name": "Gurez vadisi",
+            "lat": 34.63,
+            "lon": 74.84,
+            "region": "Hindistan yönetimindeki Keşmir"
+          },
+          "terms": [
+            {
+              "term": "western disturbance",
+              "note": "Batıdan gelen ve kuzey Hindistan’a kışın yağmur ve karın çoğunu getiren fırtına sistemi."
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2027-01-01T17:37:50.000Z",
+          "sourceId": "bbc-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T18:02:14.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2027-01-01T18:02:14.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T18:28:40.000Z",
+          "sourceId": "guardian-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-01T23:13:48.000Z",
+          "sourceId": "npr-world"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-02T01:41:38.000Z",
+          "sourceId": "scmp-world"
+        }
+      ],
+      "image": {
+        "url": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
+        "sourceId": "bbc-world",
+        "sourceName": "BBC News World",
+        "articleUrl": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
+      },
+      "sources": [
+        {
+          "sourceId": "bbc-world",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+          "confirms": true
+        },
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days",
+          "confirms": true
+        },
+        {
+          "sourceId": "guardian-world",
+          "url": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir",
+          "confirms": true
+        },
+        {
+          "sourceId": "npr-world",
+          "url": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
+          "confirms": true
+        },
+        {
+          "sourceId": "scmp-world",
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3380100/avalanches-kill-72-indian-administered-kashmir-troops-battle-storm",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2027-01-02T07:30:00+03:00",
+      "updatedAt": "2027-01-02T07:30:00+03:00"
+    },
+    {
+      "id": "9d6566c1a32e5619",
+      "section": "world",
+      "sourceLanguage": "en",
+      "label": "confirmed",
+      "developing": false,
+      "versions": {
+        "en": {
+          "shortTitle": "Storm Eric cuts power to 550,000",
+          "title": "Storm Eric leaves 550,000 French households without power",
+          "summary": {
+            "what": "Storm Eric hit France on New Year’s Day with wind, heavy rain and snow, cutting power to about 550,000 households and injuring at least three people.",
+            "why": "Weather warnings covered about two-thirds of the country; trains were cancelled across the west and north, and the Gironde called the flooding “unprecedented”.",
+            "next": "Landes and Gironde were under red alerts until Saturday morning, and motorists were advised not to drive until Sunday."
+          },
+          "body": [
+            {
+              "subhead": "Half a million homes in the dark",
+              "blocks": [
+                {
+                  "text": "Prime Minister Sébastien Lecornu said on X on Friday evening that “550,000 households are currently without electricity” and called for the utmost caution in the areas hit, Al Jazeera reported. Grid operator Enedis was racing to restore power, with the worst-hit homes in eastern, northern and north-western France."
+                },
+                {
+                  "text": "At least three people were injured, two of them seriously. A 55-year-old man fell from a roof in the Manche, and a tree fell on a caravan in the Gironde, local authorities said. Manche fire and rescue services answered 282 callouts by 7pm local time, Al Jazeera reported."
+                }
+              ]
+            },
+            {
+              "subhead": "Gusts of up to 140 km/h",
+              "blocks": [
+                {
+                  "text": "Météo-France issued warnings for about two-thirds of the country, France 24 reported. It forecast gusts of up to 120 km/h on the Atlantic coast and isolated gusts of 140 km/h between Brittany and Normandy. The Landes and Gironde in the south-west were put under red alerts, the highest level, for rain and flooding, and 25 other areas under orange alerts for wind."
+                },
+                {
+                  "text": "Gironde authorities called the rain, wind and coastal flooding “unprecedented”. About 40 roads were flooded, closed or restricted after rivers burst their banks or trees and cables came down, and Bordeaux opened an emergency shelter. In the Alps, Oisans was bracing for 50 to 60cm of snow by Saturday evening."
+                }
+              ]
+            },
+            {
+              "subhead": "Trains cancelled, racing called off",
+              "blocks": [
+                {
+                  "text": "Regional trains were cancelled for the day in western and northern France and some TGV high-speed services were disrupted, France 24 reported. Transport Minister Philippe Tabarot reported moderate delays and some flight cancellations at Nantes, Brest and Rennes airports."
+                },
+                {
+                  "text": "Tabarot urged “everyone traveling over the extended New Year’s weekend or returning from their Christmas holidays to exercise extreme caution”."
+                },
+                {
+                  "text": "Belgium, Luxembourg and western Germany also faced snow and heavy rain. In Britain, heavy rain, wind and snow made travel difficult in Wales and central and southern England, and the New Year’s Day race meeting at Cheltenham, which around 50,000 racegoers were set to attend, was cancelled."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Households without power",
+              "value": "550,000",
+              "source": "Sébastien Lecornu"
+            },
+            {
+              "label": "Strongest gusts forecast",
+              "value": "140 km/h",
+              "source": "Météo-France via France 24"
+            },
+            {
+              "label": "People injured",
+              "value": "3",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Manche callouts by 7pm",
+              "value": "282",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Areas on orange alert",
+              "value": "25",
+              "source": "Al Jazeera"
+            }
+          ]
+        },
+        "tr": {
+          "shortTitle": "Eric Fırtınası 550 bin evi kararttı",
+          "title": "Eric Fırtınası Fransa’da 550 bin haneyi elektriksiz bıraktı",
+          "summary": {
+            "what": "Eric Fırtınası yılbaşı günü Fransa’yı rüzgâr, şiddetli yağmur ve karla vurdu; yaklaşık 550 bin hane elektriksiz kaldı, en az üç kişi yaralandı.",
+            "why": "Uyarılar ülkenin yaklaşık üçte ikisini kapsadı; batı ve kuzeyde trenler iptal edildi, Gironde yetkilileri sel ve taşkınları “eşi görülmemiş” diye nitelendirdi.",
+            "next": "Landes ve Gironde cumartesi sabahına kadar kırmızı alarmdaydı; sürücülere pazar gününe kadar yola çıkmamaları önerildi."
+          },
+          "body": [
+            {
+              "subhead": "Yarım milyon ev karanlıkta",
+              "blocks": [
+                {
+                  "text": "Al Jazeera’ya göre Başbakan Sébastien Lecornu cuma akşamı X’te “550 bin hane şu anda elektriksiz” diye yazdı ve fırtınanın vurduğu bölgelerde azami dikkat çağrısı yaptı. Elektrik dağıtım şirketi Enedis bağlantıları yeniden kurmak için çalışırken en çok etkilenen evler doğu, kuzey ve kuzeybatı Fransa’daydı."
+                },
+                {
+                  "text": "Yerel yetkililere göre en az üç kişi yaralandı, ikisinin durumu ağır. Manche’da 55 yaşında bir adam çatıdan düştü, Gironde’da bir karavanın üzerine ağaç devrildi. Al Jazeera’ya göre Manche itfaiye ve kurtarma ekipleri yerel saatle 19.00’a kadar 282 çağrıya müdahale etti."
+                }
+              ]
+            },
+            {
+              "subhead": "Saatte 140 kilometreye varan rüzgâr",
+              "blocks": [
+                {
+                  "text": "France 24’e göre Fransa meteoroloji kurumu Météo-France, ülkenin yaklaşık üçte ikisi için uyarı yayımladı. Atlantik kıyısında saatte 120 kilometreye, Bretanya ile Normandiya arasında yer yer 140 kilometreye varan rüzgâr bekleniyordu. Güneybatıdaki Landes ve Gironde yağış ve sel nedeniyle en üst seviye olan kırmızı alarma, 25 bölge de rüzgâr nedeniyle turuncu alarma alındı."
+                },
+                {
+                  "text": "Gironde yetkilileri yağmur, rüzgâr ve kıyı taşkınlarını “eşi görülmemiş” olarak nitelendirdi. Nehirlerin taşması, ağaç ve kabloların devrilmesi nedeniyle yaklaşık 40 yol sular altında kaldı, kapatıldı ya da trafiğe kısıtlandı; Bordeaux’da bir acil barınma merkezi açıldı. Alpler’deki Oisans bölgesi cumartesi akşamına kadar 50-60 santimetre kar bekliyordu."
+                }
+              ]
+            },
+            {
+              "subhead": "Trenler iptal, yarışlar ertelendi",
+              "blocks": [
+                {
+                  "text": "France 24’e göre batı ve kuzey Fransa’da bölgesel trenler gün boyu iptal edildi, bazı TGV hızlı tren seferleri aksadı. Ulaştırma Bakanı Philippe Tabarot, Nantes, Brest ve Rennes havalimanlarında orta düzeyde gecikmeler ve bazı uçuş iptalleri olduğunu bildirdi."
+                },
+                {
+                  "text": "Tabarot, uzun yılbaşı tatilinde yola çıkan ya da Noel tatilinden dönen herkese son derece dikkatli olma çağrısı yaptı."
+                },
+                {
+                  "text": "Belçika, Lüksemburg ve batı Almanya da kar ve şiddetli yağış riskiyle karşı karşıya kaldı. İngiltere’de şiddetli yağmur, rüzgâr ve kar, Galler ile orta ve güney İngiltere’de ulaşımı zorlaştırdı; yaklaşık 50 bin kişinin izlemesi beklenen Cheltenham’daki yılbaşı at yarışları iptal edildi."
+                }
+              ]
+            }
+          ],
+          "facts": [
+            {
+              "label": "Elektriksiz hane",
+              "value": "550.000",
+              "source": "Sébastien Lecornu"
+            },
+            {
+              "label": "Beklenen en sert rüzgâr",
+              "value": "140 km/sa",
+              "source": "Météo-France, France 24"
+            },
+            {
+              "label": "Yaralı",
+              "value": "3",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Manche’da 19.00’a kadar çağrı",
+              "value": "282",
+              "source": "Al Jazeera"
+            },
+            {
+              "label": "Turuncu alarmdaki bölge",
+              "value": "25",
+              "source": "Al Jazeera"
+            }
+          ]
+        }
+      },
+      "timeline": [
+        {
+          "kind": "first-reported",
+          "at": "2027-01-01T14:39:32.000Z",
+          "sourceId": "france-24"
+        },
+        {
+          "kind": "outlet-joined",
+          "at": "2027-01-02T02:06:00.000Z",
+          "sourceId": "al-jazeera"
+        },
+        {
+          "kind": "label-changed",
+          "at": "2027-01-02T02:06:00.000Z",
+          "from": "single-source",
+          "to": "confirmed"
+        }
+      ],
+      "image": {
+        "url": "https://s.france24.com/media/display/7f8bdb4a-05f8-11f2-a385-59ec80bf33d0/w:1024/p:16x9/AFP-20270101-HL-VDELVALLE-3431530-v1-HighRes-FranceStormEricByVincentDelValle.jpg",
+        "sourceId": "france-24",
+        "sourceName": "France 24",
+        "articleUrl": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow"
+      },
+      "sources": [
+        {
+          "sourceId": "france-24",
+          "url": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow",
+          "confirms": true
+        },
+        {
+          "sourceId": "al-jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
+          "confirms": true
+        }
+      ],
+      "publishedAt": "2027-01-02T07:30:00+03:00",
+      "updatedAt": "2027-01-02T07:30:00+03:00"
+    }
+  ],
+  "tonight": [
+    {
+      "id": "espn-401910238",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["adem-bona"],
+      "name": {
+        "en": "Adem Bona",
+        "tr": "Adem Bona"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Milwaukee Bucks",
+        "short": "Bucks",
+        "ours": false,
+        "team": "milwaukee-bucks"
+      },
+      "away": {
+        "name": "Philadelphia 76ers",
+        "short": "76ers",
+        "ours": true,
+        "team": "philadelphia-76ers"
+      },
+      "startsAt": "2027-01-02T01:00:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910238"
+      },
+      "result": {
+        "home": 101,
+        "away": 113
+      },
+      "lines": [
+        {
+          "person": "adem-bona",
+          "points": 0,
+          "minutes": 12,
+          "rebounds": 4,
+          "assists": 1
+        }
+      ]
+    },
+    {
+      "id": "espn-401910239",
+      "kind": "match",
+      "sport": "basketball",
+      "focus": "person",
+      "people": ["alperen-sengun"],
+      "name": {
+        "en": "Alperen Şengün",
+        "tr": "Alperen Şengün"
+      },
+      "competition": {
+        "en": "NBA",
+        "tr": "NBA"
+      },
+      "home": {
+        "name": "Houston Rockets",
+        "short": "Rockets",
+        "ours": true,
+        "team": "houston-rockets"
+      },
+      "away": {
+        "name": "Dallas Mavericks",
+        "short": "Mavericks",
+        "ours": false,
+        "team": "dallas-mavericks"
+      },
+      "startsAt": "2027-01-02T01:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "basketball/nba/401910239"
+      },
+      "result": {
+        "home": 104,
+        "away": 114
+      },
+      "lines": [
+        {
+          "person": "alperen-sengun",
+          "points": 21,
+          "minutes": 34,
+          "rebounds": 7,
+          "assists": 3
+        }
+      ]
+    },
+    {
+      "id": "espn-401878728",
+      "kind": "match",
+      "sport": "football",
+      "focus": "person",
+      "people": ["ferdi-kadioglu", "altay-bayindir"],
+      "name": {
+        "en": "Ferdi Kadıoğlu, Altay Bayındır",
+        "tr": "Ferdi Kadıoğlu, Altay Bayındır"
+      },
+      "competition": {
+        "en": "Premier League",
+        "tr": "Premier Lig"
+      },
+      "home": {
+        "name": "Brighton & Hove Albion",
+        "short": "Brighton",
+        "ours": true,
+        "team": "brighton-hove-albion"
+      },
+      "away": {
+        "name": "Manchester United",
+        "short": "Man Utd",
+        "ours": true,
+        "team": "manchester-united"
+      },
+      "startsAt": "2027-01-02T12:30:00.000Z",
+      "live": {
+        "source": "espn",
+        "ref": "soccer/eng.1/401878728"
+      }
+    }
+  ]
+}
